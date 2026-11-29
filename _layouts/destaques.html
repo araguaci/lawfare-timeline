@@ -7,7 +7,7 @@ layout: page
 
 {%- assign destaques_cat = site.featured_categories | where: "slug", "destaques" | first -%}
 {%- if destaques_cat and destaques_cat.description -%}
-  <p class="category-description">{{ destaques_cat.description }}</p>
+  <p class="category-description destaques-intro">{{ destaques_cat.description }}</p>
 {%- endif -%}
 
 {% for grupo in site.data.destaques.grupos %}
