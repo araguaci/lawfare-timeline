@@ -9,7 +9,7 @@ image:
 tags: ["estudo", "pcc", "cv", "terrorismo", "geopolitica", "diplomacia", "p03", "p04b", "p08", "p10"]
 categories: lawfare
 mermaid: false
-pin: true
+pin: false
 ---
 
 - &nbsp;

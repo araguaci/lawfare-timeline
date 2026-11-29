@@ -9,7 +9,7 @@ image:
 tags: ["estudo", "p11", "custeio", "governo", "orçamento", "sigilo", "lawfare"]
 categories: estudos
 mermaid: false
-pin: true
+pin: false
 ---
 
 - &nbsp;

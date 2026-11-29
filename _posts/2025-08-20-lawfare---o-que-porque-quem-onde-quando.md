@@ -7,7 +7,7 @@ image:
 tags: ['censura', estudos, lawfare, usaid, tse, stf, 'big-techs']
 categories: [estudos]
 mermaid: true
-pin: true
+pin: false
 ---
 
 - &nbsp;
