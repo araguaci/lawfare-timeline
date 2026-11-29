@@ -68,6 +68,10 @@ Registro anti-viés: a cobrança de abertura parte de um partido de esquerda, al
 
 - Localizar a reportagem do Brasil 247 e verificar se os relatos têm fonte identificada. Quantos partidos, jornalistas e organizações tiveram contas bloqueadas no 4.781 — não há inventário público. Se o apenso sigiloso incluirá relatórios de inteligência sobre atividade política (o que o editorial chama de 'vigilância').
 
+## Atualizacao 2026-11-29
+
+Reportagem do Brasil 247 sobre temor de ministros de ações revisionais segue sem segunda fonte em 29/11/2026. Status mantido: ev-alleged. Abertura integral dos autos ainda não ocorreu.
+
 ## Fontes verificaveis
 
 1. [O povo tem o direito de saber o que está nos arquivos da Gestapo de Moraes](https://causaoperaria.org.br/)

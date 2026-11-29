@@ -85,6 +85,10 @@ Fechamento do ciclo P03 iniciado em 2019. A decisão reconhece, por implicação
 
 - Prazo para conclusão do apenso e efetivo levantamento do sigilo. Critério de quem decide o que vai para o apenso restrito. Números citados pelo DCO (57 volumes, 100+ apensos, 1.300+ peças eletrônicas) — não localizados em segunda fonte; verificar no texto da decisão. Quais provas do 4.781 sustentam ações penais em curso e se isso abre teses de nulidade derivada.
 
+## Atualizacao 2026-11-29
+
+Até 29/11/2026 não foi localizada decisão que comprove o levantamento integral do sigilo; a triagem do apenso segue sem prazo público. Ações penais derivadas seguem em curso. Condenados do 8/1 aguardam o julgamento da Lei da Dosimetria (04–15/12/2026; ver [2049](/posts/2026-11-29-stf-pauta-a-lei-da-dosimetria-lei-154022026-no-plenario-virtual-de-4-a-1512-norma-pode-red/)).
+
 ## Fontes verificaveis
 
 1. [Fachin determina arquivamento do inquérito das fake news](https://www.migalhas.com.br/quentes/468196/fachin-determina-arquivamento-do-inquerito-das-fake-news)

@@ -75,6 +75,10 @@ P02 em sua forma mais pura: o relator por sete anos do inquérito que investigav
 
 - Perícia independente sobre a cadeia de custódia do aparelho. Conteúdo do celular anterior de Moraes (trocado em fev/2026) — nenhuma ordem de preservação conhecida. Data em que o plenário do STF decidirá sobre abertura de inquérito contra o ministro. Se a PGR, que pediu nulidade do relatório da PF em 01/09, reavaliará diante de material recuperado por fonte não estatal.
 
+## Atualizacao 2026-11-29
+
+Em 19/11/2026 Fachin enviou à PGR o relatório da PF sobre Moraes (com os de Mendonça, Nunes Marques e Toffoli); prazo regimental de 15 dias a partir de 24/11 (~09/12). O novo relatório, feito por palavra-chave, não traz 47 das 52 mensagens do relatório anterior nem o contrato Master–Barci de Moraes. Ver [2045](/posts/2026-11-19-fachin-envia-a-pgr-relatorios-da-pf-do-celular-de-vorcaro-sobre-moraes-mendonca-nunes-marq/) e [2046](/posts/2026-11-25-relatorios-da-pf-sobre-ministros-omitem-47-das-52-mensagens-vorcaromoraes-e-o-contrato-do-/). Status mantido: ev-contested.
+
 ## Fontes verificaveis
 
 1. [Celular de Vorcaro registra 316 interações com Moraes meses antes de prisão](https://www.agazeta.com.br/brasil/celular-de-vorcaro-registra-316-interacoes-com-moraes-meses-antes-de-prisao-1126)

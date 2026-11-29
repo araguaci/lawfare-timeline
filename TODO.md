@@ -1,6 +1,6 @@
 # Próximos passos · lawfare-timeline
 
-**Atualizado:** 2026-11-11 (main 2040 · T-277)
+**Atualizado:** 2026-11-29 (main 2049 · T-277)
 
 > Espelho: `docs/TODO.md` · Notas: `_data/processados/todo.md` · Legado: `docs/TODO-LEGACY.md`
 
@@ -10,10 +10,32 @@
 
 | Track | Last | Próximo | Validação |
 |-------|------|---------|-----------|
-| Main | **2040** | **2041** | lawfare.json **2001** entradas · sem IDs duplicados |
+| Main | **2049** | **2050** | lawfare.json **2010** entradas · sem IDs duplicados · validate-ids 0 erros |
 | Thematic | **T-277** | **T-278** | sync 100–277 contínuo · T-270 Compilado intacto · T-276 Sun Tzu intacto |
 | Dragão e a Onça | **2031** / **T-276** | — | `dragao-onca.json` capítulo 19 Sun Tzu |
-| Fila `_data/todo/` | `_staging/` HTML/MD | — | JSON raspagem + T-276 arquivados 11/11 |
+| Fila `_data/todo/` | `_staging/` HTML/MD | — | varredura 2041–2049 arquivada 29/11 |
+
+---
+
+## Rodada 29/11/2026 ✅ — Varredura nacional 26/10–29/11
+
+Varredura web dos eixos abertos (INQ 4.781, Master×STF, Flávio, 8/1). Lacuna encontrada: a saída de Flávio do país (26–31/10) não entrou na rodada de 11/11. IDs **2041–2049** livres, sem realocação. Batch: `_data/processados/lawfare-batch-varredura-nov2026-2041-2049.json`.
+
+| ID | Data | Conteúdo | Evidência |
+|----|------|----------|-----------|
+| **2041** | 25/10 | PF pede apreensão dos passaportes 7 min após o resultado (21h09 → 21h16); Moraes defere na mesma noite sem ouvir a PGR | ev-confirmed (fonte única replicada) |
+| **2042** | 27/10 | Flávio cruza por Puerto Iguazú e entra em Miami com passaporte diplomático cancelado | ev-confirmed (rota/financiador: ev-alleged) |
+| **2043** | 31/10 | Trump: «pode ficar o tempo que quiser»; Rubio nega ajuda | ev-confirmed (Jason Miller: ev-alleged) |
+| **2044** | 10/11 | Defesa de Vorcaro pede Gilmar e aciona a CIDH | ev-confirmed |
+| **2045** | 19/11 | Fachin envia à PGR relatórios sobre Moraes, Mendonça, Nunes Marques, Toffoli; arquiva 6 | ev-confirmed |
+| **2046** | 25/11 | Relatórios omitem 47 das 52 mensagens e o contrato Barci; PF nega | ev-contested |
+| **2047** | 27/11 | Fachin libera R$ 316,4 mi ao BRB | ev-confirmed |
+| **2048** | 28/11 | 11ª fase Compliance Zero: prisão de Augusto Lima | ev-confirmed (Credcesta: ev-alleged) |
+| **2049** | 29/11 | STF pauta Lei da Dosimetria (04–15/12) | ev-confirmed |
+
+**Status atualizados:** 1899 recebeu fontes (STF/CNJ/Migalhas) e virou ev-confirmed · 1925 corroborado (Agência Brasil/Misereor) e virou ev-confirmed · 1907/1908 rechecados, seguem ev-alleged · seção «Atualizacao 2026-11-29» em 2032, 2037, 2038, 2039, 2040.
+
+Não registrado (sem fonte suficiente): internação de Bolsonaro em 20/11 (uma fonte); data da diplomação de Lula (não localizada).
 
 ---
 
@@ -232,10 +254,14 @@ A fila reapresentou 4 batches com numeração antiga. **VT4 era duplicata** de 1
 
 | Item | Prioridade |
 |------|------------|
-| **1899** sem `fontes_verificadas` (ADC 43/44/54 — `ev-contested` no lote) | Alta |
+| **PGR — prazo dos 4 relatórios (2045)**: 24/11 → ~**09/12/2026**. Registrar pedido de investigação/arquivamento | Alta |
+| **Lei da Dosimetria (2049)**: plenário virtual **04–15/12/2026**. Registrar placar e eventual vista | Alta |
+| **Flávio (2042)**: acompanhar preventiva por descumprimento / extradição / apuração da PF sobre o voo | Alta |
+| **INQ 4.781 (2039)**: levantamento do sigilo sem prazo; checar a cada rodada | Média |
+| **Vorcaro (2044)**: decisão sobre domiciliar/soltura; Fachin retém o caso até fim de jan/2027 | Média |
+| Diplomação de Lula (TSE, dez/2026): data não localizada | Baixa |
 | Publicar HTML em `docs/` dos posts 1943–1973 e estudos T-271/T-272 | Alta |
-| **1907** / **1908** `ev-alleged` (fonte única / coluna) — corroborar | Alta |
-| **1925** `ev-alleged` (TÜV SÜD / Munique — fonte única A Investigação) — corroborar | Alta |
+| **1907** / **1908** `ev-alleged`: rechecados em 29/11, só corroboração parcial | Média |
 | Formalizar **P13 Porta Giratória** em METHODOLOGY.md (T-254) | Média |
 | Formalizar P04b em METHODOLOGY | Média |
 | Stubs **725 / 728 / 729** vs registro definitivo 1869–1873 — decidir patch ou arquivar | Média |
