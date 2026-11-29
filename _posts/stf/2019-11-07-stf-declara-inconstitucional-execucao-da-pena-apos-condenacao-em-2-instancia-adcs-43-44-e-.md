@@ -31,7 +31,7 @@ Por 6 votos a 5, o plenário do STF julgou as ADCs 43, 44 e 54 e declarou incons
 | --- | --- |
 | `id_corpus` | **1899** |
 | Categoria analitica | chokepoint_judicial |
-| Evidencia | ev-contested |
+| Evidencia | ev-confirmed |
 
 ### Atores
 
@@ -60,4 +60,9 @@ Evento paralelo — não interno ao INQ 4.781, mas no mesmo período de remodela
 
 ## Lacunas investigativas
 
-- Acórdão literal das ADCs 43/44/54 não foi verificado com fonte primária nesta rodada — placar e composição de votos reproduzem consolidação histórica amplamente divulgada, mas requerem checagem em portal.stf.jus.br antes de promoção a ev-confirmed.
+- Corroborado em 2026-11-29 com notícia oficial do STF (idConteudo 429359), nota do CNJ e Migalhas: placar 6×5, relator Marco Aurélio, ADCs propostas por PEN, CFOAB e PCdoB. Correção: a nota do CNJ diz que é incorreto supor 190 mil beneficiados; só prisões decretadas exclusivamente por condenação em 2ª instância são alcançadas. Acórdão literal segue não lido.
+
+## Fontes verificaveis
+1. [STF decide que cumprimento da pena deve começar após esgotamento de recursos (STF, 07/11/2019)](https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=429359)
+2. [Nota sobre julgamento das ADCs 43, 44 e 54 pelo STF (CNJ)](https://www.cnj.jus.br/nota-sobre-julgamento-das-adcs-43-44-e-54-pelo-stf/)
+3. [STF volta a proibir prisão em 2ª instância; placar foi 6 a 5 (Migalhas)](https://www.migalhas.com.br/quentes/314723/stf-volta-a-proibir-prisao-em-2--instancia--placar-foi-6-a-5)

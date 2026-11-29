@@ -16,6 +16,8 @@ const include = [
   '/index.html',
   '/404.html',
   
+    '/destaques/',
+  
     '/vazatoga/',
   
     '/lawfare/',

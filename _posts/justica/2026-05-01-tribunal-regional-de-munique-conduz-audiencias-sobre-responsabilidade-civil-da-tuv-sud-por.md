@@ -31,7 +31,7 @@ Segundo a reportagem, o Primeiro Tribunal Regional de Munique conduziu em maio d
 | --- | --- |
 | `id_corpus` | **1925** |
 | Categoria analitica | mecanismo_sistemico |
-| Evidencia | ev-alleged |
+| Evidencia | ev-confirmed |
 
 ### Instituicoes
 
@@ -41,7 +41,7 @@ Segundo a reportagem, o Primeiro Tribunal Regional de Munique conduziu em maio d
 
 ## Resultado documentado
 
-Não verificado de forma independente nesta sessão.
+Audiências de 26–28/05/2026 confirmadas por Agência Brasil e Misereor (rechecagem 2026-11-29). Sem sentença até esta data.
 
 ## Conexoes
 
@@ -50,8 +50,11 @@ Não verificado de forma independente nesta sessão.
 
 ## Lacunas investigativas
 
-- Fonte única (A Investigação). Cobertura de terceiros sobre a audiência de maio/2026 não localizada nesta triagem — requer verificação antes de reclassificar como ev-confirmed, conforme protocolo do corpus.
+- Corroborado em 2026-11-29 por Agência Brasil (jan/2026) e Misereor. Audiências em Munique: 26–28/05/2026, com perito técnico e perito em direito brasileiro; próximas etapas ouvem testemunhas, incluindo funcionários da TÜV SÜD. Cerca de 1.400 autores (outra fonte: 1.500+), pedido de ~€600 mi (R$ 3,2 bi); municípios de Brumadinho e Mário Campos entre os autores. TÜV SÜD nega responsabilidade. Data da ficha (01/05) mantida para não quebrar o permalink; data exata é 26/05/2026.
 
 ## Fontes verificaveis
 
 1. [O Negócio da Lama: a venda bilionária por trás da tragédia de Brumadinho](https://www.ainvestigacao.com/p/o-negocio-da-lama-a-venda-bilionaria)
+2. [Brumadinho: Corte alemã marca audiências em ação contra TÜV SÜD AG (Agência Brasil, jan/2026)](https://agenciabrasil.ebc.com.br/geral/noticia/2026-01/brumadinho-corte-alema-marca-audiencias-em-acao-contra-TUV-SUD-AG)
+3. [Civil action against TÜV SÜD: Munich court examines the question of liability (Misereor)](https://www.misereor.de/en/presse/press-releases/civil-action-against-tuev-sued-seven-years-after-the-brumadinho-dam-burst-munich-court-examines-the-question-of-liability)
+4. [Brumadinho dam collapse claim progresses following three days hearing in Munich (Pogust Goodhead — escritório dos autores)](https://pogustgoodhead.com/brumadinho-dam-collapse-claim-progresses-following-three-days-hearing-in-munich/)

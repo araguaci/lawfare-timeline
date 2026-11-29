@@ -71,6 +71,10 @@ Para o corpus, o dado central não é a relação pessoal, mas o desenho: o úni
 
 - O que foi tratado nos encontros de 14 e 16/11/2025. Se houve vazamento da operação de 17/11 (PF/BC) a Vorcaro. Papel da 'Carta do Sheik' na tentativa de venda comunicada ao BC em 17/11. Registros de entrada/agenda oficial do ministro nesses dias.
 
+## Atualizacao 2026-11-29
+
+Encontros de 14 e 16/11/2025 seguem sem confirmação independente. O material está agora com a PGR (relatório enviado por Fachin em 19/11/2026; ver [2045](/posts/2026-11-19-fachin-envia-a-pgr-relatorios-da-pf-do-celular-de-vorcaro-sobre-moraes-mendonca-nunes-marq/)). Status mantido: ev-contested.
+
 ## Fontes verificaveis
 
 1. [Caso Master: antes de ser preso, Vorcaro se reuniu duas vezes com Moraes e pesquisou sobre presídio de Tremembé](https://timesbrasil.com.br/brasil/caso-master-antes-de-ser-preso-vorcaro-se-reuniu-duas-vezes-com-moraes-e-pesquisou-sobre-presidio-de-tremembe/)

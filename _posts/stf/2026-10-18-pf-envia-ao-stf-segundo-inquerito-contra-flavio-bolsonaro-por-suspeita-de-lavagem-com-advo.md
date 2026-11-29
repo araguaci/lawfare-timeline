@@ -69,6 +69,10 @@ P10 como hipótese, não promoção: o mesmo operador (Tomaz) aparece em três c
 
 - Data exata de instauração vs. data da divulgação (18/10). Quem vazou a existência do inquérito a uma semana do 2º turno. Qual o fluxo financeiro concreto entre Tomaz, plataformas de pagamento e o senador. Se o sorteio a Moraes foi livre ou houve prevenção.
 
+## Atualizacao 2026-11-29
+
+Em 26/10/2026 Moraes deferiu pedido da PF (PET 16.877/DF) e ordenou a entrega dos passaportes em 24h, proibindo Flávio de deixar o país e de contatar Willer Tomaz. O senador descumpriu, saiu por Puerto Iguazú em 27/10 e entrou nos EUA em 28/10 com passaporte diplomático cancelado. Ver [2041](/posts/2026-10-25-pf-pede-apreensao-dos-passaportes-de-flavio-bolsonaro-7-minutos-apos-o-resultado-e-moraes-d/) e [2042](/posts/2026-10-27-flavio-bolsonaro-descumpre-a-ordem-cruza-para-a-argentina-por-puerto-iguazu-e-desembarca-e/). Até 27/11 sem avanço público da PF e sem pedido de prisão conhecido.
+
 ## Fontes verificaveis
 
 1. [Flávio é alvo de inquérito na PF por suspeita de lavagem de dinheiro](https://www.congressoemfoco.com.br/noticia/123352/flavio-e-alvo-de-inquerito-na-pf-por-suspeita-de-lavagem-de-dinheiro)

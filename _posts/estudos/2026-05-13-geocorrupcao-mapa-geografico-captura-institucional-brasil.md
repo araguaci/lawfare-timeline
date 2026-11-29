@@ -9,7 +9,7 @@ image:
   target: "/assets/img/estudos/geocorrupcao-frontmatter-hero.webp"
 tags: [geocorrupcao, municipios, fronteira, tce, tri-fronteira, pcc, inss, p11, captura-institucional, federalismo, coaf, gafilat]
 categories: estudos
-pin: true
+pin: false
 ---
 
 - &nbsp;

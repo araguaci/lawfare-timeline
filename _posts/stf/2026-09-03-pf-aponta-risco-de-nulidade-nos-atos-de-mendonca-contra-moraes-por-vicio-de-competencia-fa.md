@@ -60,6 +60,10 @@ ev-inference: a avaliação de nulidade produzida pela própria PF — institui�
 
 - Fonte única localizada até o momento (SpaceMoney) para o conteúdo específico do relatório PF sobre risco de nulidade — classificado ev-alleged até corroboração por segunda fonte independente; checar Estadão/Metrópoles/JOTA nas próximas 48h. Prazo de 5 dias úteis para esclarecimentos ainda em curso — não fechar entrada até decisão de Fachin.
 
+## Atualizacao 2026-11-29
+
+Rechecado em 2026-11-29: Mixvale (27/11) e Trendahora (23/09) confirmam a disputa Moraes × Mendonça sobre a legalidade dos relatórios da PF e o pedido de Mendonça para investigar origem e autoria do material, mas não o prazo de 5 dias úteis de Fachin. Status mantido: ev-alleged.
+
 ## Fontes verificaveis
 
 1. [Fonte](https://www.spacemoney.com.br/economia/legislacao/pf-relatorios-mendonca-moraes-stf)

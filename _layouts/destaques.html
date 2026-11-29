@@ -1,0 +1,53 @@
+---
+layout: page
+# Hub de destaques: artigos selecionados, em ordem de leitura (_data/destaques.yml).
+---
+
+{% include lang.html %}
+
+{%- assign destaques_cat = site.featured_categories | where: "slug", "destaques" | first -%}
+{%- if destaques_cat and destaques_cat.description -%}
+  <p class="category-description">{{ destaques_cat.description }}</p>
+{%- endif -%}
+
+{% for grupo in site.data.destaques.grupos %}
+<section class="destaques-grupo">
+  <h2 class="{% if forloop.first %}mt-4{% else %}mt-5{% endif %} mb-3">{{ grupo.titulo }}</h2>
+  {% if grupo.nota %}<p class="text-muted small">{{ grupo.nota }}</p>{% endif %}
+
+  <div class="post-list flex-grow-1 px-xl-1">
+    {% for p in grupo.posts %}
+      {% assign post = site.posts | where: "path", p | first %}
+      {% if post %}
+        {% include post-card.html %}
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
+
+<section id="destaques-related" class="mt-5">
+  <h3 class="mb-3">🔗 Continue lendo</h3>
+  <div class="row g-2">
+    <div class="col-auto">
+      <a href="/estudos/" class="btn btn-outline-secondary btn-sm" style="background-color: aliceblue;">
+        <i class="fas fa-book-open"></i> Todos os estudos
+      </a>
+    </div>
+    <div class="col-auto">
+      <a href="/vazatoga/" class="btn btn-outline-secondary btn-sm" style="background-color: aliceblue;">
+        <i class="fas fa-user-secret"></i> Vaza Toga
+      </a>
+    </div>
+    <div class="col-auto">
+      <a href="/dragao-onca/" class="btn btn-outline-secondary btn-sm" style="background-color: aliceblue;">
+        <i class="fas fa-dragon"></i> Dragão e a Onça
+      </a>
+    </div>
+    <div class="col-auto">
+      <a href="/timeline/" class="btn btn-outline-secondary btn-sm" style="background-color: aliceblue;">
+        <i class="fas fa-stream"></i> Timeline
+      </a>
+    </div>
+  </div>
+</section>

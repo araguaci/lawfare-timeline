@@ -58,6 +58,10 @@ ev-inference: se a cronologia alegada se confirmar, o padrão documentado é P02
 
 - Fonte única (coluna de opinião/análise, não veículo estritamente factual) — classificar ev-alleged até corroboração por reportagem factual independente sobre a data exata de início da produção do relatório de inteligência. A alegação central — que o relatório sobre Mendonça é anterior à investigação de Mendonça sobre Moraes — é o ponto que mais precisa de checagem cronológica documental (datas de produção interna da PF raramente são públicas).
 
+## Atualizacao 2026-11-29
+
+Rechecado em 2026-11-29: a imprensa relata que os materiais de inteligência sobre Mendonça não tinham assinatura nem data e que Mendonça pediu apuração da origem (Trendahora 23/09; Brasil 247). Nenhuma confirmação oficial de STF ou PGR. Status mantido: ev-alleged.
+
 ## Fontes verificaveis
 
 1. [Fonte](https://tvfloridausa.com/2026/09/03/moraes-usa-relatorio-ilegal-de-inteligencia-da-pf-contra-mendonca/)
