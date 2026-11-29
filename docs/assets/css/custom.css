@@ -156,3 +156,173 @@
   -webkit-box-orient: vertical;
   color: var(--heading-color) !important;
 }
+
+/* =========================================================
+   Destaques — grid harmônico de cards (página /destaques/)
+   Escopo: .destaques-intro e .destaques-grupo
+   ========================================================= */
+
+/* Intro da página: largura de leitura confortável */
+.destaques-intro {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  max-width: 68ch;
+  color: var(--text-muted-color, #b5b5b5);
+}
+
+/* Separação entre grupos temáticos */
+.destaques-grupo {
+  margin-top: 2.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--main-border-color, rgba(255, 255, 255, .08));
+}
+.destaques-grupo:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+  margin-top: 1.5rem;
+}
+.destaques-grupo > h2 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin-bottom: .35rem !important;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+.destaques-grupo > p.text-muted {
+  font-size: .9rem;
+  line-height: 1.55;
+  margin-bottom: 1.25rem;
+  max-width: 60ch;
+}
+
+/* Grid responsivo: 1 coluna no celular, 2–3 no desktop */
+.destaques-grupo .post-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+  padding: 0 !important;
+}
+
+/* Card */
+.destaques-grupo .card-wrapper {
+  margin: 0 !important;
+  height: 100%;
+  border: 1px solid var(--card-border-color, var(--main-border-color, rgba(255, 255, 255, .1)));
+  border-radius: .75rem;
+  overflow: hidden;
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.destaques-grupo .card-wrapper:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .35);
+  border-color: var(--link-color, #8ab4f8);
+}
+
+/* Imagem em cima, texto embaixo (anula o layout horizontal do Chirpy) */
+.destaques-grupo .post-preview {
+  flex-direction: column !important;
+  flex-wrap: nowrap;
+  height: 100%;
+}
+.destaques-grupo .post-preview > [class*="col-"] {
+  width: 100% !important;
+  max-width: 100%;
+  flex: 0 0 auto;
+}
+.destaques-grupo .post-preview > .col-md-7,
+.destaques-grupo .post-preview > .col-md-12 {
+  flex: 1 1 auto;
+  display: flex;
+}
+.destaques-grupo .preview-img {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  height: auto !important;
+  border-radius: 0 !important;
+}
+.destaques-grupo .preview-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 0 !important;
+}
+
+/* Corpo do card: tipografia proporcional e alturas iguais */
+.destaques-grupo .card-body {
+  padding: 1rem 1.1rem !important;
+  flex: 1 1 auto;
+  width: 100%;
+}
+.destaques-grupo .card-title {
+  font-size: 1.08rem !important;
+  line-height: 1.35;
+  font-weight: 600;
+  color: var(--heading-color, #e6e6e6) !important;
+  margin: 0 0 .5rem !important;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.destaques-grupo .card-wrapper:hover .card-title {
+  color: var(--link-color, #8ab4f8) !important;
+}
+.destaques-grupo .card-text,
+.destaques-grupo .card-text p {
+  font-size: .88rem !important;
+  line-height: 1.55 !important;
+  color: var(--text-muted-color, #a0a0a0) !important;
+  margin-bottom: .75rem !important;
+}
+.destaques-grupo .card-text p {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.destaques-grupo .post-meta {
+  font-size: .78rem;
+  opacity: .8;
+  border-top: 1px solid var(--main-border-color, rgba(255, 255, 255, .06));
+  padding-top: .6rem;
+  margin-top: auto;
+}
+.destaques-grupo .post-meta i { margin-right: .3rem; }
+.destaques-grupo .post-meta em,
+.destaques-grupo .post-meta time { margin-right: .75rem; }
+
+/* Grupo com nº ímpar de cards: o 1º vira destaque horizontal
+   (3 cards = 1 grande + 2; evita card órfão na grade) */
+@media (min-width: 768px) {
+  .destaques-grupo .card-wrapper:first-child:nth-last-child(odd) {
+    grid-column: 1 / -1;
+  }
+  .destaques-grupo .card-wrapper:first-child:nth-last-child(odd) .post-preview {
+    flex-direction: row-reverse !important;
+  }
+  .destaques-grupo .card-wrapper:first-child:nth-last-child(odd) .post-preview > .col-md-5 {
+    width: 45% !important;
+    max-width: 45%;
+  }
+  .destaques-grupo .card-wrapper:first-child:nth-last-child(odd) .post-preview > .col-md-7 {
+    width: 55% !important;
+    max-width: 55%;
+  }
+  .destaques-grupo .card-wrapper:first-child:nth-last-child(odd) .preview-img {
+    aspect-ratio: auto;
+    height: 100% !important;
+    min-height: 220px;
+  }
+  .destaques-grupo .card-wrapper:first-child:nth-last-child(odd) .card-body {
+    padding: 1.4rem 1.5rem !important;
+  }
+  .destaques-grupo .card-wrapper:first-child:nth-last-child(odd) .card-title {
+    font-size: 1.3rem !important;
+    -webkit-line-clamp: 4;
+  }
+  .destaques-grupo .card-wrapper:first-child:nth-last-child(odd) .card-text p {
+    -webkit-line-clamp: 4;
+  }
+}
