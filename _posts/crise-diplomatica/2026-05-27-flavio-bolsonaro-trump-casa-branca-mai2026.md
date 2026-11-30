@@ -4,7 +4,7 @@ description: "Senador Flávio Bolsonaro se reúne com o presidente Donald Trump 
 date: 2026-05-27T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "p09", "p10", "flavio-bolsonaro-trump-casa-branca-mai20"]
+tags: ["crise-diplomatica", "flavio-bolsonaro-trump-casa-branca-mai20", "sem-padrao"]
 categories: crise-diplomatica
 permalink: /posts/2026-05-27-flavio-bolsonaro-trump-casa-branca-mai2026/
 id_corpus: "1572"

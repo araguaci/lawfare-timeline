@@ -4,7 +4,7 @@ description: "Gravação mostra Letícia Sallorenzo sugerindo perícia em celula
 date: 2025-11-12T08:00:00.000Z
 image:
   path: "/assets/solid/file-alt.svg"
-tags: ['vazatoga', 'tse', 'espionagem', 'perseguicao', 'censura', 'alexandre-de-moraes', 'dossie']
+tags: ['vazatoga', 'tse', 'espionagem', 'perseguicao', 'censura', 'alexandre-de-moraes', 'dossie', 'p01', 'p03']
 categories: vazatoga
 ---
 

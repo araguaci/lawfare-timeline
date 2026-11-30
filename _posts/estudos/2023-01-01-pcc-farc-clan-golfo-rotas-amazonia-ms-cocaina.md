@@ -4,7 +4,7 @@ description: "Relatórios da PF e do UNODC documentam que o PCC acessa cocaína 
 date: 2023-01-01T12:00:00.000Z
 image:
   path: "/assets/solid/users.svg"
-tags: ["pcc", "farc-dissidentes", "clan-do-golfo", "amazonia", "mato-grosso-do-sul", "trafico-cocaina", "unodc", "policia-federal", "p01", "p12"]
+tags: ["pcc", "farc-dissidentes", "clan-do-golfo", "amazonia", "mato-grosso-do-sul", "trafico-cocaina", "unodc", "policia-federal", "sem-padrao"]
 categories: estudos
 permalink: /posts/pcc-farc-clan-golfo-rotas-amazonia-ms-cocaina/
 id_corpus: "1502"
@@ -48,7 +48,7 @@ Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese 
 
 | Código | Descrição (corpus) |
 | --- | --- |
-| [P10](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime organizado transnacional — alianças e rotas internacionais |
+| — | `sem-padrao` na taxonomia atual (METHODOLOGY.md v2.5). O P10 desta tabela seguia a numeração antiga, em que designava alianças e rotas do crime transnacional; hoje o P10 é infraestrutura de serviço compartilhada. Revisto em 30/11/2026. |
 
 *Referência cruzada:* [artigo na timeline](/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
 

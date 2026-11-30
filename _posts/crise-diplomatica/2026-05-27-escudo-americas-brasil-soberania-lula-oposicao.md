@@ -4,7 +4,7 @@ description: "O governo Lula da Silva opõe-se ao Escudo das Américas — alian
 date: 2026-05-27T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "p09", "p10", "escudo-americas-brasil-soberania-lula-op"]
+tags: ["crise-diplomatica", "escudo-americas-brasil-soberania-lula-op", "sem-padrao"]
 categories: crise-diplomatica
 permalink: /posts/2026-05-27-escudo-americas-brasil-soberania-lula-oposicao/
 id_corpus: "1576"
