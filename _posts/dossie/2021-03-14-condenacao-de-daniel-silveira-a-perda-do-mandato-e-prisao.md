@@ -1,9 +1,9 @@
 ---
 layout: post
-title:  Condenação de Daniel Silveira a perda do mandato e prisão
+title:  Moraes converte em domiciliar a prisão de Daniel Silveira
 categories: dossie
 description: Ação em 2021/03/14 com violações, envolvidos, fontes e gravidade media
-tags: ['prerrogativas-parlamentares', 'liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'daniel-silveira', 'gravidade-media']
+tags: ['prerrogativas-parlamentares', 'liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'daniel-silveira', 'gravidade-media', 'sem-padrao']
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:
@@ -15,7 +15,7 @@ image:
 ## Detalhes
 - **Data**: 2021/03/14
 - **Ano**: 2021
-- **Descrição Completa**: Condenação de Daniel Silveira a perda de mandato e prisão.
+- **Descrição Completa**: Moraes autoriza Daniel Silveira a cumprir em casa, com tornozeleira, a prisão decretada em fevereiro de 2021. O título anterior falava em condenação à perda do mandato, que não ocorreu nessa data; a condenação é de 20/04/2022 (id 703).
 - **Gravidade**: media <i class="fas fa-exclamation-triangle fa-2x"></i>
 - **Violações**:
   - Prerrogativas Parlamentares
