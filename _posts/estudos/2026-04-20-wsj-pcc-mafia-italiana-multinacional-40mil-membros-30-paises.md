@@ -47,17 +47,11 @@ O WSJ publicou em abril de 2026 reportagem extensa comparando o PCC 'à dimensã
 - PM-SP
 - Departamento de Estado EUA
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
+`sem-padrao`: a entrada foi examinada e não aciona nenhum dos treze padrões.
 
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P10](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime organizado transnacional — alianças e rotas internacionais |
-
-*Referência cruzada:* [artigo na timeline](/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados; foi substituída em 30/11/2026. Síntese: [padrões sistêmicos](/posts/padroes-sistemicos/).
 
 ## 🔗 Registros relacionados
 

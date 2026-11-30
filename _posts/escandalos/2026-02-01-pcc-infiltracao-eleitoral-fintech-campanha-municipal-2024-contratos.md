@@ -42,18 +42,11 @@ Em fevereiro de 2026, a PF prendeu operador de fintech identificada como instrum
 - PCC
 - Polícia Federal
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
+Classificação atual (METHODOLOGY.md §7b, v2.5): **P05 · Uso de recursos públicos como vetor**; **P08 · Infiltração em fintechs e criptoativos**.
 
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P07](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Captura institucional — infiltração de órgãos do Estado |
-| [P09](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime branding — construção de narrativa de legitimidade cultural/social |
-
-*Referência cruzada:* [artigo na timeline](/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados; foi substituída em 30/11/2026. Síntese: [padrões sistêmicos](/posts/padroes-sistemicos/).
 
 ## 🔗 Registros relacionados
 

@@ -4,7 +4,7 @@ description: "A Procuradoria Distrital Antimáfia de Turim enquadrou formalmente
 date: 2024-01-01T12:00:00.000Z
 image:
   path: "/assets/solid/flag.svg"
-tags: ["pcc", "italia", "antimafia", "turim", "art-416bis", "pasquino", "operacao-samba", "ndrangheta", "p01", "p12"]
+tags: ["pcc", "italia", "antimafia", "turim", "art-416bis", "pasquino", "operacao-samba", "ndrangheta", "sem-padrao"]
 categories: estudos
 permalink: /posts/italia-enquadra-pcc-legislacao-antimafia-primeira-vez-organizacao-brasileira/
 id_corpus: "1504"
@@ -46,17 +46,11 @@ A Procuradoria Distrital Antimáfia de Turim enquadrou formalmente dois brasilei
 - Polícia Federal Brasil
 - Carabinieri
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
+`sem-padrao`: a entrada foi examinada e não aciona nenhum dos treze padrões.
 
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P10](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime organizado transnacional — alianças e rotas internacionais |
-
-*Referência cruzada:* [artigo na timeline](/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados; foi substituída em 30/11/2026. Síntese: [padrões sistêmicos](/posts/padroes-sistemicos/).
 
 ## 🔗 Registros relacionados
 

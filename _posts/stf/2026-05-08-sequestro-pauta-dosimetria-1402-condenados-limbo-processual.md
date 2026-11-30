@@ -4,7 +4,7 @@ description: "A configuração jurídico-política de 08/05/2026 cria um mecanis
 date: 2026-05-08T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["lei-dosimetria", "moraes", "sequestro-pauta", "adi", "1402-condenados", "8-janeiro", "prisao-por-omissao", "stf", "p01", "p12"]
+tags: ["lei-dosimetria", "moraes", "sequestro-pauta", "adi", "1402-condenados", "8-janeiro", "prisao-por-omissao", "stf"]
 categories: stf
 permalink: /posts/sequestro-pauta-dosimetria-1402-condenados-limbo-processual/
 id_corpus: "175"
@@ -41,20 +41,9 @@ A configuração jurídico-política de 08/05/2026 cria um mecanismo de posterga
 
 - STF — 1ª e 2ª Turmas
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
-
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P01](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Judicialização instrumental — uso do processo judicial como arma política |
-| [P02](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Criminalização do adversário — transformar oponente político em réu |
-| [P03](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Captura judicial de emergência — bloqueio de ameaça eleitoral via judiciário |
-| [P07](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Captura institucional — infiltração de órgãos do Estado |
-
-*Referência cruzada:* [artigo na timeline](/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados, e foi retirada em 30/11/2026. Para a taxonomia atual, ver [padrões sistêmicos](/posts/padroes-sistemicos/) e o METHODOLOGY.md §7b.
 
 ## 🔗 Registros relacionados
 

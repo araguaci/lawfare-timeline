@@ -4,7 +4,7 @@ description: "A Desenvolve SP, agência de fomento do governo Tarcísio, possui 
 date: 2026-05-11T12:00:00.000Z
 image:
   path: "/assets/solid/leaf.svg"
-tags: ["pcc", "carbono-oculto", "genial-investimentos", "desenvolve-sp", "tarcisio-freitas", "fidc", "paradoxo-institucional", "p01", "p12"]
+tags: ["pcc", "carbono-oculto", "genial-investimentos", "desenvolve-sp", "tarcisio-freitas", "fidc", "paradoxo-institucional", "p10"]
 categories: escandalos
 permalink: /posts/desenvolve-sp-r951mi-fundos-genial-carbono-oculto/
 id_corpus: "1500"
@@ -40,18 +40,11 @@ A Desenvolve SP, agência de fomento do governo Tarcísio, possui R$49,8mi no Ba
 - PGE-SP
 - Governo de São Paulo
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
+Classificação atual (METHODOLOGY.md §7b, v2.5): **P10 · Infraestrutura de serviço compartilhada**.
 
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P08](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Lavagem via mercado de capitais — fundos, fintechs, FIDCs como camadas de opacidade |
-| [P12](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Administração fiduciária opaca — fundos regulados como camada de lavagem |
-
-*Referência cruzada:* [artigo na timeline](/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados; foi substituída em 30/11/2026. Síntese: [padrões sistêmicos](/posts/padroes-sistemicos/).
 
 ## 🔗 Registros relacionados
 

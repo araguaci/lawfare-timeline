@@ -4,7 +4,7 @@ description: "No mesmo dia da promulgação da Lei 15.402/2026, ABI e PSOL-Rede 
 date: 2026-05-08T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["adi", "lei-dosimetria", "moraes", "abi", "psol-rede", "nemo-judex", "impedimento", "stf", "p01", "p12"]
+tags: ["adi", "lei-dosimetria", "moraes", "abi", "psol-rede", "nemo-judex", "impedimento", "stf"]
 categories: stf
 permalink: /posts/adis-abi-psol-lei-dosimetria-sorteadas-moraes-prevencao/
 id_corpus: "174"
@@ -45,17 +45,9 @@ No mesmo dia da promulgação da Lei 15.402/2026, ABI e PSOL-Rede protocolaram A
 - ABI
 - PSOL-Rede
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
-
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P03](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Captura judicial de emergência — bloqueio de ameaça eleitoral via judiciário |
-
-*Referência cruzada:* [artigo na timeline](/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados, e foi retirada em 30/11/2026. Para a taxonomia atual, ver [padrões sistêmicos](/posts/padroes-sistemicos/) e o METHODOLOGY.md §7b.
 
 ## 🔗 Registros relacionados
 

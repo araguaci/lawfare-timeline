@@ -4,7 +4,7 @@ description: "A PGE-SP (governo Tarcísio) ingressou com ação cautelar visando
 date: 2025-08-28T12:00:00.000Z
 image:
   path: "/assets/solid/leaf.svg"
-tags: ["pcc", "carbono-oculto", "genial-investimentos", "pge-sp", "lavagem-dinheiro", "faria-lima", "fidc", "beto-louco", "p01", "p12"]
+tags: ["pcc", "carbono-oculto", "genial-investimentos", "pge-sp", "lavagem-dinheiro", "faria-lima", "fidc", "beto-louco", "p08", "p10"]
 categories: operacoes
 permalink: /posts/carbono-oculto-pge-sp-bloqueia-r176mi-genial-investimentos-pcc-faria-lima/
 id_corpus: "1499"
@@ -49,19 +49,11 @@ A PGE-SP (governo Tarcísio) ingressou com ação cautelar visando bloqueio de R
 - Desenvolve SP
 - Polícia Federal
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
+Classificação atual (METHODOLOGY.md §7b, v2.5): **P08 · Infiltração em fintechs e criptoativos**; **P10 · Infraestrutura de serviço compartilhada**.
 
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P08](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Lavagem via mercado de capitais — fundos, fintechs, FIDCs como camadas de opacidade |
-| [P10](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime organizado transnacional — alianças e rotas internacionais |
-| [P12](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Administração fiduciária opaca — fundos regulados como camada de lavagem |
-
-*Referência cruzada:* [artigo na timeline](/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados; foi substituída em 30/11/2026. Síntese: [padrões sistêmicos](/posts/padroes-sistemicos/).
 
 ## 🔗 Registros relacionados
 
