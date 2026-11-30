@@ -4,7 +4,7 @@ title: "Um ano depois: nem SC nem o Espírito Santo consolidaram a fábrica prom
 description: "Levantamento de imprensa especializada (mar/2026) mostra que, dez meses após os anúncios de maio-junho/2025, o cenário está apenas parcialmente realizado: o JMEV EV3 é comercializado no Brasil por imp..."
 date: 2026-03-01
 image: /assets/img/dragao-onca.webp
-tags: ["dragao-onca", "2026", "p05", "santa-catarina", "espirito-santo"]
+tags: ["dragao-onca", "2026", "santa-catarina", "espirito-santo", "sem-padrao"]
 categories: dragao-onca
 timeline_id: 1770
 status: confirmado

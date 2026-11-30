@@ -4,7 +4,7 @@ title: "JMEV (China) e E-Motors (MG) anunciam parceria para fábrica SKD de carr
 description: "Em solenidade em Belo Horizonte, a montadora chinesa JMEV (Jiangling Motors Electric Vehicle, joint venture com a Groupe Renault) anuncia parceria com a E-Motors (empresarios mineiros de autoescola) p..."
 date: 2025-05-26
 image: /assets/img/dragao-onca.webp
-tags: ["dragao-onca", "2025", "p05", "santa-catarina", "espirito-santo"]
+tags: ["dragao-onca", "2025", "santa-catarina", "espirito-santo", "sem-padrao"]
 categories: dragao-onca
 timeline_id: 1764
 status: confirmado

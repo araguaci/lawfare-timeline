@@ -4,7 +4,7 @@ title: "Grupo chinês Megmeet anuncia fábrica eletroeletrônica no PIM com prev
 description: "O grupo chinês Megmeet anuncia instalação de fábrica no Polo Industrial de Manaus, com investimento inicial de R$20 milhões e previsão de geração de 250 empregos diretos, com operação prevista para ju..."
 date: 2026-01-14
 image: /assets/img/dragao-onca-amazonas.webp
-tags: ["mecanismo_sistemico", "2026", "amazonas", "p05"]
+tags: ["mecanismo_sistemico", "2026", "amazonas", "sem-padrao"]
 categories: dragao-onca
 timeline_id: 1676
 status: confirmado
