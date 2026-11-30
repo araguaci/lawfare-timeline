@@ -4,7 +4,7 @@ description: "Governo dos EUA estende sanções à Viviane Barsi de Moraes, espo
 date: 2025-09-22T10:00:00.000Z
 image:
   path: "/assets/solid/shield.svg"
-tags: ['crise-diplomatica', 'sancoes', 'lei-magnitsky', 'alexandre-de-moraes', 'secao301', 'soberania', 'relacoes-internacionais']
+tags: ['crise-diplomatica', 'sancoes', 'lei-magnitsky', 'alexandre-de-moraes', 'secao301', 'soberania', 'relacoes-internacionais', 'sem-padrao']
 categories: crise-diplomatica
 ---
 

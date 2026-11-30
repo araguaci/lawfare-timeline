@@ -4,7 +4,7 @@ description: "Estados Unidos anunciaram tarifas de 50% ao Brasil e restrições 
 date: 2025-07-15T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ['crise-diplomatica', 'sancoes', 'diplomacia', 'big-techs', 'tarifas']
+tags: ['crise-diplomatica', 'sancoes', 'diplomacia', 'big-techs', 'tarifas', 'sem-padrao']
 categories: crise-diplomatica
 ---
 

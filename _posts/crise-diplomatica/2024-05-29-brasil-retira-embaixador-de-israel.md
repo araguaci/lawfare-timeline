@@ -5,7 +5,7 @@ categories: crise-diplomatica
 description: > 
   "O presidente Lula removeu o embaixador brasileiro em Israel em meio a disputas diplomáticas sobre a guerra em Gaza, escalando a crise após declarações comparando o conflito ao Holocausto."
 faicon: fa-building-flag
-tags: ['governo-do-brasil', 'governo-de-israel', 'luiz-inacio-lula-da-silva', 'gravidade-alta']
+tags: ['governo-do-brasil', 'governo-de-israel', 'luiz-inacio-lula-da-silva', 'gravidade-alta', 'sem-padrao']
 image:
   path: "/assets/solid/building-flag.svg"
 ---

@@ -5,7 +5,7 @@ categories: crise-diplomatica
 description: > 
   "Em resposta ao anúncio de tarifas dos EUA, o presidente Lula afirmou que Trump não é o xerife do mundo e que o Brasil não aceitará tutelas, defendendo a soberania nacional e criticando interferências americanas."
 faicon: fa-microphone
-tags: ['luiz-inacio-lula-da-silva', 'donald-trump', 'governo-do-brasil', 'governo-dos-eua', 'gravidade-media']
+tags: ['luiz-inacio-lula-da-silva', 'donald-trump', 'governo-do-brasil', 'governo-dos-eua', 'gravidade-media', 'sem-padrao']
 image:
   path: "/assets/solid/microphone.svg"
 ---

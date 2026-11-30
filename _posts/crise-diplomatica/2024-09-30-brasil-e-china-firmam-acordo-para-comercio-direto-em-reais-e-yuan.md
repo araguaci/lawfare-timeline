@@ -5,7 +5,7 @@ categories: crise-diplomatica
 description: > 
   "Tratado inédito prevê transações financeiras diretas entre real e yuan, sem intermediação do dólar, para fortalecer parceria sino-brasileira e diversificar redes de pagamentos internacionais."
 faicon: fa-money-bill-wave
-tags: ['governo-do-brasil', 'governo-da-china', 'brics', 'gravidade-baixa']
+tags: ['governo-do-brasil', 'governo-da-china', 'brics', 'gravidade-baixa', 'sem-padrao']
 image:
   path: "/assets/solid/money-bill-wave.svg"
 ---

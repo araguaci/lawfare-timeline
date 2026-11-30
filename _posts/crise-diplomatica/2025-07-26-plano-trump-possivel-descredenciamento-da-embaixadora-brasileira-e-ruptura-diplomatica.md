@@ -4,7 +4,7 @@ description: "CNN apura plano Trump aprovado para o Brasil incluindo descredenci
 date: 2025-07-26T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "sancoes", "diplomacia", "soberania", "relacoes-internacionais", "trump", "lula"]
+tags: ["crise-diplomatica", "sancoes", "diplomacia", "soberania", "relacoes-internacionais", "trump", "lula", "sem-padrao"]
 categories: crise-diplomatica
 permalink: /posts/2025-07-26-plano-trump-possivel-descredenciamento-da-embaixadora-brasileira-e-ruptura-diplomatica/
 id_corpus: "1524"

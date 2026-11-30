@@ -4,7 +4,7 @@ description: "Escritório do Representante de Comércio dos EUA (USTR) divulgou 
 date: 2026-07-16T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "ustr", "secao301", "pix", "big-techs", "tarifas", "fachin"]
+tags: ["crise-diplomatica", "ustr", "secao301", "pix", "big-techs", "tarifas", "fachin", "sem-padrao"]
 categories: crise-diplomatica
 permalink: /posts/2026-07-16-ustr-recomenda-tarifa-adicional-de-25-sobre-produtos-brasileiros-citando-pix-desmatamento-/
 id_corpus: "1628"

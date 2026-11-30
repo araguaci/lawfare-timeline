@@ -5,7 +5,7 @@ categories: crise-diplomatica
 description: > 
   "O governo Trump incluiu o ministro Alexandre de Moraes na lista de sanções da Lei Magnitsky, citando violações de direitos humanos e censura, o que inclui congelamento de ativos e proibição de entrada nos EUA, agravando a crise diplomática."
 faicon: fa-gavel
-tags: ['devido-processo-legal', 'liberdade-de-expressao', 'separacao-de-poderes', 'governo-dos-eua', 'alexandre-de-moraes', 'stf', 'donald-trump', 'gravidade-alta']
+tags: ['devido-processo-legal', 'liberdade-de-expressao', 'separacao-de-poderes', 'governo-dos-eua', 'alexandre-de-moraes', 'stf', 'donald-trump', 'gravidade-alta', 'sem-padrao']
 image:
   path: "/assets/solid/gavel.svg"
 ---

@@ -4,7 +4,7 @@ description: "O Bureau of Western Hemisphere Affairs do Departamento de Estado e
 date: 2026-04-20T12:00:00.000Z
 image:
   path: "/assets/solid/ban.svg"
-tags: [crise-diplomatica, lawfare, operacoes, PF, soberania, gravidade-critica]
+tags: [crise-diplomatica, lawfare, operacoes, PF, soberania, gravidade-critica, sem-padrao]
 categories: crise-diplomatica
 timeline_id: 149
 source_data: lawfare-export-timeline-15abr2026.json

@@ -5,7 +5,7 @@ categories: crise-diplomatica
 description: > 
   "USTR aciona Seção 301 para investigar restrições e multas impostas a empresas americanas, processos judiciais contra plataformas, e políticas do governo e do STF consideradas prejudiciais à liberdade de expressão e negócios dos EUA."
 faicon: fa-search-dollar
-tags: ['liberdade-economica', 'devido-processo-legal', 'liberdade-de-expressao', 'ustr', 'governo-dos-eua', 'alexandre-de-moraes', 'big-techs', 'gravidade-alta']
+tags: ['liberdade-economica', 'devido-processo-legal', 'liberdade-de-expressao', 'ustr', 'governo-dos-eua', 'alexandre-de-moraes', 'big-techs', 'gravidade-alta', 'sem-padrao']
 image:
   path: "/assets/solid/search-dollar.svg"
 ---

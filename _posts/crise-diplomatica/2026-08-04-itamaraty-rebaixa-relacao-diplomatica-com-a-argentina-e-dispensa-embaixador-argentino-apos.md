@@ -4,7 +4,7 @@ description: "O governo brasileiro rebaixou em 04/08/2026 a relação diplomáti
 date: 2026-08-04T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica"]
+tags: ["crise-diplomatica", "sem-padrao"]
 categories: crise-diplomatica
 permalink: /posts/2026-08-04-itamaraty-rebaixa-relacao-diplomatica-com-a-argentina-e-dispensa-embaixador-argentino-apos/
 id_corpus: "1832"

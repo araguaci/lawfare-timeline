@@ -4,7 +4,7 @@ description: "Itamaraty cancela visto de assessor do Departamento de Estado dos 
 date: 2026-03-13T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "diplomacia", "soberania", "relacoes-internacionais", "trump", "alexandre-de-moraes", "stf"]
+tags: ["crise-diplomatica", "diplomacia", "soberania", "relacoes-internacionais", "trump", "alexandre-de-moraes", "stf", "sem-padrao"]
 categories: crise-diplomatica
 permalink: /posts/brasil-revoga-visto-de-assessor-de-trump-darren-beattie-por-falsidade-de-informacoes/
 id_corpus: "1515"
