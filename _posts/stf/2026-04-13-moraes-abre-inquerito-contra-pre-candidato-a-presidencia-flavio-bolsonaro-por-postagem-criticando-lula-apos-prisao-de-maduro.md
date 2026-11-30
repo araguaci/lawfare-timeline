@@ -4,7 +4,7 @@ description: "Alexandre de Moraes assina decisão em 13/04/2026 — publicada em
 date: 2026-04-13T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: []
+tags: [p03]
 categories: stf
 ---
 

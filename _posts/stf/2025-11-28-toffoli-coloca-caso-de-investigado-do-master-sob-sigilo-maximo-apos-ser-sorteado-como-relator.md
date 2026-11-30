@@ -4,7 +4,7 @@ description: "Um dia após ser sorteado para relatar recurso de Vorcaro no STF, 
 date: 2025-11-28T00:00:00.000Z
 image:
   path: "/assets/solid/money-bill.svg"
-tags: ['stf', 'dias-toffoli', 'banco-master', 'sigilo', 'devido-processo-legal', 'gravidade-alta']
+tags: ['stf', 'dias-toffoli', 'banco-master', 'sigilo', 'devido-processo-legal', 'gravidade-alta', 'p03']
 categories: stf
 ---
 

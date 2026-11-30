@@ -4,7 +4,7 @@ description: "Em 10 de dezembro de 2024, o ministro Alexandre de Moraes, do STF,
 date: 2024-12-10T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["alexandre-de-moraes", "cremesp", "adpf-1141", "aborto-legal", "fiscalizacao-medica", "stf", "conselho-regional-medicina", "hc-botucatu-unesp", "prontuarios-medicos", "mpf"]
+tags: ["alexandre-de-moraes", "cremesp", "adpf-1141", "aborto-legal", "fiscalizacao-medica", "stf", "conselho-regional-medicina", "hc-botucatu-unesp", "prontuarios-medicos", "mpf", "sem-padrao"]
 categories: stf
 permalink: /posts/2024-12-10-moraes-proibe-cremesp-de-requisitar-prontuarios-de-pacientes-de-aborto-legal-em-qualquer-h/
 id_corpus: "1577"
