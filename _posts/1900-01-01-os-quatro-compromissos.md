@@ -1,6 +1,6 @@
 ---
 title: Os Quatro Compromissos
-tags: [filosofia, personalidade, carater, virtude]
+tags: [filosofia, personalidade, carater, virtude, sem-padrao]
 categories: [sabedoria]
 image:
   path: 'assets/solid/lightbulb.svg'

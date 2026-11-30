@@ -1,6 +1,6 @@
 ---
 title: As 12 Camadas
-tags: [filosofia, personalidade, carater, 'ética']
+tags: [filosofia, personalidade, carater, 'ética', 'sem-padrao']
 categories: [sabedoria]
 image:
   path: 'assets/solid/lightbulb.svg'

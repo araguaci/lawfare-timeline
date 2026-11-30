@@ -4,7 +4,7 @@ description: "Indecoro no STF (2016-2025): Polêmicas de Moraes/Barroso/Mendes (
 date: 2025-08-08T22:22:22.222Z
 image:
   path: /assets/img/indecoro.png
-tags: [stf, 'gilmar-mendes']
+tags: [stf, 'gilmar-mendes', 'sem-padrao']
 categories:
     - indecoro
 ---

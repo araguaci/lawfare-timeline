@@ -3,7 +3,7 @@ title: O medo, a dúvida e a descrença
 description: "No labirinto intrincado da Matrix, três forças atuam como correntes invisíveis, prendendo as almas e impedindo-as de alcançar sua verdadeira potencialidade: o medo, a dúvida e a descrença. "
 date: 1900-01-01T19:33:37.276Z 
 author: mainframemind
-tags: [consciência, inteligência, conhecimento]
+tags: [consciência, inteligência, conhecimento, sem-padrao]
 categories: [sabedoria]
 type: default
 image:

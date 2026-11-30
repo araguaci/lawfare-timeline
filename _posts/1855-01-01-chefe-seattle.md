@@ -1,6 +1,6 @@
 ---
 title: Carta do Chefe Seattle
-tags: [sabedoria, sociedade, ética, moral]
+tags: [sabedoria, sociedade, ética, moral, sem-padrao]
 categories: [sabedoria]
 image:
   path: 'assets/img/chefe-seattle.png'
