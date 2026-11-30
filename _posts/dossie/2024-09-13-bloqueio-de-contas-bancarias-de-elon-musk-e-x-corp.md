@@ -1,9 +1,9 @@
 ---
 layout: post
-title:  Bloqueio de contas bancárias de Elon Musk e X Corp
+title:  STF desbloqueia contas do X e da Starlink após transferência das multas
 categories: dossie
 description: Ação em 2024/09/13 com violações, envolvidos, fontes e gravidade media
-tags: ['direito-a-propriedade', 'devido-processo-legal', 'proporcionalidade', 'legalidade', 'alexandre-de-moraes', 'elon-musk', 'x-corp', 'gravidade-media']
+tags: ['direito-a-propriedade', 'devido-processo-legal', 'proporcionalidade', 'legalidade', 'alexandre-de-moraes', 'elon-musk', 'x-corp', 'gravidade-media', 'sem-padrao']
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:
@@ -15,7 +15,7 @@ image:
 ## Detalhes
 - **Data**: 2024/09/13
 - **Ano**: 2024
-- **Descrição Completa**: Bloqueio de contas bancárias de Elon Musk e X Corp por desobediência a ordens judiciais.
+- **Descrição Completa**: Moraes libera as contas bancárias do X e da Starlink depois que as multas do X foram transferidas aos cofres públicos. O título anterior falava em bloqueio das contas de Elon Musk e do X; o bloqueio da Starlink é de 29/08/2024 (id 980).
 - **Gravidade**: media <i class="fas fa-exclamation-triangle fa-2x"></i>
 - **Violações**:
   - Direito à Propriedade
