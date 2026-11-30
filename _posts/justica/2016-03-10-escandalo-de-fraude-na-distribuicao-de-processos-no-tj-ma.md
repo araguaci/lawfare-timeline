@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "Denúncia de esquema de fraude na distribuição de processos no Tribunal de Justiça do Maranhão, com direcionamento seletivo custando até R$ 15 mil."
 faicon: balance-scale
-tags: ['fraude-distribuicao', 'corrupcao-judicial', 'manipulacao-processos', 'imparcialidade-comprometida', 'amanda-servidora-do-tj-ma', 'magistrados-nao-identificados', 'sistema-judiciario', 'partes-processuais-imparciais', 'sociedade-maranhense', 'denuncia-publica-e-investigacao-interna-no-tj-ma', 'exposicao-de-falhas-no-sistema-de-distribuicao-de-processos', 'gravidade-media', 'judiciario']
+tags: ['fraude-distribuicao', 'corrupcao-judicial', 'manipulacao-processos', 'imparcialidade-comprometida', 'amanda-servidora-do-tj-ma', 'magistrados-nao-identificados', 'sistema-judiciario', 'partes-processuais-imparciais', 'sociedade-maranhense', 'denuncia-publica-e-investigacao-interna-no-tj-ma', 'exposicao-de-falhas-no-sistema-de-distribuicao-de-processos', 'gravidade-media', 'judiciario', 'sem-padrao']
 image:
   path: "/assets/solid/balance-scale.svg"
 ---

@@ -5,7 +5,7 @@ categories: justica
 image:
   path: "/assets/solid/balance-scale-left.svg"
 description: Desembargador acusado de vender sentenças em quatro processos✧  incluindo revogação de prisões e decisões favoráveis a réus.Desembargador Ivo de Almeida✧  quatro outros denunciados.
-tags: ['judiciario','sp', 'venda-de-sentencas']
+tags: ['judiciario', 'sp', 'venda-de-sentencas', 'sem-padrao']
 ---
 
 # Desembargador acusado de vender sentenças em quatro processos, incluindo revogação de prisões e decisões favoráveis a réus.

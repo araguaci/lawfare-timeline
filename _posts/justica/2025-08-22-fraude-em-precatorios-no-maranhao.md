@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "Advogados e funcionários de banco fraudaram liberação de precatórios causando prejuízo ao Estado de mais de R$ 3,5 milhões."
 faicon: gavel
-tags: ['fraude-precatorios', 'corrupcao-judicial', 'operacao-pf', 'desvio-financeiro', 'documentos-falsos', 'advogados-nao-identificados', 'funcionarios-de-banco', 'criminosos-beneficiados', 'estado-do-maranhao', 'erario-publico', 'sociedade-maranhense', 'cumprimento-de-mandados-de-busca-e-apreensao-em-residencias-e-escritorios', 'investigacao-de-fraudes-em-precatorios', 'identificacao-de-prejuizos-financeiros', 'gravidade-alta', 'judiciario']
+tags: ['fraude-precatorios', 'corrupcao-judicial', 'operacao-pf', 'desvio-financeiro', 'documentos-falsos', 'advogados-nao-identificados', 'funcionarios-de-banco', 'criminosos-beneficiados', 'estado-do-maranhao', 'erario-publico', 'sociedade-maranhense', 'cumprimento-de-mandados-de-busca-e-apreensao-em-residencias-e-escritorios', 'investigacao-de-fraudes-em-precatorios', 'identificacao-de-prejuizos-financeiros', 'gravidade-alta', 'judiciario', 'p05']
 image:
   path: "/assets/solid/gavel.svg"
 ---

@@ -4,7 +4,7 @@ description: "O CNJ abre processo administrativo disciplinar contra Luís César
 date: 2025-10-14T00:00:00.000Z
 image:
   path: "/assets/solid/balance-scale-left.svg"
-tags: ['justica', 'judiciario', 'assedio-sexual', 'impunidade', 'gravidade-media', 'cnj']
+tags: ['justica', 'judiciario', 'assedio-sexual', 'impunidade', 'gravidade-media', 'cnj', 'sem-padrao']
 categories: justica
 ---
 

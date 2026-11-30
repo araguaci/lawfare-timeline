@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "PF deflagra operação contra venda de sentenças no TJ-RJ beneficiando milicianos e traficantes."
 faicon: gavel
-tags: ['venda-de-sentencas', 'corrupcao-judicial', 'milicianos', 'traficantes', 'organizacao-criminosa', 'siro-darlan', 'outras-quatro-pessoas-presas', 'sistema-judiciario', 'sociedade-rio-grandense', 'quatro-prisoes-temporarias', '15-mandados-de-busca-e-apreensao', 'afastamento-do-desembargador-por-180-dias', 'proibicao-de-contato-entre-investigados', 'gravidade-alta', 'judiciario']
+tags: ['venda-de-sentencas', 'corrupcao-judicial', 'milicianos', 'traficantes', 'organizacao-criminosa', 'siro-darlan', 'outras-quatro-pessoas-presas', 'sistema-judiciario', 'sociedade-rio-grandense', 'quatro-prisoes-temporarias', '15-mandados-de-busca-e-apreensao', 'afastamento-do-desembargador-por-180-dias', 'proibicao-de-contato-entre-investigados', 'gravidade-alta', 'judiciario', 'sem-padrao']
 image:
   path: "/assets/solid/gavel.svg"
 ---

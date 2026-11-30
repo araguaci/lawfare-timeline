@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "STJ condena três desembargadores do TRT-RJ por esquema de corrupção envolvendo propinas de organizações sociais na gestão Witzel."
 faicon: gavel
-tags: ['condenacao-desembargadores', 'corrupcao-trt-rj', 'propinas-os', 'lavagem-dinheiro', 'peculato', 'marcos-pinto-da-cruz', 'jose-da-fonseca-martins-junior', 'fernando-antonio-zorzenon-da-silva', 'wilson-witzel-ex-governador', 'erario-publico', 'sociedade-rio-grandense', 'sistema-de-saude', 'penas-de-10-a-20-anos-de-prisao-em-regime-fechado', 'multas-e-perda-de-cargo', 'continuacao-de-processos-relacionados', 'gravidade-alta', 'judiciario']
+tags: ['condenacao-desembargadores', 'corrupcao-trt-rj', 'propinas-os', 'lavagem-dinheiro', 'peculato', 'marcos-pinto-da-cruz', 'jose-da-fonseca-martins-junior', 'fernando-antonio-zorzenon-da-silva', 'wilson-witzel-ex-governador', 'erario-publico', 'sociedade-rio-grandense', 'sistema-de-saude', 'penas-de-10-a-20-anos-de-prisao-em-regime-fechado', 'multas-e-perda-de-cargo', 'continuacao-de-processos-relacionados', 'gravidade-alta', 'judiciario', 'p05']
 image:
   path: "/assets/solid/gavel.svg"
 ---

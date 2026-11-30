@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "Juiz Ivan Lúcio Amarante recebeu R$ 6 milhões em propina por venda de sentenças judiciárias."
 faicon: fa-solid fa-gavel
-tags: ['corrupcao', 'venda-de-sentencas', 'lavagem-de-dinheiro', 'organizacao-criminosa', 'indiciamento-criminal', 'gravidade-alta', 'judiciario']
+tags: ['corrupcao', 'venda-de-sentencas', 'lavagem-de-dinheiro', 'organizacao-criminosa', 'indiciamento-criminal', 'gravidade-alta', 'judiciario', 'sem-padrao']
 image:
   path: "/assets/solid/gavel.svg"
 ---

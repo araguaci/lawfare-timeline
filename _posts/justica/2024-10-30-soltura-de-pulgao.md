@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "Justiça solta ex-policial civil condenado por chefiar milícia na Zona Oeste do Rio de Janeiro."
 faicon: gavel
-tags: ['soltura-indevida', 'chefe-milicia', 'crime-organizado', 'liberdade-condicional', 'rafael-luz-souza-pulgao', 'juiz-nao-identificado', 'sociedade-rio-grandense', 'wagner-luis-ribeiro-adao-vitima-de-homicidio', 'liberdade-condicional-concedida', 'medidas-cautelares-impostas', 'proibicao-de-sair-do-estado-e-apos-23h', 'gravidade-alta', 'judiciario']
+tags: ['soltura-indevida', 'chefe-milicia', 'crime-organizado', 'liberdade-condicional', 'rafael-luz-souza-pulgao', 'juiz-nao-identificado', 'sociedade-rio-grandense', 'wagner-luis-ribeiro-adao-vitima-de-homicidio', 'liberdade-condicional-concedida', 'medidas-cautelares-impostas', 'proibicao-de-sair-do-estado-e-apos-23h', 'gravidade-alta', 'judiciario', 'sem-padrao']
 image:
   path: "/assets/solid/gavel.svg"
 ---

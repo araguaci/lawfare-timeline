@@ -4,7 +4,7 @@ description: "Em 25/11/2025 o STF determinou o início do cumprimento das penas 
 date: 2025-11-25T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "caserna-poder", "tutela-militar", "t-273", "ciclos-do-brasil"]
+tags: ["justica", "caserna-poder", "tutela-militar", "t-273", "ciclos-do-brasil", "sem-padrao"]
 categories: justica
 permalink: /posts/2025-11-25-stf-determina-execucao-das-penas-do-nucleo-1-generais-heleno-e-paulo-sergio-sao-presos-no-/
 id_corpus: "1978"

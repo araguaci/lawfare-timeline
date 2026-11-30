@@ -4,7 +4,7 @@ description: "Em 03/04/2018, véspera do julgamento do habeas corpus preventivo 
 date: 2018-04-03T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "caserna-poder", "tutela-militar", "t-273", "ciclos-do-brasil"]
+tags: ["justica", "caserna-poder", "tutela-militar", "t-273", "ciclos-do-brasil", "sem-padrao"]
 categories: justica
 permalink: /posts/2018-04-03-comandante-do-exercito-publica-no-twitter-recado-ao-stf-na-vespera-do-julgamento-do-hc-de-/
 id_corpus: "1974"

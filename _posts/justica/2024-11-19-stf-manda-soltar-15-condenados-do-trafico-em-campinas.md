@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "STF concede habeas corpus para 15 condenados por tráfico de drogas ligados ao PCC em Campinas."
 faicon: fa-solid fa-user-secret
-tags: ['trafico_de_drogas', 'pcc', 'habeas_corpus', 'crime_organizado', 'claudemir-antonio-bernardino-da-silva-guinho', '15-condenados', 'ministro-edson-fachin', 'sociedade', 'comunidades-de-campinas', 'estado-de-sao-paulo', 'liberacao-dos-reus', 'fortalecimento-do-pcc-local', 'prejuizo-para-operacoes-policiais', 'gravidade-alta', 'judiciario']
+tags: ['trafico_de_drogas', 'pcc', 'habeas_corpus', 'crime_organizado', 'claudemir-antonio-bernardino-da-silva-guinho', '15-condenados', 'ministro-edson-fachin', 'sociedade', 'comunidades-de-campinas', 'estado-de-sao-paulo', 'liberacao-dos-reus', 'fortalecimento-do-pcc-local', 'prejuizo-para-operacoes-policiais', 'gravidade-alta', 'judiciario', 'sem-padrao']
 image:
   path: "/assets/solid/user-secret.svg"
 ---
