@@ -4,7 +4,7 @@ description: "No Dia Mundial do Meio Ambiente, a Polícia Federal deflagra a Ope
 date: 2024-06-05T12:00:00.000Z
 image:
   path: "/assets/solid/shield-halved.svg"
-tags: ['operacoes', 'operacao-policial', 'crime-ambiental', 'greenwashing', 'carbono', 'amazonia', 'grilagem', 'incra', 'pcc', 'faria-lima']
+tags: ['operacoes', 'operacao-policial', 'crime-ambiental', 'greenwashing', 'carbono', 'amazonia', 'grilagem', 'incra', 'pcc', 'faria-lima', 'p05', 'p10']
 categories: operacoes
 timeline_id: 125
 source_data: lawfare-timeline-124-145.json

@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20190927_AlertaMinimo
 description: 2019-09-27-Manaus, AM-mineração ilegal-ambiental
-tags: ['ambiental', 'mineracao-ilegal', 'ambiental']
+tags: ['ambiental', 'mineracao-ilegal', 'ambiental', 'sem-padrao']
 ---
 
 # Operação Alerta Mínimo - Mineração ilegal na Amazônia. - Ambiental

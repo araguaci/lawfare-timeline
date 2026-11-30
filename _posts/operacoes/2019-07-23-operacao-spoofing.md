@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20190723_Spoofing
 description: 2019-07-23-Araraquara, SP-cibercrime-vazamento dados
-tags: ['cibercrime', 'cibercrime', 'vazamento-dados']
+tags: ['cibercrime', 'cibercrime', 'vazamento-dados', 'sem-padrao']
 ---
 
 # Operação Spoofing - Hackers que vazaram mensagens da Lava Jato. - Cibercrime

@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20060504_Sanguessugas
 description: 2006-05-04-Brasília, DF-fraude saúde-corrupção
-tags: ['corrupcao', 'fraude-saude', 'corrupcao']
+tags: ['corrupcao', 'fraude-saude', 'corrupcao', 'p05']
 ---
 
 # Operação Sanguessugas - Fraudes na compra de ambulâncias. - Corrupção

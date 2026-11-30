@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20040817_FarolColina
 description: 2004-08-17-Brasília, DF-lavagem de dinheiro-corrupção política
-tags: ['corrupcao', 'lavagem-de-dinheiro', 'corrupcao-politica']
+tags: ['corrupcao', 'lavagem-de-dinheiro', 'corrupcao-politica', 'sem-padrao']
 ---
 
 # Operação Farol Da Colina - Lavagem de dinheiro do Mensalão. - Corrupção

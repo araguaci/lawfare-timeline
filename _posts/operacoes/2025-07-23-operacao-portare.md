@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20250723_Portare
 description: 2025-07-23-Não especificado, Não especificado-fraude-
-tags: ['fraude', 'fraude']
+tags: ['fraude', 'fraude', 'sem-padrao']
 ---
 
 # Operação Portare - Operação especial da CGU com PF. - Fraude

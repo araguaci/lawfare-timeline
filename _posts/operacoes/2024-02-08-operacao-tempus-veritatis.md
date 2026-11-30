@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20240208_TempusVeritatis
 description: 2024-02-08-Brasília, DF-golpe de estado-conspiração
-tags: ['seguranca-nacional', 'golpe-de-estado', 'conspiracao']
+tags: ['seguranca-nacional', 'golpe-de-estado', 'conspiracao', 'sem-padrao']
 ---
 
 # Operação Tempus Veritatis - Investigação de tentativa de golpe. - Segurança Nacional

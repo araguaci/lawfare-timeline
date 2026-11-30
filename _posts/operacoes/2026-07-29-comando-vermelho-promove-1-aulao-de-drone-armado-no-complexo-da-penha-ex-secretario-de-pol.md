@@ -4,7 +4,7 @@ description: "O ex-secretário de Polícia Civil do Rio de Janeiro, delegado Fel
 date: 2026-07-29T12:00:00.000Z
 image:
   path: "/assets/solid/bullseye.svg"
-tags: ["operacoes", "drones", "comando-vermelho", "guerra-de-faccoes"]
+tags: ["operacoes", "drones", "comando-vermelho", "guerra-de-faccoes", "sem-padrao"]
 categories: operacoes
 permalink: /posts/2026-07-29-comando-vermelho-promove-1-aulao-de-drone-armado-no-complexo-da-penha-ex-secretario-de-pol/
 id_corpus: "1801"

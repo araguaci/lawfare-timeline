@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20010504_Sudam
 description: 2001-05-04-Belém, PA-fraude fundos regionais-corrupção
-tags: ['corrupcao', 'fraude-fundos-regionais', 'corrupcao']
+tags: ['corrupcao', 'fraude-fundos-regionais', 'corrupcao', 'p05']
 ---
 
 # Operação Sudam - Fraudes na Superintendência de Desenvolvimento da Amazônia. - Corrupção

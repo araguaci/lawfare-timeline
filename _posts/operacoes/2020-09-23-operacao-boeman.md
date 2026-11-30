@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20200923_Boeman
 description: 2020-09-23-Belém, PA-desmatamento-ambiental
-tags: ['ambiental', 'desmatamento', 'ambiental']
+tags: ['ambiental', 'desmatamento', 'ambiental', 'sem-padrao']
 ---
 
 # Operação Boeman - Combate a desmatamento. - Ambiental

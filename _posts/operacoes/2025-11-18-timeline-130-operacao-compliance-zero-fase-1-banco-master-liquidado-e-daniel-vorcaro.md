@@ -4,7 +4,7 @@ description: "A Polícia Federal deflagra a Operação Compliance Zero, prendend
 date: 2025-11-18T12:00:00.000Z
 image:
   path: "/assets/solid/shield-halved.svg"
-tags: ['operacoes', 'operacao-policial', 'crime-financeiro', 'banco-master', 'compliance-zero', 'vorcaro', 'reag', 'brb', 'liquidacao']
+tags: ['operacoes', 'operacao-policial', 'crime-financeiro', 'banco-master', 'compliance-zero', 'vorcaro', 'reag', 'brb', 'liquidacao', 'p05', 'p10']
 categories: operacoes
 timeline_id: 130
 source_data: lawfare-timeline-124-145.json

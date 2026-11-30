@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20220518_Penumbra
 description: 2022-05-18-Brasília, DF-espionagem-abuso poder
-tags: ['seguranca-nacional', 'espionagem', 'abuso-poder']
+tags: ['seguranca-nacional', 'espionagem', 'abuso-poder', 'sem-padrao']
 ---
 
 # Operação Penumbra - Investigação Abin paralela. - Segurança Nacional

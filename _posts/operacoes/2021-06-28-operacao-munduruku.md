@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20210628_Munduruku
 description: 2021-06-28-Jacareacanga, PA-garimpo ilegal-ambiental
-tags: ['ambiental', 'garimpo-ilegal', 'ambiental']
+tags: ['ambiental', 'garimpo-ilegal', 'ambiental', 'sem-padrao']
 ---
 
 # Operação Munduruku - Combate a garimpo ilegal em terras indígenas. - Ambiental

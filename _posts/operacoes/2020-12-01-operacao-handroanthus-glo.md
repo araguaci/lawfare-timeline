@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20201201_HandroanthusGLO
 description: 2020-12-01-Amazônia, AM-desmatamento-ambiental
-tags: ['ambiental', 'desmatamento', 'ambiental']
+tags: ['ambiental', 'desmatamento', 'ambiental', 'sem-padrao']
 ---
 
 # Operação Handroanthus Glo - Combate a desmatamento ilegal. - Ambiental

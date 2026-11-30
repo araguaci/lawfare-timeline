@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20120229_MonteCarlo
 description: 2012-02-29-Goiânia, GO-jogo ilegal-corrupção
-tags: ['corrupcao', 'jogo-ilegal', 'corrupcao']
+tags: ['corrupcao', 'jogo-ilegal', 'corrupcao', 'sem-padrao']
 ---
 
 # Operação Monte Carlo - Jogo ilegal e corrupção. - Corrupção

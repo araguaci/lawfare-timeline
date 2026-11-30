@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20180305_Pausare
 description: 2018-03-05-Rio de Janeiro, RJ-fraude fundo pensão-corrupção
-tags: ['corrupcao', 'fraude-fundo-pensao', 'corrupcao']
+tags: ['corrupcao', 'fraude-fundo-pensao', 'corrupcao', 'p05']
 ---
 
 # Operação Pausare - Fraudes no Postalis. - Corrupção

@@ -309,26 +309,26 @@ O valor analítico das lacunas é maior que o dos fatos confirmados: elas indica
 
 **O que mudou neste texto:** P12 passou a seguir a definição canônica (assimetria de capacidade analítica, T-223); entraram P13 (porta giratória) e P6-B (encerramento sem relatório); P10 deixou de ser hipótese; o INQ 4.781 e o Compliance Zero foram atualizados; os números do painel e os dados macroeconômicos do P11 ganharam data.
 
-**Frequência dos padrões no corpus.** Contagem pelas tags das 2.022 entradas do `lawfare.json` em 29/11/2026, já com a varredura de penduricalhos (IDs 2050–2061), com as 74 entradas de penduricalhos de 2023–2026 que estavam sem padrão marcadas a partir do conteúdo e com as categorias decano (97 entradas), lawfare (244 entradas pendentes), dossiê (139 entradas), escândalos (325 entradas pendentes) e STF (103 entradas pendentes) classificadas. Os subpadrões entram na linha do padrão-mãe (P3-A e P3-B em P3, P5-B em P5, P6-B em P6, P1-B em P1, P12-B em P12) e cada entrada conta uma vez por linha. O cálculo é reproduzível com `python tools/count_patterns.py --markdown`.
+**Frequência dos padrões no corpus.** Contagem pelas tags das 2.022 entradas do `lawfare.json` em 29/11/2026, já com a varredura de penduricalhos (IDs 2050–2061), com as 74 entradas de penduricalhos de 2023–2026 que estavam sem padrão marcadas a partir do conteúdo e com as categorias decano (97 entradas), lawfare (244 entradas pendentes), dossiê (139 entradas), escândalos (325 entradas pendentes), STF (103 entradas pendentes) e operações (93 entradas pendentes) classificadas. Os subpadrões entram na linha do padrão-mãe (P3-A e P3-B em P3, P5-B em P5, P6-B em P6, P1-B em P1, P12-B em P12) e cada entrada conta uma vez por linha. O cálculo é reproduzível com `python tools/count_patterns.py --markdown`.
 
 | Padrão | Entradas | Em 2026 |
 |---|---|---|
-| P5 · recurso público | 364 | 73 |
-| P3 · captura judicial | 237 | 51 |
-| P2 · inversão / retaliação | 99 | 38 |
+| P5 · recurso público | 397 | 82 |
+| P3 · captura judicial | 238 | 51 |
+| P2 · inversão / retaliação | 101 | 38 |
 | P11 · loop de extração | 130 | 36 |
-| P10 · infraestrutura compartilhada | 125 | 27 |
-| P6 · silêncio e prescrição | 76 | 25 |
+| P10 · infraestrutura compartilhada | 135 | 30 |
+| P6 · silêncio e prescrição | 77 | 25 |
 | P4b · both-sidesism | 43 | 21 |
 | P4 · narrativa | 58 | 18 |
 | P9 · captura cultural | 31 | 15 |
-| P8 · fintechs | 33 | 13 |
-| P1 · anulação processual | 31 | 8 |
+| P8 · fintechs | 34 | 13 |
+| P1 · anulação processual | 33 | 8 |
 | P7 · captura transgeracional | 19 | 8 |
 | P13 · porta giratória | 15 | 3 |
 | P12 · capacidade analítica | 4 | 3 |
 
-Uma primeira contagem, feita só com as tags existentes, dava **P5, P3 e P2** como os padrões dominantes de 2026: o eixo STF–Banco Master–INQ 4.781. Ela subestimava um quarto eixo. Das 23 entradas de penduricalhos de 2026, só 3 tinham tag de padrão; o corpus também não registrava nada do tema depois de 08/08/2026, nem o que ocorreu fora do Judiciário. Corrigidas as duas lacunas, **P11 passa de 14 para 36 entradas em 2026** e P5 de 55 para 72. No corpus inteiro, P11 vai de 26 para 130 entradas, atrás de P5 (364) e P3 (237). Os penduricalhos registrados desde 2023 são a instância mais numerosa do loop de extração no corpus: auxílios, licenças indenizáveis, supersalários em tribunais de contas e na Justiça Militar, viagens em aviões da FAB.
+Uma primeira contagem, feita só com as tags existentes, dava **P5, P3 e P2** como os padrões dominantes de 2026: o eixo STF–Banco Master–INQ 4.781. Ela subestimava um quarto eixo. Das 23 entradas de penduricalhos de 2026, só 3 tinham tag de padrão; o corpus também não registrava nada do tema depois de 08/08/2026, nem o que ocorreu fora do Judiciário. Corrigidas as duas lacunas, **P11 passa de 14 para 36 entradas em 2026** e P5 de 55 para 72. No corpus inteiro, P11 vai de 26 para 130 entradas. Os penduricalhos registrados desde 2023 são a instância mais numerosa do loop de extração no corpus: auxílios, licenças indenizáveis, supersalários em tribunais de contas e na Justiça Militar, viagens em aviões da FAB.
 
 O retrato de 2026 fica assim: **o sistema capturado não é só protegido (P3, P2), é pago (P5, P11)**. E é pago justamente às instâncias que deveriam conter a despesa:
 
@@ -341,7 +341,7 @@ O retrato de 2026 fica assim: **o sistema capturado não é só protegido (P3, P
 
 O custo agregado citado pela sociedade civil foi de **R$ 24,3 bilhões acima do teto em 2025**, cerca de 39% do déficit primário (ID 2058).
 
-**O que a contagem ainda não mede.** **1.324 das 2.022 entradas** (65%) estão classificadas; 470 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, 232 de 306 (76%). Seguem sem classificação: operações (93 de 128), indecoro (91 de 91), justiça (87 de 98), extravagância (58 de 58), impunidade (52 de 63) e crise diplomática (51 de 67).
+**O que a contagem ainda não mede.** **1.417 das 2.022 entradas** (70%) estão classificadas; 520 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, 253 de 306 (83%). Seguem sem classificação: indecoro (91 de 91), justiça (87 de 98), extravagância (58 de 58), impunidade (52 de 63) e crise diplomática (51 de 67).
 
 **Categoria decano (Gilmar Mendes), classificada em 29/11/2026.** Das 97 entradas, 23 acionam padrão e 74 não:
 
@@ -378,6 +378,14 @@ Os casos novos estão no eixo Master:
 - **P03 + P10:** Moraes decide contra adversário de Vorcaro enquanto o escritório da esposa tinha contrato com o Master.
 
 Registro em `_data/classificacao-padroes/stf-2026-11-30.json`. A tabela mostra o que já foi classificado, não a distribuição real dos padrões no material catalogado: qualquer ranking entre padrões vale só para a parte marcada. A linha de P12 já reflete a retirada da tag de quatro entradas.
+
+**Categoria operações, classificada em 30/11/2026.** Das 93 entradas pendentes, 43 acionam padrão e 50 não. A maior parte é um catálogo de operações policiais de 1990 a 2025; quando a descrição de uma linha não bastava, valeram os campos "Descrição" e "Alvo" do post. Oito operações têm gêmea já classificada em escândalos ou em outra categoria e herdam a classificação dela.
+
+- **P05 (33):** Sudam, Sanguessugas, Vampiro, Navalha, Zelotes, fundos de pensão (Greenfield, Sépsis, Pausare), saúde na pandemia e a Mare Liberum, em que servidores da aduana vendiam a fiscalização, com prejuízo fiscal estimado em R$ 500 milhões. É isso que leva o P5 a 397 entradas.
+- **P01 + P06:** Castelo de Areia; **P01 + P05:** Lava Jato; **P02:** Satiagraha. São os três casos que este post usa como exemplo desde a primeira versão.
+- **P10:** Carbono Oculto, Spare, Poço de Lobato e as conexões portuárias da Mare Liberum.
+
+Tráfico, contrabando, crime ambiental, guerra de facções e as investigações do 8/1 e da trama golpista ficaram `sem-padrao`, como na rodada dossiê. As três operações sobre a Abin paralela entram no candidato espionagem de Estado. A análise de risco da Mare Liberum usava a numeração antiga de sete padrões e foi lida pela taxonomia atual. Registro em `_data/classificacao-padroes/operacoes-2026-11-30.json`.
 
 **Candidatos em observação**, ainda sem formalização (exigem três instâncias-âncora independentes):
 

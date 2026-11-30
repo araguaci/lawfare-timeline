@@ -4,7 +4,7 @@ description: "Receita Federal, MP-SP (GAECO), PF, polícias civis e militares, A
 date: 2025-08-28T12:00:00.000Z
 image:
   path: "/assets/solid/shield-halved.svg"
-tags: ['operacoes', 'operacao-policial', 'crime-organizado', 'pcc', 'combustiveis', 'fintechs', 'lavagem-dinheiro', 'faria-lima', 'reag', 'bk-bank', 'postos', 'carbono-oculto']
+tags: ['operacoes', 'operacao-policial', 'crime-organizado', 'pcc', 'combustiveis', 'fintechs', 'lavagem-dinheiro', 'faria-lima', 'reag', 'bk-bank', 'postos', 'carbono-oculto', 'p08', 'p10']
 categories: operacoes
 timeline_id: 127
 source_data: lawfare-timeline-124-145.json
