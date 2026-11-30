@@ -4,7 +4,7 @@ description: "Rebaixamento das relações diplomáticas Brasil-Israel em 2025, c
 date: 2025-08-25T22:59:55.961Z
 image:
   path: "/assets/solid/globe.svg"
-tags: [soberania, 'israel']
+tags: [soberania, 'israel', 'sem-padrao']
 categories: crise-diplomatica
 ---
 

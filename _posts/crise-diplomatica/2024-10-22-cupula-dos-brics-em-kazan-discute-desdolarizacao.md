@@ -5,7 +5,7 @@ categories: crise-diplomatica
 description: > 
   "Na cúpula dos BRICS em Kazan, Rússia, os líderes discutiram a criação de uma plataforma para transações em moedas locais, priorizando a desdolarização e ampliando o uso de moedas nacionais no comércio global."
 faicon: fa-globe
-tags: ['brics', 'governo-do-brasil', 'governo-da-russia', 'governo-da-china', 'gravidade-baixa']
+tags: ['brics', 'governo-do-brasil', 'governo-da-russia', 'governo-da-china', 'gravidade-baixa', 'sem-padrao']
 image:
   path: "/assets/solid/globe.svg"
 ---

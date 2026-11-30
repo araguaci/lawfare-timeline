@@ -4,7 +4,7 @@ description: "Governo dos EUA aplicou Lei Magnitsky contra ministro Alexandre de
 date: 2025-07-30T10:00:00.000Z
 image:
   path: "/assets/solid/shield.svg"
-tags: ['crise-diplomatica', 'stf', 'alexandre-de-moraes', 'lei-magnitsky', 'sancoes']
+tags: ['crise-diplomatica', 'stf', 'alexandre-de-moraes', 'lei-magnitsky', 'sancoes', 'sem-padrao']
 categories: crise-diplomatica
 permalink: /posts/2025-07-30-eua-aplicam-sancoes-a-alexandre-de-moraes-usando-lei-magnitsky/
 ---

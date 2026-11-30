@@ -5,7 +5,7 @@ categories: crise-diplomatica
 description: > 
   "O vice-presidente Geraldo Alckmin representou o Brasil na posse do presidente iraniano e foi fotografado próximo ao líder do Hamas, Ismail Haniyeh, gerando controvérsias e críticas de bolsonaristas e aliados de Israel."
 faicon: fa-handshake
-tags: ['geraldo-alckmin', 'ismail-haniyeh', 'governo-do-ira', 'hamas', 'governo-do-brasil', 'gravidade-media']
+tags: ['geraldo-alckmin', 'ismail-haniyeh', 'governo-do-ira', 'hamas', 'governo-do-brasil', 'gravidade-media', 'sem-padrao']
 image:
   path: "/assets/solid/handshake.svg"
 ---

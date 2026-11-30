@@ -5,7 +5,7 @@ categories: crise-diplomatica
 description: > 
   "As vendas de terras raras brasileiras para a China triplicaram no primeiro semestre de 2025 em comparação com 2024, fortalecendo laços econômicos e diversificando parcerias em meio a tensões com os EUA."
 faicon: fa-globe
-tags: ['governo-do-brasil', 'governo-da-china', 'setor-de-mineracao', 'gravidade-baixa']
+tags: ['governo-do-brasil', 'governo-da-china', 'setor-de-mineracao', 'gravidade-baixa', 'sem-padrao']
 image:
   path: "/assets/solid/globe.svg"
 ---

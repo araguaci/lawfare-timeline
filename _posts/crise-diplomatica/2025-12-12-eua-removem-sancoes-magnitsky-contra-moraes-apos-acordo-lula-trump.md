@@ -4,7 +4,7 @@ description: "EUA retiram sanções contra Moraes, esposa Viviane Barci e Instit
 date: 2025-12-12T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "sancoes", "diplomacia", "relacoes-internacionais", "alexandre-de-moraes", "trump", "lula", "stf"]
+tags: ["crise-diplomatica", "sancoes", "diplomacia", "relacoes-internacionais", "alexandre-de-moraes", "trump", "lula", "stf", "sem-padrao"]
 categories: crise-diplomatica
 permalink: /posts/2025-12-12-eua-removem-sancoes-magnitsky-contra-moraes-apos-acordo-lula-trump/
 id_corpus: "1522"

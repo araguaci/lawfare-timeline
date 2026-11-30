@@ -4,7 +4,7 @@ description: "Estados Unidos classificaram Brasil no nível 2 de restrições, l
 date: 2025-01-16T10:00:00.000Z
 image:
   path: "/assets/solid/computer.svg"
-tags: ['crise-diplomatica', 'chips', 'inteligencia-artificial', 'restricoes', 'big-techs']
+tags: ['crise-diplomatica', 'chips', 'inteligencia-artificial', 'restricoes', 'big-techs', 'sem-padrao']
 categories: crise-diplomatica
 ---
 

@@ -5,7 +5,7 @@ categories: crise-diplomatica
 description: > 
   "Ação faz parte de uma série de cancelamentos de vistos que atinge ministros do STF, membros do Ministério Público, integrantes da Polícia Federal e ex-servidores ligados ao programa Mais Médicos. "
 faicon: fa-passport
-tags: ['devido-processo-legal', 'liberdade-economica', 'governo-dos-eua', 'governo-do-brasil', 'autoridades-brasileiras', 'gravidade-alta', 'sancoes', 'judicial', 'bancos', 'crise-diplomatica']
+tags: ['devido-processo-legal', 'liberdade-economica', 'governo-dos-eua', 'governo-do-brasil', 'autoridades-brasileiras', 'gravidade-alta', 'sancoes', 'judicial', 'bancos', 'crise-diplomatica', 'sem-padrao']
 image:
   path: "/assets/solid/passport.svg"
 ---

@@ -5,7 +5,7 @@ categories: crise-diplomatica
 description: > 
   "Em foco na arquitetura financeira internacional, o BRICS discute desdolarização, com Brasil ampliando reservas em yuan e promovendo uso de moedas locais, fortalecendo laços com China."
 faicon: fa-coins
-tags: ['brics', 'governo-do-brasil', 'governo-da-china', 'gravidade-baixa']
+tags: ['brics', 'governo-do-brasil', 'governo-da-china', 'gravidade-baixa', 'sem-padrao']
 image:
   path: "/assets/solid/coins.svg"
 ---

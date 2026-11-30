@@ -4,7 +4,7 @@ description: "Parlamentares americanos enviam carta a Rubio alertando que design
 date: 2026-05-06T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "soberania", "sancoes", "relacoes-internacionais", "diplomacia", "lawfare"]
+tags: ["crise-diplomatica", "soberania", "sancoes", "relacoes-internacionais", "diplomacia", "lawfare", "sem-padrao"]
 categories: crise-diplomatica
 permalink: /posts/congressistas-dos-eua-alertam-rubio-sobre-designacao-de-ftos-como-interferencia-eleitoral-/
 id_corpus: "1517"

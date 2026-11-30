@@ -4,7 +4,7 @@ description: "Presidente do STF considera injustas as sanções dos EUA após co
 date: 2025-09-17T14:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ['crise-diplomatica', 'stf', 'sancoes', 'barroso', 'relacoes-internacionais', 'trump']
+tags: ['crise-diplomatica', 'stf', 'sancoes', 'barroso', 'relacoes-internacionais', 'trump', 'sem-padrao']
 categories: crise-diplomatica
 ---
 

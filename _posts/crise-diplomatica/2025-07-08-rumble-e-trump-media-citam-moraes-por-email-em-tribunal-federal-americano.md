@@ -4,7 +4,7 @@ description: "Ministro do STF citado como réu em tribunal federal dos EUA pela 
 date: 2025-07-08T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "lawfare", "censura", "soberania", "sancoes", "relacoes-internacionais", "big-techs", "stf", "alexandre-de-moraes", "diplomacia"]
+tags: ["crise-diplomatica", "lawfare", "censura", "soberania", "sancoes", "relacoes-internacionais", "big-techs", "stf", "alexandre-de-moraes", "diplomacia", "sem-padrao"]
 categories: crise-diplomatica
 permalink: /posts/2025-07-08-rumble-e-trump-media-citam-moraes-por-email-em-tribunal-federal-americano/
 id_corpus: "1521"

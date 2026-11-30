@@ -4,7 +4,7 @@ description: "Por unanimidade, Primeira Turma do STF torna Eduardo Bolsonaro ré
 date: 2025-11-15T10:00:00.000Z
 image:
   path: "/assets/solid/balance-scale.svg"
-tags: ['crise-diplomatica', 'eduardo-bolsonaro', 'stf', 'sancoes', 'coacao', 'trump', 'lawfare']
+tags: ['crise-diplomatica', 'eduardo-bolsonaro', 'stf', 'sancoes', 'coacao', 'trump', 'lawfare', 'sem-padrao']
 categories: crise-diplomatica
 ---
 

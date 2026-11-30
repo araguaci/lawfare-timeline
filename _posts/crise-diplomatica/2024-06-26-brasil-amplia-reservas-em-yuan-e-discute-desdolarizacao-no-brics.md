@@ -5,7 +5,7 @@ categories: crise-diplomatica
 description: > 
   "Parte das reservas internacionais brasileiras passa a ser mantida em yuan chinês. BRICS aprofunda discussões para diversificação cambial e uso de moedas nacionais em comércio e investimentos."
 faicon: fa-coins
-tags: ['banco-central-do-brasil', 'ministerio-da-fazenda', 'brics', 'gravidade-baixa']
+tags: ['banco-central-do-brasil', 'ministerio-da-fazenda', 'brics', 'gravidade-baixa', 'sem-padrao']
 image:
   path: "/assets/solid/coins.svg"
 ---

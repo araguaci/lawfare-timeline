@@ -5,7 +5,7 @@ categories: crise-diplomatica
 description: > 
   "O presidente Lula visitou Moscou para participar da parada do Dia da Vitória e realizar reunião bilateral com Putin, discutindo paz na Ucrânia, cooperação econômica e fortalecimento dos laços Brasil-Rússia, destacando autonomia diplomática."
 faicon: fa-handshake
-tags: ['luiz-inacio-lula-da-silva', 'vladimir-putin', 'governo-do-brasil', 'governo-da-russia', 'gravidade-baixa']
+tags: ['luiz-inacio-lula-da-silva', 'vladimir-putin', 'governo-do-brasil', 'governo-da-russia', 'gravidade-baixa', 'sem-padrao']
 image:
   path: "/assets/solid/handshake.svg"
 ---
