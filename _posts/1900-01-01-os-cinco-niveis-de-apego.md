@@ -1,6 +1,6 @@
 ---
 title: Os Cinco Níveis de Apego
-tags: [filosofia, personalidade, carater]
+tags: [filosofia, personalidade, carater, sem-padrao]
 categories: [sabedoria]
 image:
   path: 'assets/solid/lightbulb.svg'

@@ -1,6 +1,6 @@
 ---
 title: O Domínio de Si Mesmo
-tags: [consciente, inconsciente, vontade, sabedoria]
+tags: [consciente, inconsciente, vontade, sabedoria, sem-padrao]
 categories: [sabedoria]
 mermaid: true
 image:

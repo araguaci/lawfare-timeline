@@ -2,7 +2,7 @@
 title: Sabedoria Viking
 hide:
   - toc
-tags: [citações, provérbios, poemas, viking, virtude]
+tags: [citações, provérbios, poemas, viking, virtude, sem-padrao]
 categories: [sabedoria]
 image:
   path: 'assets/img/viking.jpg'

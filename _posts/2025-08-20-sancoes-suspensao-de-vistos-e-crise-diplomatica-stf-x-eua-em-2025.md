@@ -4,7 +4,7 @@ description: "Conflito entre STF e EUA em 2025 envolve bloqueio de plataformas, 
 date: 2025-08-20T12:43:32.369Z
 image: 
   path: /assets/img/sancoes.png
-tags: [justica, bancos, soberania, sancoes]
+tags: [justica, bancos, soberania, sancoes, sem-padrao]
 categories: [estudos]
 mermaid: true
 ---

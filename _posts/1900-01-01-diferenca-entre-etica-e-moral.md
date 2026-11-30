@@ -1,6 +1,6 @@
 ---
 title: A diferença entre Ética e Moral
-tags: [sabedoria, sociedade, ética, moral,virtude]
+tags: [sabedoria, sociedade, ética, moral, virtude, sem-padrao]
 categories: [sabedoria]
 image:
   path: 'assets/solid/lightbulb.svg'

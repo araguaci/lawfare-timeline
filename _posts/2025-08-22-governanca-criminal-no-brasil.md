@@ -4,7 +4,7 @@ description: "No Brasil, 26% da população (mais de 50 milhões) vive sob regra
 date: 2025-08-22T13:33:11.383Z
 image: 
   path: "/assets/img/governanca-do-crime.png"
-tags: [justica, bancos, soberania, 'crime-organizado']
+tags: [justica, bancos, soberania, 'crime-organizado', 'sem-padrao']
 categories: [estudos]
 mermaid: true
 ---

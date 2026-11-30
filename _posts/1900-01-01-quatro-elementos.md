@@ -6,6 +6,7 @@ preview: ""
 tags: 
   - sabedoria
   - consciência
+  - sem-padrao
 categories: [sabedoria]
 type: default
 image:
