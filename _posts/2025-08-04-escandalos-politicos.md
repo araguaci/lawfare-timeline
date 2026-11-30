@@ -10,6 +10,7 @@ tags:
     - justica
     - corrupcao
     - escandalos
+    - sem-padrao
 ---
 
 - &nbsp;

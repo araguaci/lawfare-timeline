@@ -4,7 +4,7 @@ description: "Análise de casos (1995-2025) de fraudes bancárias e corrupção,
 date: 2025-08-11T13:25:01.973Z
 image:
   path: /assets/img/economia.jpg
-tags: ['estudos', 'escandalos', 'justica', 'corrupcao', 'bancos']
+tags: ['estudos', 'escandalos', 'justica', 'corrupcao', 'bancos', 'sem-padrao']
 categories: estudos
 ---
 
