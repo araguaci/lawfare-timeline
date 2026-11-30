@@ -6,7 +6,7 @@ faicon: fa-user-tie
 image:
   path: "/assets/solid/user-tie.svg"
 description: "Ator Político ou Ministro da Suprema Corte?"
-tags: ['gilmar-mendes', 'berlim', 'alemanha']
+tags: ['gilmar-mendes', 'berlim', 'alemanha', 'sem-padrao']
 ---
 
 # Palestra na Universidade Humboldt

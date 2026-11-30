@@ -6,7 +6,7 @@ faicon: fa-user-tie
 image:
   path: "/assets/solid/user-tie.svg"
 description: "Ator Político ou Ministro da Suprema Corte?"
-tags: ['gilmar-mendes', 'mato-grosso', 'brasil']
+tags: ['gilmar-mendes', 'mato-grosso', 'brasil', 'sem-padrao']
 ---
 
 # Visita institucional ao TRT/MT

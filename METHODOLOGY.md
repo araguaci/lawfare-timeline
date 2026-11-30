@@ -244,7 +244,9 @@ Padrões são documentados com casos, fontes e lacunas. Não são hipóteses —
 
 **Regra de aplicação:** um evento pode ativar múltiplos padrões. Registrar todos os padrões aplicáveis no campo `padroes_sistemicos` do schema JSON estendido.
 
-**Contagem:** `python tools/count_patterns.py [--year AAAA] [--markdown]` conta as entradas por padrão em `_data/lawfare.json`. Subpadrões entram na linha do padrão-mãe, exceto P4b, e cada entrada conta uma vez por linha. O script também informa a cobertura (entradas com alguma tag de padrão) por categoria. Qualquer ranking entre padrões vale só para a parte marcada do corpus.
+**Contagem:** `python tools/count_patterns.py [--year AAAA] [--markdown]` conta as entradas por padrão em `_data/lawfare.json`. Subpadrões entram na linha do padrão-mãe, exceto P4b, e cada entrada conta uma vez por linha. O script também informa a cobertura por categoria. Qualquer ranking entre padrões vale só para a parte classificada do corpus.
+
+**Classificação de entradas sem padrão:** uma entrada examinada que não aciona nenhum padrão recebe a tag `sem-padrao`. Isso separa "classificada sem padrão" de "ainda não classificada" e evita forçar um padrão para melhorar a cobertura. Cada rodada de classificação por categoria registra a decisão e o motivo de cada entrada em `_data/classificacao-padroes/<categoria>-<data>.json`.
 
 **Nota taxonômica (jul/2026) — P06-B:** formalizado como subpadrão de P06. Distinção: P06 "puro" é prescrição por decurso de prazo processual judicial; P06-B é dissipação por voto de maioria simples do colegiado parlamentar — mecanismo procedimental, não temporal. Três instâncias-âncora antes da formalização: (1) CPMI do Banestado (dez/2004); (2) CPMI do INSS (28/03/2026) — relatório de 4.340 páginas, 216+ indiciados, rejeitado 19×12; (3) CPI do Crime Organizado (14/04/2026) — relatório rejeitado 6×4. Levantamento do *Congresso em Foco*: 8 comissões terminaram sem relatório desde 2004.
 

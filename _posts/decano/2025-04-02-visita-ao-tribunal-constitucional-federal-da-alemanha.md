@@ -6,7 +6,7 @@ faicon: fa-user-tie
 image:
   path: "/assets/solid/user-tie.svg"
 description: "Ator Político ou Ministro da Suprema Corte?"
-tags: ['gilmar-mendes', 'karlsruhe', 'alemanha']
+tags: ['gilmar-mendes', 'karlsruhe', 'alemanha', 'sem-padrao']
 ---
 
 # Visita ao Tribunal Constitucional Federal da Alemanha

@@ -4,7 +4,7 @@ description: "O Fórum de Lisboa reúne anualmente a cúpula do poder brasileiro
 date: 2024-07-01T12:00:00.000Z
 image:
   path: "/assets/solid/building.svg"
-tags: ['gilmar-mendes', stf, corrupcao, 'conflito-de-interesse', idp, extravagancia, decano, gravidade-alta]
+tags: ['gilmar-mendes', stf, corrupcao, 'conflito-de-interesse', idp, extravagancia, decano, gravidade-alta, 'p10']
 categories: decano
 timeline_id: 1434
 source_data: lawfare-export-timeline-15abr2026.json

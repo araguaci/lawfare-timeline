@@ -6,7 +6,7 @@ faicon: fa-user-tie
 image:
   path: "/assets/solid/user-tie.svg"
 description: "Ator Político ou Ministro da Suprema Corte?"
-tags: ['gilmar-mendes', 'palacio-do-planalto', 'brasilia', 'brasil']
+tags: ['gilmar-mendes', 'palacio-do-planalto', 'brasilia', 'brasil', 'sem-padrao']
 ---
 
 # Encontro no Planalto

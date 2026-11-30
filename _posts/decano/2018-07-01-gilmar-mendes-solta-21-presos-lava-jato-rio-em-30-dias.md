@@ -4,7 +4,7 @@ description: "Em 30 dias, Gilmar Mendes concedeu habeas corpus monocráticos e d
 date: 2018-07-01T12:00:00.000Z
 image:
   path: "/assets/solid/unlock.svg"
-tags: ['gilmar-mendes', stf, impunidade, 'lava-jato', decano, 'decisao-judicial', gravidade-alta]
+tags: ['gilmar-mendes', stf, impunidade, 'lava-jato', decano, 'decisao-judicial', gravidade-alta, 'p03']
 categories: decano
 timeline_id: 1432
 source_data: lawfare-export-timeline-15abr2026.json

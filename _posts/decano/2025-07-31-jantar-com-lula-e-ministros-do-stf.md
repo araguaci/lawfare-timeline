@@ -6,7 +6,7 @@ faicon: fa-user-tie
 image:
   path: "/assets/solid/user-tie.svg"
 description: "Ator Político ou Ministro da Suprema Corte?"
-tags: ['gilmar-mendes', 'palacio-da-alvorada', 'brasilia', 'brasil']
+tags: ['gilmar-mendes', 'palacio-da-alvorada', 'brasilia', 'brasil', 'sem-padrao']
 ---
 
 # Jantar com Lula e ministros do STF
