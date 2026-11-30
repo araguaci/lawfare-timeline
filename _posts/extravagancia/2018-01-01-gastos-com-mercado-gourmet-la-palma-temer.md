@@ -4,7 +4,7 @@ title:  Gastos Com Mercado Gourmet La Palma Temer
 categories: extravagancia
 article_id: 20180101
 description: 2018-01-01-Brasília, DF-executivo-alimentacao
-tags: ['extravagancia', 'gourmet', 'cartao-corporativo']
+tags: ['extravagancia', 'gourmet', 'cartao-corporativo', 'sem-padrao']
 ---
 
 # Gastos Com Mercado Gourmet La Palma Temer - R$ 492 mil em mercado gourmet. - Gastos Extravagantes

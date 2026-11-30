@@ -4,7 +4,7 @@ description: "União gasta R$ 1,7 bilhão com diárias e passagens no 1º semest
 date: 2025-08-04T12:00:00.000Z
 image:
   path: "/assets/solid/dollar.svg"
-tags: ['gastos-publicos', 'viagens-oficiais', 'extravagancia', 'verba-publica', 'governo-lula']
+tags: ['gastos-publicos', 'viagens-oficiais', 'extravagancia', 'verba-publica', 'governo-lula', 'sem-padrao']
 categories: extravagancia
 ---
 

@@ -4,7 +4,7 @@ description: "O presidente do STF antecipou viagem à Bahia em avião da FAB, ho
 date: 2025-04-04T00:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['extravagancia', 'stf', 'fab', 'gastos-publicos', 'indecoro', 'gravidade-media']
+tags: ['extravagancia', 'stf', 'fab', 'gastos-publicos', 'indecoro', 'gravidade-media', 'p10']
 categories: extravagancia
 ---
 

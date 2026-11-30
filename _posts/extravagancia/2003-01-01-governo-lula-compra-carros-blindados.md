@@ -4,7 +4,7 @@ title:  Governo Lula Compra Carros Blindados
 categories: extravagancia
 article_id: 20030101
 description: 2003-01-01-Brasília, DF-executivo-luxo
-tags: ['extravagancia', 'carros-blindados', 'veiculos']
+tags: ['extravagancia', 'carros-blindados', 'veiculos', 'sem-padrao']
 ---
 
 # Governo Lula Compra Carros Blindados - Carros por R$ 2 milhões. - Gastos Extravagantes

@@ -4,7 +4,7 @@ title:  Tst Compra Carros Ford Fusion
 categories: extravagancia
 article_id: 20100515
 description: 2010-05-15-Brasília, DF-judiciario-luxo
-tags: ['extravagancia', 'carros-luxo', 'veiculos']
+tags: ['extravagancia', 'carros-luxo', 'veiculos', 'sem-padrao']
 ---
 
 # Tst Compra Carros Ford Fusion - 25 veículos por R$ 1,9 milhões. - Gastos Extravagantes

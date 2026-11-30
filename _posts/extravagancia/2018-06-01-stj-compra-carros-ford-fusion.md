@@ -4,7 +4,7 @@ title:  Stj Compra Carros Ford Fusion
 categories: extravagancia
 article_id: 20180601
 description: 2018-06-01-Brasília, DF-judiciario-luxo
-tags: ['extravagancia', 'carros-luxo', 'veiculos']
+tags: ['extravagancia', 'carros-luxo', 'veiculos', 'sem-padrao']
 ---
 
 # Stj Compra Carros Ford Fusion - 24 veículos por R$ 3 milhões. - Gastos Extravagantes

@@ -4,7 +4,7 @@ title:  Gastos Com Padaria No Rj
 categories: extravagancia
 article_id: 20190601
 description: 2019-06-01-Rio de Janeiro, RJ-executivo-alimentacao
-tags: ['extravagancia', 'cartao-corporativo', 'padaria']
+tags: ['extravagancia', 'cartao-corporativo', 'padaria', 'sem-padrao']
 ---
 
 # Gastos Com Padaria No Rj - R$ 55 mil em padaria após casamento. - Gastos Extravagantes

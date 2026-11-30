@@ -4,7 +4,7 @@ title:  Planalto Licita Vinhos E Uísques
 categories: extravagancia
 article_id: 20160101
 description: 2016-01-01-Brasília, DF-executivo-alimentacao
-tags: ['extravagancia', 'bebidas-luxo', 'licitacao']
+tags: ['extravagancia', 'bebidas-luxo', 'licitacao', 'sem-padrao']
 ---
 
 # Planalto Licita Vinhos E Uísques - Licitação por R$ 1,3 milhões. - Gastos Extravagantes

@@ -4,7 +4,7 @@ title:  Alesp Compra Cadeiras
 categories: extravagancia
 article_id: 20170401
 description: 2017-04-01-São Paulo, SP-legislativo-mobilia
-tags: ['extravagancia', 'cadeiras-luxo', 'moveis']
+tags: ['extravagancia', 'cadeiras-luxo', 'moveis', 'sem-padrao']
 ---
 
 # Alesp Compra Cadeiras - Cadeiras por R$ 1,54 milhões. - Gastos Extravagantes

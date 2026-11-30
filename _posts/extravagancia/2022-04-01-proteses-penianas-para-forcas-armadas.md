@@ -4,7 +4,7 @@ title:  Próteses Penianas Para Forças Armadas
 categories: extravagancia
 article_id: 20220401
 description: 2022-04-01-Brasília, DF-militar-saude
-tags: ['extravagancia', 'medicamentos', 'escandalo']
+tags: ['extravagancia', 'medicamentos', 'escandalo', 'sem-padrao']
 ---
 
 # Próteses Penianas Para Forças Armadas - Compra de próteses infláveis. - Gastos Extravagantes

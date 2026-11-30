@@ -4,7 +4,7 @@ title:  Forças Armadas Compram Viagra
 categories: extravagancia
 article_id: 20220411
 description: 2022-04-11-Brasília, DF-militar-saude
-tags: ['extravagancia', 'medicamentos', 'escandalo']
+tags: ['extravagancia', 'medicamentos', 'escandalo', 'sem-padrao']
 ---
 
 # Forças Armadas Compram Viagra - 35 mil comprimidos de sildenafil. - Gastos Extravagantes

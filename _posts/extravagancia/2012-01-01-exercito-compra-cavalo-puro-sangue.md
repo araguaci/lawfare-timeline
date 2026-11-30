@@ -4,7 +4,7 @@ title:  Exército Compra Cavalo Puro Sangue
 categories: extravagancia
 article_id: 20120101
 description: 2012-01-01-Brasília, DF-militar-luxo
-tags: ['extravagancia', 'animais-luxo', 'gastos-polemicos']
+tags: ['extravagancia', 'animais-luxo', 'gastos-polemicos', 'sem-padrao']
 ---
 
 # Exército Compra Cavalo Puro Sangue - Cavalo por R$ 100 mil. - Gastos Extravagantes

@@ -4,7 +4,7 @@ title:  Governo Compra Tapete De Luxo Para Alvorada
 categories: extravagancia
 article_id: 20231225
 description: 2023-12-25-Brasília, DF-executivo-mobilia
-tags: ['extravagancia', 'tapetes-luxo', 'reformas']
+tags: ['extravagancia', 'tapetes-luxo', 'reformas', 'sem-padrao']
 ---
 
 # Governo Compra Tapete De Luxo Para Alvorada - Tapete de R$ 114 mil para Palácio da Alvorada. - Gastos Extravagantes

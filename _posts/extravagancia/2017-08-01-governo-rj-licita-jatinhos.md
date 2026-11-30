@@ -4,7 +4,7 @@ title:  Governo Rj Licita Jatinhos
 categories: extravagancia
 article_id: 20170801
 description: 2017-08-01-Rio de Janeiro, RJ-executivo-transporte
-tags: ['extravagancia', 'jatinhos-luxo', 'viagens']
+tags: ['extravagancia', 'jatinhos-luxo', 'viagens', 'sem-padrao']
 ---
 
 # Governo Rj Licita Jatinhos - Jatinhos por R$ 2,5 milhões. - Gastos Extravagantes
