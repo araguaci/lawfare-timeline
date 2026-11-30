@@ -7,7 +7,7 @@ image:
 article_id: 20260415
 description: >
   2026-04-15-Mato-Grosso-do-Sul-opacidade-mpms-supersalarios
-tags: [promotor, mpms, ms, transparencia, opacidade, supersalario]
+tags: [promotor, mpms, ms, transparencia, opacidade, supersalario, p05, p11]
 ---
 
 # MPMS Oculta Dados No Portal Da Transparência Após Decisão Do STF - Supersalários De Até R$ 2,6 Mi/Ano Escondidos - Manobra Institucional

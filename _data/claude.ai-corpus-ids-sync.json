@@ -11,12 +11,12 @@
     "tracks": {
       "main": {
         "description": "Track principal — eventos institucionais, decisões judiciais, episódios políticos",
-        "id_range": "1–2049 (confirmed)",
+        "id_range": "1–2061 (confirmed)",
         "id_format": "integer",
-        "last_confirmed": 2049,
-        "last_jekyll_published": 2049,
+        "last_confirmed": 2061,
+        "last_jekyll_published": 2061,
         "last_session_produced": 1762,
-        "notes": "lawfare.json confirmado até 2049. Próximo ID livre: 2050."
+        "notes": "lawfare.json confirmado até 2061. Próximo ID livre: 2062."
       },
       "thematic": {
         "description": "Sub-corpus temático — análise estrutural de operações e padrões",
@@ -621,14 +621,22 @@
           ],
           "status": "confirmed",
           "notes": "Merge todo 2026-11-29: main IDs 2041-2049."
+        },
+        {
+          "range": [
+            2050,
+            2061
+          ],
+          "status": "confirmed",
+          "notes": "Merge todo 2026-11-29: main IDs 2050-2061."
         }
       ],
-      "last_id": 2049,
-      "last_jekyll_published": 2049,
+      "last_id": 2061,
+      "last_jekyll_published": 2061,
       "last_produced": 1770,
-      "next_available": 2050,
+      "next_available": 2062,
       "merge_queue": [],
-      "last_confirmed": 2049,
+      "last_confirmed": 2061,
       "last_session_produced": 1770
     },
     "thematic": {
@@ -2026,7 +2034,7 @@
     "thematic_track_last_sync": "2026-11-29",
     "dragao_onca_series_sync": "2026-11-11",
     "ids_confirmed_total": {
-      "main_track": "2049 (Jekyll + lawfare.json)",
+      "main_track": "2061 (Jekyll + lawfare.json)",
       "thematic_track": 277
     },
     "ids_pending_production": [],
@@ -2652,7 +2660,8 @@
       "T-220 PCC-OFAC Arpar publicado (2026-11-29)",
       "T-221 Nemo judex DPU publicado (2026-11-29)",
       "T-196 Radar Top 30 publicado em estudos/ (2026-11-29)",
-      "Próximo thematic: T-278; main next=2050"
+      "lawfare.json last_id=2061; próximo ID livre=2062",
+      "Próximo thematic: T-278; main next=2062"
     ],
     "notes": [
       "Correção 2026-07-18: ID 1520→P04b imprensa; revisão criminal Bolsonaro→1621; duplicata lawfare/ removida.",
@@ -3148,13 +3157,13 @@
       "date": "2026-11-29",
       "session": "cursor — sync corpus IDs + Drive",
       "produced": [
-        "Main track sync last_id=2049 next=2050",
+        "Main track sync last_id=2061 next=2062",
         "Thematic sync last=T-277 next=T-278",
         "Export gdrive_sync_export.py (claude.ai-corpus-ids-sync.json + lawfare.json)"
       ],
       "summary": {
-        "lawfare_max_id": 2049,
-        "next_main_id": 2050,
+        "lawfare_max_id": 2061,
+        "next_main_id": 2062,
         "thematic_last": "T-277",
         "next_thematic": "T-278",
         "t_studies_on_disk": 62,
@@ -3165,9 +3174,25 @@
         ]
       },
       "status": "completed"
+    },
+    {
+      "date": "2026-11-29",
+      "session": "cursor — fila todo sem colisao de ID",
+      "produced": [
+        "Main track 2050-2061",
+        "Thematic sem entradas novas"
+      ],
+      "summary": {
+        "lawfare_max_id": 2061,
+        "next_main_id": 2062,
+        "thematic_last": null,
+        "next_thematic": null,
+        "t_studies_on_disk": 137
+      },
+      "status": "completed"
     }
   ],
-  "last_main_id": 2049,
-  "next_available": 2050,
+  "last_main_id": 2061,
+  "next_available": 2062,
   "updated": "2026-11-29"
 }

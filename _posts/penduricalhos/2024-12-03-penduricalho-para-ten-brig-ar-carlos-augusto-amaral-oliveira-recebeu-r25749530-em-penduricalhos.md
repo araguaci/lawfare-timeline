@@ -7,7 +7,7 @@ image:
 article_id: 20241203
 description: >
   2024-12-03-Brazil-supersalario-penduricalho
-tags: ['juiz', 'militar']
+tags: ['juiz', 'militar', 'p05', 'p11']
 ---
 
 # Penduricalho Para Ten Brig Ar Carlos Augusto Amaral Oliveira - Recebeu R$257.495,30 em penduricalhos - Concessão de Penduricalho

@@ -7,7 +7,7 @@ image:
 article_id: 20260409
 description: >
   2026-04-09-Brasília-resolucao-conjunta-cnj-cnmp-novos-penduricalhos
-tags: [magistrado, promotor, cnj, cnmp, resolucao, afronta-stf]
+tags: [magistrado, promotor, cnj, cnmp, resolucao, afronta-stf, p05, p11]
 ---
 
 # CNJ E CNMP Aprovam Resolução Nº 14/2026 Com Novos Penduricalhos — Transparência Brasil Denuncia Afronta Ao STF - Criação de Novos Penduricalhos

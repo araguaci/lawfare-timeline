@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Brazil-penduricalho-supersalario
-tags: ['servidor', 'brasil']
+tags: ['servidor', 'brasil', 'p05', 'p11']
 ---
 
 # Penduricalhos Custaram R$30 Bi Em 8 Anos - Benefícios extras no serviço público - Concessão de Penduricalho

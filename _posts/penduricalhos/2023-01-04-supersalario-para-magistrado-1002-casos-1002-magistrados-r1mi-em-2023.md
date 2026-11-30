@@ -7,7 +7,7 @@ image:
 article_id: 20230104
 description: >
   2023-01-04-Brazil-supersalario-penduricalho
-tags: ['magistrado', 'brasil']
+tags: ['magistrado', 'brasil', 'p05', 'p11']
 ---
 
 # Supersalário Para Magistrado (1002 Casos) - 1002 magistrados >R$1mi em 2023 - Concessão de Penduricalho

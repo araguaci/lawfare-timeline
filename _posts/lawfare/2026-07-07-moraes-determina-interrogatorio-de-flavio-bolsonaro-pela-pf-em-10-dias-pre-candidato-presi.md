@@ -4,7 +4,7 @@ description: "Acolhendo manifestação da PGR após o relatório final da PF, Al
 date: 2026-07-07T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03", "p12-b", "lawfare"]
+tags: ["stf", "p03", "lawfare"]
 categories: lawfare
 permalink: /posts/2026-07-07-moraes-determina-interrogatorio-de-flavio-bolsonaro-pela-pf-em-10-dias-pre-candidato-presi/
 id_corpus: "1618"
@@ -65,6 +65,10 @@ ev-inference: Fechamento da tríade 1615-1616-1618: instrução exclusivamente a
 ## Lacunas investigativas
 
 - Sequência pós-oitiva: denúncia da PGR antes do registro de candidatura? Monitorar até ago/2026. Registrar também o quadro completo: Flávio responde simultaneamente a este inquérito e à possível inclusão no inquérito Eduardo/Vorcaro (decisão de 26/05 — conferir duplicata com batch teia-master 1601-1605 antes de registrar).
+
+## Atualizacao 2026-11-29
+
+Reclassificação taxonômica: a tag **P12-B** foi retirada desta entrada. No METHODOLOGY.md (§7b), P12-B designa a assimetria de capacidade analítica sobre dados eleitorais (T-223), não medidas judiciais contra candidatos durante o calendário eleitoral. Esse segundo mecanismo, que motivou a tag original, foi registrado como **candidato a padrão ainda não formalizado** ("interferência processual no calendário eleitoral"). Os demais padrões desta entrada continuam válidos.
 
 ## Fontes verificaveis
 

@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Brazil-supersalario-penduricalho
-tags: ['magistrado', 'brasil']
+tags: ['magistrado', 'brasil', 'p05', 'p11']
 ---
 
 # Valores Acima Do Teto No Judiciário: R$10 Bi - Supersalários inflados por penduricalhos - Concessão de Penduricalho

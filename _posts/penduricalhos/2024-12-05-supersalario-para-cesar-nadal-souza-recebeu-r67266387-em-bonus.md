@@ -7,7 +7,7 @@ image:
 article_id: 20241205
 description: >
   2024-12-05-Santa Catarina-supersalario-bonus
-tags: ['juiz', 'trabalho']
+tags: ['juiz', 'trabalho', 'p05', 'p11']
 ---
 
 # Supersalário Para César Nadal Souza - Recebeu R$672.663,87 em bônus - Concessão de Penduricalho

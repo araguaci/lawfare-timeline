@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Roraima-supersalario-penduricalho
-tags: ['conselheiro', 'roraima']
+tags: ['conselheiro', 'roraima', 'p05', 'p11']
 ---
 
 # Supersalários No Tce-Rr Até R$1,8 Milhão - 4 conselheiros receberam >R$1 milhão - Concessão de Penduricalho

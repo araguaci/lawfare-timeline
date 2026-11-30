@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Brazil-auxilio-penduricalho
-tags: ['procurador', 'brasil']
+tags: ['procurador', 'brasil', 'p05', 'p11']
 ---
 
 # Auxílio-Moradia No Cnmp - Até R$10k mensais para procuradores - Concessão de Penduricalho

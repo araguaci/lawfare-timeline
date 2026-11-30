@@ -1,6 +1,6 @@
 # Próximos passos · lawfare-timeline
 
-**Atualizado:** 2026-11-29 (main 2049 · T-277)
+**Atualizado:** 2026-11-29 (main 2061 · T-277)
 
 > Espelho: `docs/TODO.md` · Notas: `_data/processados/todo.md` · Legado: `docs/TODO-LEGACY.md`
 
@@ -16,6 +16,39 @@
 | Fila `_data/todo/` | `_staging/` HTML/MD | — | varredura 2041–2049 arquivada 29/11 |
 
 ---
+
+## Rodada 29/11/2026 (b) ✅ — Penduricalhos 2026 (IDs 2050–2061)
+
+O corpus não registrava penduricalhos depois de 08/08/2026, nem nada fora do Judiciário. Lote `_data/processados/lawfare-batch-penduricalhos-2026-2050-2061.json`:
+
+| ID | Data | Fato |
+|---|---|---|
+| 2050 | 28/01 | Moraes tira receitas próprias do MPU do arcabouço fiscal |
+| 2051 | 03/02 | Congresso aprova R$ 790 mi para servidores da Câmara e do Senado |
+| 2052 | 18/02 | Lula sanciona Leis 15.349/15.350/15.351 e veta a licença indenizável |
+| 2053 | 11/06 | TCE-RJ: R$ 11,8 mi a sete conselheiros; quase R$ 3 mi em um mês |
+| 2054 | 11/06 | TCU cria a Gaac "indenizatória" por portaria |
+| 2055 | 15/07 | TCU decide por 8×1, contra a área técnica, teto separado para chefias |
+| 2056 | 12/08 | Moraes e Dino mandam devolver em sete TJs |
+| 2057 | 14/10 | MPs de SP, RJ e MG dobraram a média na janela da regulamentação |
+| 2058 | 09/11 | Manifesto: R$ 24,3 bi acima do teto em 2025 |
+| 2059 | 10/11 | Pedido de R$ 533 mi em crédito extra; a Justiça Federal recua |
+| 2060 | 10/11 | TJMS: cerca de 210 magistrados acima do teto local |
+| 2061 | 11/11 | Pacote fiscal: 120 dias para regulamentar verbas indenizatórias |
+
+Também nesta rodada:
+- Entradas 1439–1448 marcadas com P11, e P05 quando registram pagamento.
+- Candidato P11-B incluído no METHODOLOGY (v2.5).
+- Atualização no T-226 e no post "Treze padrões".
+
+Pendências:
+- Decisão do STF sobre os R$ 324 mi do MPU.
+- Número e tramitação do PLP do pacote fiscal (relator Eduardo Braga).
+- Valor devolvido pelos sete TJs.
+- Situação dos vetos de fevereiro.
+- Contestação do acórdão do TCU de 15/07.
+- ~~Entradas de penduricalhos de 2023–2025 sem padrão~~: resolvido. As 64 entradas foram marcadas com P05+P11 (a 1028, PL dos Supersalários, com P06+P11).
+- Cobertura geral de padrões: 492 de 2.022 entradas (24%). Sem nenhuma tag: dossiê, decano, indecoro e extravagância. Recontar com `python tools/count_patterns.py --markdown`.
 
 ## Rodada 29/11/2026 ✅ — Varredura nacional 26/10–29/11
 

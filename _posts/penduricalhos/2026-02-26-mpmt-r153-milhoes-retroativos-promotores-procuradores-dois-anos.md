@@ -7,7 +7,7 @@ image:
 article_id: 20260226
 description: >
   2026-02-26-Mato-Grosso-retroativos-mpmt
-tags: [promotor, procurador, mpmt, mt, retroativos]
+tags: [promotor, procurador, mpmt, mt, retroativos, p05, p11]
 ---
 
 # MPMT Pagou R$ 15,3 Milhões Em Retroativos A Promotores Em Dois Anos - R$ 12,31 Milhões Em Fevereiro De 2026 - Concessão de Penduricalho

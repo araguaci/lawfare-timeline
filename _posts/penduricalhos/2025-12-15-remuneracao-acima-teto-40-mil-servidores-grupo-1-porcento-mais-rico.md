@@ -7,7 +7,7 @@ image:
 article_id: 20251215
 description: >
   2025-12-15-Brasil-supersalario-desigualdade
-tags: [magistrado, supersalario, desigualdade, teto-constitucional]
+tags: [magistrado, supersalario, desigualdade, teto-constitucional, p05, p11]
 ---
 
 # Remuneração Acima Do Teto Coloca 40 Mil Servidores No Grupo Do 1% Mais Rico - R$ 11,5 Bilhões Pagos Acima Do Teto Para Magistrados - Dado Estrutural

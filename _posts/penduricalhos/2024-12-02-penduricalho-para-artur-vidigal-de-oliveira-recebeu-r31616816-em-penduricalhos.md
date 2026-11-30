@@ -7,7 +7,7 @@ image:
 article_id: 20241202
 description: >
   2024-12-02-Brazil-supersalario-penduricalho
-tags: ['juiz', 'militar']
+tags: ['juiz', 'militar', 'p05', 'p11']
 ---
 
 # Penduricalho Para Artur Vidigal De Oliveira - Recebeu R$316.168,16 em penduricalhos - Concessão de Penduricalho
