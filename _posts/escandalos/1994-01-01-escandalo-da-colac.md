@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Colac
 categories: escandalos
 description: Fraudes no RS.
-tags: ['governo-itamar-franco', '1994']
+tags: ['governo-itamar-franco', '1994', 'sem-padrao']
 date: 1994-01-01
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Venda da Companhia Vale do Rio Doce
 categories: escandalos
 description: Privatização subvalorizada.
-tags: ['governo-fhc', '1997']
+tags: ['governo-fhc', '1997', 'p05']
 date: 1997-01-01
 permalink: /posts/1997-01-01-escandalo-da-venda-da-companhia-vale-do-rio-doce/
 ---

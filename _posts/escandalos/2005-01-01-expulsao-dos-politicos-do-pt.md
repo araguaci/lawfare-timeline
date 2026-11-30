@@ -3,7 +3,7 @@ layout: post
 title:  Expulsão dos Políticos do PT
 categories: escandalos
 description: Expulsões por corrupção.
-tags: ['governo-lula', '2005']
+tags: ['governo-lula', '2005', 'sem-padrao']
 date: 2005-01-01
 ---
 

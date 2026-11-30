@@ -3,7 +3,7 @@ layout: post
 title:  Lei de Responsabilidade Fiscal (Recuos)
 categories: escandalos
 description: Descumprimento da LRF.
-tags: ['governo-lula', '2003-2004']
+tags: ['governo-lula', '2003-2004', 'sem-padrao']
 date: 2003-01-01
 ---
 

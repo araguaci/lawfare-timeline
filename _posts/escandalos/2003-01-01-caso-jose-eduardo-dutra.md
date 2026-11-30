@@ -3,7 +3,7 @@ layout: post
 title:  Caso José Eduardo Dutra
 categories: escandalos
 description: Irregularidades na Petrobras.
-tags: ['governo-lula', '2003']
+tags: ['governo-lula', '2003', 'sem-padrao']
 date: 2003-01-01
 ---
 

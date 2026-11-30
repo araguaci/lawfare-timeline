@@ -3,7 +3,7 @@ layout: post
 title:  Antonio Palocci
 categories: escandalos
 description: Repetição, quebra de sigilo.
-tags: ['governo-lula', '2011', 'sigilo']
+tags: ['governo-lula', '2011', 'sigilo', 'sem-padrao']
 date: 2011-01-01
 ---
 

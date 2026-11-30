@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo dos Funcionários Federais Empregados que não Trabalhavam
 categories: escandalos
 description: Funcionários fantasmas.
-tags: ['governo-lula', '2006']
+tags: ['governo-lula', '2006', 'p05', 'p11']
 date: 2006-01-01
 ---
 

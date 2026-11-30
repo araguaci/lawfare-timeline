@@ -3,7 +3,7 @@ layout: post
 title:  Caso Agnelo Queiroz
 categories: escandalos
 description: Diárias indevidas do COB.
-tags: ['governo-lula', '2007']
+tags: ['governo-lula', '2007', 'p05', 'p11']
 date: 2007-01-01
 ---
 

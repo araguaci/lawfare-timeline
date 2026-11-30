@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo dos Gastos Públicos dos Ministros
 categories: escandalos
 description: Gastos excessivos.
-tags: ['governo-lula', '2003']
+tags: ['governo-lula', '2003', 'p05', 'p11']
 date: 2003-01-01
 ---
 

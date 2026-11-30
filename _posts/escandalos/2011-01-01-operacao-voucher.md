@@ -3,7 +3,7 @@ layout: post
 title:  Operação Voucher
 categories: escandalos
 description: Desvios no Turismo.
-tags: ['governo-lula', '2011']
+tags: ['governo-lula', '2011', 'p05']
 date: 2011-01-01
 ---
 

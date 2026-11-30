@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Ministério das Comunicações
 categories: escandalos
 description: Concessões de rádios e TVs em troca de apoio político.
-tags: ['governo-sarney', '1987']
+tags: ['governo-sarney', '1987', 'p05']
 date: 1987-01-01
 ---
 

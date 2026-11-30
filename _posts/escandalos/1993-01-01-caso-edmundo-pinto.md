@@ -3,7 +3,7 @@ layout: post
 title:  Caso Edmundo Pinto
 categories: escandalos
 description: Assassinato ligado a corrupção.
-tags: ['governo-itamar-franco', '1993']
+tags: ['governo-itamar-franco', '1993', 'sem-padrao']
 date: 1993-01-01
 ---
 

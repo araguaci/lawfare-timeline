@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo de Corrupção dos Ministros no Governo FHC
 categories: escandalos
 description: Múltiplos casos de ministros.
-tags: ['governo-fhc', '1995-2002']
+tags: ['governo-fhc', '1995-2002', 'sem-padrao']
 date: 1995-01-01
 ---
 

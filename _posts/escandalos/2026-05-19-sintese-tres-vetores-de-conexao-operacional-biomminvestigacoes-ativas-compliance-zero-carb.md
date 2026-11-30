@@ -4,7 +4,7 @@ description: "Síntese dos três vetores de conexão entre a Biomm e investigaç
 date: 2026-05-19T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["biomm", "compliance-zero", "carbono-oculto", "cvm", "fundo-cartago", "trustee-dtvm", "banco-master", "pochmann", "ibge", "sintese", "investigacao", "captura-institucional"]
+tags: ["biomm", "compliance-zero", "carbono-oculto", "cvm", "fundo-cartago", "trustee-dtvm", "banco-master", "pochmann", "ibge", "sintese", "investigacao", "captura-institucional", "p10"]
 categories: escandalos
 permalink: /posts/sintese-tres-vetores-de-conexao-operacional-biomminvestigacoes-ativas-compliance-zero-carb/
 id_corpus: "1546"

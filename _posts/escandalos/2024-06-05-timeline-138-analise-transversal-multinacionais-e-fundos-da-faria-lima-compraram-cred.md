@@ -4,7 +4,7 @@ description: "Investigação do Metrópoles revela que créditos de carbono last
 date: 2024-06-05T12:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['escandalos', 'revelação-investigativa', 'fraude-financeira', 'greenwashing', 'faria-lima', 'xp', 'az-quest', 'boeing', 'gol', 'nestle', 'verra', 'esg-fraud']
+tags: ['escandalos', 'revelação-investigativa', 'fraude-financeira', 'greenwashing', 'faria-lima', 'xp', 'az-quest', 'boeing', 'gol', 'nestle', 'verra', 'esg-fraud', 'p10']
 categories: escandalos
 timeline_id: 138
 source_data: lawfare-timeline-124-145.json

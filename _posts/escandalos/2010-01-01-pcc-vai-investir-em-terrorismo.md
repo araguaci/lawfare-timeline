@@ -3,7 +3,7 @@ layout: post
 title:  PCC vai investir em terrorismo
 categories: escandalos
 description: Alegações de expansão do PCC com FARC.
-tags: ['governo-lula', '2010']
+tags: ['governo-lula', '2010', 'sem-padrao']
 date: 2010-01-01
 ---
 

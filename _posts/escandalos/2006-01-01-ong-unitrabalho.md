@@ -3,7 +3,7 @@ layout: post
 title:  ONG Unitrabalho
 categories: escandalos
 description: Desvios.
-tags: ['governo-lula', '2006']
+tags: ['governo-lula', '2006', 'p05']
 date: 2006-01-01
 ---
 

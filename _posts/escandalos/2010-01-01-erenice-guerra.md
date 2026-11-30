@@ -3,7 +3,7 @@ layout: post
 title:  Erenice Guerra
 categories: escandalos
 description: Tráfico de influência na Casa Civil.
-tags: ['governo-lula', '2010']
+tags: ['governo-lula', '2010', 'p13']
 date: 2010-01-01
 ---
 

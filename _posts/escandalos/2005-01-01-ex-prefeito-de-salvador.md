@@ -3,7 +3,7 @@ layout: post
 title:  Ex-prefeito de Salvador
 categories: escandalos
 description: Diversas denúncias de irregularidades administrativas, nepotismo, superfaturamento de contratos e mau uso de verbas públicas.
-tags: ['governo-lula', '2005']
+tags: ['governo-lula', '2005', 'p05']
 date: 2005-01-01
 ---
 

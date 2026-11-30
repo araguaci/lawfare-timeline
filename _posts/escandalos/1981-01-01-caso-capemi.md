@@ -3,7 +3,7 @@ layout: post
 title:  Caso Capemi
 categories: escandalos
 description: Desvio de recursos de fundo de pensão para compra superfaturada de madeira na Amazônia.
-tags: ['governo-joao-figueiredo', '1981']
+tags: ['governo-joao-figueiredo', '1981', 'p05']
 date: 1981-01-01
 ---
 

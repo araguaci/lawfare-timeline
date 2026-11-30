@@ -4,7 +4,7 @@ description: "Em abril de 2026, quatro frentes investigativas paralelas converge
 date: 2026-04-01T12:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['escandalos', 'atualização-status', 'status-investigativo', 'status-2026', 'convergencia-investigativa', 'atualizacao']
+tags: ['escandalos', 'atualização-status', 'status-investigativo', 'status-2026', 'convergencia-investigativa', 'atualizacao', 'sem-padrao']
 categories: escandalos
 timeline_id: 145
 source_data: lawfare-timeline-124-145.json

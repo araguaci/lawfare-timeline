@@ -4,7 +4,7 @@ description: "As juízas do TJRJ Cristiane da Silva Brandão Lima e Larissa Nune
 date: 2020-11-26T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos"]
+tags: ["escandalos", "sem-padrao"]
 categories: escandalos
 permalink: /posts/2020-11-26-latam-e-condenada-a-indenizar-em-r-74-mil-duas-juizas-que-foram-ao-aeroporto-errado-e-perd/
 id_corpus: "1835"

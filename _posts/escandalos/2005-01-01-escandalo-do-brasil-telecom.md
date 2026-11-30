@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Brasil Telecom
 categories: escandalos
 description: Espionagem.
-tags: ['governo-lula', '2005']
+tags: ['governo-lula', '2005', 'sem-padrao']
 date: 2005-01-01
 ---
 

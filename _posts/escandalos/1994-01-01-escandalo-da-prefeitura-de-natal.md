@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Prefeitura de Natal
 categories: escandalos
 description: Corrupção no RN.
-tags: ['governo-itamar-franco', '1994']
+tags: ['governo-itamar-franco', '1994', 'p05']
 date: 1994-01-01
 ---
 

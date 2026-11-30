@@ -4,7 +4,7 @@ description: "Em evento público em Catalão (GO), o presidente Luiz Inácio Lul
 date: 2026-06-02T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos"]
+tags: ["escandalos", "sem-padrao"]
 categories: escandalos
 permalink: /posts/2026-06-02-lula-associa-flavio-bolsonaro-a-traidores-da-patria-e-cita-enforcamento-de-silverio-dos-re/
 id_corpus: "1636"

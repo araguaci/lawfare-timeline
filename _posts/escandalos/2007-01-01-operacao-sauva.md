@@ -3,7 +3,7 @@ layout: post
 title:  Operação Saúva
 categories: escandalos
 description: Desvios em MS.
-tags: ['governo-lula', '2007']
+tags: ['governo-lula', '2007', 'p05']
 date: 2007-01-01
 ---
 

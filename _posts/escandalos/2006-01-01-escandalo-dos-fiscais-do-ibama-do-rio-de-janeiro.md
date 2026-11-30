@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo dos Fiscais do IBAMA do Rio de Janeiro
 categories: escandalos
 description: Corrupção ambiental.
-tags: ['governo-lula', '2006']
+tags: ['governo-lula', '2006', 'sem-padrao']
 date: 2006-01-01
 ---
 

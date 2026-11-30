@@ -3,7 +3,7 @@ layout: post
 title:  Caso dos Dólares de Cuba
 categories: escandalos
 description: Doações alegadas.
-tags: ['governo-lula', '2006']
+tags: ['governo-lula', '2006', 'sem-padrao']
 date: 2006-01-01
 ---
 

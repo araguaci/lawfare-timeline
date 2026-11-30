@@ -3,7 +3,7 @@ layout: post
 title:  Operação Moeda Verde
 categories: escandalos
 description: Corrupção ambiental em SC.
-tags: ['governo-lula', '2007']
+tags: ['governo-lula', '2007', 'sem-padrao']
 date: 2007-01-01
 ---
 

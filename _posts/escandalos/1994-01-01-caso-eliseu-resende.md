@@ -3,7 +3,7 @@ layout: post
 title:  Caso Eliseu Resende
 categories: escandalos
 description: Irregularidades em Minas Gerais.
-tags: ['governo-itamar-franco', '1994']
+tags: ['governo-itamar-franco', '1994', 'sem-padrao']
 date: 1994-01-01
 ---
 

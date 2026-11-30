@@ -3,7 +3,7 @@ layout: post
 title:  Doação de Terninhos de Marísa da Silva
 categories: escandalos
 description: Gastos pessoais.
-tags: ['governo-lula', '2006']
+tags: ['governo-lula', '2006', 'sem-padrao']
 date: 2006-01-01
 ---
 

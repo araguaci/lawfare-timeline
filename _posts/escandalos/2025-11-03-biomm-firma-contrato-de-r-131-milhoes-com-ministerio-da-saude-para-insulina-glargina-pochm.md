@@ -4,7 +4,7 @@ description: "Em 3 de novembro de 2025 — 14 dias antes da liquidação do Banc
 date: 2025-11-03T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["biomm", "ministerio-da-saude", "insulina-glargina", "sus", "contrato-publico", "pochmann", "conflito-de-interesses", "banco-master", "lula"]
+tags: ["biomm", "ministerio-da-saude", "insulina-glargina", "sus", "contrato-publico", "pochmann", "conflito-de-interesses", "banco-master", "lula", "p05"]
 categories: escandalos
 permalink: /posts/2025-11-03-biomm-firma-contrato-de-r-131-milhoes-com-ministerio-da-saude-para-insulina-glargina-pochm/
 id_corpus: "1535"

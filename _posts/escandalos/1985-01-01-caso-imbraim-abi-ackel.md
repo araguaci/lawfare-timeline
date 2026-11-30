@@ -3,7 +3,7 @@ layout: post
 title:  Caso Imbraim Abi-Ackel
 categories: escandalos
 description: Acusações de irregularidades no Ministério da Justiça.
-tags: ['governo-sarney', '1985']
+tags: ['governo-sarney', '1985', 'sem-padrao']
 date: 1985-01-01
 ---
 

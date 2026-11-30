@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Ceme
 categories: escandalos
 description: Fraudes em medicamentos.
-tags: ['governo-fernando-collor', '1991']
+tags: ['governo-fernando-collor', '1991', 'p05']
 date: 1991-01-01
 ---
 

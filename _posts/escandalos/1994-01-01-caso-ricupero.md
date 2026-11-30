@@ -3,7 +3,7 @@ layout: post
 title:  Caso Ricupero
 categories: escandalos
 description: Declarações vazadas sobre economia (Escândalo das Parabólicas).
-tags: ['governo-itamar-franco', '1994']
+tags: ['governo-itamar-franco', '1994', 'sem-padrao']
 date: 1994-01-01
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Caixa com dólares da FARC na CPI dos Correios
 categories: escandalos
 description: Financiamento para eleição de Lula.
-tags: ['governo-lula', '2005']
+tags: ['governo-lula', '2005', 'sem-padrao']
 date: 2005-01-01
 ---
 

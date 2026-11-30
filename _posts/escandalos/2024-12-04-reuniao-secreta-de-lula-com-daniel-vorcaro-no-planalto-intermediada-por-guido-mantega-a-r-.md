@@ -4,7 +4,7 @@ description: "Em 4 de dezembro de 2024, o presidente Lula recebe Daniel Vorcaro 
 date: 2024-12-04T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["lula", "vorcaro", "banco-master", "guido-mantega", "planalto", "reuniao-secreta", "gsi", "biomm", "galipolo", "banco-central"]
+tags: ["lula", "vorcaro", "banco-master", "guido-mantega", "planalto", "reuniao-secreta", "gsi", "biomm", "galipolo", "banco-central", "sem-padrao"]
 categories: escandalos
 permalink: /posts/2024-12-04-reuniao-secreta-de-lula-com-daniel-vorcaro-no-planalto-intermediada-por-guido-mantega-a-r-/
 id_corpus: "1531"

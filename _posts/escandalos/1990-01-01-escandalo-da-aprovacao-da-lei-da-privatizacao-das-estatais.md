@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Aprovação da Lei da Privatização das Estatais
 categories: escandalos
 description: Irregularidades na lei de privatizações.
-tags: ['governo-fernando-collor', '1990']
+tags: ['governo-fernando-collor', '1990', 'sem-padrao']
 date: 1990-01-01
 ---
 

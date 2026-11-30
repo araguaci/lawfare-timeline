@@ -3,7 +3,7 @@ layout: post
 title:  Esquema do Plano Safra Legal
 categories: escandalos
 description: Fraudes agrícolas.
-tags: ['governo-lula', '2006']
+tags: ['governo-lula', '2006', 'p05']
 date: 2006-01-01
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Caso Cássio Casseb
 categories: escandalos
 description: Irregularidades no BB.
-tags: ['governo-lula', '2004']
+tags: ['governo-lula', '2004', 'sem-padrao']
 date: 2004-01-01
 ---
 

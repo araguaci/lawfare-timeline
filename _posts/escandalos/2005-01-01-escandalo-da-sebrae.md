@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da SEBRAE
 categories: escandalos
 description: Dívida quitada indevidamente.
-tags: ['governo-lula', '2005']
+tags: ['governo-lula', '2005', 'sem-padrao']
 date: 2005-01-01
 ---
 

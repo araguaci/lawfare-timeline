@@ -4,7 +4,7 @@ description: "CGU e PF investigam R$ 6,3 bi em descontos indevidos em benefício
 date: 2025-05-01T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "corrupcao", "verba-publica", "gastos-publicos", "investigacao-criminal", "lula"]
+tags: ["escandalos", "corrupcao", "verba-publica", "gastos-publicos", "investigacao-criminal", "lula", "p05", "p11"]
 categories: escandalos
 permalink: /posts/2025-05-01-escandalo-inss-r-63-bilhoes-em-descontos-indevidos-em-aposentadorias-e-pensoes/
 id_corpus: "1523"

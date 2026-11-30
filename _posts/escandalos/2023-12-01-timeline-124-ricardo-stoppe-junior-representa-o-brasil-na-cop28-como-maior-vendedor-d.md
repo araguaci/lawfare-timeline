@@ -4,7 +4,7 @@ description: "O empresário Ricardo Stoppe Júnior, dono do Grupo Ituxi (Lábrea
 date: 2023-12-01T12:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['escandalos', 'crime-financeiro', 'fraude-ambiental', 'carbono', 'amazonia', 'grilagem', 'cop28', 'verra']
+tags: ['escandalos', 'crime-financeiro', 'fraude-ambiental', 'carbono', 'amazonia', 'grilagem', 'cop28', 'verra', 'p05', 'p10']
 categories: escandalos
 timeline_id: 124
 source_data: lawfare-timeline-124-145.json

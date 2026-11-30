@@ -3,7 +3,7 @@ layout: post
 title:  Desmanche no Combate à Corrupção
 categories: escandalos
 description: Relatórios apontando enfraquecimento de mecanismos anticorrupção herdados.
-tags: ['governo-lula', '2023']
+tags: ['governo-lula', '2023', 'sem-padrao']
 date: 2023-01-31
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Tese de Toffoli no STF
 categories: escandalos
 description: Punição apenas para crimes de sangue.
-tags: ['governo-lula', '2012']
+tags: ['governo-lula', '2012', 'sem-padrao']
 date: 2012-01-01
 ---
 

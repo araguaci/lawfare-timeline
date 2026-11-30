@@ -3,7 +3,7 @@ layout: post
 title:  Caso Rosemary
 categories: escandalos
 description: Influência indevida.
-tags: ['governo-lula', '2012']
+tags: ['governo-lula', '2012', 'sem-padrao']
 date: 2012-01-01
 ---
 

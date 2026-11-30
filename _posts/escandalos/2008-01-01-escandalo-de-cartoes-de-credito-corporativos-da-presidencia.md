@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo de Cartões de Crédito Corporativos da Presidência
 categories: escandalos
 description: Uso indevido.
-tags: ['governo-lula', '2008']
+tags: ['governo-lula', '2008', 'p05', 'p11']
 date: 2008-01-01
 ---
 

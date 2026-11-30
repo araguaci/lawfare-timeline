@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo dos Grampos
 categories: escandalos
 description: Gravações ilegais pela ABIN.
-tags: ['governo-lula', '2008']
+tags: ['governo-lula', '2008', 'sem-padrao']
 date: 2008-01-01
 ---
 

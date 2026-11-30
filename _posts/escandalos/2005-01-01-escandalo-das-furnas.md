@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo das Furnas
 categories: escandalos
 description: Propinas.
-tags: ['governo-lula', '2005']
+tags: ['governo-lula', '2005', 'p05']
 date: 2005-01-01
 ---
 

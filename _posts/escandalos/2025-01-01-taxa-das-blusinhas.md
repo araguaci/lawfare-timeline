@@ -3,7 +3,7 @@ layout: post
 title:  Taxa das Blusinhas
 categories: escandalos
 description: Confusão sobre taxação de importações de produtos baratos, como roupas de sites internacionais.
-tags: ['governo-lula', '2025']
+tags: ['governo-lula', '2025', 'sem-padrao']
 date: 2025-01-01
 ---
 

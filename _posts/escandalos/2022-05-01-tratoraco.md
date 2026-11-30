@@ -3,7 +3,7 @@ layout: post
 title:  Tratoraço
 categories: escandalos
 description: Superfaturamento na compra de tratores com emendas parlamentares.
-tags: ['governo-bolsonaro', '2022']
+tags: ['governo-bolsonaro', '2022', 'p05']
 date: 2022-05-01
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Caso Queiroz Galvão
 categories: escandalos
 description: Fraudes em contratos em Pernambuco.
-tags: ['governo-itamar-franco', '1993']
+tags: ['governo-itamar-franco', '1993', 'p05']
 date: 1993-01-01
 ---
 

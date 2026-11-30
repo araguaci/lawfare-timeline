@@ -3,7 +3,7 @@ layout: post
 title:  Irregularidades na Bolsa-Família
 categories: escandalos
 description: Fraudes no programa.
-tags: ['governo-lula', '2005']
+tags: ['governo-lula', '2005', 'p05']
 date: 2005-01-01
 ---
 

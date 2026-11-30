@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Telemig
 categories: escandalos
 description: Corrupção em telecomunicações em MG.
-tags: ['governo-itamar-franco', '1994']
+tags: ['governo-itamar-franco', '1994', 'p05']
 date: 1994-01-01
 ---
 

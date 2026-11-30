@@ -3,7 +3,7 @@ layout: post
 title:  Operação Xeque-Mate
 categories: escandalos
 description: Fraudes em loterias.
-tags: ['governo-lula', '2007']
+tags: ['governo-lula', '2007', 'sem-padrao']
 date: 2007-01-01
 ---
 

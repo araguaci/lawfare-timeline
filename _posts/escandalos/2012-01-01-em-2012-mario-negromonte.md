@@ -3,7 +3,7 @@ layout: post
 title:  Em 2012 - Mário Negromonte
 categories: escandalos
 description: Ligações com lobistas.
-tags: ['governo-lula', '2012']
+tags: ['governo-lula', '2012', 'sem-padrao']
 date: 2012-01-01
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Nossa Caixa
 categories: escandalos
 description: Venda suspeita.
-tags: ['governo-lula', '2008']
+tags: ['governo-lula', '2008', 'sem-padrao']
 date: 2008-01-01
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo das Cartilhas do PT
 categories: escandalos
 description: Propaganda irregular.
-tags: ['governo-lula', '2006']
+tags: ['governo-lula', '2006', 'sem-padrao']
 date: 2006-01-01
 ---
 

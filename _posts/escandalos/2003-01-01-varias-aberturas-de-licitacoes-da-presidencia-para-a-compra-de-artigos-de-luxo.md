@@ -3,7 +3,7 @@ layout: post
 title:  Várias Aberturas de Licitações da Presidência Para a Compra de Artigos de Luxo
 categories: escandalos
 description: Gastos luxuosos.
-tags: ['governo-lula', '2003']
+tags: ['governo-lula', '2003', 'p05', 'p11']
 date: 2003-01-01
 ---
 

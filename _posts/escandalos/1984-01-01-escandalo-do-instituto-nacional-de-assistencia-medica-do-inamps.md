@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Instituto Nacional de Assistência Médica do INAMPS
 categories: escandalos
 description: Desvios em recursos da saúde pública.
-tags: ['governo-joao-figueiredo', '1984']
+tags: ['governo-joao-figueiredo', '1984', 'p05']
 date: 1984-01-01
 ---
 

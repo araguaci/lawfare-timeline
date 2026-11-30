@@ -48,7 +48,7 @@ Pendências:
 - Situação dos vetos de fevereiro.
 - Contestação do acórdão do TCU de 15/07.
 - ~~Entradas de penduricalhos de 2023–2025 sem padrão~~: resolvido. As 64 entradas foram marcadas com P05+P11 (a 1028, PL dos Supersalários, com P06+P11).
-- Cobertura geral de padrões: 946 de 2.022 entradas classificadas (47%), 288 delas `sem-padrao`. Classificados em 29/11: decano, lawfare (4 pendentes, IDs 1590–1593) e dossiê. Registros em `_data/classificacao-padroes/`. Ainda sem classificação: escândalos, STF, operações, indecoro, justiça, extravagância. Candidato "governo por liminar" (26 entradas) fica em aberto até o fim da cobertura. Recontar com `python tools/count_patterns.py --markdown`.
+- Cobertura geral de padrões: 1.270 de 2.022 entradas classificadas (63%), 444 delas `sem-padrao`. Classificados em 29/11: decano, lawfare (4 pendentes, 1590–1593), dossiê (22 pendentes por evidência) e escândalos (1 pendente, 1551, entrada vazia). Registros em `_data/classificacao-padroes/`. Ainda sem classificação: STF (103), operações (93), indecoro (91), justiça (87), extravagância (58), impunidade (52), crise diplomática (51), TSE (43), bancos (39). Candidatos sem código em aberto: "governo por liminar" (26) e "espionagem de Estado" (8). Recontar com `python tools/count_patterns.py --markdown`.
 - **Dossiê, revisão de evidência:** 22 entradas pendentes. São 10 sem fonte (992, 997, 1000, 1001, 1064, 1111, 1115, 1117, 1124, 1130), 8 com fonte que não sustenta o fato (570, 798, 868, 885, 965, 985, 1166, 1196) e 4 que contradizem o corpus (546, 648, 614, 676). Verificar, corrigir ou remover. O campo `pessoas_envolvidas` da categoria está corrompido (contém os rótulos 'Data', 'Ano', 'Fontes').
 
 ## Rodada 29/11/2026 ✅ — Varredura nacional 26/10–29/11

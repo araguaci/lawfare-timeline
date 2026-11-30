@@ -309,26 +309,26 @@ O valor analítico das lacunas é maior que o dos fatos confirmados: elas indica
 
 **O que mudou neste texto:** P12 passou a seguir a definição canônica (assimetria de capacidade analítica, T-223); entraram P13 (porta giratória) e P6-B (encerramento sem relatório); P10 deixou de ser hipótese; o INQ 4.781 e o Compliance Zero foram atualizados; os números do painel e os dados macroeconômicos do P11 ganharam data.
 
-**Frequência dos padrões no corpus.** Contagem pelas tags das 2.022 entradas do `lawfare.json` em 29/11/2026, já com a varredura de penduricalhos (IDs 2050–2061), com as 74 entradas de penduricalhos de 2023–2026 que estavam sem padrão marcadas a partir do conteúdo e com as categorias decano (97 entradas), lawfare (244 entradas pendentes) e dossiê (139 entradas) classificadas. Os subpadrões entram na linha do padrão-mãe (P3-A e P3-B em P3, P5-B em P5, P6-B em P6, P1-B em P1, P12-B em P12) e cada entrada conta uma vez por linha. O cálculo é reproduzível com `python tools/count_patterns.py --markdown`.
+**Frequência dos padrões no corpus.** Contagem pelas tags das 2.022 entradas do `lawfare.json` em 29/11/2026, já com a varredura de penduricalhos (IDs 2050–2061), com as 74 entradas de penduricalhos de 2023–2026 que estavam sem padrão marcadas a partir do conteúdo e com as categorias decano (97 entradas), lawfare (244 entradas pendentes), dossiê (139 entradas) e escândalos (325 entradas pendentes) classificadas. Os subpadrões entram na linha do padrão-mãe (P3-A e P3-B em P3, P5-B em P5, P6-B em P6, P1-B em P1, P12-B em P12) e cada entrada conta uma vez por linha. O cálculo é reproduzível com `python tools/count_patterns.py --markdown`.
 
 | Padrão | Entradas | Em 2026 |
 |---|---|---|
-| P5 · recurso público | 227 | 72 |
+| P5 · recurso público | 362 | 73 |
 | P3 · captura judicial | 218 | 47 |
-| P2 · inversão / retaliação | 94 | 38 |
-| P11 · loop de extração | 114 | 36 |
-| P6 · silêncio e prescrição | 72 | 25 |
-| P10 · infraestrutura compartilhada | 100 | 22 |
+| P2 · inversão / retaliação | 97 | 38 |
+| P11 · loop de extração | 129 | 36 |
+| P10 · infraestrutura compartilhada | 118 | 26 |
+| P6 · silêncio e prescrição | 76 | 25 |
 | P4b · both-sidesism | 43 | 21 |
-| P4 · narrativa | 54 | 18 |
-| P9 · captura cultural | 30 | 14 |
-| P8 · fintechs | 30 | 13 |
+| P4 · narrativa | 58 | 18 |
+| P9 · captura cultural | 31 | 15 |
+| P8 · fintechs | 33 | 13 |
 | P1 · anulação processual | 31 | 8 |
 | P7 · captura transgeracional | 18 | 8 |
+| P13 · porta giratória | 14 | 3 |
 | P12 · capacidade analítica | 4 | 3 |
-| P13 · porta giratória | 7 | 0 |
 
-Uma primeira contagem, feita só com as tags existentes, dava **P5, P3 e P2** como os padrões dominantes de 2026: o eixo STF–Banco Master–INQ 4.781. Ela subestimava um quarto eixo. Das 23 entradas de penduricalhos de 2026, só 3 tinham tag de padrão; o corpus também não registrava nada do tema depois de 08/08/2026, nem o que ocorreu fora do Judiciário. Corrigidas as duas lacunas, **P11 passa de 14 para 36 entradas em 2026** e P5 de 55 para 72. No corpus inteiro, P11 vai de 26 para 114 entradas, atrás de P5 (227) e P3 (218). Os penduricalhos registrados desde 2023 são a instância mais numerosa do loop de extração no corpus: auxílios, licenças indenizáveis, supersalários em tribunais de contas e na Justiça Militar, viagens em aviões da FAB.
+Uma primeira contagem, feita só com as tags existentes, dava **P5, P3 e P2** como os padrões dominantes de 2026: o eixo STF–Banco Master–INQ 4.781. Ela subestimava um quarto eixo. Das 23 entradas de penduricalhos de 2026, só 3 tinham tag de padrão; o corpus também não registrava nada do tema depois de 08/08/2026, nem o que ocorreu fora do Judiciário. Corrigidas as duas lacunas, **P11 passa de 14 para 36 entradas em 2026** e P5 de 55 para 72. No corpus inteiro, P11 vai de 26 para 129 entradas, atrás de P5 (362) e P3 (218). Os penduricalhos registrados desde 2023 são a instância mais numerosa do loop de extração no corpus: auxílios, licenças indenizáveis, supersalários em tribunais de contas e na Justiça Militar, viagens em aviões da FAB.
 
 O retrato de 2026 fica assim: **o sistema capturado não é só protegido (P3, P2), é pago (P5, P11)**. E é pago justamente às instâncias que deveriam conter a despesa:
 
@@ -341,7 +341,7 @@ O retrato de 2026 fica assim: **o sistema capturado não é só protegido (P3, P
 
 O custo agregado citado pela sociedade civil foi de **R$ 24,3 bilhões acima do teto em 2025**, cerca de 39% do déficit primário (ID 2058).
 
-**O que a contagem ainda não mede.** **946 das 2.022 entradas** (47%) estão classificadas; 288 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, 212 de 306 (69%). Seguem sem classificação: escândalos (325 de 364), STF (103 de 191), operações (93 de 128), indecoro (91 de 91), justiça (87 de 98) e extravagância (58 de 58).
+**O que a contagem ainda não mede.** **1.270 das 2.022 entradas** (63%) estão classificadas; 444 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, 226 de 306 (74%). Seguem sem classificação: STF (103 de 191), operações (93 de 128), indecoro (91 de 91), justiça (87 de 98) e extravagância (58 de 58).
 
 **Categoria decano (Gilmar Mendes), classificada em 29/11/2026.** Das 97 entradas, 23 acionam padrão e 74 não:
 
@@ -359,7 +359,16 @@ A maior parte da categoria é atividade extrajudicial (entrevistas, palestras, v
 - 8 citam uma fonte que não sustenta o fato descrito (por exemplo, uma "prisão de Eduardo Bolsonaro" em 2020 e uma "busca contra Geraldo Alckmin");
 - 4 contradizem outras entradas do corpus (prisões de Roberto Jefferson e condenações de Daniel Silveira em datas erradas).
 
-As medidas contra críticos e veículos por fala ou publicação levam P3. As prorrogações sucessivas dos inquéritos levam P3+P6, que é o que faz o P6 subir para 72 entradas. As investigações de crimes específicos (8/1, trama golpista, joias, cartão de vacina, Abin paralela) ficaram `sem-padrao`: o corpus não tem indício de vício nessas medidas. A categoria pede uma revisão de datas e fontes antes de ser usada como evidência isolada. Registro em `_data/classificacao-padroes/dossie-2026-11-29.json`. A tabela mostra o que já foi classificado, não a distribuição real dos padrões no material catalogado: qualquer ranking entre padrões vale só para a parte marcada. A linha de P12 já reflete a retirada da tag de quatro entradas.
+As medidas contra críticos e veículos por fala ou publicação levam P3. As prorrogações sucessivas dos inquéritos levam P3+P6, que é o que faz o P6 subir para 72 entradas. As investigações de crimes específicos (8/1, trama golpista, joias, cartão de vacina, Abin paralela) ficaram `sem-padrao`: o corpus não tem indício de vício nessas medidas. A categoria pede uma revisão de datas e fontes antes de ser usada como evidência isolada. Registro em `_data/classificacao-padroes/dossie-2026-11-29.json`.
+
+**Categoria escândalos, classificada em 29/11/2026.** Das 325 entradas pendentes, 168 acionam padrão, 156 não e 1 está vazia. A maior parte é um catálogo histórico de 1980 a 2012, com descrições de uma linha.
+
+- **P05 (133):** só onde a entrada nomeia recurso, órgão, estatal, programa ou contrato público. Fraude privada e acusação vaga ficaram de fora. É isso que leva o P5 a 362 entradas: o desvio de recurso público é o fio contínuo de quatro décadas de escândalos, do INAMPS e da LBA ao Mensalão, ao Petrolão e à fraude do INSS.
+- **P13** ganha Erenice, Palocci, Pimentel e Pochmann, que presidia o IBGE enquanto ocupava o conselho remunerado da Biomm, controlada pelo Master.
+- **P10:** o circuito Master/Carbono Oculto.
+- **P06-B:** a CPMI do Banestado.
+
+O "Investigações inconclusivas" que se repete no catálogo é texto de modelo e não foi usado como evidência de P06. Grampos e espionagem de adversários por órgãos de Estado ficaram como candidato sem código. Registro em `_data/classificacao-padroes/escandalos-2026-11-29.json`. A tabela mostra o que já foi classificado, não a distribuição real dos padrões no material catalogado: qualquer ranking entre padrões vale só para a parte marcada. A linha de P12 já reflete a retirada da tag de quatro entradas.
 
 **Candidatos em observação**, ainda sem formalização (exigem três instâncias-âncora independentes):
 

@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Suposta Ligação do PT com o MST
 categories: escandalos
 description: Financiamento ilegal.
-tags: ['governo-lula', '2003']
+tags: ['governo-lula', '2003', 'sem-padrao']
 date: 2003-01-01
 ---
 

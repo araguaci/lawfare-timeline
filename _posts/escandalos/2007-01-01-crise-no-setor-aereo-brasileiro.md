@@ -3,7 +3,7 @@ layout: post
 title:  Crise no Setor Aéreo Brasileiro
 categories: escandalos
 description: Caos em aeroportos.
-tags: ['governo-lula', '2007']
+tags: ['governo-lula', '2007', 'sem-padrao']
 date: 2007-01-01
 ---
 

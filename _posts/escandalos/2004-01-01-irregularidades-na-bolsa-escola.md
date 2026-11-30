@@ -3,7 +3,7 @@ layout: post
 title:  Irregularidades na Bolsa-Escola
 categories: escandalos
 description: Desvios no programa.
-tags: ['governo-lula', '2004']
+tags: ['governo-lula', '2004', 'p05']
 date: 2004-01-01
 ---
 

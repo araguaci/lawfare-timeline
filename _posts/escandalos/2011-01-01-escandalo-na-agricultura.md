@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo na Agricultura
 categories: escandalos
 description: Irregularidades na Conab.
-tags: ['governo-lula', '2011']
+tags: ['governo-lula', '2011', 'p05']
 date: 2011-01-01
 ---
 

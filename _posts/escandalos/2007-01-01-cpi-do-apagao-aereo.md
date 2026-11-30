@@ -3,7 +3,7 @@ layout: post
 title:  CPI do Apagão Aéreo
 categories: escandalos
 description: Crise aéreo.
-tags: ['governo-lula', '2007']
+tags: ['governo-lula', '2007', 'sem-padrao']
 date: 2007-01-01
 ---
 

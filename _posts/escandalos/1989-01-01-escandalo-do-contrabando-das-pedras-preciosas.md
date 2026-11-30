@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Contrabando das Pedras Preciosas
 categories: escandalos
 description: Contrabando ilegal de gemas.
-tags: ['governo-sarney', '1989']
+tags: ['governo-sarney', '1989', 'sem-padrao']
 date: 1989-01-01
 ---
 

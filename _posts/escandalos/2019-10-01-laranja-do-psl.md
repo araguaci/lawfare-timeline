@@ -3,7 +3,7 @@ layout: post
 title:  Laranja do PSL
 categories: escandalos
 description: Uso de candidaturas laranjas para desvio de fundos eleitorais.
-tags: ['governo-bolsonaro', '2019']
+tags: ['governo-bolsonaro', '2019', 'p05']
 date: 2019-10-01
 ---
 

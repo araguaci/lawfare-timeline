@@ -3,7 +3,7 @@ layout: post
 title:  Pedaladas Fiscais
 categories: escandalos
 description: Manobras contábeis ilegais.
-tags: ['governo-dilma', '2016']
+tags: ['governo-dilma', '2016', 'sem-padrao']
 date: 2016-01-01
 ---
 

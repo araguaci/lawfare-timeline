@@ -3,7 +3,7 @@ layout: post
 title:  Caso José Carlos da Rocha Lima
 categories: escandalos
 description: Acusações de irregularidades.
-tags: ['governo-itamar-franco', '1993']
+tags: ['governo-itamar-franco', '1993', 'sem-padrao']
 date: 1993-01-01
 ---
 

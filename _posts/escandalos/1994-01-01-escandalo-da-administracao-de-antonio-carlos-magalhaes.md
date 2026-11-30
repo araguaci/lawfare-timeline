@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Administração de Antônio Carlos Magalhães
 categories: escandalos
 description: Corrupção na BA.
-tags: ['governo-itamar-franco', '1994']
+tags: ['governo-itamar-franco', '1994', 'p05']
 date: 1994-01-01
 ---
 
