@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "Desembargadora do TJ-BA torna-se ré por envolvimento em esquema de venda de decisão judicial na Operação Faroeste."
 faicon: gavel
-tags: ['venda-de-sentencas', 'grilagem-de-terras', 'lavagem-de-dinheiro', 'organizacao-criminosa', 'maria-da-graca-osorio-pimentel-leal', 'adailton-maturino-dos-santos', 'geciane-souza-maturino-dos-santos', 'dirceu-di-domenico', 'karla-janayna-leal-vieira', 'produtores-rurais-legitimos', 'estado-da-bahia', 'tornar-se-re-em-acao-penal', 'continuacao-de-investigacoes', 'gravidade-alta', 'judiciario']
+tags: ['venda-de-sentencas', 'grilagem-de-terras', 'lavagem-de-dinheiro', 'organizacao-criminosa', 'maria-da-graca-osorio-pimentel-leal', 'adailton-maturino-dos-santos', 'geciane-souza-maturino-dos-santos', 'dirceu-di-domenico', 'karla-janayna-leal-vieira', 'produtores-rurais-legitimos', 'estado-da-bahia', 'tornar-se-re-em-acao-penal', 'continuacao-de-investigacoes', 'gravidade-alta', 'judiciario', 'sem-padrao']
 image:
   path: "/assets/solid/gavel.svg"
 ---

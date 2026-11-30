@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "Investigação de fraudes em decisões judiciais na Paraíba envolvendo magistrado, advogados e associações fraudulentas para descontos ilegais em benefícios previdenciários."
 faicon: gavel
-tags: ['fraude-judicial', 'descontos-ilegais', 'associacoes-fraudulentas', 'corrupcao-magistrado', 'emprestimos-abusivos', 'magistrado-nao-identificado', 'advogados', 'servidores-publicos', '11-associacoes-fraudulentas', 'mais-de-100-mil-aposentados-e-pensionistas', 'erario-publico', 'sociedade-paraibana', 'cumprimento-de-mandados-de-busca-e-apreensao-em-joao-pessoa-cabedelo-sape-e-sao-paulo', 'investigacao-pela-cgu-e-gaecomp-pb', 'desarticulacao-de-entidades-fraudulentas', 'gravidade-alta', 'judiciario']
+tags: ['fraude-judicial', 'descontos-ilegais', 'associacoes-fraudulentas', 'corrupcao-magistrado', 'emprestimos-abusivos', 'magistrado-nao-identificado', 'advogados', 'servidores-publicos', '11-associacoes-fraudulentas', 'mais-de-100-mil-aposentados-e-pensionistas', 'erario-publico', 'sociedade-paraibana', 'cumprimento-de-mandados-de-busca-e-apreensao-em-joao-pessoa-cabedelo-sape-e-sao-paulo', 'investigacao-pela-cgu-e-gaecomp-pb', 'desarticulacao-de-entidades-fraudulentas', 'gravidade-alta', 'judiciario', 'p05', 'p11']
 image:
   path: "/assets/solid/gavel.svg"
 ---

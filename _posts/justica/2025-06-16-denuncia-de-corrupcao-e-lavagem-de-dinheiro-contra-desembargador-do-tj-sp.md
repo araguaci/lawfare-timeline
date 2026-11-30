@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "Desembargador Ivo de Almeida é denunciado pela PGR por corrupção, lavagem de dinheiro e associação criminosa."
 faicon: fa-solid fa-gavel
-tags: ['venda-de-sentencas', 'corrupcao_judiciaria', 'lavagem-de-dinheiro', 'ivo-de-almeida', 'filho-do-desembargador', 'advogado-luiz-pires-moraes-neto', 'sociedade', 'estado-de-sao-paulo', 'denuncia-formal-por-corrupcao', 'afastamento-do-cargo', 'investigacao-em-curso', 'gravidade-alta', 'judiciario']
+tags: ['venda-de-sentencas', 'corrupcao_judiciaria', 'lavagem-de-dinheiro', 'ivo-de-almeida', 'filho-do-desembargador', 'advogado-luiz-pires-moraes-neto', 'sociedade', 'estado-de-sao-paulo', 'denuncia-formal-por-corrupcao', 'afastamento-do-cargo', 'investigacao-em-curso', 'gravidade-alta', 'judiciario', 'sem-padrao']
 image:
   path: "/assets/solid/gavel.svg"
 ---

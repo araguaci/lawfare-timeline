@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "CNJ demite quatro servidores do TJ-MA por fraude na distribuição de processos judiciais no Fórum de São Luís."
 faicon: balance-scale
-tags: ['fraude-distribuicao', 'corrupcao-servidores', 'manipulacao-judicial', 'demissoes-cnj', 'quatro-servidores-do-tj-ma-nomes-nao-especificados-em-fontes', 'poder-judiciario', 'partes-processuais', 'sociedade-maranhense', 'demissao-dos-quatro-servidores-por-unanimidade-no-cnj', 'melhorias-no-sistema-de-distribuicao-de-processos', 'gravidade-media', 'judiciario']
+tags: ['fraude-distribuicao', 'corrupcao-servidores', 'manipulacao-judicial', 'demissoes-cnj', 'quatro-servidores-do-tj-ma-nomes-nao-especificados-em-fontes', 'poder-judiciario', 'partes-processuais', 'sociedade-maranhense', 'demissao-dos-quatro-servidores-por-unanimidade-no-cnj', 'melhorias-no-sistema-de-distribuicao-de-processos', 'gravidade-media', 'judiciario', 'sem-padrao']
 image:
   path: "/assets/solid/balance-scale.svg"
 ---

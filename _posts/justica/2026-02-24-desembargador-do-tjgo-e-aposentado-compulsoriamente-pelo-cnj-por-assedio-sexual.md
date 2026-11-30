@@ -4,7 +4,7 @@ description: "O CNJ aprova por unanimidade a aposentadoria compulsória do desem
 date: 2026-02-24T00:00:00.000Z
 image:
   path: "/assets/solid/balance-scale-left.svg"
-tags: ['justica', 'judiciario', 'assedio-sexual', 'impunidade', 'gravidade-alta', 'cnj']
+tags: ['justica', 'judiciario', 'assedio-sexual', 'impunidade', 'gravidade-alta', 'cnj', 'sem-padrao']
 categories: justica
 ---
 

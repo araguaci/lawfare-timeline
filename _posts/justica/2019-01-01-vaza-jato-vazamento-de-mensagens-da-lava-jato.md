@@ -5,7 +5,7 @@ categories: justica
 image:
   path: "/assets/solid/balance-scale-left.svg"
 description: Vazamento de conversas mostrando colaboração imprópria entre juiz e procuradores✧  sugerindo parcialidade.Juiz Sergio Moro✧  procurador Deltan Dallagnol✧  equipe da Lava Jato.
-tags: ['judiciario','pr']
+tags: ['judiciario', 'pr', 'p02']
 ---
 
 # Vazamento de conversas mostrando colaboração imprópria entre juiz e procuradores, sugerindo parcialidade.

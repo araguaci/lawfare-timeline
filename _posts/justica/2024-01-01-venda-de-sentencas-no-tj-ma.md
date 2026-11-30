@@ -5,7 +5,7 @@ categories: justica
 image:
   path: "/assets/solid/balance-scale-left.svg"
 description: Esquema de venda de sentenças com propinas fracionadas contra o Banco do Nordeste.Desembargadores e juízes do TJ-MA.
-tags: ['judiciario','ma', 'venda-de-sentencas']
+tags: ['judiciario', 'ma', 'venda-de-sentencas', 'p05']
 ---
 
 # Esquema de venda de sentenças com propinas fracionadas contra o Banco do Nordeste.

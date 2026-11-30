@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "MPRJ ajuíza ação civil pública contra juiz aposentado compulsoriamente por improbidade administrativa e venda de sentenças."
 faicon: gavel
-tags: ['venda-de-sentencas', 'improbidade-administrativa', 'corrupcao-judicial', 'aposentadoria-compulsoria', 'joao-luiz-amorim-franco', 'marcus-vinicius-farah-noronha', 'charles-fonseca-william-perito-judicial', 'erario-publico', 'sociedade-rio-grandense', 'aposentadoria-compulsoria-do-juiz-pelo-tj-rj', 'acao-civil-publica-por-improbidade', 'congelamento-de-bens', 'colaboracao-do-perito-com-a-justica', 'gravidade-alta', 'judiciario']
+tags: ['venda-de-sentencas', 'improbidade-administrativa', 'corrupcao-judicial', 'aposentadoria-compulsoria', 'joao-luiz-amorim-franco', 'marcus-vinicius-farah-noronha', 'charles-fonseca-william-perito-judicial', 'erario-publico', 'sociedade-rio-grandense', 'aposentadoria-compulsoria-do-juiz-pelo-tj-rj', 'acao-civil-publica-por-improbidade', 'congelamento-de-bens', 'colaboracao-do-perito-com-a-justica', 'gravidade-alta', 'judiciario', 'sem-padrao']
 image:
   path: "/assets/solid/gavel.svg"
 ---

@@ -4,7 +4,7 @@ description: "Em depoimentos à Polícia Federal (Baptista Júnior em 16/02/2024
 date: 2024-03-01T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "caserna-poder", "tutela-militar", "t-273", "ciclos-do-brasil"]
+tags: ["justica", "caserna-poder", "tutela-militar", "t-273", "ciclos-do-brasil", "sem-padrao"]
 categories: justica
 permalink: /posts/2024-03-01-ex-comandantes-do-exercito-e-da-aeronautica-relatam-a-pf-ter-rejeitado-a-minuta-de-decreto/
 id_corpus: "1976"

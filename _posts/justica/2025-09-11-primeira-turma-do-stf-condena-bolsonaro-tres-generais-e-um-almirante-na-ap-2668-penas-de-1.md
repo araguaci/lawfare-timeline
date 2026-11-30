@@ -4,7 +4,7 @@ description: "Em 11/09/2025 a Primeira Turma do STF concluiu, por 4 votos a 1 (v
 date: 2025-09-11T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "caserna-poder", "tutela-militar", "t-273", "ciclos-do-brasil"]
+tags: ["justica", "caserna-poder", "tutela-militar", "t-273", "ciclos-do-brasil", "sem-padrao"]
 categories: justica
 permalink: /posts/2025-09-11-primeira-turma-do-stf-condena-bolsonaro-tres-generais-e-um-almirante-na-ap-2668-penas-de-1/
 id_corpus: "1977"

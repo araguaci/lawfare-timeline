@@ -4,7 +4,7 @@ description: "O Ministério Público do Estado do Piauí apresenta denúncia for
 date: 2026-03-25T12:00:00.000Z
 image:
   path: "/assets/solid/balance-scale-left.svg"
-tags: ['justica', 'ato-judicial', 'denúncia-criminal', 'carbono-oculto-86', 'pcc', 'nordeste', 'bk-bank', 'piaui', 'maranhao', 'tocantins']
+tags: ['justica', 'ato-judicial', 'denúncia-criminal', 'carbono-oculto-86', 'pcc', 'nordeste', 'bk-bank', 'piaui', 'maranhao', 'tocantins', 'p10']
 categories: justica
 timeline_id: 135
 source_data: lawfare-timeline-124-145.json

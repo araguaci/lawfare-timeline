@@ -4,7 +4,7 @@ description: "O partido Novo, via o desembargador aposentado Sebastião Coelho, 
 date: 2026-05-04T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "PGR", "representação", "improbidade", "conflito_de_interesse"]
+tags: ["justica", "PGR", "representação", "improbidade", "conflito_de_interesse", "p10"]
 categories: justica
 permalink: /posts/2026-05-04-partido-novo-protocola-representacao-na-pgr-contra-andrei-rodrigues/
 id_corpus: "1605"

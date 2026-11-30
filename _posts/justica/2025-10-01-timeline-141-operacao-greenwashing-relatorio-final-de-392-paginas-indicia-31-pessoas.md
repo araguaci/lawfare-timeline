@@ -4,7 +4,7 @@ description: "A Polícia Federal conclui o segundo relatório final da Operaçã
 date: 2025-10-01T12:00:00.000Z
 image:
   path: "/assets/solid/balance-scale-left.svg"
-tags: ['justica', 'ato-judicial', 'indiciamento', 'greenwashing', 'pf', 'stoppe']
+tags: ['justica', 'ato-judicial', 'indiciamento', 'greenwashing', 'pf', 'stoppe', 'p05', 'p10']
 categories: justica
 timeline_id: 141
 source_data: lawfare-timeline-124-145.json

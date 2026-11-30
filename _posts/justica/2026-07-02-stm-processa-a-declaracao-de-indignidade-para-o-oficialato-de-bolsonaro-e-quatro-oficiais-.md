@@ -4,7 +4,7 @@ description: "Após a comunicação determinada pelo STF na AP 2668 (id_1977), t
 date: 2026-07-02T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "caserna-poder", "tutela-militar", "t-273", "ciclos-do-brasil"]
+tags: ["justica", "caserna-poder", "tutela-militar", "t-273", "ciclos-do-brasil", "sem-padrao"]
 categories: justica
 permalink: /posts/2026-07-02-stm-processa-a-declaracao-de-indignidade-para-o-oficialato-de-bolsonaro-e-quatro-oficiais-/
 id_corpus: "1979"

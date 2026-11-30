@@ -4,7 +4,7 @@ description: "Em 08/04/2024 o plenário do STF concluiu, por unanimidade, o julg
 date: 2024-04-08T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "caserna-poder", "tutela-militar", "t-273", "ciclos-do-brasil"]
+tags: ["justica", "caserna-poder", "tutela-militar", "t-273", "ciclos-do-brasil", "sem-padrao"]
 categories: justica
 permalink: /posts/2024-04-08-stf-decide-por-11-a-0-na-adi-6457-que-o-art-142-nao-confere-as-forcas-armadas-papel-de-pod/
 id_corpus: "1975"

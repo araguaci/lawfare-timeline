@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "Desdobramentos da Operação Faroeste atingem magistrados do Maranhão ligados ao esquema de venda de sentenças."
 faicon: gavel
-tags: ['grilagem-de-terras', 'venda-de-sentencas', 'corrupcao-judicial', 'ramificacoes-operacao', 'matopiba', 'magistrados-maranhenses', 'desembargadores', 'juizes', 'advogados', 'produtores-rurais', 'populacoes-tradicionais', 'comunidades-quilombolas', 'sociedade-maranhense', 'investigacoes-sobre-conexoes-judiciais', 'denuncias-de-leis-facilitadoras-de-grilagem', 'conflitos-fundiarios-e-violencia-em-comunidades', 'gravidade-alta', 'judiciario']
+tags: ['grilagem-de-terras', 'venda-de-sentencas', 'corrupcao-judicial', 'ramificacoes-operacao', 'matopiba', 'magistrados-maranhenses', 'desembargadores', 'juizes', 'advogados', 'produtores-rurais', 'populacoes-tradicionais', 'comunidades-quilombolas', 'sociedade-maranhense', 'investigacoes-sobre-conexoes-judiciais', 'denuncias-de-leis-facilitadoras-de-grilagem', 'conflitos-fundiarios-e-violencia-em-comunidades', 'gravidade-alta', 'judiciario', 'sem-padrao']
 image:
   path: "/assets/solid/gavel.svg"
 ---

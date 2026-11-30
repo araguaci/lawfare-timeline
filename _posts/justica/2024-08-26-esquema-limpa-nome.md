@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "CNJ instaura PAD contra juiz por suposta participação em esquema de liminares para remover nomes de listas de inadimplentes, com manipulação de distribuição de processos."
 faicon: balance-scale
-tags: ['manipulacao-processos', 'liminares-indevidas', 'corrupcao-judicial', 'limpa-nome', 'infracoes-disciplinares', 'pa', 'gravidade-alta', 'judiciario']
+tags: ['manipulacao-processos', 'liminares-indevidas', 'corrupcao-judicial', 'limpa-nome', 'infracoes-disciplinares', 'pa', 'gravidade-alta', 'judiciario', 'sem-padrao']
 image:
   path: "/assets/solid/balance-scale.svg"
 ---

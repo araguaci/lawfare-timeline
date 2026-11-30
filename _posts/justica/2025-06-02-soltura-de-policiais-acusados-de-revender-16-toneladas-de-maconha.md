@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "Justiça concede liberdade a policiais do RJ acusados de revender 16 toneladas de maconha apreendida a traficantes."
 faicon: gavel
-tags: ['soltura-indevida', 'revenda-drogas', 'habeas-corpus-stj', 'corrupcao-policial', 'beneficio-traficantes', 'juan-felipe-alves-da-silva', 'renan-macedo-vilares-guimaraes', 'alexandre-barbosa-da-costa-amazonas', 'eduardo-macedo-de-carvalho', 'leonardo-sylvestre-da-cruz-galvao', 'sociedade-rio-grandense', 'sistema-de-seguranca-publica', 'liberdade-concedida-sem-impedimentos-para-retorno-ao-trabalho-policial', 'acao-por-trafico-trancada-apenas-corrupcao-permanece', 'gravidade-alta', 'judiciario']
+tags: ['soltura-indevida', 'revenda-drogas', 'habeas-corpus-stj', 'corrupcao-policial', 'beneficio-traficantes', 'juan-felipe-alves-da-silva', 'renan-macedo-vilares-guimaraes', 'alexandre-barbosa-da-costa-amazonas', 'eduardo-macedo-de-carvalho', 'leonardo-sylvestre-da-cruz-galvao', 'sociedade-rio-grandense', 'sistema-de-seguranca-publica', 'liberdade-concedida-sem-impedimentos-para-retorno-ao-trabalho-policial', 'acao-por-trafico-trancada-apenas-corrupcao-permanece', 'gravidade-alta', 'judiciario', 'sem-padrao']
 image:
   path: "/assets/solid/gavel.svg"
 ---

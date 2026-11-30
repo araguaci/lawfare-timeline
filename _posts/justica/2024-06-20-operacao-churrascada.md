@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "PF investiga desembargador do TJ-SP por venda de sentenças e corrupção, incluindo decisões favoráveis a traficantes."
 faicon: gavel
-tags: ['venda-de-sentencas', 'corrupcao-judicial', 'soltura-traficantes', 'desembargador-ivo-de-almeida', 'lavagem-de-dinheiro', 'ivo-de-almeida', 'valmi-lacerda', 'wilson-vital-de-menezes-jr', 'luis-pires-moraes-neto', 'romilton-hosi', 'sistema-judiciario', 'sociedade-paulista', 'vitimas-de-crimes-nao-punidos', 'afastamento-do-desembargador-por-um-ano', 'indiciamento-por-cinco-crimes', 'abertura-de-pad-no-cnj', 'buscas-e-apreensoes', 'gravidade-alta', 'judiciario']
+tags: ['venda-de-sentencas', 'corrupcao-judicial', 'soltura-traficantes', 'desembargador-ivo-de-almeida', 'lavagem-de-dinheiro', 'ivo-de-almeida', 'valmi-lacerda', 'wilson-vital-de-menezes-jr', 'luis-pires-moraes-neto', 'romilton-hosi', 'sistema-judiciario', 'sociedade-paulista', 'vitimas-de-crimes-nao-punidos', 'afastamento-do-desembargador-por-um-ano', 'indiciamento-por-cinco-crimes', 'abertura-de-pad-no-cnj', 'buscas-e-apreensoes', 'gravidade-alta', 'judiciario', 'sem-padrao']
 image:
   path: "/assets/solid/gavel.svg"
 ---
