@@ -4,7 +4,7 @@ description: "Governo estima gasto de R$ 300 milhões para Cúpula do G20 em 15 
 date: 2024-11-18T10:00:00.000Z
 image:
   path: "/assets/solid/dollar.svg"
-tags: ['gastos-publicos', 'g20', 'eventos-oficiais', 'extravagancia', 'diplomacia']
+tags: ['gastos-publicos', 'g20', 'eventos-oficiais', 'extravagancia', 'diplomacia', 'sem-padrao']
 categories: extravagancia
 ---
 

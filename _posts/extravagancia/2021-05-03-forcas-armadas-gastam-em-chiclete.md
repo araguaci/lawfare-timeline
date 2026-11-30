@@ -4,7 +4,7 @@ title:  Forças Armadas Gastam Em Chiclete
 categories: extravagancia
 article_id: 20210503
 description: 2021-05-03-Brasília, DF-militar-alimentacao
-tags: ['extravagancia', 'alimentos', 'gastos-desnecessarios']
+tags: ['extravagancia', 'alimentos', 'gastos-desnecessarios', 'sem-padrao']
 ---
 
 # Forças Armadas Gastam Em Chiclete - R$ 632 mil em chicletes. - Gastos Extravagantes

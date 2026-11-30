@@ -4,7 +4,7 @@ title:  Gastos Com Lanchonete Durante Motociata
 categories: extravagancia
 article_id: 20220415
 description: 2022-04-15-São Paulo, SP-executivo-alimentacao
-tags: ['extravagancia', 'cartao-corporativo', 'gastos-polemicos']
+tags: ['extravagancia', 'cartao-corporativo', 'gastos-polemicos', 'sem-padrao']
 ---
 
 # Gastos Com Lanchonete Durante Motociata - R$ 62 mil em lanchonete com cartão corporativo. - Gastos Extravagantes

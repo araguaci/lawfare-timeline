@@ -4,7 +4,7 @@ description: "Levantamento revela uso abusivo de jatos da FAB por ministros. Alc
 date: 2025-11-01T00:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['extravagancia', 'fab', 'gastos-publicos', 'indecoro', 'governo-lula', 'gravidade-media']
+tags: ['extravagancia', 'fab', 'gastos-publicos', 'indecoro', 'governo-lula', 'gravidade-media', 'sem-padrao']
 categories: extravagancia
 ---
 

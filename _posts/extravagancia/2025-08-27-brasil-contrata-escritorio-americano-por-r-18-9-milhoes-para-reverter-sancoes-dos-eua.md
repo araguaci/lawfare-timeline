@@ -4,7 +4,7 @@ description: "AGU contrata escritório Arnold & Porter Kaye Scholer por até R$ 
 date: 2025-08-27T10:00:00.000Z
 image:
   path: "/assets/solid/dollar.svg"
-tags: ['gastos-publicos', 'crise-diplomatica', 'extravagancia', 'sancoes', 'advocacia-internacional']
+tags: ['gastos-publicos', 'crise-diplomatica', 'extravagancia', 'sancoes', 'advocacia-internacional', 'sem-padrao']
 categories: extravagancia
 ---
 

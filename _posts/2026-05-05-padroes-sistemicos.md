@@ -309,7 +309,7 @@ O valor analítico das lacunas é maior que o dos fatos confirmados: elas indica
 
 **O que mudou neste texto:** P12 passou a seguir a definição canônica (assimetria de capacidade analítica, T-223); entraram P13 (porta giratória) e P6-B (encerramento sem relatório); P10 deixou de ser hipótese; o INQ 4.781 e o Compliance Zero foram atualizados; os números do painel e os dados macroeconômicos do P11 ganharam data.
 
-**Frequência dos padrões no corpus.** Contagem pelas tags das 2.022 entradas do `lawfare.json` em 29/11/2026, já com a varredura de penduricalhos (IDs 2050–2061), com as 74 entradas de penduricalhos de 2023–2026 que estavam sem padrão marcadas a partir do conteúdo e com as categorias decano (97 entradas), lawfare (244 entradas pendentes), dossiê (139 entradas), escândalos (325 entradas pendentes), STF (103 entradas pendentes), operações (93 entradas pendentes), indecoro (91 entradas) e justiça (87 entradas pendentes) classificadas. Os subpadrões entram na linha do padrão-mãe (P3-A e P3-B em P3, P5-B em P5, P6-B em P6, P1-B em P1, P12-B em P12) e cada entrada conta uma vez por linha. O cálculo é reproduzível com `python tools/count_patterns.py --markdown`.
+**Frequência dos padrões no corpus.** Contagem pelas tags das 2.022 entradas do `lawfare.json` em 29/11/2026, já com a varredura de penduricalhos (IDs 2050–2061), com as 74 entradas de penduricalhos de 2023–2026 que estavam sem padrão marcadas a partir do conteúdo e com as categorias decano (97 entradas), lawfare (244 entradas pendentes), dossiê (139 entradas), escândalos (325 entradas pendentes), STF (103 entradas pendentes), operações (93 entradas pendentes), indecoro (91 entradas), justiça (87 entradas pendentes) e extravagância (58 entradas) classificadas. Os subpadrões entram na linha do padrão-mãe (P3-A e P3-B em P3, P5-B em P5, P6-B em P6, P1-B em P1, P12-B em P12) e cada entrada conta uma vez por linha. O cálculo é reproduzível com `python tools/count_patterns.py --markdown`.
 
 | Padrão | Entradas | Em 2026 |
 |---|---|---|
@@ -317,7 +317,7 @@ O valor analítico das lacunas é maior que o dos fatos confirmados: elas indica
 | P3 · captura judicial | 238 | 51 |
 | P2 · inversão / retaliação | 104 | 39 |
 | P11 · loop de extração | 131 | 36 |
-| P10 · infraestrutura compartilhada | 138 | 32 |
+| P10 · infraestrutura compartilhada | 140 | 32 |
 | P6 · silêncio e prescrição | 79 | 25 |
 | P4b · both-sidesism | 43 | 21 |
 | P4 · narrativa | 61 | 19 |
@@ -341,7 +341,7 @@ O retrato de 2026 fica assim: **o sistema capturado não é só protegido (P3, P
 
 O custo agregado citado pela sociedade civil foi de **R$ 24,3 bilhões acima do teto em 2025**, cerca de 39% do déficit primário (ID 2058).
 
-**O que a contagem ainda não mede.** **1.591 das 2.022 entradas** (79%) estão classificadas; 669 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, 262 de 306 (86%). Seguem sem classificação: extravagância (58 de 58), impunidade (52 de 63) e crise diplomática (51 de 67).
+**O que a contagem ainda não mede.** **1.647 das 2.022 entradas** (81%) estão classificadas; 723 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, 262 de 306 (86%). Seguem sem classificação: impunidade (52 de 63), crise diplomática (51 de 67) e TSE (43 de 51).
 
 **Categoria decano (Gilmar Mendes), classificada em 29/11/2026.** Das 97 entradas, 23 acionam padrão e 74 não:
 
@@ -404,6 +404,12 @@ As outras 85 são frases ofensivas, preconceituosas, partidárias ou de opinião
 - **P10:** viagem do diretor-geral da PF a Londres custeada por evento patrocinado pelo Banco Master.
 
 Registro em `_data/classificacao-padroes/justica-2026-11-30.json`.
+
+**Categoria extravagância, classificada em 30/11/2026.** Das 58 entradas, 2 acionam padrão, 54 não e 2 são páginas de tópico sem conteúdo. A categoria é um catálogo de compras suntuosas dos três Poderes e das Forças Armadas, de 2000 a 2025: lagostas e vinhos premiados do STF, Ford Fusion e Lexus do TST, poltronas, camas e tapetes do Alvorada, picanha, Viagra e próteses penianas das Forças Armadas. É desperdício, não extração: o P5 exige recurso público capturado por terceiro como canal, e a lagosta comprada pelo próprio tribunal é consumo do órgão. Essas entradas ficam `sem-padrao`. As duas exceções são despesas pagas por quem tem processo a julgar:
+
+- **P10:** Vorcaro custeia degustação de uísque de R$ 3 milhões para autoridades, entre elas Moraes, em Londres; Barroso vai em avião da FAB a congresso patrocinado por Itaú, Ambev e TIM, empresas com ações no STF. É a regra do Fórum de Lisboa.
+
+Registro em `_data/classificacao-padroes/extravagancia-2026-11-30.json`.
 
 **Candidatos em observação**, ainda sem formalização (exigem três instâncias-âncora independentes):
 

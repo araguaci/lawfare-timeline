@@ -4,7 +4,7 @@ title:  Congresso Compra Móveis
 categories: extravagancia
 article_id: 20170101
 description: 2017-01-01-Brasília, DF-legislativo-mobilia
-tags: ['extravagancia', 'moveis-luxo', 'gastos-legislativos']
+tags: ['extravagancia', 'moveis-luxo', 'gastos-legislativos', 'sem-padrao']
 ---
 
 # Congresso Compra Móveis - Camas, colchões, sofás por R$ 1 milhão. - Gastos Extravagantes

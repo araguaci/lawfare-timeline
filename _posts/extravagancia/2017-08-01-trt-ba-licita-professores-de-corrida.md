@@ -4,7 +4,7 @@ title:  Trt Ba Licita Professores De Corrida
 categories: extravagancia
 article_id: 20170801
 description: 2017-08-01-Salvador, BA-judiciario-servicos
-tags: ['extravagancia', 'treinamento-luxo', 'gastos-polemicos']
+tags: ['extravagancia', 'treinamento-luxo', 'gastos-polemicos', 'sem-padrao']
 ---
 
 # Trt Ba Licita Professores De Corrida - Contratação por R$ 196 mil/ano. - Gastos Extravagantes

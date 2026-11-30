@@ -4,7 +4,7 @@ title:  Planalto Reforma Móveis
 categories: extravagancia
 article_id: 20080101
 description: 2008-01-01-Brasília, DF-executivo-mobilia
-tags: ['extravagancia', 'reformas-luxo', 'moveis']
+tags: ['extravagancia', 'reformas-luxo', 'moveis', 'sem-padrao']
 ---
 
 # Planalto Reforma Móveis - Reforma por R$ 5 milhões. - Gastos Extravagantes

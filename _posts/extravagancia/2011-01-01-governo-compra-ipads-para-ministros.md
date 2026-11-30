@@ -4,7 +4,7 @@ title:  Governo Compra Ipads Para Ministros
 categories: extravagancia
 article_id: 20110101
 description: 2011-01-01-Brasília, DF-executivo-tecnologia
-tags: ['extravagancia', 'eletronicos-luxo', 'gastos']
+tags: ['extravagancia', 'eletronicos-luxo', 'gastos', 'sem-padrao']
 ---
 
 # Governo Compra Ipads Para Ministros - iPads por R$ 100 mil. - Gastos Extravagantes

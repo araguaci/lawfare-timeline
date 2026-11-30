@@ -4,7 +4,7 @@ title:  Aeronáutica Compra Jatos De Luxo
 categories: extravagancia
 article_id: 20060101
 description: 2006-01-01-Brasília, DF-militar-luxo
-tags: ['extravagancia', 'jatos-luxo', 'veiculos']
+tags: ['extravagancia', 'jatos-luxo', 'veiculos', 'sem-padrao']
 ---
 
 # Aeronáutica Compra Jatos De Luxo - Jatos por R$ 50 milhões. - Gastos Extravagantes

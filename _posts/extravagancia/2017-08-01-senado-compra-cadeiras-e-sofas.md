@@ -4,7 +4,7 @@ title:  Senado Compra Cadeiras E Sofás
 categories: extravagancia
 article_id: 20170801
 description: 2017-08-01-Brasília, DF-legislativo-mobilia
-tags: ['extravagancia', 'moveis-luxo', 'cadeiras']
+tags: ['extravagancia', 'moveis-luxo', 'cadeiras', 'sem-padrao']
 ---
 
 # Senado Compra Cadeiras E Sofás - Cadeiras e sofás por R$ 920 mil. - Gastos Extravagantes

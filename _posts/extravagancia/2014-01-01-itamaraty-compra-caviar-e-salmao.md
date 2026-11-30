@@ -4,7 +4,7 @@ title:  Itamaraty Compra Caviar E Salmão
 categories: extravagancia
 article_id: 20140101
 description: 2014-01-01-Brasília, DF-executivo-alimentacao
-tags: ['extravagancia', 'alimentos-luxo', 'diplomacia']
+tags: ['extravagancia', 'alimentos-luxo', 'diplomacia', 'sem-padrao']
 ---
 
 # Itamaraty Compra Caviar E Salmão - Caviar e salmão por R$ 200 mil. - Gastos Extravagantes

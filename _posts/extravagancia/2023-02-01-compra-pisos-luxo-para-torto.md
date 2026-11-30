@@ -4,7 +4,7 @@ title:  Compra Pisos Luxo Para Torto
 categories: extravagancia
 article_id: 20230201
 description: 2023-02-01-Brasília, DF-executivo-reformas
-tags: ['extravagancia', 'reformas-luxo', 'gastos-presidenciais']
+tags: ['extravagancia', 'reformas-luxo', 'gastos-presidenciais', 'sem-padrao']
 ---
 
 # Compra Pisos Luxo Para Torto - Piso de R$ 156 mil para Granja do Torto. - Gastos Extravagantes

@@ -4,7 +4,7 @@ title:  Congresso Compra Tvs Plasma
 categories: extravagancia
 article_id: 20100101
 description: 2010-01-01-Brasília, DF-legislativo-tecnologia
-tags: ['extravagancia', 'eletronicos-luxo', 'gastos']
+tags: ['extravagancia', 'eletronicos-luxo', 'gastos', 'sem-padrao']
 ---
 
 # Congresso Compra Tvs Plasma - TVs por R$ 1 milhão. - Gastos Extravagantes
