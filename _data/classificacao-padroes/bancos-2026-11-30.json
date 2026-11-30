@@ -1,0 +1,128 @@
+{
+  "_meta": {
+    "categoria": "bancos",
+    "data": "2026-11-30",
+    "escopo": "39 entradas da categoria bancos ainda sem classificação: um catálogo de escândalos financeiros de 1995 a 2025 com descrições de uma linha (Econômico, Nacional, Banestado, Marka, Opportunity, Panamericano, Americanas), o caso Master (liquidação, Compliance Zero, Vorcaro e autoridades) e 8 páginas de tópico. As 42 já marcadas antes não foram alteradas.",
+    "criterio": "Definições do METHODOLOGY.md §7b (v2.5) e regras das rodadas anteriores. Caso com gêmea já classificada herda a classificação dela. Banco usado como canal de lavagem recebe P10, como Banestado (id 118). P05 só quando a entrada nomeia recurso público (BNDES, CARF, BRB, fundos de pensão de estatais, socorro do Banco Central). Despesa paga por Vorcaro a autoridade recebe P10 pela regra do Fórum de Lisboa. Quebra de banco privado, fraude contábil, pirâmide e golpe contra consumidor recebem sem-padrao.",
+    "ressalva": "A id 194 (Farol da Colina, Banestado) recebeu sem-padrao para acompanhar a gêmea 190 (operações); a 168 (Operação Banestado) tem P10, e a divergência fica para revisão. As quebras do Econômico e do Nacional tiveram socorro do Proer, mas as entradas não o mencionam e ficaram sem-padrao, pela regra do P05. A id 1833 (inquéritos contra Lulinha distribuídos por sorteio) ficou sem-padrao.",
+    "stubs": "As ids 1342, 1362, 1377, 1381, 1383, 1389, 1395 e 1398 ('Bahia', 'Financeiro', 'Ma', 'Minas Gerais', 'Nacional', 'Pr', 'Rj', 'Sp') são páginas de tópico com data 0001-01-01, sem conteúdo e sem post."
+  },
+  "classificacao": {
+    "90": {
+      "tags": [
+        "P10"
+      ],
+      "motivo": "Mesmo caso da id 118 (Banestado): banco usado como infraestrutura de lavagem."
+    },
+    "112": {
+      "tags": [
+        "P05"
+      ],
+      "motivo": "Mesmo caso das ids 103 e 111 (Marka/FonteCindam): socorro do Banco Central."
+    },
+    "223": {
+      "tags": [
+        "P05"
+      ],
+      "motivo": "Banco Rural no Mensalão: empréstimos fictícios para dar forma ao desvio de dinheiro público (como id 221)."
+    },
+    "360": {
+      "tags": [
+        "P05"
+      ],
+      "motivo": "Mesmo caso das ids 357, 358, 361 e 370 (Zelotes): fraude no CARF."
+    },
+    "398": {
+      "tags": [
+        "P05"
+      ],
+      "motivo": "Mesmo caso da id 396 (JBS): propina por empréstimos do BNDES."
+    },
+    "1325": {
+      "tags": [
+        "P05"
+      ],
+      "motivo": "Liquidação do Master: carteiras sem lastro vendidas ao BRB, banco estatal (como id 1536)."
+    },
+    "1338": {
+      "tags": [
+        "P05",
+        "P10"
+      ],
+      "motivo": "Compliance Zero, fase 3: fraude Master–BRB (como ids 1541 e 1992)."
+    },
+    "1602": {
+      "tags": [
+        "P02",
+        "P05"
+      ],
+      "motivo": "Mesmo fato da id 1955: proposta de delação de Vorcaro cita US$ 30 milhões a Alcolumbre."
+    },
+    "1991": {
+      "tags": [
+        "P08",
+        "P10"
+      ],
+      "motivo": "Fundos da Reag investigados por ligação com o PCC aparecem na fraude do Master (como id 1543)."
+    },
+    "348": {
+      "tags": [
+        "P10"
+      ],
+      "motivo": "Lava Jato: bancos usados por doleiros para lavagem (mesma regra do Banestado)."
+    },
+    "385": {
+      "tags": [
+        "P10"
+      ],
+      "motivo": "Departamento de propinas da Odebrecht operado por bancos no exterior."
+    },
+    "450": {
+      "tags": [
+        "P10"
+      ],
+      "motivo": "Disfarces de Mamom: Banco Paulista e Meinl Bank como canal de lavagem da Odebrecht."
+    },
+    "554": {
+      "tags": [
+        "P10"
+      ],
+      "motivo": "FinCEN Files: bancos globais movimentam US$ 2 trilhões em transações suspeitas."
+    },
+    "893": {
+      "tags": [
+        "P10"
+      ],
+      "motivo": "Caso Master: suspeita de lavagem via Banco Master."
+    },
+    "379": {
+      "tags": [
+        "P05"
+      ],
+      "motivo": "Operação Recomeço: executivos de fundos de pensão de estatais (como ids 363 e 417)."
+    },
+    "1601": {
+      "tags": [
+        "P10"
+      ],
+      "motivo": "Vorcaro custeia viagens, hospedagens e mesada de Ciro Nogueira e o hotel de Hugo Motta em evento jurídico em Lisboa (regra do Fórum de Lisboa)."
+    },
+    "1604": {
+      "tags": [
+        "P10"
+      ],
+      "motivo": "Diretor-geral da PF em evento em Londres custeado por Vorcaro; a namorada recebeu da Ambipar, investigada com o Master (como ids 681 e 1605)."
+    }
+  },
+  "pendentes": [
+    1342,
+    1362,
+    1377,
+    1381,
+    1383,
+    1389,
+    1395,
+    1398
+  ],
+  "sem_padrao_padrao": "Todas as demais entradas não classificadas da categoria bancos recebem 'sem-padrao', exceto os stubs."
+}

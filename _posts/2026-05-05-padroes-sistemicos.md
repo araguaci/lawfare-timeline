@@ -309,20 +309,20 @@ O valor analítico das lacunas é maior que o dos fatos confirmados: elas indica
 
 **O que mudou neste texto:** P12 passou a seguir a definição canônica (assimetria de capacidade analítica, T-223); entraram P13 (porta giratória) e P6-B (encerramento sem relatório); P10 deixou de ser hipótese; o INQ 4.781 e o Compliance Zero foram atualizados; os números do painel e os dados macroeconômicos do P11 ganharam data.
 
-**Frequência dos padrões no corpus.** Contagem pelas tags das 2.022 entradas do `lawfare.json` em 29/11/2026, já com a varredura de penduricalhos (IDs 2050–2061), com as 74 entradas de penduricalhos de 2023–2026 que estavam sem padrão marcadas a partir do conteúdo e com as categorias decano (97 entradas), lawfare (244 entradas pendentes), dossiê (139 entradas), escândalos (325 entradas pendentes), STF (103 entradas pendentes), operações (93 entradas pendentes), indecoro (91 entradas), justiça (87 entradas pendentes), extravagância (58 entradas), impunidade (52 entradas pendentes), crise diplomática (51 entradas pendentes) e TSE (43 entradas pendentes) classificadas. Os subpadrões entram na linha do padrão-mãe (P3-A e P3-B em P3, P5-B em P5, P6-B em P6, P1-B em P1, P12-B em P12) e cada entrada conta uma vez por linha. O cálculo é reproduzível com `python tools/count_patterns.py --markdown`.
+**Frequência dos padrões no corpus.** Contagem pelas tags das 2.022 entradas do `lawfare.json` em 29/11/2026, já com a varredura de penduricalhos (IDs 2050–2061), com as 74 entradas de penduricalhos de 2023–2026 que estavam sem padrão marcadas a partir do conteúdo e com as categorias decano (97 entradas), lawfare (244 entradas pendentes), dossiê (139 entradas), escândalos (325 entradas pendentes), STF (103 entradas pendentes), operações (93 entradas pendentes), indecoro (91 entradas), justiça (87 entradas pendentes), extravagância (58 entradas), impunidade (52 entradas pendentes), crise diplomática (51 entradas pendentes), TSE (43 entradas pendentes) e bancos (39 entradas pendentes) classificadas. Os subpadrões entram na linha do padrão-mãe (P3-A e P3-B em P3, P5-B em P5, P6-B em P6, P1-B em P1, P12-B em P12) e cada entrada conta uma vez por linha. O cálculo é reproduzível com `python tools/count_patterns.py --markdown`.
 
 | Padrão | Entradas | Em 2026 |
 |---|---|---|
-| P5 · recurso público | 409 | 82 |
+| P5 · recurso público | 417 | 84 |
 | P3 · captura judicial | 258 | 51 |
-| P2 · inversão / retaliação | 105 | 39 |
+| P2 · inversão / retaliação | 106 | 40 |
 | P11 · loop de extração | 131 | 36 |
-| P10 · infraestrutura compartilhada | 142 | 32 |
+| P10 · infraestrutura compartilhada | 152 | 35 |
 | P6 · silêncio e prescrição | 79 | 25 |
 | P4b · both-sidesism | 43 | 21 |
 | P4 · narrativa | 68 | 19 |
 | P9 · captura cultural | 46 | 15 |
-| P8 · fintechs | 34 | 13 |
+| P8 · fintechs | 35 | 13 |
 | P1 · anulação processual | 46 | 8 |
 | P7 · captura transgeracional | 19 | 8 |
 | P13 · porta giratória | 16 | 3 |
@@ -341,7 +341,7 @@ O retrato de 2026 fica assim: **o sistema capturado não é só protegido (P3, P
 
 O custo agregado citado pela sociedade civil foi de **R$ 24,3 bilhões acima do teto em 2025**, cerca de 39% do déficit primário (ID 2058).
 
-**O que a contagem ainda não mede.** **1.793 das 2.022 entradas** (89%) estão classificadas; 829 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, 279 de 306 (91%). Seguem sem classificação: bancos (39 de 81), dragão-onça (27 de 139) e estudos (22 de 28).
+**O que a contagem ainda não mede.** **1.824 das 2.022 entradas** (90%) estão classificadas; 843 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, 284 de 306 (93%). Seguem sem classificação: dragão-onça (27 de 139), estudos (22 de 28) e geral (21 de 21).
 
 **Categoria decano (Gilmar Mendes), classificada em 29/11/2026.** Das 97 entradas, 23 acionam padrão e 74 não:
 
@@ -430,6 +430,13 @@ A decisão de Fachin que restringiu operações policiais em favelas do Rio na p
 - **P3 (5):** o aparato das prisões do 8/1, com o grupo de servidores do STF e do TSE e a base biométrica do TSE usada para classificar detentos (os dois últimos também P10, como a id 1877), e a resolução de 2025 sobre remoção rápida de conteúdo eleitoral.
 
 Ficam `sem-padrao` os shows, lives e campanhas de artistas e influenciadores, eventos, debates, acusações sem prova e opiniões: a atividade política em si não é mecanismo, e o vínculo com financiamento externo nessas entradas é só suposto. Registro em `_data/classificacao-padroes/tse-2026-11-30.json`.
+
+**Categoria bancos, classificada em 30/11/2026.** Das 39 entradas pendentes, 17 acionam padrão, 14 não e 8 são páginas de tópico sem conteúdo. A categoria cobre escândalos financeiros de 1995 a 2025, com descrições de uma linha, e o caso Master.
+
+- **P10 (10):** bancos como canal de lavagem (Banestado, os doleiros da Lava Jato, o departamento de propinas da Odebrecht, Banco Paulista, FinCEN Files, Master), fundos da Reag ligados ao PCC na fraude do Master (também P8) e despesas de Vorcaro com Ciro Nogueira, Hugo Motta e o diretor-geral da PF, pela regra do Fórum de Lisboa.
+- **P5 (8):** a entrada nomeia o recurso público. Socorro do Banco Central ao Marka, Banco Rural no Mensalão, CARF na Zelotes, BNDES na JBS, fundos de pensão de estatais na Recomeço, carteiras do Master vendidas ao BRB e a fase 3 da Compliance Zero (também P10), e a proposta de delação que cita Alcolumbre (também P2, como a id 1955).
+
+Quebras de bancos privados, fraude contábil das Americanas, pirâmide e golpe contra consumidor ficam `sem-padrao`. Econômico e Nacional tiveram socorro do Proer, mas as entradas não o mencionam. Registro em `_data/classificacao-padroes/bancos-2026-11-30.json`.
 
 **Candidatos em observação**, ainda sem formalização (exigem três instâncias-âncora independentes):
 

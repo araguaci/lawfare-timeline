@@ -4,7 +4,7 @@ description: "Daniel Vorcaro é preso pela terceira vez pela PF na operação qu
 date: 2026-03-04T00:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['bancos', 'banco-master', 'corrupcao', 'lavagem-de-dinheiro', 'gravidade-alta']
+tags: ['bancos', 'banco-master', 'corrupcao', 'lavagem-de-dinheiro', 'gravidade-alta', 'p05', 'p10']
 categories: bancos
 ---
 
