@@ -15,7 +15,7 @@ image:
 {: .prompt-warning }
 
 ## Detalhes
-- **Data**: 2025-01-01
+- **Data**: 2025-04-08
 - **Autoridade**: lula
 - **Frase**: E lá eu encontro com uma mulherzinha, presidente do FMI…
 - **Local**: Feicon/Enic (São Paulo)
@@ -29,7 +29,9 @@ image:
 
    - [diminutivo-depreciativo](/tags/diminutivo-depreciativo/)
 - **Fontes**:
-  - [Exemplo fornecido pelo usuário](Exemplo fornecido pelo usuário)
+  - [https://www.infomoney.com.br/politica/lula-chama-diretora-do-fmi-de-mulherzinha-e-critica-previsoes-sobre-o-brasil/](https://www.infomoney.com.br/politica/lula-chama-diretora-do-fmi-de-mulherzinha-e-critica-previsoes-sobre-o-brasil/)
+  - [https://www.folhape.com.br/politica/lula-chama-diretora-geral-do-fmi-de-mulherzinha/404060/](https://www.folhape.com.br/politica/lula-chama-diretora-geral-do-fmi-de-mulherzinha/404060/)
+  - [https://revistaoeste.com/politica/lula-chama-diretora-do-fmi-de-mulherzinha/](https://revistaoeste.com/politica/lula-chama-diretora-do-fmi-de-mulherzinha/)
   - [https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml](https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml)
 
 ## Analise por IA

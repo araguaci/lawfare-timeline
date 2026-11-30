@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "categoria": "indecoro",
+    "data": "2026-11-30",
+    "escopo": "Fusão das duplicatas da rodada indecoro (1225 em 1067, 1293 em 1068) e correção das datas provisórias 2025-01-01.",
+    "criterio": "Ficam as ids 1067 e 1068; as duplicatas saem do corpus. Nenhuma das quatro tinha padrão."
+  },
+  "fusoes": [
+    {
+      "removida": 1225,
+      "fundida_em": 1067,
+      "data_corrigida": "2025-04-08",
+      "base": "InfoMoney, Folha de Pernambuco e Revista Oeste: fala de 08/04/2025 no Encontro Internacional da Indústria da Construção, em São Paulo.",
+      "fontes_retiradas": [
+        "https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml",
+        "Exemplo fornecido pelo usuário"
+      ],
+      "motivo_fontes_retiradas": "O artigo de O Globo é de 17/07/2024, anterior à fala, e não pode sustentá-la; o outro item não era fonte.",
+      "post": "renomeado de _posts/indecoro/2025-01-01-lula-e-la-eu-encontro-com-uma-.md para _posts/indecoro/2025-04-08-lula-e-la-eu-encontro-com-uma-.md; post da 1225 removido"
+    },
+    {
+      "removida": 1293,
+      "fundida_em": 1068,
+      "data_corrigida": "2025-08-21",
+      "base": "Metrópoles e Diário de Pernambuco situam o evento de Sorocaba em 21/08/2025; o post da 1293 já trazia essa data e a frase completa.",
+      "fontes_retiradas": [
+        "https://g1.globo.com/politica/noticia/2024/07/20/violencia-contra-a-mulher-escravidao-guerras-capacitismo-lula-coleciona-gafes-em-discursos-recentes.ghtml"
+      ],
+      "motivo_fontes_retiradas": "O artigo do g1 é de 20/07/2024, anterior à fala, e não pode sustentá-la; o outro item não era fonte.",
+      "contexto": "A cobertura indica que Lula criticava o preconceito na escolha da foto, e que um vídeo editado sem esse trecho circulou a partir de 23/08/2025. Mantida em indecoro por decisão do mantenedor (30/11/2026), com a ressalva do contexto na descrição e no post.",
+      "post": "a 1068 passa a usar _posts/indecoro/2025-08-21-lula-isso-e-fotografia-para-vo.md; o post antigo _posts/indecoro/2025-01-01-lula-um-cara-sem-dente-e-ainda.md foi removido"
+    }
+  ]
+}
