@@ -3,7 +3,7 @@ layout: post
 title:  Bloqueio de salários de empresários investigados
 categories: dossie
 description: Ação em 2022/09/02 com violações, envolvidos, fontes e gravidade alta
-tags: ['direito-a-propriedade', 'devido-processo-legal', 'proporcionalidade', 'presuncao-de-inocencia', 'alexandre-de-moraes', 'empresarios-bolsonaristas', 'gravidade-alta']
+tags: ['direito-a-propriedade', 'devido-processo-legal', 'proporcionalidade', 'presuncao-de-inocencia', 'alexandre-de-moraes', 'empresarios-bolsonaristas', 'gravidade-alta', 'p03', 'p05']
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

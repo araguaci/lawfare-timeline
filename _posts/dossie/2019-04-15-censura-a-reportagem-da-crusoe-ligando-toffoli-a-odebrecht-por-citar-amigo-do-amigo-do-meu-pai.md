@@ -3,7 +3,7 @@ layout: post
 title:  Censura a reportagem da Crusoé ligando Toffoli à Odebrecht por citar Amigo do amigo do meu pai
 categories: dossie
 description: Ação em 2019/04/15 com violações, envolvidos, fontes e gravidade media
-tags: ['censura', 'liberdade-de-expressao', 'liberdade-de-imprensa', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'revista-crusoe', 'dias-toffoli', 'gravidade-media']
+tags: ['censura', 'liberdade-de-expressao', 'liberdade-de-imprensa', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'revista-crusoe', 'dias-toffoli', 'gravidade-media', 'p03']
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

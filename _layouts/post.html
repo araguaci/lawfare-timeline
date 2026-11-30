@@ -142,7 +142,7 @@ tail_includes:
         <i class="fa fa-tags fa-fw me-1"></i>
         {% for tag in page.tags %}
           <a
-            href="{{ site.baseurl }}/tags/{{ tag | slugify | url_encode }}/"
+            href="{{ site.baseurl }}/tags/{{ tag | slugify | url_encode }}/#tag-archive"
             class="post-tag no-text-decoration"
           >
             {{- tag -}}

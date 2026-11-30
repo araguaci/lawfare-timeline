@@ -3,7 +3,7 @@ layout: post
 title:  Bloqueio de caminhoneiros pós-eleições
 categories: dossie
 description: Ação em 2022/10/30 com violações, envolvidos, fontes e gravidade alta
-tags: ['liberdade-de-associacao', 'devido-processo-legal', 'proporcionalidade', 'liberdade-de-locomocao', 'alexandre-de-moraes', 'caminhoneiros', 'gravidade-alta']
+tags: ['liberdade-de-associacao', 'devido-processo-legal', 'proporcionalidade', 'liberdade-de-locomocao', 'alexandre-de-moraes', 'caminhoneiros', 'gravidade-alta', 'sem-padrao']
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

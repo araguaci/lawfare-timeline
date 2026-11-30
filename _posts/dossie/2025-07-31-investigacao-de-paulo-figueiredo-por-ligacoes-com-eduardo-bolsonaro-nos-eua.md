@@ -3,7 +3,7 @@ layout: post
 title:  Investigação de Paulo Figueiredo por ligações com Eduardo Bolsonaro nos EUA, no âmbito de inquérito sobre articulações contra o STF
 categories: dossie
 description: Ação em 2025/07/31 com violações, envolvidos, fontes e gravidade alta
-tags: ['liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'direito-a-privacidade', 'separacao-de-poderes', 'alexandre-de-moraes', 'paulo-figueiredo', 'eduardo-bolsonaro', 'stf', 'gravidade-alta']
+tags: ['liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'direito-a-privacidade', 'separacao-de-poderes', 'alexandre-de-moraes', 'paulo-figueiredo', 'eduardo-bolsonaro', 'stf', 'gravidade-alta', 'p03', 'p02']
 gravidade: alta
 faicon: fa-exclamation-triangle
 image:

@@ -3,7 +3,7 @@ layout: post
 title:  Decretada prisão domiciliar de Bolsonaro por suposto descumprimento de medidas cautelares
 categories: dossie
 description: Ação em 2025/08/04 com violações, envolvidos, fontes e gravidade alta
-tags: ['prerrogativas-parlamentares', 'liberdade-de-expressao', 'devido-processo-legal', 'separacao-de-poderes', 'proporcionalidade', 'legalidade', 'ampla-defesa', 'alexandre-de-moraes', 'jair-bolsonaro', 'gravidade-alta']
+tags: ['prerrogativas-parlamentares', 'liberdade-de-expressao', 'devido-processo-legal', 'separacao-de-poderes', 'proporcionalidade', 'legalidade', 'ampla-defesa', 'alexandre-de-moraes', 'jair-bolsonaro', 'gravidade-alta', 'p03']
 gravidade: alta
 faicon: fa-exclamation-triangle
 image:

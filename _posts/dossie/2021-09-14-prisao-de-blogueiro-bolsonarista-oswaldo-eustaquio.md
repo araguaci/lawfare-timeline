@@ -3,7 +3,7 @@ layout: post
 title:  Prisão de blogueiro bolsonarista Oswaldo Eustáquio
 categories: dossie
 description: Ação em 2021/09/14 com violações, envolvidos, fontes e gravidade media
-tags: ['liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'oswaldo-eustaquio', 'gravidade-media']
+tags: ['liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'oswaldo-eustaquio', 'gravidade-media', 'p03', 'p02']
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

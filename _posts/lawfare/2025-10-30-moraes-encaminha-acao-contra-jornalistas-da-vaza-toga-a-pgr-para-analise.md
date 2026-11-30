@@ -4,7 +4,7 @@ description: "Ministro Alexandre de Moraes aceita relatoria do caso e encaminha 
 date: 2025-10-30T16:00:00.000Z
 image:
   path: "/assets/solid/balance-scale.svg"
-tags: ['lawfare', 'stf', 'alexandre-de-moraes', 'david-agape', 'eli-vieira', 'censura', 'perseguicao-jornalistas', 'vazatoga']
+tags: ['lawfare', 'stf', 'alexandre-de-moraes', 'david-agape', 'eli-vieira', 'censura', 'perseguicao-jornalistas', 'vazatoga', 'p02', 'p03']
 categories: lawfare
 ---
 

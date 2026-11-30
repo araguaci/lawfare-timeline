@@ -3,7 +3,7 @@ layout: post
 title:  Tornozeleira eletrônica no Senador Marcos Do Val. A defesa do senador Marcos do Val e especialistas jurídicos levantaram diversas preocupações sobre possíveis violações de princípios jurídicos fundamentais devido às medidas impostas ao parlamentar, principalmente o uso de tornozeleira eletrônica e restrições patrimoniais e de liberdade
 categories: dossie
 description: Ação em 2025/08/04 com violações, envolvidos, fontes e gravidade alta
-tags: ['liberdade-de-expressao', 'devido-processo-legal', 'separacao-de-poderes', 'proporcionalidade', 'legalidade', 'ampla-defesa', 'alexandre-de-moraes', 'marcos-do-val', 'equipe-de-defesa-do-senador', 'gravidade-alta']
+tags: ['liberdade-de-expressao', 'devido-processo-legal', 'separacao-de-poderes', 'proporcionalidade', 'legalidade', 'ampla-defesa', 'alexandre-de-moraes', 'marcos-do-val', 'equipe-de-defesa-do-senador', 'gravidade-alta', 'p03']
 gravidade: alta
 faicon: fa-exclamation-triangle
 image:

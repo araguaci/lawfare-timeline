@@ -3,7 +3,7 @@ layout: post
 title:  Busca contra Bolsonaro por fraude em cartão de vacinação
 categories: dossie
 description: Ação em 2023/05/03 com violações, envolvidos, fontes e gravidade alta
-tags: ['domicilio-violado', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'jair-bolsonaro', 'gravidade-alta']
+tags: ['domicilio-violado', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'jair-bolsonaro', 'gravidade-alta', 'sem-padrao']
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

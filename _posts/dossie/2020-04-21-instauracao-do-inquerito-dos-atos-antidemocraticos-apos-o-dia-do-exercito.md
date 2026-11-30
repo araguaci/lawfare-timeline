@@ -3,7 +3,7 @@ layout: post
 title:  Instauração do Inquérito dos Atos Antidemocráticos após o Dia do Exército
 categories: dossie
 description: Ação em 2020/04/21 com violações, envolvidos, fontes e gravidade media
-tags: ['liberdade-de-expressao', 'liberdade-de-associacao', 'separacao-de-poderes', 'devido-processo-legal', 'alexandre-de-moraes', 'gravidade-media']
+tags: ['liberdade-de-expressao', 'liberdade-de-associacao', 'separacao-de-poderes', 'devido-processo-legal', 'alexandre-de-moraes', 'gravidade-media', 'p03']
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

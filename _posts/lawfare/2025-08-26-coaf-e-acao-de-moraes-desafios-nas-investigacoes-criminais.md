@@ -3,7 +3,7 @@ title: "COAF e Ação de Moraes: Desafios nas Investigações Criminais"
 description: "Análise detalhada dos impactos, riscos e ajustes decorrentes da decisão do ministro Alexandre de Moraes sobre o uso de relatórios do COAF em investigações criminais, com foco em sua influência no combate a facções criminosas."
 date: 2025-08-26T16:35:16.255Z
 preview: ""
-tags: ['lawfare', "coaf", "faccoes-criminosas", "stf", "investigacao-criminal", "relatorios-financeiros", "seguranca-publica", "lavagem-de-dinheiro", "pcc", "decisao-judicial", "ministerio-publico", "gaeco", "crime-organizado"]
+tags: ['lawfare', "coaf", "faccoes-criminosas", "stf", "investigacao-criminal", "relatorios-financeiros", "seguranca-publica", "lavagem-de-dinheiro", "pcc", "decisao-judicial", "ministerio-publico", "gaeco", "crime-organizado", 'p03']
 categories: lawfare
 image:
   path: "/assets/solid/gavel.svg"

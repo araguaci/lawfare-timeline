@@ -3,7 +3,7 @@ layout: post
 title:  Mantém prisões de investigados por atos de 8/1
 categories: dossie
 description: Ação em 2023/01/19 com violações, envolvidos, fontes e gravidade alta
-tags: ['devido-processo-legal', 'proporcionalidade', 'presuncao-de-inocencia', 'alexandre-de-moraes', 'investigados', 'gravidade-alta']
+tags: ['devido-processo-legal', 'proporcionalidade', 'presuncao-de-inocencia', 'alexandre-de-moraes', 'investigados', 'gravidade-alta', 'p03']
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

@@ -3,7 +3,7 @@ layout: post
 title:  Moraes dá ordem para a retirada de parlamentares que montaram acampamento na Praça dos Três Poderes em Brasília e proíbe novos acampamentos
 categories: dossie
 description: Ação em 2025/07/25 com violações, envolvidos, fontes e gravidade media
-tags: ['liberdade-de-associacao', 'devido-processo-legal', 'liberdade-de-expressao', 'separacao-de-poderes', 'proporcionalidade', 'legalidade', 'alexandre-de-moraes', 'parlamentares-bolsonaristas', 'gravidade-media']
+tags: ['liberdade-de-associacao', 'devido-processo-legal', 'liberdade-de-expressao', 'separacao-de-poderes', 'proporcionalidade', 'legalidade', 'alexandre-de-moraes', 'parlamentares-bolsonaristas', 'gravidade-media', 'p03']
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

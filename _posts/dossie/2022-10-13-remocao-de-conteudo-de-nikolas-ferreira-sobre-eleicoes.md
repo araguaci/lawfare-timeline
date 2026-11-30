@@ -3,7 +3,7 @@ layout: post
 title:  Remoção de conteúdo de Nikolas Ferreira sobre eleições
 categories: dossie
 description: Ação em 2022/10/13 com violações, envolvidos, fontes e gravidade media
-tags: ['liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'censura', 'alexandre-de-moraes', 'nikolas-ferreira', 'gravidade-media']
+tags: ['liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'censura', 'alexandre-de-moraes', 'nikolas-ferreira', 'gravidade-media', 'p03']
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

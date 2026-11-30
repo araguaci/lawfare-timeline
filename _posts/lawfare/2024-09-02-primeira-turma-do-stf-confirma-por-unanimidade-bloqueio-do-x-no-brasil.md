@@ -4,7 +4,7 @@ description: "Ministros Flávio Dino, Cármen Lúcia, Cristiano Zanin e Luiz Fux
 date: 2024-09-02T10:00:00.000Z
 image:
   path: "/assets/solid/ban.svg"
-tags: ['lawfare', 'stf', 'alexandre-de-moraes', 'X', 'twitter', 'plataformas', 'liberdade de expressão']
+tags: ['lawfare', 'stf', 'alexandre-de-moraes', 'X', 'twitter', 'plataformas', 'liberdade de expressão', 'p03']
 categories: lawfare
 ---
 

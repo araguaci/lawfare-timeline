@@ -3,7 +3,7 @@ layout: post
 title:  Busca contra Carlos Bolsonaro por Abin paralela
 categories: dossie
 description: Ação em 2023/10/18 com violações, envolvidos, fontes e gravidade alta
-tags: ['devido-processo-legal', 'proporcionalidade', 'direito-a-privacidade', 'alexandre-de-moraes', 'carlos-bolsonaro', 'gravidade-alta']
+tags: ['devido-processo-legal', 'proporcionalidade', 'direito-a-privacidade', 'alexandre-de-moraes', 'carlos-bolsonaro', 'gravidade-alta', 'sem-padrao']
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

@@ -4,7 +4,7 @@ description: "ADIs sobre dosimetria distribuídas por prevenção ao próprio Mo
 date: 2026-05-08T12:00:00.000Z
 image:
   path: "/assets/solid/weight-scale.svg"
-tags: ["lawfare", "stf", "alexandre-de-moraes", "justica", "soberania"]
+tags: ["lawfare", "stf", "alexandre-de-moraes", "justica", "soberania", "p03", "p03-b"]
 categories: lawfare
 permalink: /posts/dosimetria-nemo-judex-adis-79667967-distribuidas-a-moraes-como-vitimaacusadorrelator/
 id_corpus: "1518"

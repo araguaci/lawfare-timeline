@@ -68,7 +68,7 @@
     list.forEach(function (item) {
       const box = el("div");
       const link = el("a", "tag", item.label + " ");
-      link.href = "/tags/" + encodeURIComponent(item.slug) + "/";
+      link.href = "/tags/" + encodeURIComponent(item.slug) + "/#tag-archive";
       link.appendChild(el("span", "text-muted", String(item.n)));
       box.appendChild(link);
       wrap.appendChild(box);
@@ -104,6 +104,17 @@
     });
   }
 
+  // The list is rendered after fetch, so the browser's native jump to
+  // #tag-archive happens before the target has content. Re-apply it here.
+  function scrollToArchive() {
+    if (window.location.hash !== "#tag-archive") return;
+    const target = document.getElementById("tag-archive");
+    if (!target) return;
+    window.requestAnimationFrame(function () {
+      target.scrollIntoView({ block: "start" });
+    });
+  }
+
   function boot() {
     const root = document.getElementById("tag-archive");
     const cloud = document.getElementById("tags");
@@ -131,6 +142,7 @@
           } else {
             renderList(root, wanted, entries);
           }
+          scrollToArchive();
         } else if (root && !cloud) {
           renderCloud(root, entries);
         }

@@ -3,7 +3,7 @@ layout: post
 title:  Moraes faz gesto obsceno para torcedores em jogo do Corinthians contra Palmeiras pela Copa do Brasil, após ter sido sancionado pela Lei Magnitsky
 categories: dossie
 description: Ação em 2025/07/30 com violações, envolvidos, fontes e gravidade alta
-tags: ['moralidade', 'impessoalidade', 'dignidade-da-pessoa-humana', 'alexandre-de-moraes', 'torcedores-do-corinthians', 'governo-eua', 'gravidade-alta']
+tags: ['moralidade', 'impessoalidade', 'dignidade-da-pessoa-humana', 'alexandre-de-moraes', 'torcedores-do-corinthians', 'governo-eua', 'gravidade-alta', 'sem-padrao']
 gravidade: alta
 faicon: fa-exclamation-triangle
 image:

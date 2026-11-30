@@ -3,7 +3,7 @@ layout: post
 title:  Ordena prisão de comandante da PMDF por omissão nos atos de 8/1
 categories: dossie
 description: Ação em 2023/01/10 com violações, envolvidos, fontes e gravidade alta
-tags: ['devido-processo-legal', 'presuncao-de-inocencia', 'proporcionalidade', 'alexandre-de-moraes', 'comandante-pmdf', 'gravidade-alta']
+tags: ['devido-processo-legal', 'presuncao-de-inocencia', 'proporcionalidade', 'alexandre-de-moraes', 'comandante-pmdf', 'gravidade-alta', 'sem-padrao']
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

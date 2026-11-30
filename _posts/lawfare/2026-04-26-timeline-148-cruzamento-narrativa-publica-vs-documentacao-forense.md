@@ -4,7 +4,7 @@ description: "Registro analítico do cruzamento entre dois textos de ampla circu
 date: 2026-04-26T12:00:00.000Z
 image:
   path: "/assets/solid/magnifying-glass-chart.svg"
-tags: ['análise-editorial', 'cruzamento-analítico', 'captura-do-estado', 'documentação-forense', 'compliance-zero', 'lava-jato', 'satiagraha', 'castelo-de-areia', 'carbono-oculto', 'poco-de-lobato']
+tags: ['análise-editorial', 'cruzamento-analítico', 'captura-do-estado', 'documentação-forense', 'compliance-zero', 'lava-jato', 'satiagraha', 'castelo-de-areia', 'carbono-oculto', 'poco-de-lobato', 'sem-padrao']
 categories: lawfare
 timeline_id: 148
 source_data: lawfare-timeline-IDs-146-149.json
