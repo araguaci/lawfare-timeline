@@ -7,7 +7,7 @@ image:
 tags: ["lei-dosimetria", "lei-15402-2026", "alcolumbre", "lula", "condenados-8-janeiro", "bolsonaro", "penas"]
 categories: lawfare
 permalink: /posts/lei-15402-2026-lei-dosimetria-promulgada-alcolumbre/
-id_corpus: "173"
+id_corpus: "T-278"
 corpus_unificado: true
 ---
 

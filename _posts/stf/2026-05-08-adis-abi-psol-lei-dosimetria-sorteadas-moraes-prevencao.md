@@ -7,7 +7,7 @@ image:
 tags: ["adi", "lei-dosimetria", "moraes", "abi", "psol-rede", "nemo-judex", "impedimento", "stf"]
 categories: stf
 permalink: /posts/adis-abi-psol-lei-dosimetria-sorteadas-moraes-prevencao/
-id_corpus: "174"
+id_corpus: "T-279"
 corpus_unificado: true
 ---
 

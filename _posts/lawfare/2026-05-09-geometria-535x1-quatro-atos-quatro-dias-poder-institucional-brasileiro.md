@@ -7,7 +7,7 @@ image:
 tags: ["geometria-poder", "lei-dosimetria", "moraes", "congresso", "535-parlamentares", "rejeicao-sabatina", "jorge-messias", "desequilibrio-institucional"]
 categories: lawfare
 permalink: /posts/geometria-535x1-quatro-atos-quatro-dias-poder-institucional-brasileiro/
-id_corpus: "183"
+id_corpus: "T-183"
 corpus_unificado: true
 ---
 
