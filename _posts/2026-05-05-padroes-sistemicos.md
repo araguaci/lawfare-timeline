@@ -313,16 +313,16 @@ O valor analítico das lacunas é maior que o dos fatos confirmados: elas indica
 
 | Padrão | Entradas | Em 2026 |
 |---|---|---|
-| P5 · recurso público | 356 | 67 |
+| P5 · recurso público | 357 | 68 |
 | P3 · captura judicial | 258 | 51 |
 | P2 · inversão / retaliação | 107 | 40 |
 | P11 · loop de extração | 131 | 36 |
-| P10 · infraestrutura compartilhada | 153 | 35 |
+| P10 · infraestrutura compartilhada | 157 | 35 |
 | P6 · silêncio e prescrição | 79 | 25 |
 | P4b · both-sidesism | 43 | 21 |
 | P4 · narrativa | 70 | 19 |
 | P9 · captura cultural | 49 | 15 |
-| P8 · fintechs | 35 | 13 |
+| P8 · fintechs | 38 | 14 |
 | P1 · anulação processual | 46 | 8 |
 | P7 · captura transgeracional | 19 | 8 |
 | P13 · porta giratória | 16 | 3 |
@@ -341,7 +341,7 @@ O retrato de 2026 fica assim: **o sistema capturado não é só protegido (P3, P
 
 O custo agregado citado pela sociedade civil foi de **R$ 24,3 bilhões acima do teto em 2025**, cerca de 39% do déficit primário (ID 2058).
 
-**O que a contagem ainda não mede.** **1.901 das 1.940 entradas** (98%) estão classificadas; 956 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, 294 de 306 (96%). Seguem sem classificação crime organizado transnacional (16), vazatoga (13), governo (4), 5 entradas sem categoria e uma entrada sem título (id 1551).
+**O que a contagem ainda não mede.** **1.917 das 1.940 entradas** (99%) estão classificadas; 967 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, 296 de 306 (97%). Seguem sem classificação vazatoga (13), governo (4), 5 entradas sem categoria e uma entrada sem título (id 1551).
 
 **Categoria decano (Gilmar Mendes), classificada em 29/11/2026.** Das 97 entradas, 23 acionam padrão e 74 não:
 
@@ -449,6 +449,8 @@ Quebras de bancos privados, fraude contábil das Americanas, pirâmide e golpe c
 **Pendentes de lawfare, classificadas em 30/11/2026.** As quatro entradas do estudo sobre cerca de 46 mil sites bloqueados na internet brasileira (ids 1590–1593: ordens majoritariamente sob sigilo, dano colateral potencial a 250 milhões de domínios, aderência de 3% a 90% das operadoras, Anatel sem avaliar nem monitorar o convênio com o Ministério da Fazenda) aguardavam a revisão do P12-B. Lidas pelo mecanismo, não são P12-B nem P12: o problema é o sigilo das ordens e a falta de controle de quem bloqueia, não o custo de analisar dado público. Também não são P3, porque a maior parte das ordens vem do convênio contra sites de apostas e de juízos diversos. Ficam `sem-padrao`; o bloqueio em massa sob sigilo e sem controle do regulador pode formar, com a id 1594, um candidato sem código. Registro em `_data/classificacao-padroes/lawfare-pendentes-2026-11-30.json`.
 
 **Revisão do P5 na série Dragão-Onça, 30/11/2026.** Das 81 entradas da série com P5, 70 perderam o padrão. Eram acordos e memorandos com a China, missões de governadores, fábricas e aquisições privadas, leilões e licitações regulares, danos socioambientais e tramitação de projetos de lei: em nenhuma um terceiro captura dinheiro público. Dessas 70, 49 passam a `sem-padrao` e 21 mantêm o padrão que já tinham (P10, P11, P9, P4b ou P6). Ficam com P5 as 11 entradas em que recurso, ativo ou financiamento público nomeado vai para empresa: o Programa Estrutura, que converte até 40% do que a Vale deve ao Pará em obras escolhidas com o governo; o Fundo Garantidor da Atividade Mineral, com até R$ 2 bilhões da União, e os R$ 5 bilhões em incentivos do PL 2.780/2024; o Fundo Clima liberado ao BNDES para a mineração; o aporte público de R$ 5,3 bilhões na PPP da Ponte Salvador–Itaparica e a liberação de R$ 3 bilhões do Novo PAC para ela; e, como casos limítrofes, os custos da CoronaVac arcados pelo Butantan sem propriedade intelectual, a parceria Bahiafarma–Hotgen pelo programa do Ministério da Saúde, o estaleiro da Petrobras cedido ao consórcio da ponte, o financiamento de R$ 5 bilhões do BNDES com a CRRC e o terreno desapropriado para a GWM. O P5 do corpus cai de 426 para 356. Registro em `_data/classificacao-padroes/dragao-onca-revisao-p05-2026-11-30.json`.
+
+**Categoria crime organizado transnacional, classificada em 30/11/2026.** Das 16 entradas, 5 acionam padrão e 11 não. Recebem P8 + P10 a Carbono Oculto, com 40 fundos e fintechs da Faria Lima blindando R$ 30 bilhões do PCC, e a Operação Tank, em que postos e uma fintech lavaram R$ 600 milhões; P10, o operador que lavou R$ 1,2 bilhão para o PCC e a lavagem do PCC em Portugal por imobiliário e futebol; P5 + P8, a fintech do PCC que financiou campanhas municipais de 2024 em troca de contratos de lixo, transporte e combustível. A origem do PCC com a ʼNdrangheta, prisões, rotas e logística do tráfico, alianças com máfias e cartéis, acordos de cooperação e indiciamentos nos EUA ficam `sem-padrao`. As alianças entre organizações criminosas que a categoria estudos marcou com P10 (ids 1502 e 1503) ficam para revisão. Registro em `_data/classificacao-padroes/crime-organizado-transnacional-2026-11-30.json`.
 
 **Candidatos em observação**, ainda sem formalização (exigem três instâncias-âncora independentes):
 
