@@ -5,7 +5,8 @@ title: "T-275 · Quem falou e quem calou"
 description: "Linha do tempo das manifestações públicas localizadas de cinco atores institucionais sobre garantias processuais e condições de detenção dos réus do 8/jan, d..."
 date: 2026-10-21T12:00:00-03:00
 image:
-  path: "/assets/solid/book-open.svg"
+  path: "/assets/img/estudos/quem-falou-quem-calou-8jan-frontmatter-hero.webp"
+  alt: "Matriz de seis atores por três temas sobre os réus do 8/jan: DPU documentou detenção e defesa; OAB atuou na forma do julgamento; IDDD na defesa; CDH do Senado na detenção; Human Rights Watch com omissão verificada; ONGs brasileiras não localizadas"
 tags: ["estudo", "lawfare", "p03", "p03-b", "p04b", "p06", "oab", "ongs"]
 categories: estudos
 mermaid: false

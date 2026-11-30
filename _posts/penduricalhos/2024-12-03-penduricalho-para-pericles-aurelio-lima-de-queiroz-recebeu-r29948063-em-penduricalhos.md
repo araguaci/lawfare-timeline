@@ -7,7 +7,7 @@ image:
 article_id: 20241203
 description: >
   2024-12-03-Brazil-supersalario-penduricalho
-tags: ['juiz', 'militar']
+tags: ['juiz', 'militar', 'p05', 'p11']
 ---
 
 # Penduricalho Para Pericles Aurelio Lima De Queiroz - Recebeu R$299.480,63 em penduricalhos - Concessão de Penduricalho

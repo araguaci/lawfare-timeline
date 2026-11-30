@@ -7,7 +7,7 @@ image:
 article_id: 20251231
 description: >
   2025-12-31-Mato-Grosso-do-Sul-supersalario-mpms
-tags: [promotor, supersalario, mpms, ms, dezembrada]
+tags: [promotor, supersalario, mpms, ms, dezembrada, p05, p11]
 ---
 
 # MPMS Paga Supersalários De Até R$ 351 Mil A Promotores Em Dezembro De 2025 - R$ 153 Milhões Em Penduricalhos No Ano - Concessão de Penduricalho

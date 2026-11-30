@@ -3,7 +3,8 @@ title: "Flávio Bolsonaro declara não reconhecer resultado e anuncia pedido de 
 description: "Na noite de 25/10, Flávio Bolsonaro (PL) declarou ser 'impossível reconhecer o resultado' e anunciou pedido de anulação, acusando o STF de quebra de isonomia..."
 date: 2026-10-25T12:00:00.000Z
 image:
-  path: "/assets/solid/circle-exclamation.svg"
+  path: "/assets/img/estudos/flavio-bolsonaro-contestar-e-recuar-frontmatter-hero.webp"
+  alt: "Contestar e recuar em menos de 24 horas: em 25/10/2026 a campanha de Flávio Bolsonaro pede prorrogação em 17 municípios, à noite ele anuncia pedido de anulação por causa da prorrogação, e em 26/10 desiste"
 tags: ["estudos", "p04"]
 categories: estudos
 permalink: /posts/2026-10-25-flavio-bolsonaro-declara-nao-reconhecer-resultado-e-anuncia-pedido-de-anulacao-desiste-no-/

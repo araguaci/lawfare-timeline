@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Brazil-supersalario-indenizacao
-tags: ['procurador', 'brasil']
+tags: ['procurador', 'brasil', 'p05', 'p11']
 ---
 
 # Extras No Mpf: R$294 Mi Em 2024 - Salários chegam a R$129 mil - Concessão de Penduricalho

@@ -1,11 +1,11 @@
 # METHODOLOGY.md
 ## Lawfare Timeline — Framework Analítico
 
-**Versão:** 2.2  
-**Última atualização:** Maio 2026  
+**Versão:** 2.5  
+**Última atualização:** 2026-11-29  
 **Repositório:** lawfare-timeline.vercel.app  
-**Próximo ID disponível (main track):** 1577  
-**Próximo ID disponível (temático T):** T-210  
+**Próximo ID disponível (main track):** 2062  
+**Próximo ID disponível (temático T):** T-278  
 **IDs protegidos:** 1449–1511 (PCC/Ndrangheta — merge somente com validação explícita)
 
 ---
@@ -220,7 +220,7 @@ Uso instrumentalizado do sistema jurídico como arma de guerra política ou econ
 
 ---
 
-## 7b. Padrões Sistêmicos — P01 a P12 (referência canônica)
+## 7b. Padrões Sistêmicos — P01 a P13 (referência canônica)
 
 Padrões são documentados com casos, fontes e lacunas. Não são hipóteses — são funções recorrentes verificáveis.
 
@@ -240,10 +240,27 @@ Padrões são documentados com casos, fontes e lacunas. Não são hipóteses —
 | P10 | Infraestrutura de Serviço Compartilhada | **Padrão autônomo** (desde 2026-07): mesma arquitetura jurídico-financeira serve cleptocracia política e narcocleptocracia. Dois nós verificados com corroboração múltipla no ecossistema Master/Reag: (1) estruturação de fundos (Reag/CBSF); (2) camada de auditoria (KPMG, PwC, EY, Crowe). A chancela formal converte ativo suspeito em ativo captável — dolo individual não é requisito do padrão. Ver T-222 e ID 1620. |
 | P11 | Loop de Extração Perpétua | Selic + desindustrialização + transferências + captura do fluxo = ciclo auto-reprodutivo |
 | **P12** | **Assimetria de Capacidade Analítica** | Transparência formal (dado público aberto) coexiste com opacidade funcional (custo de processamento analítico). Subvariante **P12-B (Paywall Eleitoral)**: plataformas privadas vendem inteligência preditiva sobre microdados do TSE; assimetria é de capacidade, não de acesso ao insumo bruto. Ver T-223. |
+| **P13** | **Porta Giratória** | Conversão de autoridade pública em capital relacional privado: quem decidiu sobre um setor (compra, regulação, concessão) passa a servir ao agente beneficiado, com quarentena cumprida no limite, dispensada ou contornada por familiares. A norma existe (Lei 12.813/2013, Lei 14.133/2021, quarentena de seis meses); o padrão persiste por ausência de execução, não por vácuo normativo. Âncoras: IDs 1859–1864 (Baptista Júnior/Airbus, AEL Sistemas, Campos Neto/Nubank, Fábio Faria/BTG, contratos com empresas de militares). Promovido em 2026-08 (T-254). |
 
 **Regra de aplicação:** um evento pode ativar múltiplos padrões. Registrar todos os padrões aplicáveis no campo `padroes_sistemicos` do schema JSON estendido.
 
+**Contagem:** `python tools/count_patterns.py [--year AAAA] [--markdown]` conta as entradas por padrão em `_data/lawfare.json`. Subpadrões entram na linha do padrão-mãe, exceto P4b, e cada entrada conta uma vez por linha. O script também informa a cobertura (entradas com alguma tag de padrão) por categoria. Qualquer ranking entre padrões vale só para a parte marcada do corpus.
+
 **Nota taxonômica (jul/2026) — P06-B:** formalizado como subpadrão de P06. Distinção: P06 "puro" é prescrição por decurso de prazo processual judicial; P06-B é dissipação por voto de maioria simples do colegiado parlamentar — mecanismo procedimental, não temporal. Três instâncias-âncora antes da formalização: (1) CPMI do Banestado (dez/2004); (2) CPMI do INSS (28/03/2026) — relatório de 4.340 páginas, 216+ indiciados, rejeitado 19×12; (3) CPI do Crime Organizado (14/04/2026) — relatório rejeitado 6×4. Levantamento do *Congresso em Foco*: 8 comissões terminaram sem relatório desde 2004.
+
+**Nota taxonômica (ago/2026) — P13:** a versão 2.4 registrou P13 como arquivado; o T-254 (18/08/2026) o promoveu a padrão autônomo com cinco âncoras `ev-confirmed` em três domínios (defesa, regulação financeira, telecomunicações) e uma entrada quantitativa (ID 1864). Lacuna declarada: não há contraexemplo documentado de quarentena que tenha bloqueado uma contratação.
+
+**Candidatos a subpadrão (nov/2026) — não formalizados.** Usar a tag apenas com a ressalva de candidato; a promoção exige três instâncias-âncora independentes, como em P06-B.
+
+| Código | Mecanismo | Instâncias |
+|---|---|---|
+| P01-B | Tráfico privilegiado aplicado a grandes quantidades de droga (EREsp 1.887.511) | IDs 1804–1809; ID 1809 é caso de controle |
+| P03-B | Decisão monocrática que suspende, *ad personam*, a eficácia de norma geral | EP 72/DF (Lei 15.402/2026, Dosimetria); julgamento no plenário virtual 04–15/12/2026 (ID 2049) |
+| P05-B | Bloqueio patrimonial de terceiro sem processo próprio instaurado | IDs 1937, 1938, 1973 |
+| P11-B | Autorremuneração dos órgãos de controle: restrição → burla → liberação parcial pelos próprios beneficiários → nova burla, com o controlador entre os favorecidos | T-226 (Judiciário); IDs 1633, 1634, 2051–2057, 2060 (TCU, Legislativo, MPs, TCE-RJ, TJs). Já tem instâncias em cinco instituições distintas; candidato mais próximo de promoção |
+| (sem código) | Interferência processual no calendário eleitoral: medidas contra candidatos ou pré-candidatos cujo efeito principal recai sobre a campanha | IDs 1614, 1616, 1618, 1619, 1621 |
+
+**Nota taxonômica (nov/2026) — uso de P12-B:** as entradas 1614, 1618, 1619 e 1621 tinham a tag P12-B no sentido de "interferência no calendário eleitoral", que não corresponde à definição acima. A tag foi retirada em 2026-11-29 e o mecanismo foi registrado como candidato sem código. As entradas 1594 (bloqueio seletivo de sites) e 1857 (filtro de candidatos no algoritmo do X) também usam P12-B em sentido próprio e aguardam revisão.
 
 **Nota taxonômica (abr/2026, reconfirmada jul/2026) — P10 vs P11:** P10 = infraestrutura de serviço (quem presta lavagem jurídico-financeira); P11 = substrato macroeconômico (o que torna essa prestação lucrativa). Distintos e complementares — questão ~~P10 autônomo ou substrato?~~ **RESOLVIDA**.
 
@@ -259,12 +276,13 @@ Padrões são documentados com casos, fontes e lacunas. Não são hipóteses —
 | 2.2 | 2026-05 | Formalização P04b (Both-sidesism Funcional); padrões P01–P11 canônicos adicionados ao METHODOLOGY.md; próximo ID atualizado para 1577; corpus-bridge T-205/T-209 documentados |
 | 2.3 | 2026-07 | P10 promovido a padrão autônomo (T-222); P12/P12-B instanciados (T-223); main track 1620; posts Jekyll 1577–1578 publicados |
 | 2.4 | 2026-07 | P06-B formalizado (CPMI Banestado, CPMI INSS, CPI Crime Organizado); P10/P11 distinção fechada; P13 arquivado; dashboard v3.3; main 1627 |
+| 2.5 | 2026-11-29 | P13 (Porta Giratória) incorporado à referência canônica (T-254, ago/2026); candidatos P01-B, P03-B, P05-B, P11-B e "interferência no calendário eleitoral" listados; P12-B retirado das entradas 1614, 1618, 1619 e 1621; candidato P11-B ampliado com a varredura de penduricalhos (2050–2061); main 2061, temático T-277 |
 
 ---
 
 ## 9. Convenções de nomenclatura
 
-**IDs:** Sequencial a partir de 1. ID atual main track: **1628**. Próximo disponível main track: **1629**. Track temático: **T-223** confirmado; próximo **T-224**. Faixa **1449–1510** com gaps permanentes aceitos (1449–1480, 1506–1510). IDs nunca são reutilizados — entradas corrigidas recebem nota no campo `meta.observacao` com referência ao ID original.
+**IDs:** Sequencial a partir de 1. ID atual main track: **2061**. Próximo disponível main track: **2062**. Track temático: **T-277** confirmado; próximo **T-278**. Faixa **1449–1510** com gaps permanentes aceitos (1449–1480, 1506–1510). IDs nunca são reutilizados — entradas corrigidas recebem nota no campo `meta.observacao` com referência ao ID original.
 
 **Tags:** Kebab-case, minúsculas, sem acentos. Máximo 15 por entrada. Devem incluir: nome(s) do(s) ator(es) principal(is), nome da operação ou caso quando aplicável, categoria do mecanismo operacional, nome da instituição afetada.
 

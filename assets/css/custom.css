@@ -1,0 +1,328 @@
+/* CSS para densidade de tags */
+.tag .text-muted {
+  font-size: 1em;
+  font-weight: 500;
+  margin-left: 4px;
+  transition: font-size 0.2s;
+}
+
+/* Mais de 5 posts */
+.tag[data-count="6"] .text-muted,
+.tag[data-count="7"] .text-muted,
+.tag[data-count="8"] .text-muted,
+.tag[data-count="9"] .text-muted,
+.tag[data-count="10"] .text-muted {
+  font-size: 1.2em;
+  font-weight: 600;
+  color: #1976d2;
+}
+
+/* Mais de 10 posts */
+.tag[data-count="11"] .text-muted,
+.tag[data-count="12"] .text-muted,
+.tag[data-count="13"] .text-muted,
+.tag[data-count="14"] .text-muted,
+.tag[data-count="15"] .text-muted {
+  font-size: 1.4em;
+  font-weight: 700;
+  color: #d32f2f;
+}
+
+/* Acima de 15 posts */
+.tag[data-count="16"] .text-muted,
+.tag[data-count="17"] .text-muted,
+.tag[data-count="18"] .text-muted,
+.tag[data-count="19"] .text-muted,
+.tag[data-count="20"] .text-muted {
+  font-size: 1.6em;
+  font-weight: 800;
+  color: #388e3c;
+}
+
+.nav-item active, .nav-item a active, .nav-item i active {
+  color: var(--bs-warning);
+}
+
+.tag {
+  border: 1px solid #620b47 !important;
+}
+
+.site-subtitle p {
+  font: message-box !important;
+  margin-bottom: 1rem;
+  font-size: small !important;
+}
+
+#sidebar .site-title {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+#sidebar ul li.nav-item a.nav-link {
+  padding-top: 0.2rem;
+  padding-bottom: 0.2rem;
+}
+
+#sidebar ul li.nav-item.active .nav-link span, #sidebar ul li.nav-item.active .nav-link i{
+  color: var(--bs-warning);
+}
+
+#sidebar .site-title {
+  text-align: center !important;
+  margin-top: 0.217rem;
+}
+
+#sidebar ul li.nav-item .nav-link:hover{
+  background-color: var(--bs-body-color);
+}
+
+#sidebar ul li.nav-item:not(:first-child) {
+    margin-top: .15rem;
+}
+
+#sidebar #avatar {
+  width: 6rem;
+  height: 6rem;
+}
+
+/* Página Estudos: duas colunas + cartões alinhados às variáveis do tema Chirpy */
+.estudos-grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: 1fr;
+  margin-top: 1.5rem;
+}
+
+@media (min-width: 576px) {
+  .estudos-grid {
+    gap: 1.25rem 1.5rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.estudos-card {
+  overflow: hidden;
+  transition:
+    box-shadow 0.2s ease,
+    transform 0.2s ease,
+    border-color 0.2s ease;
+  border-radius: 0.625rem;
+  background-color: var(--card-bg);
+  border: 1px solid var(--main-border-color);
+  box-shadow: var(--card-shadow);
+}
+
+.estudos-card:hover {
+  box-shadow: var(--card-shadow), 0 0.45rem 1.1rem rgb(0 0 0 / 0.08);
+  transform: translateY(-2px);
+  border-color: var(--link-underline-color);
+}
+
+.estudos-card__media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--img-bg);
+  border-radius: 0.625rem 0.625rem 0 0;
+}
+
+.estudos-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.estudos-card__placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: var(--text-muted-color);
+  font-size: 2rem;
+}
+
+.estudos-card .card-body {
+  padding: 1rem 1.1rem 1.1rem;
+}
+
+.estudos-card .card-title {
+  display: -webkit-box;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  color: var(--heading-color) !important;
+}
+
+/* =========================================================
+   Destaques — grid harmônico de cards (página /destaques/)
+   Escopo: .destaques-intro e .destaques-grupo
+   ========================================================= */
+
+/* Intro da página: largura de leitura confortável */
+.destaques-intro {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  max-width: 68ch;
+  color: var(--text-muted-color, #b5b5b5);
+}
+
+/* Separação entre grupos temáticos */
+.destaques-grupo {
+  margin-top: 2.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--main-border-color, rgba(255, 255, 255, .08));
+}
+.destaques-grupo:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+  margin-top: 1.5rem;
+}
+.destaques-grupo > h2 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin-bottom: .35rem !important;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+.destaques-grupo > p.text-muted {
+  font-size: .9rem;
+  line-height: 1.55;
+  margin-bottom: 1.25rem;
+  max-width: 60ch;
+}
+
+/* Grid responsivo: 1 coluna no celular, 2–3 no desktop */
+.destaques-grupo .post-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+  padding: 0 !important;
+}
+
+/* Card */
+.destaques-grupo .card-wrapper {
+  margin: 0 !important;
+  height: 100%;
+  border: 1px solid var(--card-border-color, var(--main-border-color, rgba(255, 255, 255, .1)));
+  border-radius: .75rem;
+  overflow: hidden;
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.destaques-grupo .card-wrapper:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .35);
+  border-color: var(--link-color, #8ab4f8);
+}
+
+/* Imagem em cima, texto embaixo (anula o layout horizontal do Chirpy) */
+.destaques-grupo .post-preview {
+  flex-direction: column !important;
+  flex-wrap: nowrap;
+  height: 100%;
+}
+.destaques-grupo .post-preview > [class*="col-"] {
+  width: 100% !important;
+  max-width: 100%;
+  flex: 0 0 auto;
+}
+.destaques-grupo .post-preview > .col-md-7,
+.destaques-grupo .post-preview > .col-md-12 {
+  flex: 1 1 auto;
+  display: flex;
+}
+.destaques-grupo .preview-img {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  height: auto !important;
+  border-radius: 0 !important;
+}
+.destaques-grupo .preview-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 0 !important;
+}
+
+/* Corpo do card: tipografia proporcional e alturas iguais */
+.destaques-grupo .card-body {
+  padding: 1rem 1.1rem !important;
+  flex: 1 1 auto;
+  width: 100%;
+}
+.destaques-grupo .card-title {
+  font-size: 1.08rem !important;
+  line-height: 1.35;
+  font-weight: 600;
+  color: var(--heading-color, #e6e6e6) !important;
+  margin: 0 0 .5rem !important;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.destaques-grupo .card-wrapper:hover .card-title {
+  color: var(--link-color, #8ab4f8) !important;
+}
+.destaques-grupo .card-text,
+.destaques-grupo .card-text p {
+  font-size: .88rem !important;
+  line-height: 1.55 !important;
+  color: var(--text-muted-color, #a0a0a0) !important;
+  margin-bottom: .75rem !important;
+}
+.destaques-grupo .card-text p {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.destaques-grupo .post-meta {
+  font-size: .78rem;
+  opacity: .8;
+  border-top: 1px solid var(--main-border-color, rgba(255, 255, 255, .06));
+  padding-top: .6rem;
+  margin-top: auto;
+}
+.destaques-grupo .post-meta i { margin-right: .3rem; }
+.destaques-grupo .post-meta em,
+.destaques-grupo .post-meta time { margin-right: .75rem; }
+
+/* Grupo com nº ímpar de cards: o 1º vira destaque horizontal
+   (3 cards = 1 grande + 2; evita card órfão na grade) */
+@media (min-width: 768px) {
+  .destaques-grupo .card-wrapper:first-child:nth-last-child(odd) {
+    grid-column: 1 / -1;
+  }
+  .destaques-grupo .card-wrapper:first-child:nth-last-child(odd) .post-preview {
+    flex-direction: row-reverse !important;
+  }
+  .destaques-grupo .card-wrapper:first-child:nth-last-child(odd) .post-preview > .col-md-5 {
+    width: 45% !important;
+    max-width: 45%;
+  }
+  .destaques-grupo .card-wrapper:first-child:nth-last-child(odd) .post-preview > .col-md-7 {
+    width: 55% !important;
+    max-width: 55%;
+  }
+  .destaques-grupo .card-wrapper:first-child:nth-last-child(odd) .preview-img {
+    aspect-ratio: auto;
+    height: 100% !important;
+    min-height: 220px;
+  }
+  .destaques-grupo .card-wrapper:first-child:nth-last-child(odd) .card-body {
+    padding: 1.4rem 1.5rem !important;
+  }
+  .destaques-grupo .card-wrapper:first-child:nth-last-child(odd) .card-title {
+    font-size: 1.3rem !important;
+    -webkit-line-clamp: 4;
+  }
+  .destaques-grupo .card-wrapper:first-child:nth-last-child(odd) .card-text p {
+    -webkit-line-clamp: 4;
+  }
+}

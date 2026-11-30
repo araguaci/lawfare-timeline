@@ -7,7 +7,7 @@ image:
 article_id: 20230102
 description: >
   2023-01-02-Rio de Janeiro-auxilio-penduricalho
-tags: ['magistrado', 'rio de janeiro']
+tags: ['magistrado', 'rio de janeiro', 'p05', 'p11']
 ---
 
 # Auxílio-Alimentação Para Magistrados Tj-Rj - R$1.6k mensais - Concessão de Penduricalho

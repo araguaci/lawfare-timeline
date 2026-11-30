@@ -5,7 +5,8 @@ title: "T-277 · INQ 4.781 — ciclo fechado (2019–2026)"
 description: "Síntese do ciclo de vida do Inquérito 4.781. Abertura de ofício por Toffoli (14/03/2019), relator designado sem sorteio (Moraes). Pedido de arquivamento da P..."
 date: 2026-11-11T12:00:00-03:00
 image:
-  path: "/assets/solid/book-open.svg"
+  path: "/assets/img/estudos/inq-4781-ciclo-fechado-frontmatter-hero.webp"
+  alt: "Linha do tempo do INQ 4.781, de 14/03/2019 a 09/11/2026: 2.797 dias, três controles externos que falharam (PGR 2019, plenário 10×1 em 2020, OAB em 2026) e o arquivamento após o inquérito ser usado contra um ministro"
 tags: ["estudo", "lawfare", "p03", "p06", "p02"]
 categories: estudos
 mermaid: false

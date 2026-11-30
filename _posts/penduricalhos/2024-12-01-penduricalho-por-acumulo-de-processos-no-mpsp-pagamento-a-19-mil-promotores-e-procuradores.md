@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-São Paulo-penduricalho-bonus
-tags: ['procurador', 'sao paulo']
+tags: ['procurador', 'sao paulo', 'p05', 'p11']
 ---
 
 # Penduricalho Por Acúmulo De Processos No Mpsp - Pagamento a 1,9 mil promotores e procuradores - Concessão de Penduricalho

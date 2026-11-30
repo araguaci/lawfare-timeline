@@ -3,7 +3,8 @@ title: "More in Common Brasil e Passagens/UFRJ publicam estudo 'Fé e voto': pro
 description: "O estudo 'Fé e voto: um retrato do discurso eleitoral nas igrejas brasileiras', da More in Common Brasil (dir. exec. Pablo Ortellado, USP) em parceria com o ..."
 date: 2026-10-11T12:00:00.000Z
 image:
-  path: "/assets/solid/circle-exclamation.svg"
+  path: "/assets/img/estudos/fe-e-voto-propaganda-eleitoral-cultos-frontmatter-hero.webp"
+  alt: "Fé e voto: propaganda eleitoral em 3,2% (237 de 7.456) das missas e cultos transmitidos antes do 1º turno de 2026 — 8,3% na Assembleia de Deus, 1,4% nas batistas, 0,7% nas missas"
 tags: ["estudos", "p04"]
 categories: estudos
 permalink: /posts/2026-10-11-more-in-common-brasil-e-passagensufrj-publicam-estudo-fe-e-voto-propaganda-eleitoral-em-32/

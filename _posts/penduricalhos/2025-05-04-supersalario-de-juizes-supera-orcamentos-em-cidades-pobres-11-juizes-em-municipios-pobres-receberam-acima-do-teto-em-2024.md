@@ -7,7 +7,7 @@ image:
 article_id: 20250504
 description: >
   2025-05-04-Brazil-supersalario-penduricalho
-tags: ['juiz', 'brasil']
+tags: ['juiz', 'brasil', 'p05', 'p11']
 ---
 
 # Supersalário De Juízes Supera Orçamentos Em Cidades Pobres - 11 juízes em municípios pobres receberam acima do teto em 2024 - Concessão de Penduricalho

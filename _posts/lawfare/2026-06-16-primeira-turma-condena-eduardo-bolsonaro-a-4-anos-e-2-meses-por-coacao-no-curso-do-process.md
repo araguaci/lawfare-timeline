@@ -4,7 +4,7 @@ description: "Por unanimidade (4×0: Moraes, Zanin, Cármen Lúcia, Dino), a Pri
 date: 2026-06-16T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "p02", "p03", "p12-b", "lawfare", "inq4781"]
+tags: ["escandalos", "p02", "p03", "lawfare", "inq4781"]
 categories: lawfare
 permalink: /posts/2026-06-16-primeira-turma-condena-eduardo-bolsonaro-a-4-anos-e-2-meses-por-coacao-no-curso-do-process/
 id_corpus: "1614"
@@ -77,6 +77,10 @@ ev-inference: Instância mais explícita até aqui da geometria documentada no I
 ## Lacunas investigativas
 
 - Recurso da DPU (embargos/RE) sobre a preliminar de impedimento: protocolado? A tese nemo judex tem via recursal viável dentro do próprio STF, onde o revisor pertence ao mesmo colegiado? Mapear o circuito recursal é essencial para documentar se existe instância de correção ou se o circuito é fechado.
+
+## Atualizacao 2026-11-29
+
+Reclassificação taxonômica: a tag **P12-B** foi retirada desta entrada. No METHODOLOGY.md (§7b), P12-B designa a assimetria de capacidade analítica sobre dados eleitorais (T-223), não medidas judiciais contra candidatos durante o calendário eleitoral. Esse segundo mecanismo, que motivou a tag original, foi registrado como **candidato a padrão ainda não formalizado** ("interferência processual no calendário eleitoral"). Os demais padrões desta entrada continuam válidos.
 
 ## Fontes verificaveis
 

@@ -4,7 +4,7 @@ description: "Alexandre de Moraes determinou que a PGR se manifeste em 5 dias so
 date: 2026-05-26T12:00:00.000Z
 image:
   path: "/assets/solid/weight-scale.svg"
-tags: ["lawfare", "alexandre-de-moraes", "flavio-bolsonaro", "jair-bolsonaro", "eduardo-bolsonaro", "daniel-vorcaro", "banco-master", "the-intercept", "lindbergh-farias", "pgr", "2026", "p03", "p04", "p12-b"]
+tags: ["lawfare", "alexandre-de-moraes", "flavio-bolsonaro", "jair-bolsonaro", "eduardo-bolsonaro", "daniel-vorcaro", "banco-master", "the-intercept", "lindbergh-farias", "pgr", "2026", "p03", "p04"]
 categories: lawfare
 permalink: /posts/2026-05-26-moraes-pgr-inclusao-jair-flavio-inquerito-eduardo/
 id_corpus: "1619"
@@ -72,6 +72,10 @@ ev-inference: Reportagem do Intercept (P04 — leak como gatilho) antecede pedid
 ## Lacunas investigativas
 
 - Destinação dos R$ 61 milhões liberados para a cinebiografia conforme alegação de Lindbergh (desvio para campanha de sanções, lavagem, caixa paralelo) permanece ev-alleged — pedido de parte interessada, sem apuração concluída. Resultado da manifestação da PGR após o prazo de 5 dias não registrado nesta entrada.
+
+## Atualizacao 2026-11-29
+
+Reclassificação taxonômica: a tag **P12-B** foi retirada desta entrada. No METHODOLOGY.md (§7b), P12-B designa a assimetria de capacidade analítica sobre dados eleitorais (T-223), não medidas judiciais contra candidatos durante o calendário eleitoral. Esse segundo mecanismo, que motivou a tag original, foi registrado como **candidato a padrão ainda não formalizado** ("interferência processual no calendário eleitoral"). Os demais padrões desta entrada continuam válidos.
 
 ## Fontes verificaveis
 

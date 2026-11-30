@@ -4,7 +4,7 @@ description: "O ministro Alexandre de Moraes (STF) manteve a prisão domiciliar 
 date: 2026-07-17T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03", "p06", "p12-b"]
+tags: ["stf", "p03", "p06"]
 categories: stf
 permalink: /posts/2026-07-17-moraes-mantem-domiciliar-de-bolsonaro-suspende-todas-as-visitas-por-30-dias-e-nega-pedido-/
 id_corpus: "1621"
@@ -70,6 +70,10 @@ A decisão consolida o padrão P12-B (Paywall Eleitoral) documentado desde 13/07
 
 - A decisão fixa proibição 'até o fim das Eleições 2026' sem data específica — cobre o 1º e o eventual 2º turno. Não há prazo de revisão automática registrado; verificar se há mecanismo de reavaliação previsto ou se a restrição permanece indefinida por default.
 - Oitiva de Flávio Bolsonaro marcada para 28/07/2026 (pós-convenção PL 25/07) — verificar se calendário resultou de agenda administrativa da PF/PGR ou de decisão discricionária do relator (delta ex-id_1635, merge 2026-07-20).
+
+## Atualizacao 2026-11-29
+
+Reclassificação taxonômica: a tag **P12-B** foi retirada desta entrada. No METHODOLOGY.md (§7b), P12-B designa a assimetria de capacidade analítica sobre dados eleitorais (T-223), não medidas judiciais contra candidatos durante o calendário eleitoral. Esse segundo mecanismo, que motivou a tag original, foi registrado como **candidato a padrão ainda não formalizado** ("interferência processual no calendário eleitoral"). Os demais padrões desta entrada continuam válidos.
 
 ## Fontes verificaveis
 

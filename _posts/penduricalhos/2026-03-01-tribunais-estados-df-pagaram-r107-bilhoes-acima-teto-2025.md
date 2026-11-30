@@ -7,7 +7,7 @@ image:
 article_id: 20260301
 description: >
   2026-03-01-Brasil-supersalarios-tribunais-teto
-tags: [magistrado, supersalario, tj-sp, tjmg, teto-constitucional]
+tags: [magistrado, supersalario, tj-sp, tjmg, teto-constitucional, p05, p11]
 ---
 
 # Tribunais Dos Estados E DF Pagaram R$ 10,7 Bilhões Acima Do Teto Em 2025 - TJSP R$ 3,94 Bi, TJMG R$ 1,22 Bi — Alta De 42% Em Um Ano - Dado Estrutural

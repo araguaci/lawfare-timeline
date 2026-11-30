@@ -1,10 +1,10 @@
 ---
-title: "Doze padrões, vinte e cinco anos: a matriz de indulgência sistêmica que não para de se repetir"
-description: "p1 a P12 — da anulação processual ao loop de extração perpétua. Doze padrões identificados em 17 operações anticorrupção brasileiras (2000–2026), R$ 156 bilhões documentados e uma hipótese incômoda: a falha não é acidental."
+title: "Treze padrões, vinte e cinco anos: a matriz de indulgência sistêmica que não para de se repetir"
+description: "P1 a P13 — da anulação processual à porta giratória. Treze padrões e dois subpadrões formalizados no corpus até 29/11/2026, cinco candidatos em observação e uma hipótese incômoda: a falha não é acidental."
 date: 2026-05-05T12:00:00.000Z
 image:
   path: "/assets/img/og-padroes-sistemicos-dashboard.webp"
-tags: [operacoes, corrupcao, impunidade, lawfare, investigacao-criminal, lavagem-de-dinheiro, pcc, crime-organizado, bancos, coaf, fintechs, carbono, narco-fluxo, compliance-zero, "p01", "p02", "p03", "p04", "p05", "p06", "p07", "p08", "p09", "p10", "p11", "p12", "inq4781"]
+tags: [operacoes, corrupcao, impunidade, lawfare, investigacao-criminal, lavagem-de-dinheiro, pcc, crime-organizado, bancos, coaf, fintechs, carbono, narco-fluxo, compliance-zero, "p01", "p02", "p03", "p04", "p05", "p06", "p07", "p08", "p09", "p10", "p11", "p12", "p13", "inq4781"]
 categories: estudos
 mermaid: false
 pin: false
@@ -17,13 +17,15 @@ Há uma pergunta que os brasileiros raramente formulam com precisão: por que **
 
 A hipótese incômoda que estrutura este dossiê é direta: **a falha sistemática não é um defeito do sistema — é o seu design**. Não por teoria da conspiração, mas porque quando um padrão se repete com consistência suficiente em atores, épocas e partidos diferentes, a explicação mais econômica deixa de ser o acaso e passa a ser a arquitetura.
 
-O painel interativo *Matriz de Indulgência Sistêmica* ([Padrões × Operações — Dossiê 2026](https://gosurf.site/padroes-sistemicos-dashboard)) mapeia esse território: **doze padrões** (P1–P12), **dezessete operações**, volume financeiro agregado na ordem de **R$ 156 bilhões**, taxa de reversão anulatória de **75%** no recorte da Lava Jato, e dois padrões que só emergiram em 2026 — **P9 (captura cultural)** e **P10 (infraestrutura compartilhada)** — mais um terceiro que chegou com dados macroeconômicos: **P11 (loop de extração perpétua)**.
+O painel interativo *Matriz de Indulgência Sistêmica* ([Padrões × Operações — Dossiê 2026](https://gosurf.site/padroes-sistemicos-dashboard)) mapeou esse território em maio de 2026: **dezessete operações**, volume financeiro agregado na ordem de **R$ 156 bilhões**, taxa de reversão anulatória de **75%** no recorte da Lava Jato. Esses três números são do painel e não foram recalculados pelo corpus. Desde então o catálogo cresceu: são hoje **treze padrões** (P1–P13) e **dois subpadrões** formalizados (P4b e P6-B), com cinco candidatos em observação. Os mais recentes são **P9 (captura cultural)**, **P10 (infraestrutura compartilhada)**, **P11 (loop de extração perpétua)**, **P12 (assimetria de capacidade analítica)** e **P13 (porta giratória)**.
+
+> **Atualizado em 29/11/2026.** Este texto foi revisto contra a referência canônica do [METHODOLOGY.md](https://github.com/araguaci/lawfare-timeline/blob/main/METHODOLOGY.md) (v2.5) e contra as 2.022 entradas do corpus. O que mudou está resumido na [seção final](#atualizacao-2026-11-29).
 
 > *"A pergunta que orienta a matriz não é 'houve crime?', e sim 'que função sistêmica cada decisão, narrativa ou brecha regulatória cumpre no tabuleiro?'"*
 
 ---
 
-## Doze padrões — o catálogo
+## Treze padrões — o catálogo
 
 ![](/assets/img/og-padroes-sistemicos-dashboard.webp)
 
@@ -43,7 +45,9 @@ Quando a investigação encosta no beneficiário final de alto escalão, o custo
 
 **Versão criminal:** delegado Protógenes (Satiagraha) afastado, processado, destruído institucionalmente como sinal para colegas. Delator **Gritzbach** (Hydra) assassinado em Guarulhos em 2023, sem escolta, à luz do dia — a mensagem foi cirúrgica e fragilizou estruturalmente o instituto da colaboração premiada para todos os casos seguintes.
 
-**Versão institucional:** **INQ 4781** transformou dezenas de parlamentares, jornalistas e advogados em réus por críticas ao STF. A inversão do vetor operada não por facção criminosa, mas pelo próprio aparato judicial.
+**Versão institucional:** **INQ 4781** transformou dezenas de parlamentares, jornalistas e advogados em investigados e réus por críticas ao STF. A inversão do vetor operada não por facção criminosa, mas pelo próprio aparato judicial.
+
+**Desfecho (2026):** em 03/09/2026 o inquérito foi usado para pedir investigação de um ministro do próprio tribunal, André Mendonça, relator do caso Master. Seis dias depois, Fachin retirou a relatoria de Moraes; em 09/11/2026 [arquivou o inquérito](/posts/2026-11-09-fachin-arquiva-o-inq-4781-apos-2797-dias-ordena-levantamento-de-sigilo-e-preserva-acoes-pe/) após 2.797 dias, preservando provas e ações penais derivadas. O P2 fechou o ciclo dentro do tribunal: os controles externos (PGR, OAB, opinião pública) não encerraram o instrumento; o conflito interno, sim. Em 19/11, Fachin [enviou à PGR](/posts/2026-11-19-fachin-envia-a-pgr-relatorios-da-pf-do-celular-de-vorcaro-sobre-moraes-mendonca-nunes-marq/) relatórios da PF sobre quatro ministros extraídos do celular de Vorcaro. Síntese em [T-277 · INQ 4.781 — ciclo fechado](/posts/2026-11-11-inq-4781-ciclo-fechado-20192026-arquivado-por-conflito-interno-nao-por-controle-externo/).
 
 → *Aprofunde: [INQ 4.781 — Inquérito das Fake News](https://gosurf.site/inq4781) · [Operação Satiagraha](https://gosurf.site/satiagraha) · [Operação Hydra](https://gosurf.site/operacao-hydra-fintech-laundry)*
 
@@ -53,7 +57,11 @@ Quando a investigação encosta no beneficiário final de alto escalão, o custo
 
 No STF brasileiro, um único ministro pode suspender com liminar monocrática qualquer investigação do país, sem prazo definido para revisão colegiada. O painel não hesita na qualificação: isso não é disfunção — é **design**.
 
-A janela de oportunidade é calibrada: petição entra em recesso de verão ou plantão natalino, quando o colegiado não se reúne. A liminar vale semanas. Em **Compliance Zero**, o caso migrou para o STF sob sigilo com o mesmo ministro que ordenou a destruição de dados do COAF em outra frente — conflito de interesse estrutural, sem corregedoria efetiva.
+A janela de oportunidade é calibrada: petição entra em recesso de verão ou plantão natalino, quando o colegiado não se reúne. A liminar vale semanas.
+
+Em **Compliance Zero**, o caso subiu ao STF sob sigilo e trocou de mãos três vezes: Toffoli foi relator até fevereiro de 2026 e só se declarou impedido depois de citado em relatório da PF; André Mendonça assumiu em seguida; desde 29/10/2026 as questões urgentes ficam com a Presidência (Fachin), e a defesa de Vorcaro contesta isso até na CIDH. A operação chegou à [11ª fase em 28/11/2026](/posts/2026-11-28-11-fase-da-compliance-zero-pf-prende-de-novo-augusto-lima-ex-socio-de-vorcaro-por-descumpr/). O retrato agregado está em [T-271 · Sete de Onze](/posts/2026-09-17-sete-de-onze-stf-banco-master/): **sete dos onze ministros** com vínculo documentado ao investigado e **nenhuma** autodeclaração espontânea de impedimento.
+
+**Candidato P3-B (não formalizado):** monocrática usada não para garantir direito individual, mas para suspender, *ad personam*, a eficácia de uma norma geral. Instância-âncora: EP 72/DF, que suspendeu a Lei 15.402/2026 nas execuções do 8/1 ([Dosimetria da Impunidade](/posts/dosimetria-da-impunidade-lei-15402-ep72-tratamento-diferenciado/)). A lei vai a [plenário virtual em 04–15/12/2026](/posts/2026-11-29-stf-pauta-a-lei-da-dosimetria-lei-154022026-no-plenario-virtual-de-4-a-1512-norma-pode-red/).
 
 → *Aprofunde: [Banco Master — Compliance Zero](https://gosurf.site/banco-master-compliance-zero) · [Vaza Toga — INQ 4.781](https://gosurf.site/vaza-toga)*
 
@@ -97,7 +105,9 @@ Fundos públicos têm propriedades únicas como veículo de lavagem: volume prev
 
 A prescrição no Brasil é calculada sobre a pena máxima, contada a partir do fato — não da investigação. Crimes financeiros complexos levam 5 a 10 anos para ser provados. Isso não é falha técnica — é uma assimetria estrutural que favorece quem tem capacidade de empatar processos.
 
-**Castelo de Areia** foi anulada em 2009 e retomada em 2014: cinco anos de buraco temporal durante os quais parte dos fatos prescreveu. O paralelo internacional é instrutivo — na Itália, Berlusconi reformou a lei de prescrição enquanto estava sob investigação. A ponte com P3: cada liminar que paralisa seis meses é meio ano a mais de relógio prescricional consumido.
+**Castelo de Areia** foi anulada em 2009 e retomada em 2014: cinco anos de buraco temporal durante os quais parte dos fatos prescreveu. O paralelo internacional é instrutivo — na Itália, Berlusconi reformou a lei de prescrição enquanto estava sob investigação. A ponte com P3: cada liminar que paralisa seis meses é meio ano a mais de relógio prescricional consumido. O **INQ 4.781** fechou o ciclo do mesmo jeito: nos arquivamentos individuais de 27 e 29/10/2026, parte das investigações foi encerrada com prescrição.
+
+**P6-B — Encerramento sem relatório** *(formalizado jul/2026)*: a versão parlamentar do padrão. A CPI/CPMI esgota o prazo sem aprovar relatório final, e o resultado da apuração se dissipa sem absolvição nem arquivamento formal. O mecanismo não é o tempo, é a maioria simples do colegiado. Âncoras: CPMI do Banestado (2004); CPMI do INSS (28/03/2026), com relatório de 4.340 páginas e 216+ indiciados rejeitado por 19×12; e [CPI do Crime Organizado](/posts/2026-04-14-cpi-do-crime-organizado-encerra-trabalhos-sem-relatorio-final-aprovado-segunda-cpmicpi-do-/) (14/04/2026), com relatório rejeitado por 6×4.
 
 → *Aprofunde: [Paralelos — 4 Operações Anticorrupção](https://gosurf.site/paralelos) · [0 × 0 — A Janela Fechada](https://gosurf.site/zero-x-zero)*
 
@@ -133,11 +143,13 @@ O crime organizado em fase avançada não precisa derrubar o governo — só pre
 
 ---
 
-### P10 — Infraestrutura de serviço compartilhada *(novo 2026)*
+### P10 — Infraestrutura de serviço compartilhada *(padrão autônomo desde jul/2026)*
 
-A hipótese mais perturbadora do painel: **a mesma arquitetura jurídico-financeira** — fundos em camadas, offshores Delaware/Cayman/Bahamas, assessoria especializada — serve simultaneamente à cleptocracia política e à narcocleptocracia cultural. Não são dois sistemas paralelos com ocasionais pontos de contato. É uma **infraestrutura de serviço contratável** por qualquer organização com escala suficiente.
+O que começou como a hipótese mais perturbadora do painel foi [promovido a padrão autônomo](/posts/2026-07-16-p10-promovido-a-padrao-autonomo-infraestrutura-de-servico-compartilhada-com-dois-nos-verif/) em julho de 2026: **a mesma arquitetura jurídico-financeira** — fundos em camadas, offshores Delaware/Cayman/Bahamas, assessoria especializada — serve simultaneamente à cleptocracia política e à narcocleptocracia cultural. Não são dois sistemas paralelos com ocasionais pontos de contato. É uma **infraestrutura de serviço contratável** por qualquer organização com escala suficiente.
 
 A cadeia documentada (ICL Notícias, março/2026): **Oliver Ortiz** [tráfico Colômbia → Oceania/Europa] → **Grupo Aquilla/Sefer** [fundo] → **Benjamim Botelho** [ex-Banco Garantia, dupla nacionalidade PT/BR, Lisboa] → **Banco Master/Vorcaro** → **REAG** [40+ fundos, R$ 30 bilhões] → **PCC**. Botelho aparece em quatro dos cinco nós do grafo dual; abriu empresa nas Bahamas nove dias após a liquidação do Master.
+
+A promoção se apoiou em dois nós com corroboração múltipla no ecossistema Master/Reag: a **estruturação de fundos** (Reag/CBSF) e a **camada de auditoria**. KPMG, PwC, EY e Crowe [emitiram pareceres sem ressalvas](/posts/2026-01-25-reportagem-documenta-pareceres-sem-ressalvas-de-quatro-auditorias-globais-sobre-balancos-f/) sobre balanços que continham dezenas de bilhões em ativos depois revelados fictícios. A chancela formal converte ativo suspeito em ativo captável; dolo individual não é requisito do padrão.
 
 A pergunta em aberto que o próprio painel formaliza: Aquilla/Sefer ou fundos ligados a Botelho têm participação em gravadoras ou apostas que aparecem na Narco Fluxo? Se sim, o grafo fecha.
 
@@ -149,7 +161,7 @@ A pergunta em aberto que o próprio painel formaliza: Aquilla/Sefer ou fundos li
 
 P1 a P10 documentam como o sistema de captura **protege** a extração depois que ela ocorre. P11 documenta como o sistema macroeconômico **gera** a condição que torna a extração necessária e contínua — a pobreza não é falha colateral, é **insumo do modelo**.
 
-O loop em seis passos:
+O loop em seis passos (valores de maio de 2026, não atualizados nesta revisão):
 
 1. **Selic 14,75% a.a.** → destrói investimento produtivo (FBCF/PIB em 16,5% — mínimo histórico)
 2. **Desindustrialização** → elimina empregos abaixo da taxa de crescimento da força de trabalho
@@ -166,28 +178,50 @@ P11 é a condição de existência de P5, P7 e P8. Sem dependência estrutural d
 
 ---
 
-### P12 — Paywall Existencial / Captura Cognitiva de Mercado *(novo 2026)*
+### P12 — Assimetria de Capacidade Analítica *(formalizado jul/2026)*
 
-P1 a P11 documentam como o sistema captura o **fluxo de recursos**. P12 documenta como o mesmo sistema captura o **fluxo de informação necessária para perceber a captura** — o insumo cognitivo que permitiria ao cidadão médio reconhecer P1–P11 em tempo real.
+P1 a P11 documentam como o sistema captura o **fluxo de recursos**. P12 documenta uma captura mais silenciosa: a do **custo de entender** o que está acontecendo. O dado é público; processá-lo, não.
 
-O mecanismo opera em duas camadas. Na camada de mercado, o acesso a jornalismo investigativo, dados judiciais estruturados e análise técnica de qualidade está crescentemente atrás de paywalls — não por má-fé editorial, mas porque o modelo de negócio do jornalismo de qualidade colapsou e o paywall é a única âncora de receita restante. O efeito estrutural, independente da intenção, é que a capacidade de monitorar P1–P11 em tempo real se torna um bem de consumo de elite, exatamente como o acesso a advocacia especializada o é desde sempre. O cidadão sem renda para assinaturas múltiplas fica dependente de resumos gratuitos, redes sociais e — cada vez mais — de modelos de IA, o que reintroduz o risco de P4b (both-sidesism funcional) numa nova camada: se o modelo trata o mecanismo documentado como "uma entre várias interpretações", a captura cognitiva se completa sem que nenhum ator precise agir de má-fé.
+A formulação canônica ([T-223](/posts/2026-07-16-p12-b-instanciado-como-assimetria-de-capacidade-analitica-camada-oficial-aberta-tse-camada/)) separa duas camadas. A **transparência formal** existe: o Portal de Dados Abertos do TSE e o DivulgaCandContas publicam candidaturas, prestação de contas, doações e microdados históricos, de graça e sem cadastro (Resolução TSE 23.751/2026). A **opacidade funcional** também existe: transformar esse insumo bruto em inteligência acionável exige equipe, software e tempo. Quem tem orçamento compra a análise pronta; quem não tem, fica com o dado cru que não consegue ler.
 
-**P12-B — Paywall Eleitoral** é a instância mais grave e mais bem documentada no corpus até o momento: o estudo técnico de bloqueio de internet no Brasil (IDs 1590–1594, sincronizados em jun/2026) identificou ~46.000 sites bloqueados sob convênio Anatel/Ministério da Fazenda, dos quais 18.000 domínios têm potencial de derrubar colateralmente 250 milhões de domínios por overblocking técnico. A aderência das operadoras às ordens varia entre 3% e 90% — apenas 15% das ordens são cumpridas de forma consistente — e a própria Anatel confirmou que **não avalia nem monitora** quais domínios estão bloqueados. Em ano eleitoral (2026), o mesmo aparato de bloqueio apresenta variação seletiva por horário e tipo de conteúdo (ID 1594) — um padrão que, se confirmado como direcionado, classificaria como P12-B pleno: paywall de acesso à informação eleitoral operado por infraestrutura técnica opaca, sem supervisão e sem possibilidade de auditoria externa em tempo real.
+**P12-B — Paywall Eleitoral** é a instância verificada. Duas plataformas privadas vendem inteligência eleitoral construída sobre dado público do TSE: a PollingData (previsões gratuitas; microdados, APIs e relatórios por assinatura; 478 pesquisas de 121 institutos processadas no ciclo 2026, segundo os termos da própria plataforma) e a Politique (consulta comparativa por assinatura). Vender análise sobre dado público é atividade de mercado legítima, e nenhuma das duas é acusada de irregularidade. O padrão não é o ilícito, é a **assimetria de capacidade**: campanhas ricas leem o eleitorado em tempo real; candidaturas pequenas e cidadãos, não.
 
-**Distinção de P03 e P06:** P03 é captura do ponto de decisão judicial; P06 é exaustão por volume. P12 é diferente dos dois — não bloqueia a decisão nem satura a atenção, **encarece o acesso ao dado bruto** necessário para que qualquer decisão ou atenção seja informada. Os três padrões podem coexistir no mesmo evento sem se sobreporem funcionalmente.
+O mesmo raciocínio vale para o jornalismo investigativo atrás de paywall e para o cidadão que, sem assinaturas, depende de resumos gratuitos e de modelos de IA. Isso reabre o risco de **P4b** numa nova camada: se o modelo trata o mecanismo documentado como "uma entre várias interpretações", a captura cognitiva se completa sem que ninguém aja de má-fé.
 
-**Lacuna explícita:** diferente de P9, P10 e P11 (que têm 3+ instâncias documentadas antes da formalização), P12 tem hoje uma única cadeia robusta de evidência (IDs 1590–1594) sustentando P12-B. P12 "puro" — a tese de mercado sobre paywalls jornalísticos como captura cognitiva geral, sem o componente eleitoral — permanece como hipótese estrutural ainda não testada contra dados de assinaturas, tráfego ou cobertura comparada pré/pós-paywall em veículos brasileiros. Registrar como padrão formal agora, com uma instância confirmada (P12-B) e uma tese aberta (P12 geral), é mais honesto metodologicamente do que aguardar acúmulo de casos antes de nomear o mecanismo — mas o rigor do corpus exige declarar isso, não escondê-lo.
+**O que P12 não é:** o bloqueio de cerca de 46 mil sites sob convênio Anatel/Ministério da Fazenda (IDs 1590–1594) e o filtro de candidatos no algoritmo do X (ID 1857) foram registrados no corpus com a tag P12-B, mas descrevem restrição de **acesso**, não de **capacidade analítica**. Esses casos estão em revisão taxonômica. Também foi retirada a tag P12-B de quatro decisões judiciais sobre os Bolsonaro (IDs 1614, 1618, 1619, 1621); o mecanismo delas, medidas processuais cujo efeito principal recai sobre a campanha, está registrado como candidato a padrão.
 
-→ *Aprofunde: [Relato técnico de bloqueio seletivo — ano eleitoral 2026](https://lawfare-timeline.vercel.app/posts/2026-06-15-relato-tecnico-de-bloqueio-seletivo-por-horario-e-conteudo-nas-operadoras-brasileiras-ano-/) · IDs 1590–1594 (lawfare.json)*
+**Lacunas declaradas:** os preços e condições de licenciamento B2B não são públicos, então não se mede se a assimetria é marginal ou excludente; e não se sabe se candidaturas de baixo orçamento têm alternativa gratuita equivalente (universidades, jornalismo de dados aberto).
+
+→ *Aprofunde: [T-223 · P12-B instanciado como assimetria de capacidade analítica](/posts/2026-07-16-p12-b-instanciado-como-assimetria-de-capacidade-analitica-camada-oficial-aberta-tse-camada/)*
+
+---
+
+### P13 — Porta Giratória *(promovido ago/2026)*
+
+P5 documenta o recurso público sendo capturado. P13 documenta a **autoridade sobre esse recurso** sendo capturada: quem decidiu sobre um setor passa, ao sair do cargo, a servir ao agente que se beneficiou da decisão. A extração ocorre em dois níveis, o dinheiro e a decisão sobre o dinheiro.
+
+As âncoras atravessam governos de orientações distintas:
+
+- **Baptista Júnior**, comandante da Aeronáutica (2021–2023), conduziu em 2022 a compra de dois Airbus A330 com requisitos que excluíram os concorrentes; em novembro de 2023 assumiu consultoria na Airbus. Os jatos seguem sem a conversão para reabastecimento prevista (ID 1859).
+- **AEL Sistemas** (Elbit/Embraer) contratou o filho do comandante e deu assento em conselho consultivo a um brigadeiro da ativa (IDs 1860–1861).
+- **Campos Neto** presidiu o Banco Central até 31/12/2024 e assumiu a vice-presidência do conselho do Nubank no primeiro dia após o fim da quarentena de seis meses (ID 1862).
+- **Fábio Faria**, ministro das Comunicações, autorizou na véspera de deixar o cargo a captação de R$ 2,5 bilhões pela V.tal, cujo principal acionista é o BTG; assumiu relações institucionais do BTG com a quarentena **dispensada pela Comissão de Ética** (ID 1863).
+- **Dimensão agregada:** dos R$ 308 milhões pagos pela União em 2022 a empresas com militares no quadro societário, 67% saíram dos próprios órgãos militares (ID 1864).
+
+O achado transversal é que **a norma não faltava** em nenhum caso: Lei 12.813/2013, Lei 14.133/2021, quarentena de seis meses, Estatuto dos Militares. O padrão persiste por ausência de execução, e no caso Faria foi o próprio órgão de controle que removeu a barreira.
+
+**Lacunas declaradas:** não há contraexemplo documentado de quarentena que tenha efetivamente bloqueado uma contratação, e nenhum caso de aplicação do dispositivo penal da Lei 14.133/2021 sobre uso posterior de informação privilegiada.
+
+→ *Aprofunde: [T-254 · P13 promovido a padrão: Porta Giratória](/posts/2026-08-18-t-254-p13-porta-giratoria/)*
 
 ---
 
 ## O que a matriz P × Ops confirma
 
-O dashboard usa três estados: confirmado com fonte primária, evidência indireta ou risco, e não documentado. Dois destaques que o painel salienta:
+O dashboard usa três estados: confirmado com fonte primária, evidência indireta ou risco, e não documentado. Três destaques que o painel salientava em maio de 2026, antes de P12 e P13 entrarem no catálogo:
 
 - **Narco Fluxo** é a primeira operação no recorte a carregar **P7 e P9** como padrões primários simultâneos e a inserir **P10** no universo da narcocleptocracia cultural.
-- O **PCC** é o único ator com **confirmação plena nos doze padrões** — o único que opera em todas as camadas do sistema simultaneamente.
+- O **PCC** aparecia como o único ator com confirmação plena em todos os padrões então mapeados. A afirmação é do painel e não foi recalculada pelo corpus; não vale para P13, que não tem instância envolvendo o PCC.
 - **Sem Desconto** e **Prisão Econômica** são os primeiros casos a confirmar **P11** como padrão primário.
 
 Para leitores que preferem verificação linha a linha, a matriz interativa completa com heatmap e estado por operação está disponível no painel: [gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
@@ -271,7 +305,55 @@ O valor analítico das lacunas é maior que o dos fatos confirmados: elas indica
 
 ---
 
+## Atualização 29/11/2026 — o que o corpus mostra {#atualizacao-2026-11-29}
+
+**O que mudou neste texto:** P12 passou a seguir a definição canônica (assimetria de capacidade analítica, T-223); entraram P13 (porta giratória) e P6-B (encerramento sem relatório); P10 deixou de ser hipótese; o INQ 4.781 e o Compliance Zero foram atualizados; os números do painel e os dados macroeconômicos do P11 ganharam data.
+
+**Frequência dos padrões no corpus.** Contagem pelas tags das 2.022 entradas do `lawfare.json` em 29/11/2026, já com a varredura de penduricalhos (IDs 2050–2061) e com as 74 entradas de penduricalhos de 2023–2026 que estavam sem padrão marcadas a partir do conteúdo. Os subpadrões entram na linha do padrão-mãe (P3-A e P3-B em P3, P5-B em P5, P6-B em P6, P1-B em P1, P12-B em P12) e cada entrada conta uma vez por linha. O cálculo é reproduzível com `python tools/count_patterns.py --markdown`.
+
+| Padrão | Entradas | Em 2026 |
+|---|---|---|
+| P5 · recurso público | 216 | 72 |
+| P3 · captura judicial | 80 | 45 |
+| P2 · inversão / retaliação | 67 | 38 |
+| P11 · loop de extração | 112 | 36 |
+| P6 · silêncio e prescrição | 53 | 24 |
+| P10 · infraestrutura compartilhada | 93 | 22 |
+| P4b · both-sidesism | 43 | 21 |
+| P4 · narrativa | 43 | 18 |
+| P9 · captura cultural | 30 | 14 |
+| P8 · fintechs | 30 | 13 |
+| P1 · anulação processual | 30 | 8 |
+| P7 · captura transgeracional | 17 | 8 |
+| P12 · capacidade analítica | 4 | 3 |
+| P13 · porta giratória | 6 | 0 |
+
+Uma primeira contagem, feita só com as tags existentes, dava **P5, P3 e P2** como os padrões dominantes de 2026: o eixo STF–Banco Master–INQ 4.781. Ela subestimava um quarto eixo. Das 23 entradas de penduricalhos de 2026, só 3 tinham tag de padrão; o corpus também não registrava nada do tema depois de 08/08/2026, nem o que ocorreu fora do Judiciário. Corrigidas as duas lacunas, **P11 passa de 14 para 36 entradas em 2026** e P5 de 55 para 72. No corpus inteiro, P11 vai de 26 para 112 entradas e se torna o segundo padrão mais frequente, atrás apenas de P5 (216). Os penduricalhos registrados desde 2023 são a instância mais numerosa do loop de extração no corpus: auxílios, licenças indenizáveis, supersalários em tribunais de contas e na Justiça Militar, viagens em aviões da FAB.
+
+O retrato de 2026 fica assim: **o sistema capturado não é só protegido (P3, P2), é pago (P5, P11)**. E é pago justamente às instâncias que deveriam conter a despesa:
+
+- **STF:** limita os penduricalhos em março, flexibiliza em junho e manda devolver em sete tribunais em agosto. Isentou do arcabouço fiscal as receitas próprias dos tribunais e do MPU.
+- **Congresso:** aprova R$ 790 milhões para os próprios servidores, com licença indenizável que furaria o teto.
+- **TCU:** cria por portaria uma gratificação "indenizatória" para escapar do teto e do IR, e decide por 8 a 1, contra a própria área técnica, que chefias ficam fora do teto.
+- **Ministérios Públicos:** dobram a remuneração média na janela entre a decisão do STF e a regulamentação.
+- **TCE-RJ:** paga quase R$ 3 milhões a um conselheiro em um mês.
+- **Conta pedida ao Tesouro:** R$ 533 milhões em crédito extra.
+
+O custo agregado citado pela sociedade civil foi de **R$ 24,3 bilhões acima do teto em 2025**, cerca de 39% do déficit primário (ID 2058).
+
+**O que a contagem ainda não mede.** Só **492 das 2.022 entradas** (24%) têm tag de padrão; em 2026 são 204 de 306 (67%). Categorias inteiras seguem sem marcação: escândalos (325 de 364 sem tag), lawfare (244 de 261), dossiê (139 de 139), STF (103 de 191), decano (97 de 97), operações (93 de 128), indecoro (91 de 91) e extravagância (58 de 58). A tabela mostra o que já foi classificado, não a distribuição real dos padrões no material catalogado: qualquer ranking entre padrões vale só para a parte marcada. A linha de P12 já reflete a retirada da tag de quatro entradas.
+
+**Candidatos em observação**, ainda sem formalização (exigem três instâncias-âncora independentes):
+
+- **P1-B** — tráfico privilegiado aplicado a grandes quantidades de droga (IDs 1804–1809).
+- **P3-B** — monocrática que suspende *ad personam* a eficácia de norma geral (EP 72/DF; plenário virtual 04–15/12/2026).
+- **P5-B** — bloqueio patrimonial de terceiro sem processo próprio (IDs 1937, 1938, 1973).
+- **P11-B** — autorremuneração dos órgãos de controle: restrição, burla, liberação parcial e nova burla, com o controlador entre os beneficiados. Proposto no [T-226](/posts/2026-07-06-o-ciclo-do-penduricalho-restricao-burla-e-autolegitimacao-mar-jul2026/) para o Judiciário; em 2026 apareceu também no TCU, no Legislativo, nos MPs e no TCE-RJ (IDs 1633, 1634, 2051–2057, 2060).
+- **Interferência processual no calendário eleitoral** — medidas contra candidatos cujo efeito principal recai sobre a campanha (IDs 1614, 1616, 1618, 1619, 1621).
+
+---
+
 *Fontes primárias: PF, COAF, Receita Federal, CVM, CNJ, STF. Cruzamento analítico via ICL Notícias, GAECO-SP, FBSP 2025.*  
 *Dossiê interativo completo com matriz PxOPS, grafo dual e SVG de nexo: [gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard)*  
 *Linha do tempo integral: [lawfare-timeline.vercel.app](https://lawfare-timeline.vercel.app)*  
-*Metadados: Matriz de Indulgência Sistêmica v3.1 · Mestre de Padrões 2026 · CC0 1.0 Universal — Domínio Público.*
+*Metadados: Matriz de Indulgência Sistêmica v3.1 · Mestre de Padrões 2026 · revisado em 2026-11-29 contra METHODOLOGY.md v2.5 · CC0 1.0 Universal — Domínio Público.*

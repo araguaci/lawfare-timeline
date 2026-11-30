@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Brazil-supersalario-penduricalho
-tags: ['servidor', 'brasil']
+tags: ['servidor', 'brasil', 'p05', 'p11']
 ---
 
 # Elite Dos Servidores: R$20 Bi Em Supersalários Em 6 Anos - 62% de valores acima do teto de penduricalhos - Concessão de Penduricalho

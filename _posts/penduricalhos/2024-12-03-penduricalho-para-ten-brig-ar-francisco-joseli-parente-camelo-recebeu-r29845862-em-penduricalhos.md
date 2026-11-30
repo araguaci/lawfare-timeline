@@ -7,7 +7,7 @@ image:
 article_id: 20241203
 description: >
   2024-12-03-Brazil-supersalario-penduricalho
-tags: ['juiz', 'militar']
+tags: ['juiz', 'militar', 'p05', 'p11']
 ---
 
 # Penduricalho Para Ten Brig Ar Francisco Joseli Parente Camelo - Recebeu R$298.458,62 em penduricalhos - Concessão de Penduricalho

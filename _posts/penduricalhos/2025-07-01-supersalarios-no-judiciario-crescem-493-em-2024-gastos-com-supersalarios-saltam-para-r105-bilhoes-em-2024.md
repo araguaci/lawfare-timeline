@@ -7,7 +7,7 @@ image:
 article_id: 20250701
 description: >
   2025-07-01-Brazil-supersalario-penduricalho
-tags: ['magistrado', 'brasil']
+tags: ['magistrado', 'brasil', 'p05', 'p11']
 ---
 
 # Supersalários No Judiciário Crescem 49,3% Em 2024 - Gastos com supersalários saltam para R$10,5 bilhões em 2024 - Concessão de Penduricalho

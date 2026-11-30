@@ -5,7 +5,8 @@ title: "T-271 · Sete de Onze: o retrato estrutural do STF na crise Banco Master
 description: "Sete dos onze ministros do STF com vínculo documentado a Daniel Vorcaro/Banco Master. Nenhuma autodeclaração espontânea de impedimento. Síntese do eixo Judic..."
 date: 2026-09-17T12:00:00-03:00
 image:
-  path: "/assets/solid/book-open.svg"
+  path: "/assets/img/estudos/sete-de-onze-stf-banco-master-frontmatter-hero.webp"
+  alt: "Plenário do STF com 11 cadeiras: 7 com vínculo documentado a Vorcaro/Banco Master (Moraes, Toffoli, Lewandowski, Mendonça confirmados; Nunes Marques e Fux contestados; Gilmar sem voto a favor) e 4 sem vínculo revelado (Fachin, Dino, Zanin, Cármen Lúcia)"
 tags: ["estudo", "lawfare", "p02", "p03", "p05", "p07", "p10", "sete-de-onze-stf-banco-master"]
 categories: estudos
 mermaid: false

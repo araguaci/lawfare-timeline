@@ -7,7 +7,7 @@ image:
 article_id: 20241205
 description: >
   2024-12-05-Brazil-supersalario-bonus
-tags: ['juiz', 'trabalho']
+tags: ['juiz', 'trabalho', 'p05', 'p11']
 ---
 
 # Supersalário Para Maurício José Godinho Delgado - Recebeu R$641.417 em bônus - Concessão de Penduricalho

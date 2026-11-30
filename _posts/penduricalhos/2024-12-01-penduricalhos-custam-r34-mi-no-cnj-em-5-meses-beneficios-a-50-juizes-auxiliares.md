@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Brazil-penduricalho-supersalario
-tags: ['juiz', 'brasil']
+tags: ['juiz', 'brasil', 'p05', 'p11']
 ---
 
 # Penduricalhos Custam R$3,4 Mi No Cnj Em 5 Meses - Benefícios a 50 juízes auxiliares - Concessão de Penduricalho
