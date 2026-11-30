@@ -4,7 +4,7 @@ title: "PL 2.780/2024 aguarda votação de urgência no Senado; especialista já
 description: "Após aprovação na Câmara, o PL 2.780/2024 é autuado no Senado Federal. A senadora Roberta Acioly requer tramitação conjunta com o PL 2.210/2021; requerimento de urgência (nº 506/2026) aguarda inclusão..."
 date: 2026-07-06
 image: /assets/img/dragao-onca-pl2780.webp
-tags: ["ato_legislativo", "2026", "brasil-federal"]
+tags: ["ato_legislativo", "2026", "brasil-federal", "sem-padrao"]
 categories: dragao-onca
 timeline_id: 1712
 status: em_andamento

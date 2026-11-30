@@ -4,7 +4,7 @@ title: "Comissão de Inteligência do Senado dos EUA aprova Intelligence Authori
 description: "O projeto de Lei de Autorização de Inteligência para o ano fiscal de 2026 (S.2342), proposto pelo senador Tom Cotton (R-Arkansas), presidente da Comissão de ..."
 date: 2025-08-14T12:00:00.000Z
 image: /assets/img/dragao-onca.webp
-tags: ["dragao-onca", "china", "eua", "agro", "inteligencia", "suntzu"]
+tags: ["dragao-onca", "china", "eua", "agro", "inteligencia", "suntzu", "sem-padrao"]
 categories: dragao-onca
 timeline_id: 2028
 status: documentado

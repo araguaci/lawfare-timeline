@@ -4,7 +4,7 @@ title: "COP30 é realizada em Belém com mais de 55 mil participantes; incêndio
 description: "A 30ª Conferência do Clima da ONU ocorre em Belém entre 10 e 21 de novembro de 2025, reunindo mais de 55 mil participantes — a maior COP já realizada. Um incêndio no local do evento interrompe tempora..."
 date: 2025-11-10
 image: /assets/img/dragao-onca-para.webp
-tags: ["incidente_diplomatico", "2025", "para"]
+tags: ["incidente_diplomatico", "2025", "para", "sem-padrao"]
 categories: dragao-onca
 timeline_id: 1662
 status: confirmado
