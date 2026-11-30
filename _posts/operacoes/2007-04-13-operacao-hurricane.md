@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20070413_Hurricane
 description: 2007-04-13-Rio de Janeiro, RJ-jogo ilegal-corrupção judicial
-tags: ['corrupcao', 'jogo-ilegal', 'corrupcao-judicial']
+tags: ['corrupcao', 'jogo-ilegal', 'corrupcao-judicial', 'sem-padrao']
 ---
 
 # Operação Hurricane - Exploração de jogos ilegais e corrupção judicial. - Corrupção

@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20130514_Ararath
 description: 2013-05-14-Cuiabá, MT-lavagem de dinheiro-corrupção
-tags: ['corrupcao', 'lavagem-de-dinheiro', 'corrupcao']
+tags: ['corrupcao', 'lavagem-de-dinheiro', 'corrupcao', 'sem-padrao']
 ---
 
 # Operação Ararath - Corrupção e lavagem em MT. - Corrupção

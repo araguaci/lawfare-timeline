@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20170317_CarneFraca
 description: 2017-03-17-Curitiba, PR-fraude alimentar-corrupção
-tags: ['fraude', 'fraude-alimentar', 'corrupcao']
+tags: ['fraude', 'fraude-alimentar', 'corrupcao', 'sem-padrao']
 ---
 
 # Operação Carne Fraca - Fraudes na inspeção de carnes. - Fraude

@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20200507_MercadoresCaos
 description: 2020-05-07-Rio de Janeiro, RJ-fraude saúde-pandemia
-tags: ['fraude', 'fraude-saude', 'pandemia']
+tags: ['fraude', 'fraude-saude', 'pandemia', 'p05']
 ---
 
 # Operação Mercadores Do Caos - Desvios em compras de respiradores durante pandemia. - Fraude

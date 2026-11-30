@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 19900101_DiamanteNegro
 description: 1990-01-01-Roraima, RR-garimpo ilegal-ambiental
-tags: ['ambiental', 'garimpo-ilegal', 'ambiental']
+tags: ['ambiental', 'garimpo-ilegal', 'ambiental', 'sem-padrao']
 ---
 
 # Operação Diamante Negro - Combate a garimpo ilegal de diamantes. - Ambiental

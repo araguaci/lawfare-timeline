@@ -4,7 +4,7 @@ description: "As 17.000 DIs envolvem mercadorias importadas de outros países. A
 date: 2026-04-28T12:00:00.000Z
 image:
   path: "/assets/solid/flag.svg"
-tags: ['operacoes', 'mare-liberum', 'mlat', 'cooperação-internacional', 'fcpa', 'dimensão-internacional', 'lacuna']
+tags: ['operacoes', 'mare-liberum', 'mlat', 'cooperação-internacional', 'fcpa', 'dimensão-internacional', 'lacuna', 'sem-padrao']
 categories: operacoes
 timeline_id: 160
 source_data: lawfare-mare-liberum-timeline.json

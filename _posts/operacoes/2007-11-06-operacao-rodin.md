@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20071106_Rodin
 description: 2007-11-06-Porto Alegre, RS-fraude DETRAN-corrupção
-tags: ['corrupcao', 'fraude-detran', 'corrupcao']
+tags: ['corrupcao', 'fraude-detran', 'corrupcao', 'p05']
 ---
 
 # Operação Rodin - Fraudes no DETRAN-RS. - Corrupção

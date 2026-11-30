@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20031126_PragadoEgito
 description: 2003-11-26-Brasília, DF-fraude turismo-corrupção
-tags: ['corrupcao', 'fraude-turismo', 'corrupcao']
+tags: ['corrupcao', 'fraude-turismo', 'corrupcao', 'p05']
 ---
 
 # Operação Praga Do Egito - Fraudes no Ministério do Turismo. - Corrupção

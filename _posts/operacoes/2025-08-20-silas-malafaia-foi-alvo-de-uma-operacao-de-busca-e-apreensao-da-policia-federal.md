@@ -4,7 +4,7 @@ description: ""
 date: 2025-08-20T10:49:38.778Z
 image: 
   path: "/assets/solid/gavel.svg"
-tags: ['lawfare', justica, 'silas-malafaia', soberania, 'perseguicao-politica']
+tags: ['lawfare', justica, 'silas-malafaia', soberania, 'perseguicao-politica', 'p03', 'p02']
 categories: [lawfare]
 ---
 

@@ -4,7 +4,7 @@ description: "Daniel Vorcaro adquiriu participação de aproximadamente 50% na I
 date: 2024-01-01T12:00:00.000Z
 image:
   path: "/assets/solid/bullseye.svg"
-tags: ["itaminas", "vorcaro", "zema", "copasa", "passalio", "privatizacao", "inhotim", "bernardo-paz", "mina-jangada", "brumadinho", "feam", "operacao-rejeito"]
+tags: ["itaminas", "vorcaro", "zema", "copasa", "passalio", "privatizacao", "inhotim", "bernardo-paz", "mina-jangada", "brumadinho", "feam", "operacao-rejeito", "sem-padrao"]
 categories: operacoes
 permalink: /posts/2024-01-01-vorcaro-comprou-50-da-itaminas-em-2024-e-vendeu-por-r-700-mi-dias-antes-de-ser-preso-zema-/
 id_corpus: "1550"

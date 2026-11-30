@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20160602_Saqueador
 description: 2016-06-02-Rio de Janeiro, RJ-lavagem de dinheiro-fraude contratos
-tags: ['corrupcao', 'lavagem-de-dinheiro', 'fraude-contratos']
+tags: ['corrupcao', 'lavagem-de-dinheiro', 'fraude-contratos', 'sem-padrao']
 ---
 
 # Operação Saqueador - Lavagem de dinheiro via Delta Construções. - Corrupção

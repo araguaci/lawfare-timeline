@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20200526_Placebo
 description: 2020-05-26-Rio de Janeiro, RJ-fraude pandemia-corrupção
-tags: ['corrupcao', 'fraude-pandemia', 'corrupcao']
+tags: ['corrupcao', 'fraude-pandemia', 'corrupcao', 'p05']
 ---
 
 # Operação Placebo - Fraudes em contratos COVID no RJ. - Corrupção

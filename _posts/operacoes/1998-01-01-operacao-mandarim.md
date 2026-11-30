@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 19980101_Mandarim
 description: 1998-01-01-São Paulo, SP-contrabando-crime organizado
-tags: ['crime-organizado', 'contrabando', 'crime-organizado']
+tags: ['crime-organizado', 'contrabando', 'crime-organizado', 'sem-padrao']
 ---
 
 # Operação Mandarim - Combate a máfia chinesa no contrabando. - Crime Organizado

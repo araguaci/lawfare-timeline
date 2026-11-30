@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 19920101_Colombia
 description: 1992-01-01-Rio de Janeiro, RJ-narcotráfico-crime organizado
-tags: ['narcotrafico', 'narcotrafico', 'crime-organizado']
+tags: ['narcotrafico', 'narcotrafico', 'crime-organizado', 'sem-padrao']
 ---
 
 # Operação Colômbia - Combate ao narcotráfico ligado a cartéis colombianos no Brasil. - Narcotráfico

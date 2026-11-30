@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20090325_CasteloAreia
 description: 2009-03-25-São Paulo, SP-corrupção construção-doações ilegais
-tags: ['corrupcao', 'corrupcao-construcao', 'doacoes-ilegais']
+tags: ['corrupcao', 'corrupcao-construcao', 'doacoes-ilegais', 'p01', 'p06']
 ---
 
 # Operação Castelo De Areia - Corrupção na Camargo Corrêa. - Corrupção

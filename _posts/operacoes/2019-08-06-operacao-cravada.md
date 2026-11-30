@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20190806_Cravada
 description: 2019-08-06-Porto Alegre, RS-corrupção contratos-fraude
-tags: ['corrupcao', 'corrupcao-contratos', 'fraude']
+tags: ['corrupcao', 'corrupcao-contratos', 'fraude', 'p05']
 ---
 
 # Operação Cravada - Corrupção em contratos RS. - Corrupção

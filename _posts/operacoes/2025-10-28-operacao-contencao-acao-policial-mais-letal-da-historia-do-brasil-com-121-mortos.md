@@ -4,7 +4,7 @@ description: "Operação policial nos complexos da Penha e do Alemão resulta em
 date: 2025-10-28T08:00:00.000Z
 image:
   path: "/assets/solid/shield.svg"
-tags: ['operacoes', 'violencia-policial', 'comando-vermelho', 'rio-de-janeiro', 'indecoro', 'direitos-humanos']
+tags: ['operacoes', 'violencia-policial', 'comando-vermelho', 'rio-de-janeiro', 'indecoro', 'direitos-humanos', 'sem-padrao']
 categories: operacoes
 ---
 

@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20200909_TrisInIdem
 description: 2020-09-09-Rio de Janeiro, RJ-corrupção governamental-
-tags: ['corrupcao', 'corrupcao-governamental']
+tags: ['corrupcao', 'corrupcao-governamental', 'sem-padrao']
 ---
 
 # Operação Tris In Idem - Desdobramento corruption RJ. - Corrupção

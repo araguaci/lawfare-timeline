@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20030701_Banestado
 description: 2003-07-01-Foz do Iguaçu, PR-evasão de divisas-lavagem de dinheiro
-tags: ['lavagem-de-dinheiro', 'evasao-de-divisas', 'lavagem-de-dinheiro']
+tags: ['lavagem-de-dinheiro', 'evasao-de-divisas', 'lavagem-de-dinheiro', 'p10']
 permalink: /posts/2003-07-01-operacao-banestado/
 ---
 
