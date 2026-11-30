@@ -5,7 +5,7 @@ categories: tse
 description: > 
   "Instituto Vero recebeu US$250 mil da Open Society para projetos de direitos humanos e anti-desinformação, com implicações pré-eleições 2022."
 faicon: fa-handshake
-tags: ['liberdade-de-expressao', 'imparcialidade', 'seguranca-juridica', 'instituto-vero', 'felipe-neto', 'open-society-foundations', 'soros', 'financiamento-internacional']
+tags: ['liberdade-de-expressao', 'imparcialidade', 'seguranca-juridica', 'instituto-vero', 'felipe-neto', 'open-society-foundations', 'soros', 'financiamento-internacional', 'p09']
 image:
   path: "/assets/solid/handshake.svg"
 

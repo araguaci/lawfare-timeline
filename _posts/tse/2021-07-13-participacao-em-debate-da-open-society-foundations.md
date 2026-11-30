@@ -5,7 +5,7 @@ categories: tse
 description: > 
   "Felipe Neto debateu em evento da Open Society sobre liberdade de expressão, marcando conexão com entidade que financia Instituto Vero."
 faicon: fa-microphone
-tags: ['liberdade-de-expressao', 'liberdade-de-imprensa', 'separacao-de-poderes', 'instituto-vero', 'felipe-neto', 'open-society-foundations', 'soros', 'financiamento-internacional', 'debate']
+tags: ['liberdade-de-expressao', 'liberdade-de-imprensa', 'separacao-de-poderes', 'instituto-vero', 'felipe-neto', 'open-society-foundations', 'soros', 'financiamento-internacional', 'debate', 'sem-padrao']
 image:
   path: "/assets/solid/microphone.svg"
 

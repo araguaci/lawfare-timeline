@@ -5,7 +5,7 @@ categories: tse
 description: > 
   "Entre 2023 e 2024, o Instituto Vero de Felipe Neto recebeu R$170 mil da Embaixada dos EUA para combater desinformação, enquanto ele integrava grupos governamentais contra discurso de ódio e fazia campanha influenciadora nas eleições de 2022."
 faicon: fa-dollar-sign
-tags: ['liberdade-de-expressao', 'imparcialidade', 'seguranca-juridica', 'felipe-neto', 'instituto-vero', 'embaixada-dos-eua', 'usaid', 'desinformacao', 'financiamento-internacional']
+tags: ['liberdade-de-expressao', 'imparcialidade', 'seguranca-juridica', 'felipe-neto', 'instituto-vero', 'embaixada-dos-eua', 'usaid', 'desinformacao', 'financiamento-internacional', 'p09']
 image:
   path: "/assets/solid/dollar-sign.svg"
 
