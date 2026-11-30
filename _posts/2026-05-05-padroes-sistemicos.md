@@ -341,7 +341,7 @@ O retrato de 2026 fica assim: **o sistema capturado não é só protegido (P3, P
 
 O custo agregado citado pela sociedade civil foi de **R$ 24,3 bilhões acima do teto em 2025**, cerca de 39% do déficit primário (ID 2058).
 
-**O que a contagem ainda não mede.** **1.897 das 1.940 entradas** (98%) estão classificadas; 903 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, 294 de 306 (96%). Seguem sem classificação crime organizado transnacional (16), vazatoga (13), lawfare (4), governo (4), 5 entradas sem categoria e uma entrada sem título (id 1551).
+**O que a contagem ainda não mede.** **1.901 das 1.940 entradas** (98%) estão classificadas; 907 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, 294 de 306 (96%). Seguem sem classificação crime organizado transnacional (16), vazatoga (13), governo (4), 5 entradas sem categoria e uma entrada sem título (id 1551).
 
 **Categoria decano (Gilmar Mendes), classificada em 29/11/2026.** Das 97 entradas, 23 acionam padrão e 74 não:
 
@@ -445,6 +445,8 @@ Quebras de bancos privados, fraude contábil das Americanas, pirâmide e golpe c
 **Categoria geral, classificada em 30/11/2026.** Nenhuma das 21 entradas aciona padrão. Doze são textos de reflexão sem relação com o objeto do corpus (Carta do Chefe Seattle, Marco Aurélio, Os Quatro Compromissos, Sabedoria Viking) e nove são páginas de síntese que reúnem fatos já classificados. Registro em `_data/classificacao-padroes/geral-2026-11-30.json`.
 
 **Limpeza do corpus em 30/11/2026.** Saíram do `lawfare.json` 63 páginas de tópico (ids 1340–1402: 49 de STF, 8 de bancos, 4 de justiça e 2 de extravagância), com título como "Censura" ou "Toffoli", data 0001-01-01 e nenhum conteúdo, e 19 entradas de dossiê que a rodada de 29/11 deixara pendentes por evidência: 3 duplicatas com data errada da prisão de Roberto Jefferson e da condenação de Daniel Silveira, 6 fatos falsos ou sem lastro na fonte (entre eles uma prisão de Eduardo Bolsonaro e uma busca contra Geraldo Alckmin que não ocorreram) e 10 entradas sem fonte e com título genérico. Duas entradas de dossiê foram corrigidas: a de março de 2021 passa a registrar a conversão da prisão de Silveira em domiciliar, e a de setembro de 2024, o desbloqueio das contas do X e da Starlink. Nenhuma das removidas tinha padrão; as contagens por padrão não mudam. Listas em `_data/classificacao-padroes/stubs-removidos-2026-11-30.json` e `dossie-pendentes-2026-11-30.json`.
+
+**Pendentes de lawfare, classificadas em 30/11/2026.** As quatro entradas do estudo sobre cerca de 46 mil sites bloqueados na internet brasileira (ids 1590–1593: ordens majoritariamente sob sigilo, dano colateral potencial a 250 milhões de domínios, aderência de 3% a 90% das operadoras, Anatel sem avaliar nem monitorar o convênio com o Ministério da Fazenda) aguardavam a revisão do P12-B. Lidas pelo mecanismo, não são P12-B nem P12: o problema é o sigilo das ordens e a falta de controle de quem bloqueia, não o custo de analisar dado público. Também não são P3, porque a maior parte das ordens vem do convênio contra sites de apostas e de juízos diversos. Ficam `sem-padrao`; o bloqueio em massa sob sigilo e sem controle do regulador pode formar, com a id 1594, um candidato sem código. Registro em `_data/classificacao-padroes/lawfare-pendentes-2026-11-30.json`.
 
 **Candidatos em observação**, ainda sem formalização (exigem três instâncias-âncora independentes):
 

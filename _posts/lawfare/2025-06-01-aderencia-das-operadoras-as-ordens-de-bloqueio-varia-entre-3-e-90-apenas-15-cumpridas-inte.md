@@ -4,7 +4,7 @@ description: "Estudo analisa 6 provedores (regional RS, 2 nacionais, móvel, aca
 date: 2025-06-01T12:00:00.000Z
 image:
   path: "/assets/solid/weight-scale.svg"
-tags: ["lawfare", "bloqueio-internet", "operadoras", "aderencia", "cumprimento-judicial", "discricao-comercial"]
+tags: ["lawfare", "bloqueio-internet", "operadoras", "aderencia", "cumprimento-judicial", "discricao-comercial", "sem-padrao"]
 categories: lawfare
 permalink: /posts/2025-06-01-aderencia-das-operadoras-as-ordens-de-bloqueio-varia-entre-3-e-90-apenas-15-cumpridas-inte/
 id_corpus: "1592"

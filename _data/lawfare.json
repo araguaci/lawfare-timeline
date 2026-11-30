@@ -53618,7 +53618,8 @@
         "anatel",
         "operadoras",
         "transparencia",
-        "infraestrutura"
+        "infraestrutura",
+        "sem-padrao"
       ],
       "descricao": "Estudo técnico apresentado por Thiago Ayú, professor Pedro Marcos e Vinícius Anselmo (IETF/academia brasileira) documenta panorama das ordens de bloqueio na internet brasileira. 304 ordens analisadas entre dez/2022 e jun/2025. Estimativa de ~46.000 sites bloqueados simultaneamente, com crescimento acelerado a partir de 2024 (25–30 novas ordens/mês). Maioria das ordens emitidas sob sigilo — o próprio usuário não consegue distinguir bloqueio de falha técnica.",
       "relevancia": "alta",
@@ -53655,7 +53656,8 @@
         "efeito-colateral",
         "infraestrutura",
         "CDN",
-        "dano-colateral"
+        "dano-colateral",
+        "sem-padrao"
       ],
       "descricao": "Dados do estudo Ayú/Pedro Marcos: 18.245 domínios ativos em ordens de bloqueio têm potencial colateral de derrubar 250 milhões de outros domínios se implementados via filtragem de IP. Três ordens específicas com potencial colateral de 45 milhões, 51 milhões e 100 milhões de domínios. Pelo menos 123.000 domínios .br potencialmente afetados colateralmente. Causa: múltiplos domínios compartilham mesmo endereço IP em CDNs.",
       "relevancia": "alta",
@@ -53688,7 +53690,8 @@
         "operadoras",
         "aderencia",
         "cumprimento-judicial",
-        "discricao-comercial"
+        "discricao-comercial",
+        "sem-padrao"
       ],
       "descricao": "Estudo analisa 6 provedores (regional RS, 2 nacionais, móvel, acadêmico, satélite). Aderência às ordens de bloqueio varia entre 3% e 90% por provedor. Apenas ~15% das ordens são cumpridas integralmente. Hipótese dos pesquisadores: operadoras exercem discrição comercial, evitando bloquear serviços populares para não receber reclamações de clientes. Um provedor realiza 13.300 bloqueios por filtragem de IP (mais severo); outro, apenas 2.400. Os demais usam bloqueio de DNS — facilmente contornável.",
       "relevancia": "alta",
@@ -53723,7 +53726,8 @@
         "bloqueio-internet",
         "controle",
         "accountability",
-        "apostas"
+        "apostas",
+        "sem-padrao"
       ],
       "descricao": "Representante da Anatel (Superintendente de Fiscalização substituto) confirma publicamente durante apresentação do estudo: o convênio com o Ministério da Fazenda — que gera o maior volume de domínios bloqueados (sites de apostas) — opera sem avaliação pela Anatel dos domínios determinados para bloqueio e sem monitoramento de efetividade pela agência. Monitoramento fica a cargo do próprio Ministério da Fazenda.",
       "relevancia": "alta",
