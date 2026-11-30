@@ -4,7 +4,7 @@ title:  Brasil Refém Do Crime Organizado
 categories: impunidade
 article_id: 20230905
 description: 2023-09-05-Brasil-Crime Organizado-Facções
-tags: ['refem', 'expansao']
+tags: ['refem', 'expansao', 'sem-padrao']
 ---
 
 # Brasil Refém Do Crime Organizado - O Brasil e outros países são reféns do crime organizado. - Expansão Sem Punição

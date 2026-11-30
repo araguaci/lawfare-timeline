@@ -4,7 +4,7 @@ title:  Soltura De José Ivan Do Carmo De Brito
 categories: impunidade
 article_id: 20200401
 description: 2020-04-01-Brasil-Trafico Internacional-Homicídio
-tags: ['transferencia-penitenciaria', 'ameacas']
+tags: ['transferencia-penitenciaria', 'ameacas', 'p01', 'p03']
 ---
 
 # Soltura De José Ivan Do Carmo De Brito - José Ivan do Carmo de Brito, condenado por tráfico internacional, solto por Marco Aurélio. - Soltura Por Excesso De Prazo

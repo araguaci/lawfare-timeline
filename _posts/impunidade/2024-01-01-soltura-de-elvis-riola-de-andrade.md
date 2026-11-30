@@ -4,7 +4,7 @@ title:  Soltura De Elvis Riola De Andrade
 categories: impunidade
 article_id: 20240101
 description: 2024-01-01-São Paulo, SP-PCC-Homicídio
-tags: ['assassinato', 'agente-penitenciario']
+tags: ['assassinato', 'agente-penitenciario', 'p01']
 ---
 
 # Soltura De Elvis Riola De Andrade - Elvis Riola de Andrade, ligado ao PCC, solto por decisão do STJ. - Soltura Por Falta De Mandado

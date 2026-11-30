@@ -4,7 +4,7 @@ title:  Soltura Indevida De Leomar Oliveira Barbosa
 categories: impunidade
 article_id: 20181001
 description: 2018-10-01-Formosa, GO-Trafico de Drogas-Comando Vermelho
-tags: ['fernandinho-beira-mar', 'bolivia']
+tags: ['fernandinho-beira-mar', 'bolivia', 'sem-padrao']
 ---
 
 # Soltura Indevida De Leomar Oliveira Barbosa - Aliado de Fernandinho Beira-Mar solto indevidamente. - Soltura Indevida

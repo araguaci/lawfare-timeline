@@ -4,7 +4,7 @@ title:  Política Criminal Do Brasil
 categories: impunidade
 article_id: 20161220
 description: 2016-12-20-Brasil-Sistema Prisional-Crime Organizado
-tags: ['politica-criminal', 'desigualdades']
+tags: ['politica-criminal', 'desigualdades', 'sem-padrao']
 ---
 
 # Política Criminal Do Brasil - Política criminal e desigualdades no sistema prisional. - Exposição Ao Crime Organizado

@@ -4,7 +4,7 @@ title:  Anulação De Atos Da Lava Jato Contra Marcelo Odebrecht
 categories: impunidade
 article_id: 20240521
 description: 2024-05-21-Curitiba, PR-Corrupção-Lava Jato
-tags: ['delacao', 'provas-invalidas']
+tags: ['delacao', 'provas-invalidas', 'p01', 'p03']
 ---
 
 # Anulação De Atos Da Lava Jato Contra Marcelo Odebrecht - STF anula todos os atos da Lava Jato contra Marcelo Odebrecht. - Anulação De Atos Processuais

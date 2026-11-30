@@ -4,7 +4,7 @@ title:  Ministros Do Stj Concedem 18 Mil Habeas Corpus Em 2024
 categories: impunidade
 article_id: 20241201
 description: 2024-12-01-STJ-Trafico de Drogas-Habeas Corpus
-tags: ['inseguranca-juridica', 'tribunais-inferiores']
+tags: ['inseguranca-juridica', 'tribunais-inferiores', 'sem-padrao']
 ---
 
 # Ministros Do Stj Concedem 18 Mil Habeas Corpus Em 2024 - Ministros do STJ concedem 18 mil habeas corpus em 2024; metade envolve crime de tráfico de drogas. - Concessão De Habeas Corpus

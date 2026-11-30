@@ -4,7 +4,7 @@ title:  Polícia Procura 21 Criminosos Soltos Por Decisões De Marco Aurélio
 categories: impunidade
 article_id: 20201016
 description: 2020-10-16-Brasil-Crime Organizado-PCC
-tags: ['mandados-abertos', 'prisao-preventiva']
+tags: ['mandados-abertos', 'prisao-preventiva', 'p01', 'p03']
 ---
 
 # Polícia Procura 21 Criminosos Soltos Por Decisões De Marco Aurélio - Casos semelhantes ao de André do Rap, chefe do PCC; ministros firmaram entendimento nesta semana que fim do prazo de prisão preventiva não resulta em liberação automática do detento. - Solturas Por Fim De Prazo Preventivo

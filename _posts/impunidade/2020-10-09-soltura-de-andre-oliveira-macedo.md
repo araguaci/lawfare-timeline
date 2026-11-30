@@ -4,7 +4,7 @@ title:  Soltura De André Oliveira Macedo
 categories: impunidade
 article_id: 20201009
 description: 2020-10-09-São Paulo, SP-Trafico de Drogas-PCC
-tags: ['faccao-criminosa', 'porto-santos']
+tags: ['faccao-criminosa', 'porto-santos', 'p01', 'p03']
 ---
 
 # Soltura De André Oliveira Macedo - Ministro Marco Aurélio Mello determina soltura do traficante André do Rap. - Soltura

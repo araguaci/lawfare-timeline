@@ -4,7 +4,7 @@ title:  Breve História Da Delação No Brasil
 categories: impunidade
 article_id: 20001221
 description: 2000-12-21-Brasil-Corrupção-Crime Organizado
-tags: ['delacao', 'impunidade']
+tags: ['delacao', 'impunidade', 'sem-padrao']
 ---
 
 # Breve História Da Delação No Brasil - Clamor popular contra a impunidade levou a projetos de lei. - Projetos De Lei Favorecendo Delação

@@ -4,7 +4,7 @@ title:  As Letras E O Seu Ensino
 categories: impunidade
 article_id: 20060918
 description: 2006-09-18-Brasil-Impunidade-Educação
-tags: ['estetico', 'bakhtin']
+tags: ['estetico', 'bakhtin', 'sem-padrao']
 ---
 
 # As Letras E O Seu Ensino - Estudos sobre impunidade em contextos educacionais. - Análise Cultural

@@ -4,7 +4,7 @@ title:  Em Sete Anos, Justiça Libera Mais De 30 Bandidos Do Pcc
 categories: impunidade
 article_id: 20231124
 description: 2023-11-24-Brasil-PCC-Crime Organizado
-tags: ['liderancas', 'solturas']
+tags: ['liderancas', 'solturas', 'sem-padrao']
 ---
 
 # Em Sete Anos, Justiça Libera Mais De 30 Bandidos Do Pcc - Mais de 30 criminosos importantes do PCC deixaram presídios pela porta da frente. - Solturas Pela Porta Da Frente

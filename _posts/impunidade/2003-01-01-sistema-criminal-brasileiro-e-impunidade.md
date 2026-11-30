@@ -4,7 +4,7 @@ title:  Sistema Criminal Brasileiro E Impunidade
 categories: impunidade
 article_id: 20030101
 description: 2003-01-01-Brasil-Homicídio-Impunidade
-tags: ['sistema-falho', 'homicidas-confessos']
+tags: ['sistema-falho', 'homicidas-confessos', 'sem-padrao']
 ---
 
 # Sistema Criminal Brasileiro E Impunidade - Sistema criminal falho levando a impunidade. - Resposta Em Liberdade

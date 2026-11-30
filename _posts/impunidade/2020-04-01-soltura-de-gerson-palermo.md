@@ -4,7 +4,7 @@ title:  Soltura De Gerson Palermo
 categories: impunidade
 article_id: 20200401
 description: 2020-04-01-Mato Grosso do Sul-Trafico de Drogas-Organização Criminosa
-tags: ['alta-periculosidade', 'fuga']
+tags: ['alta-periculosidade', 'fuga', 'sem-padrao']
 ---
 
 # Soltura De Gerson Palermo - Desembargador concede habeas corpus para narcotraficante Gerson Palermo. - Habeas Corpus Para Prisão Domiciliar

@@ -4,7 +4,7 @@ description: "Sílvio da Silva, lutador apelidado \"Pantera\", permaneceu cerca 
 date: 2026-08-01T12:00:00.000Z
 image:
   path: "/assets/solid/circle-exclamation.svg"
-tags: ["impunidade"]
+tags: ["impunidade", "sem-padrao"]
 categories: impunidade
 permalink: /posts/2026-08-01-tjrj-nega-indenizacao-a-silvio-pantera-da-silva-por-2174-dias-presos-apos-condenacao-por-a/
 id_corpus: "1836"

@@ -4,7 +4,7 @@ description: "Ângelo Gustavo Pereira, conhecido como \"Gugu\", permaneceu cerca
 date: 2021-06-01T12:00:00.000Z
 image:
   path: "/assets/solid/circle-exclamation.svg"
-tags: ["impunidade"]
+tags: ["impunidade", "sem-padrao"]
 categories: impunidade
 permalink: /posts/2021-06-01-juiza-do-rj-nega-indenizacao-a-angelo-gugu-gustavo-pereira-preso-363-dias-com-reconhecimen/
 id_corpus: "1838"
