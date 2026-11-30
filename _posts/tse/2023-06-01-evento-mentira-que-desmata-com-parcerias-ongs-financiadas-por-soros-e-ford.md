@@ -5,7 +5,7 @@ categories: tse
 description: > 
   "Em junho de 2023, Felipe Neto promoveu evento na Câmara dos Deputados com Intervozes e COIAB, ONGs financiadas pela Open Society Foundations e Ford Foundation, focado em combater desinformação ambiental, com ligações indiretas a influências estrangeiras em pautas políticas brasileiras."
 faicon: fa-tree
-tags: ['liberdade-de-expressao', 'liberdade-de-imprensa', 'felipe-neto', 'instituto-vero', 'intervozes', 'coiab', 'open-society-foundations', 'ford-foundation', 'desinformacao', 'financiamento-internacional']
+tags: ['liberdade-de-expressao', 'liberdade-de-imprensa', 'felipe-neto', 'instituto-vero', 'intervozes', 'coiab', 'open-society-foundations', 'ford-foundation', 'desinformacao', 'financiamento-internacional', 'sem-padrao']
 image:
   path: "/assets/solid/tree.svg"
 

@@ -4,7 +4,7 @@ description: "Segundo reportagem publicada em 28/08/2026, uma portaria de 24/08/
 date: 2026-08-24T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["tse", "ev-alleged"]
+tags: ["tse", "ev-alleged", "sem-padrao"]
 categories: tse
 permalink: /posts/2026-08-24-servidor-de-carreira-que-votou-pela-absolvicao-de-machado-e-promovido-a-assistente-no-gabi/
 id_corpus: "1896"

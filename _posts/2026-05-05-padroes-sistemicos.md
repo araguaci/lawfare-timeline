@@ -309,19 +309,19 @@ O valor analítico das lacunas é maior que o dos fatos confirmados: elas indica
 
 **O que mudou neste texto:** P12 passou a seguir a definição canônica (assimetria de capacidade analítica, T-223); entraram P13 (porta giratória) e P6-B (encerramento sem relatório); P10 deixou de ser hipótese; o INQ 4.781 e o Compliance Zero foram atualizados; os números do painel e os dados macroeconômicos do P11 ganharam data.
 
-**Frequência dos padrões no corpus.** Contagem pelas tags das 2.022 entradas do `lawfare.json` em 29/11/2026, já com a varredura de penduricalhos (IDs 2050–2061), com as 74 entradas de penduricalhos de 2023–2026 que estavam sem padrão marcadas a partir do conteúdo e com as categorias decano (97 entradas), lawfare (244 entradas pendentes), dossiê (139 entradas), escândalos (325 entradas pendentes), STF (103 entradas pendentes), operações (93 entradas pendentes), indecoro (91 entradas), justiça (87 entradas pendentes), extravagância (58 entradas), impunidade (52 entradas pendentes) e crise diplomática (51 entradas pendentes) classificadas. Os subpadrões entram na linha do padrão-mãe (P3-A e P3-B em P3, P5-B em P5, P6-B em P6, P1-B em P1, P12-B em P12) e cada entrada conta uma vez por linha. O cálculo é reproduzível com `python tools/count_patterns.py --markdown`.
+**Frequência dos padrões no corpus.** Contagem pelas tags das 2.022 entradas do `lawfare.json` em 29/11/2026, já com a varredura de penduricalhos (IDs 2050–2061), com as 74 entradas de penduricalhos de 2023–2026 que estavam sem padrão marcadas a partir do conteúdo e com as categorias decano (97 entradas), lawfare (244 entradas pendentes), dossiê (139 entradas), escândalos (325 entradas pendentes), STF (103 entradas pendentes), operações (93 entradas pendentes), indecoro (91 entradas), justiça (87 entradas pendentes), extravagância (58 entradas), impunidade (52 entradas pendentes), crise diplomática (51 entradas pendentes) e TSE (43 entradas pendentes) classificadas. Os subpadrões entram na linha do padrão-mãe (P3-A e P3-B em P3, P5-B em P5, P6-B em P6, P1-B em P1, P12-B em P12) e cada entrada conta uma vez por linha. O cálculo é reproduzível com `python tools/count_patterns.py --markdown`.
 
 | Padrão | Entradas | Em 2026 |
 |---|---|---|
 | P5 · recurso público | 409 | 82 |
-| P3 · captura judicial | 253 | 51 |
-| P2 · inversão / retaliação | 104 | 39 |
+| P3 · captura judicial | 258 | 51 |
+| P2 · inversão / retaliação | 105 | 39 |
 | P11 · loop de extração | 131 | 36 |
-| P10 · infraestrutura compartilhada | 140 | 32 |
+| P10 · infraestrutura compartilhada | 142 | 32 |
 | P6 · silêncio e prescrição | 79 | 25 |
 | P4b · both-sidesism | 43 | 21 |
-| P4 · narrativa | 61 | 19 |
-| P9 · captura cultural | 31 | 15 |
+| P4 · narrativa | 68 | 19 |
+| P9 · captura cultural | 46 | 15 |
 | P8 · fintechs | 34 | 13 |
 | P1 · anulação processual | 46 | 8 |
 | P7 · captura transgeracional | 19 | 8 |
@@ -341,7 +341,7 @@ O retrato de 2026 fica assim: **o sistema capturado não é só protegido (P3, P
 
 O custo agregado citado pela sociedade civil foi de **R$ 24,3 bilhões acima do teto em 2025**, cerca de 39% do déficit primário (ID 2058).
 
-**O que a contagem ainda não mede.** **1.750 das 2.022 entradas** (87%) estão classificadas; 809 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, 278 de 306 (91%). Seguem sem classificação: TSE (43 de 51), bancos (39 de 81) e dragão-onça (27 de 139).
+**O que a contagem ainda não mede.** **1.793 das 2.022 entradas** (89%) estão classificadas; 829 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, 279 de 306 (91%). Seguem sem classificação: bancos (39 de 81), dragão-onça (27 de 139) e estudos (22 de 28).
 
 **Categoria decano (Gilmar Mendes), classificada em 29/11/2026.** Das 97 entradas, 23 acionam padrão e 74 não:
 
@@ -420,6 +420,16 @@ Registro em `_data/classificacao-padroes/extravagancia-2026-11-30.json`.
 A decisão de Fachin que restringiu operações policiais em favelas do Rio na pandemia entra no candidato "governo por liminar". Registro em `_data/classificacao-padroes/impunidade-2026-11-30.json`.
 
 **Categoria crise diplomática, classificada em 30/11/2026.** Nenhuma das 51 entradas pendentes aciona padrão. A categoria registra BRICS e desdolarização, a crise com Israel, as tarifas, a Seção 301, os vistos revogados e as sanções Magnitsky dos EUA, a detenção de Ramagem pelo ICE com a expulsão do delegado da PF e o rebaixamento da relação com a Argentina. Os treze padrões descrevem mecanismos internos de captura, extração e proteção; o ato de um governo estrangeiro e a política externa brasileira não são um deles. Quatro entradas tratam de pressão estrangeira sobre a eleição de 2026, que não se confunde com o candidato de interferência processual no calendário eleitoral e fica só como observação. Quatro entradas antigas dão padrão aos mesmos fatos (sanção Magnitsky a Moraes e sua remoção, visto da embaixadora) e ficam para revisão. Registro em `_data/classificacao-padroes/crise-diplomatica-2026-11-30.json`.
+
+**Categoria TSE, classificada em 30/11/2026.** Das 43 entradas pendentes, 23 acionam padrão e 20 não. O núcleo é a rede de combate à desinformação montada em torno do TSE, da USAID, da Embaixada dos EUA, da Open Society e do Instituto Vero, de 2021 a 2025, lida pelo estudo T-216:
+
+- **P4 + P9 (5):** a parceria institucional do TSE com USAID e CEPPS no programa permanente contra desinformação, o relatório sobre o DFRLab e o acesso privilegiado do Instituto Vero à moderação do Twitter.
+- **P9 (10):** o dinheiro da Open Society, da USAID e da Embaixada dos EUA para o Instituto Vero e outras ONGs, e a aproximação dessas ONGs com o TSE e o STF. O P9 passa de 31 para 46 entradas.
+- **P4 (2):** campanhas coordenadas de perfis e influenciadores contra críticos nas eleições de 2022. A fonte das duas é um site partidário; a evidência deve ser conferida.
+- **P2 (1):** a Procuradoria Nacional de Defesa da Democracia, da AGU, mirando críticos.
+- **P3 (5):** o aparato das prisões do 8/1, com o grupo de servidores do STF e do TSE e a base biométrica do TSE usada para classificar detentos (os dois últimos também P10, como a id 1877), e a resolução de 2025 sobre remoção rápida de conteúdo eleitoral.
+
+Ficam `sem-padrao` os shows, lives e campanhas de artistas e influenciadores, eventos, debates, acusações sem prova e opiniões: a atividade política em si não é mecanismo, e o vínculo com financiamento externo nessas entradas é só suposto. Registro em `_data/classificacao-padroes/tse-2026-11-30.json`.
 
 **Candidatos em observação**, ainda sem formalização (exigem três instâncias-âncora independentes):
 

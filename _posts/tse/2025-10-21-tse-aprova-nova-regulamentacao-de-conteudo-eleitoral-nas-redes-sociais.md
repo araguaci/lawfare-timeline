@@ -4,7 +4,7 @@ description: "TSE estabelece regramento para remoção rápida de conteúdos con
 date: 2025-10-21T16:10:00.000Z
 image:
   path: "/assets/solid/check-circle.svg"
-tags: [tse, censura, plataformas, eleições, 'big-techs', 'liberdade de expressão']
+tags: [tse, censura, plataformas, eleições, 'big-techs', 'liberdade de expressão', 'p03']
 categories: tse
 ---
 

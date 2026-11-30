@@ -5,7 +5,7 @@ categories: tse
 description: > 
   "Em 22 de agosto de 2024, ocorreu uma reunião entre o Supremo Tribunal Federal, a Redes Cordiais e o Instituto Vero de Felipe Neto, com o objetivo de aproximar a Justiça da sociedade e combater desinformação e discurso de ódio nas redes sociais. Isso envolve parcerias com entidades financiadas por fontes estrangeiras, potencialmente influenciando políticas de moderação de conteúdo no contexto pós-eleições de 2022 e rumo a 2024."
 faicon: fa-gavel
-tags: ['liberdade-de-expressao', 'liberdade-de-imprensa', 'separacao-dos-poderes', 'felipe-neto', 'instituto-vero', 'supremo-tribunal-federal', 'redes-cordiais', 'gravidade-alta', 'censura', 'desinformacao', 'judiciario', 'redes-sociais']
+tags: ['liberdade-de-expressao', 'liberdade-de-imprensa', 'separacao-dos-poderes', 'felipe-neto', 'instituto-vero', 'supremo-tribunal-federal', 'redes-cordiais', 'gravidade-alta', 'censura', 'desinformacao', 'judiciario', 'redes-sociais', 'p09']
 image:
   path: "/assets/solid/gavel.svg"
 ---
