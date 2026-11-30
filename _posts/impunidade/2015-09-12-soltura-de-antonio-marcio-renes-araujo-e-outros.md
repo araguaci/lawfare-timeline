@@ -4,7 +4,7 @@ title:  Soltura De Antônio Márcio Renes Araújo E Outros
 categories: impunidade
 article_id: 20150912
 description: 2015-09-12-Brasil-Trafico Internacional-Lavagem Dinheiro
-tags: ['operacao-cardume', 'apelacao']
+tags: ['operacao-cardume', 'apelacao', 'p03']
 ---
 
 # Soltura De Antônio Márcio Renes Araújo E Outros - Liberdade para narcotraficantes condenados. - Liminar Para Liberdade

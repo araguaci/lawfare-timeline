@@ -4,7 +4,7 @@ title:  Absolvição De Patrick Uelinton Salomão
 categories: impunidade
 article_id: 20220218
 description: 2022-02-18-Brasília, DF-PCC-Trafico de Drogas
-tags: ['lider-pcc', 'lavagem-dinheiro']
+tags: ['lider-pcc', 'lavagem-dinheiro', 'sem-padrao']
 ---
 
 # Absolvição De Patrick Uelinton Salomão - Patrick Uelinton Salomão, líder do PCC, absolvido por falta de provas. - Absolvição Por Falta De Provas

@@ -4,7 +4,7 @@ title:  Habeas Corpus Para Cláudio Roberto Ferreira
 categories: impunidade
 article_id: 20170501
 description: 2017-05-01-São Paulo, SP-Roubo Qualificado-Homicídio
-tags: ['guarulhos', 'pcc']
+tags: ['guarulhos', 'pcc', 'p03']
 ---
 
 # Habeas Corpus Para Cláudio Roberto Ferreira - Condenado a mais de 65 anos por roubo com mortes, solto por Ricardo Lewandowski. - Habeas Corpus

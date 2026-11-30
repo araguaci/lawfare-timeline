@@ -4,7 +4,7 @@ description: "Severino Rodrigues da Silva Jr. foi preso em Itaporanga (PB) por s
 date: 2023-03-19T12:00:00.000Z
 image:
   path: "/assets/solid/circle-exclamation.svg"
-tags: ["impunidade"]
+tags: ["impunidade", "sem-padrao"]
 categories: impunidade
 permalink: /posts/2023-03-19-tjpb-condena-estado-a-pagar-r-40-mil-a-severino-rodrigues-da-silva-jr-preso-por-homonimia-/
 id_corpus: "1837"

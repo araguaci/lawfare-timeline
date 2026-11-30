@@ -4,7 +4,7 @@ title:  Organizações Criminosas No Brasil
 categories: impunidade
 article_id: 20040523
 description: 2004-05-23-Brasil-Crime Organizado-Corrupção
-tags: ['abordagem-tecnica', 'republica']
+tags: ['abordagem-tecnica', 'republica', 'sem-padrao']
 ---
 
 # Organizações Criminosas No Brasil - Análise de organizações criminosas e atuação da República. - Análise Leniente

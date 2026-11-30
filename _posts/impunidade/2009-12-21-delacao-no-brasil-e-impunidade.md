@@ -4,7 +4,7 @@ title:  Delação No Brasil E Impunidade
 categories: impunidade
 article_id: 20091221
 description: 2009-12-21-Brasil-Corrupção-Crime Organizado
-tags: ['delacao', 'impunidade']
+tags: ['delacao', 'impunidade', 'sem-padrao']
 ---
 
 # Delação No Brasil E Impunidade - Clamor popular contra a impunidade levou a projetos de Lei Anticorrupção e da Lei do Crime Organizado. - Projetos De Lei

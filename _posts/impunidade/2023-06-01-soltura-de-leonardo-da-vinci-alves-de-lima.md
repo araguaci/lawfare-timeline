@@ -4,7 +4,7 @@ title:  Soltura De Leonardo Da Vinci Alves De Lima
 categories: impunidade
 article_id: 20230601
 description: 2023-06-01-São Paulo, SP-PCC-Trafico de Drogas
-tags: ['chefe-pcc', 'abordagem-policial']
+tags: ['chefe-pcc', 'abordagem-policial', 'p01']
 ---
 
 # Soltura De Leonardo Da Vinci Alves De Lima - Ministro Sebastião Reis Junior determina soltura de chefe do PCC. - Soltura Por Abordagem Ilegal

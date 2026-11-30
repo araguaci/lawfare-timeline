@@ -4,7 +4,7 @@ title:  Situação De Direitos Humanos No Brasil
 categories: impunidade
 article_id: 20210212
 description: 2021-02-12-Brasil-Direitos Humanos-Prisões
-tags: ['violacao-massiva', 'crime-organizado']
+tags: ['violacao-massiva', 'crime-organizado', 'sem-padrao']
 ---
 
 # Situação De Direitos Humanos No Brasil - Relatório sobre violação massiva de direitos em prisões. - Violação Direitos

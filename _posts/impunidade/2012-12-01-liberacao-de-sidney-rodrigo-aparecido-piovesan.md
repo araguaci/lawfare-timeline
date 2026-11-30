@@ -4,7 +4,7 @@ title:  Liberação De Sidney Rodrigo Aparecido Piovesan
 categories: impunidade
 article_id: 20121201
 description: 2012-12-01-São Paulo, SP-Trafico de Drogas-Execuções
-tags: ['lider-pcc', 'reducao-pena']
+tags: ['lider-pcc', 'reducao-pena', 'sem-padrao']
 ---
 
 # Liberação De Sidney Rodrigo Aparecido Piovesan - Líder do PCC solto após redução de pena. - Redução De Pena

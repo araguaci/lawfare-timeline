@@ -4,7 +4,7 @@ title:  Violência Institucional E Crime Organizado
 categories: impunidade
 article_id: 20060501
 description: 2006-05-01-Brasil-Crime Organizado-Violência Estatal
-tags: ['ditadura', 'direitos-humanos']
+tags: ['ditadura', 'direitos-humanos', 'sem-padrao']
 ---
 
 # Violência Institucional E Crime Organizado - Relatório sobre crime organizado e violência institucional. - Impunidade
