@@ -4,7 +4,7 @@ description: "STF amplia escopo de cooperação financeira em investigações co
 date: 2025-10-31T19:00:00.000Z
 image:
   path: "/assets/solid/money-bill.svg"
-tags: [stf, coaf, 'relatorios-financeiros', 'alexandre-de-moraes', lawfare]
+tags: [stf, coaf, 'relatorios-financeiros', 'alexandre-de-moraes', lawfare, 'p03']
 categories: stf
 ---
 

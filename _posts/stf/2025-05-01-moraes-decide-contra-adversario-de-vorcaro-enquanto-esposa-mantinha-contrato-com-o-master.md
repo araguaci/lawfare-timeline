@@ -4,7 +4,7 @@ description: "Cruzamento de datas revela que Moraes negou recurso de Vladimir Ti
 date: 2025-05-01T00:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ['stf', 'alexandre-de-moraes', 'banco-master', 'lawfare', 'conflito-de-interesses', 'gravidade-alta']
+tags: ['stf', 'alexandre-de-moraes', 'banco-master', 'lawfare', 'conflito-de-interesses', 'gravidade-alta', 'p03', 'p10']
 categories: stf
 ---
 

@@ -4,7 +4,7 @@ description: "Em 17 de maio de 2024, Alexandre de Moraes suspendeu liminarmente,
 date: 2024-05-17T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["cfm", "alexandre-de-moraes", "adpf-1141", "resolucao-2378-2024", "assistolia-fetal", "aborto-legal", "stf", "psol", "sostenes-cavalcante"]
+tags: ["cfm", "alexandre-de-moraes", "adpf-1141", "resolucao-2378-2024", "assistolia-fetal", "aborto-legal", "stf", "psol", "sostenes-cavalcante", "sem-padrao"]
 categories: stf
 permalink: /posts/2024-05-17-stf-suspende-resolucao-do-cfm-que-restringia-tecnica-de-aborto-legal-apos-22-semanas-em-ca/
 id_corpus: "1578"

@@ -4,7 +4,7 @@ description: "Antônio Teodoro de Moraes, 74 anos, empresário e ex-bancário de
 date: 2026-04-27T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "8-de-janeiro", "dosimetria", "prisao-preventiva"]
+tags: ["stf", "8-de-janeiro", "dosimetria", "prisao-preventiva", "p03"]
 categories: stf
 permalink: /posts/2026-04-27-stf-nega-revisao-criminal-e-concede-prisao-domiciliar-humanitaria-a-idoso-de-maringa-conde/
 id_corpus: "1797"
