@@ -20,11 +20,11 @@
       },
       "thematic": {
         "description": "Sub-corpus temático — análise estrutural de operações e padrões",
-        "id_range": "100–277",
+        "id_range": "100–280",
         "id_format": "integer",
-        "last_confirmed": 277,
-        "last_session_produced": 277,
-        "notes": "T-277 confirmado. Próximo thematic livre: T-278."
+        "last_confirmed": 280,
+        "last_session_produced": 280,
+        "notes": "T-280 confirmado. Próximo thematic livre: T-281."
       }
     }
   },
@@ -1970,13 +1970,37 @@
           "topic": "T-277 (thematic-T276-inq4781-ciclo-fechado.json)",
           "artifact": "2026-11-11-inq-4781-ciclo-fechado-20192026-arquivado-por-conflito-interno-nao-por-controle-externo.md",
           "notes": "Estudo Jekyll _posts/estudos/2026-11-11-inq-4781-ciclo-fechado-20192026-arquivado-por-conflito-interno-nao-por-controle-externo.md"
+        },
+        {
+          "id": 278,
+          "status": "confirmed",
+          "topic": "Lei 15.402/2026 (Lei da Dosimetria) promulgada por Alcolumbre após a derrubada do veto",
+          "artifact": "2026-05-08-lei-15402-2026-lei-dosimetria-promulgada-alcolumbre",
+          "date": "2026-05-08",
+          "notes": "Renumerado de 173 sem prefixo T- em 2026-11-30: colidia com a entrada 173 do corpus principal e com o T-173 da trilha temática (pandemia)."
+        },
+        {
+          "id": 279,
+          "status": "confirmed",
+          "topic": "ADIs da ABI e do PSOL-Rede contra a Lei da Dosimetria sorteadas a Moraes por prevenção",
+          "artifact": "2026-05-08-adis-abi-psol-lei-dosimetria-sorteadas-moraes-prevencao",
+          "date": "2026-05-08",
+          "notes": "Renumerado de 174 sem prefixo T- em 2026-11-30: colidia com a entrada 174 do corpus principal e com o T-174 da trilha temática (pandemia)."
+        },
+        {
+          "id": 280,
+          "status": "confirmed",
+          "topic": "Sequestro de pauta: postergação das revisões criminais de 1.402 condenados do 8/1",
+          "artifact": "2026-05-08-sequestro-pauta-dosimetria-1402-condenados-limbo-processual",
+          "date": "2026-05-08",
+          "notes": "Renumerado de 175 sem prefixo T- em 2026-11-30: colidia com a entrada 175 do corpus principal e com o T-175 da trilha temática (pandemia)."
         }
       ],
-      "last_id": 277,
-      "next_available": 278,
+      "last_id": 280,
+      "next_available": 281,
       "pending": [],
       "pending_notes": {},
-      "last_confirmed": 277,
+      "last_confirmed": 280,
       "mislabeled_on_disk": [
         {
           "id": 1512,
@@ -2043,7 +2067,7 @@
     "dragao_onca_series_sync": "2026-11-11",
     "ids_confirmed_total": {
       "main_track": "2069 (Jekyll + lawfare.json)",
-      "thematic_track": 277
+      "thematic_track": 280
     },
     "ids_pending_production": [],
     "artifacts_without_thematic_id": [],
@@ -2697,7 +2721,7 @@
       "T-221 Nemo judex DPU publicado (2026-11-30)",
       "T-196 Radar Top 30 publicado em estudos/ (2026-11-30)",
       "lawfare.json last_id=2069; próximo ID livre=2070",
-      "Próximo thematic: T-278; main next=2070"
+      "Próximo thematic: T-281; main next=2070"
     ],
     "notes": [
       "Correção 2026-07-18: ID 1520→P04b imprensa; revisão criminal Bolsonaro→1621; duplicata lawfare/ removida.",
@@ -3232,14 +3256,14 @@
       "session": "cursor — sync corpus IDs + Drive",
       "produced": [
         "Main track sync last_id=2069 next=2070",
-        "Thematic sync last=T-277 next=T-278",
+        "Thematic sync last=T-280 next=T-281",
         "Export gdrive_sync_export.py (claude.ai-corpus-ids-sync.json + lawfare.json)"
       ],
       "summary": {
         "lawfare_max_id": 2069,
         "next_main_id": 2070,
-        "thematic_last": "T-277",
-        "next_thematic": "T-278",
+        "thematic_last": "T-280",
+        "next_thematic": "T-281",
         "t_studies_on_disk": 62,
         "thematic_mislabeled_ignored": [
           "T-1512",

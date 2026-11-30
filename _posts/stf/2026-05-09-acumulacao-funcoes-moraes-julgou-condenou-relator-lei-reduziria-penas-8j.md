@@ -7,7 +7,7 @@ image:
 tags: ["moraes", "acumulacao-funcoes", "nemo-judex", "juiz-natural", "lei-dosimetria", "8-janeiro", "stf", "impedimento"]
 categories: stf
 permalink: /posts/acumulacao-funcoes-moraes-julgou-condenou-relator-lei-reduziria-penas-8j/
-id_corpus: "182"
+id_corpus: "T-182"
 corpus_unificado: true
 ---
 

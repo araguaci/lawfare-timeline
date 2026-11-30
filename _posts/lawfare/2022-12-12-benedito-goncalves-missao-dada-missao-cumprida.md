@@ -7,7 +7,7 @@ image:
 tags: ["benedito-goncalves", "cnj", "tse", "moraes", "circuito-recompensa", "inelegibilidade-bolsonaro"]
 categories: lawfare
 permalink: /posts/benedito-goncalves-missao-dada-missao-cumprida/
-id_corpus: "166"
+id_corpus: "T-166"
 corpus_unificado: true
 ---
 

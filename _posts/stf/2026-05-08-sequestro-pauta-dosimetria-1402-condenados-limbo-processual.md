@@ -7,7 +7,7 @@ image:
 tags: ["lei-dosimetria", "moraes", "sequestro-pauta", "adi", "1402-condenados", "8-janeiro", "prisao-por-omissao", "stf"]
 categories: stf
 permalink: /posts/sequestro-pauta-dosimetria-1402-condenados-limbo-processual/
-id_corpus: "175"
+id_corpus: "T-280"
 corpus_unificado: true
 ---
 

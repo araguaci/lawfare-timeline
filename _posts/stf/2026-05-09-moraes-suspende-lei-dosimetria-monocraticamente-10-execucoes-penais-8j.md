@@ -7,7 +7,7 @@ image:
 tags: ["moraes", "lei-dosimetria", "lei-15402-2026", "decisao-monocratica", "8-janeiro", "execucao-penal", "chokepoint", "venire-contra-factum"]
 categories: stf
 permalink: /posts/moraes-suspende-lei-dosimetria-monocraticamente-10-execucoes-penais-8j/
-id_corpus: "181"
+id_corpus: "T-181"
 corpus_unificado: true
 ---
 
