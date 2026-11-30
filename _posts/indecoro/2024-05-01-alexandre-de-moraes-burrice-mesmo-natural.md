@@ -3,7 +3,7 @@ layout: post
 title: Alexandre de Moraes - Burrice mesmo, natural...
 categories: indecoro
 description: Frase dita por Alexandre de Moraes em Sobre suposta falsificação de mandado por Zambelli e hacker
-tags: ['indecoro', 'polêmica', 'ironia']
+tags: ['indecoro', 'polêmica', 'ironia', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/lightbulb.svg"

@@ -3,7 +3,7 @@ layout: post
 title: Lula - Vocês não vão me ver de andador, muleta, vocês vão me ver sempre bonito....
 categories: indecoro
 description: Frase dita por lula em Transmissão ao vivo antes de cirurgia no quadril
-tags: ['indecoro', 'lula', 'lula', 'capacitismo', 'imagem pessoal']
+tags: ['indecoro', 'lula', 'lula', 'capacitismo', 'imagem pessoal', 'sem-padrao']
 faicon: fas fa-walking
 gravidade: media
 cor: orange

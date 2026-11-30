@@ -3,7 +3,7 @@ layout: post
 title: Luís Roberto Barroso - Quem ganha as eleições, leva. Quem perde, pode tentar ganhar nas eleições seguintes. E quem quer que ganhe, precisa respeitar as regras do jogo e os direitos fundamentais de todos. Isso é que é uma d
 categories: indecoro
 description: Frase dita por Luís Roberto Barroso em Sessão do STF
-tags: ['indecoro', 'polêmica', 'democracia']
+tags: ['indecoro', 'polêmica', 'democracia', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/vote-yea.svg"

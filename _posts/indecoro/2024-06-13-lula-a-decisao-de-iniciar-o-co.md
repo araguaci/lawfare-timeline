@@ -3,7 +3,7 @@ layout: post
 title: Lula - A decisão de iniciar o conflito foi tomada 'por dois países', iniciado quando tropas russas invadiram o território ucraniano. Ele disse ainda que EUA e Europa ajudam a prolongar o conflito e que lhe parece que os lí
 categories: indecoro
 description: Frase dita por lula em Discussão sobre guerra Rússia-Ucrânia
-tags: ['indecoro', 'lula', 'lula', 'política internacional', 'guerra']
+tags: ['indecoro', 'lula', 'lula', 'política internacional', 'guerra', 'sem-padrao']
 faicon: fas fa-globe-europe
 gravidade: alta
 cor: red

@@ -3,7 +3,7 @@ layout: post
 title: Lula - Quando uma mulher tem uma profissão… não vai ficar 'preciso de R$ 5 para comprar um batom, R$ 10 para comprar uma calcinha'....
 categories: indecoro
 description: Frase dita por lula em Palácio do Planalto
-tags: ['indecoro', 'lula', 'lula', 'sexismo', 'independência feminina']
+tags: ['indecoro', 'lula', 'lula', 'sexismo', 'independência feminina', 'sem-padrao']
 faicon: fas fa-lipstick
 gravidade: media
 cor: orange

@@ -3,7 +3,7 @@ layout: post
 title: Alexandre de Moraes - Bancos que acatarem sanções dos EUA arriscam punição....
 categories: indecoro
 description: Frase dita por Alexandre de Moraes em Entrevista à DW
-tags: ['indecoro', 'indecoro', 'ameaça']
+tags: ['indecoro', 'indecoro', 'ameaça', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/university.svg"

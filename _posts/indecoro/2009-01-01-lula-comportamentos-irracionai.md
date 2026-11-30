@@ -3,7 +3,7 @@ layout: post
 title: Lula - …comportamentos irracionais de gente branca, de olhos azuis....
 categories: indecoro
 description: Frase dita por lula em Coletiva com Gordon Brown (Londres)
-tags: ['indecoro', 'lula', 'lula', 'racismo', 'estereótipo racial']
+tags: ['indecoro', 'lula', 'lula', 'racismo', 'estereótipo racial', 'sem-padrao']
 faicon: fas fa-eye
 gravidade: alta
 cor: red

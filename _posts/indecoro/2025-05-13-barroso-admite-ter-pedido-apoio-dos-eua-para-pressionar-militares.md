@@ -4,7 +4,7 @@ description: "Em evento do Grupo LIDE em Nova York, Barroso revela que pediu tr�
 date: 2025-05-13T12:00:00.000Z
 image:
   path: "/assets/solid/globe-americas.svg"
-tags: [indecoro, barroso, stf, soberania, crise-diplomatica, 'liberdade de expressão', gravidade-alta]
+tags: [indecoro, barroso, stf, soberania, crise-diplomatica, 'liberdade de expressão', gravidade-alta, 'sem-padrao']
 categories: indecoro
 timeline_id: FPA-2025-002
 source_data: lawfare-export-timeline-15abr2026.json

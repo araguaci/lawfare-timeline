@@ -3,7 +3,7 @@ layout: post
 title: Cármen Lúcia - Ditadura mata, ditadura vive da morte...
 categories: indecoro
 description: Frase dita por Cármen Lúcia em no julgamento de suposto golpe de Bolsonaro
-tags: ['indecoro', 'polêmica', 'crítica ao autoritarismo']
+tags: ['indecoro', 'polêmica', 'crítica ao autoritarismo', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/skull.svg"

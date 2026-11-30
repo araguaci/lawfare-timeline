@@ -3,7 +3,7 @@ layout: post
 title: Lula - Criticou o 'lenga-lenga' do Ibama na exploração por petróleo na foz do Amazonas, na chamada Margem Equatorial....
 categories: indecoro
 description: Frase dita por lula em Entrevista à Rádio Diário FM, Amapá
-tags: ['indecoro', 'lula', 'lula', 'meio ambiente', 'política energética']
+tags: ['indecoro', 'lula', 'lula', 'meio ambiente', 'política energética', 'sem-padrao']
 faicon: fas fa-oil-can
 gravidade: media
 cor: orange

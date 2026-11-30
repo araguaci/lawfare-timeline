@@ -3,7 +3,7 @@ layout: post
 title: Lula - Um cara sem dente e ainda negro....
 categories: indecoro
 description: Frase dita por lula em Evento em Sorocaba (SP), ao criticar foto usada em material oficial
-tags: ['indecoro', 'lula', 'lula', 'racismo', 'capacitismo']
+tags: ['indecoro', 'lula', 'lula', 'racismo', 'capacitismo', 'sem-padrao']
 faicon: fas fa-user-injured
 gravidade: alta
 cor: red

@@ -3,7 +3,7 @@ layout: post
 title: Lula - E lá eu encontro com uma mulherzinha, presidente do FMI…...
 categories: indecoro
 description: Frase dita por Lula em Feicon/Enic (São Paulo)
-tags: ['indecoro', 'lula', 'sexismo', 'diminutivo depreciativo']
+tags: ['indecoro', 'lula', 'sexismo', 'diminutivo depreciativo', 'sem-padrao']
 faicon: fas fa-female
 gravidade: media
 cor: orange

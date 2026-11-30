@@ -4,7 +4,7 @@ description: "Durante reinauguração de montadora com executivo chinês present
 date: 2026-03-26T12:00:00.000Z
 image:
   path: "/assets/solid/globe-asia.svg"
-tags: [indecoro, lula, diplomacia, china, gravidade-media]
+tags: [indecoro, lula, diplomacia, china, gravidade-media, sem-padrao]
 categories: indecoro
 timeline_id: FPA-2026-002
 source_data: lawfare-export-timeline-15abr2026.json

@@ -309,21 +309,21 @@ O valor analítico das lacunas é maior que o dos fatos confirmados: elas indica
 
 **O que mudou neste texto:** P12 passou a seguir a definição canônica (assimetria de capacidade analítica, T-223); entraram P13 (porta giratória) e P6-B (encerramento sem relatório); P10 deixou de ser hipótese; o INQ 4.781 e o Compliance Zero foram atualizados; os números do painel e os dados macroeconômicos do P11 ganharam data.
 
-**Frequência dos padrões no corpus.** Contagem pelas tags das 2.022 entradas do `lawfare.json` em 29/11/2026, já com a varredura de penduricalhos (IDs 2050–2061), com as 74 entradas de penduricalhos de 2023–2026 que estavam sem padrão marcadas a partir do conteúdo e com as categorias decano (97 entradas), lawfare (244 entradas pendentes), dossiê (139 entradas), escândalos (325 entradas pendentes), STF (103 entradas pendentes) e operações (93 entradas pendentes) classificadas. Os subpadrões entram na linha do padrão-mãe (P3-A e P3-B em P3, P5-B em P5, P6-B em P6, P1-B em P1, P12-B em P12) e cada entrada conta uma vez por linha. O cálculo é reproduzível com `python tools/count_patterns.py --markdown`.
+**Frequência dos padrões no corpus.** Contagem pelas tags das 2.022 entradas do `lawfare.json` em 29/11/2026, já com a varredura de penduricalhos (IDs 2050–2061), com as 74 entradas de penduricalhos de 2023–2026 que estavam sem padrão marcadas a partir do conteúdo e com as categorias decano (97 entradas), lawfare (244 entradas pendentes), dossiê (139 entradas), escândalos (325 entradas pendentes), STF (103 entradas pendentes), operações (93 entradas pendentes) e indecoro (91 entradas) classificadas. Os subpadrões entram na linha do padrão-mãe (P3-A e P3-B em P3, P5-B em P5, P6-B em P6, P1-B em P1, P12-B em P12) e cada entrada conta uma vez por linha. O cálculo é reproduzível com `python tools/count_patterns.py --markdown`.
 
 | Padrão | Entradas | Em 2026 |
 |---|---|---|
 | P5 · recurso público | 397 | 82 |
 | P3 · captura judicial | 238 | 51 |
-| P2 · inversão / retaliação | 101 | 38 |
+| P2 · inversão / retaliação | 103 | 39 |
 | P11 · loop de extração | 130 | 36 |
 | P10 · infraestrutura compartilhada | 135 | 30 |
 | P6 · silêncio e prescrição | 77 | 25 |
 | P4b · both-sidesism | 43 | 21 |
-| P4 · narrativa | 58 | 18 |
+| P4 · narrativa | 61 | 19 |
 | P9 · captura cultural | 31 | 15 |
 | P8 · fintechs | 34 | 13 |
-| P1 · anulação processual | 33 | 8 |
+| P1 · anulação processual | 35 | 8 |
 | P7 · captura transgeracional | 19 | 8 |
 | P13 · porta giratória | 15 | 3 |
 | P12 · capacidade analítica | 4 | 3 |
@@ -341,7 +341,7 @@ O retrato de 2026 fica assim: **o sistema capturado não é só protegido (P3, P
 
 O custo agregado citado pela sociedade civil foi de **R$ 24,3 bilhões acima do teto em 2025**, cerca de 39% do déficit primário (ID 2058).
 
-**O que a contagem ainda não mede.** **1.417 das 2.022 entradas** (70%) estão classificadas; 520 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, 253 de 306 (83%). Seguem sem classificação: indecoro (91 de 91), justiça (87 de 98), extravagância (58 de 58), impunidade (52 de 63) e crise diplomática (51 de 67).
+**O que a contagem ainda não mede.** **1.508 das 2.022 entradas** (75%) estão classificadas; 605 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, 256 de 306 (84%). Seguem sem classificação: justiça (87 de 98), extravagância (58 de 58), impunidade (52 de 63) e crise diplomática (51 de 67).
 
 **Categoria decano (Gilmar Mendes), classificada em 29/11/2026.** Das 97 entradas, 23 acionam padrão e 74 não:
 
@@ -386,6 +386,14 @@ Registro em `_data/classificacao-padroes/stf-2026-11-30.json`. A tabela mostra o
 - **P10:** Carbono Oculto, Spare, Poço de Lobato e as conexões portuárias da Mare Liberum.
 
 Tráfico, contrabando, crime ambiental, guerra de facções e as investigações do 8/1 e da trama golpista ficaram `sem-padrao`, como na rodada dossiê. As três operações sobre a Abin paralela entram no candidato espionagem de Estado. A análise de risco da Mare Liberum usava a numeração antiga de sete padrões e foi lida pela taxonomia atual. Registro em `_data/classificacao-padroes/operacoes-2026-11-30.json`.
+
+**Categoria indecoro, classificada em 30/11/2026.** São 91 frases de Lula e de ministros do STF, de 1979 a 2026. Só 6 acionam padrão, porque a frase só conta quando é ela mesma o mecanismo:
+
+- **P01:** Toffoli chama a prisão de Lula de "um dos maiores erros jurídicos" na decisão que invalidou as provas da Odebrecht (também P02, por mandar apurar os agentes da Lava Jato) e anula os atos contra Palocci por "vício ab initio".
+- **P04:** Toffoli desqualifica a leniência da Odebrecht que ele mesmo homologou; Gilmar desqualifica os críticos do STF no caso Master ("adultos na sala", "200 milhões de juristas").
+- **P02:** Moraes, no contexto do contrato da esposa com o Master: "Cabeças vão rolar".
+
+As outras 85 são frases ofensivas, preconceituosas, partidárias ou de opinião institucional e ficaram `sem-padrao`: indecoro não é padrão sistêmico. Duas são duplicatas de outras entradas. Registro em `_data/classificacao-padroes/indecoro-2026-11-30.json`.
 
 **Candidatos em observação**, ainda sem formalização (exigem três instâncias-âncora independentes):
 

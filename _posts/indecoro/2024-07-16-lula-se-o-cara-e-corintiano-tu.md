@@ -3,7 +3,7 @@ layout: post
 title: Lula - Se o cara é corintiano, tudo bem....
 categories: indecoro
 description: Frase dita por lula em Palácio do Planalto, reunião com ministros e empresários do setor alimentício
-tags: ['indecoro', 'lula', 'lula', 'violência contra mulher', 'machismo']
+tags: ['indecoro', 'lula', 'lula', 'violência contra mulher', 'machismo', 'sem-padrao']
 faicon: fas fa-futbol
 gravidade: media
 cor: orange

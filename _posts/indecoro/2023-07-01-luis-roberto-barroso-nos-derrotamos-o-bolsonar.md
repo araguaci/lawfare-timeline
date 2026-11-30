@@ -3,7 +3,7 @@ layout: post
 title: Luís Roberto Barroso - Nós derrotamos o bolsonarismo para permitir a democracia...
 categories: indecoro
 description: Frase dita por Luís Roberto Barroso em em congresso da UNE
-tags: ['indecoro', 'polêmica', 'anti-bolsonarismo']
+tags: ['indecoro', 'polêmica', 'anti-bolsonarismo', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/fist-raised.svg"

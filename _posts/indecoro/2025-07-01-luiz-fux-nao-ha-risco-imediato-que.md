@@ -3,7 +3,7 @@ layout: post
 title: Luiz Fux - Não há risco imediato que justifique novas restrições...
 categories: indecoro
 description: Frase dita por Luiz Fux em divergindo de Moraes, contra tornozeleira e banimento de redes para Bolsonaro
-tags: ['indecoro', 'polêmica', 'liberdade de expressão']
+tags: ['indecoro', 'polêmica', 'liberdade de expressão', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/balance-scale.svg"

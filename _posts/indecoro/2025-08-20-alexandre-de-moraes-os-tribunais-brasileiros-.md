@@ -3,7 +3,7 @@ layout: post
 title: Alexandre de Moraes - Os tribunais brasileiros podem punir instituições financeiras nacionais que bloquearem ou confiscarem ativos domésticos em resposta a ordens americanas....
 categories: indecoro
 description: Frase dita por Alexandre de Moraes em Entrevista à Reuters
-tags: ['indecoro', 'polêmica', 'sanções internacionais']
+tags: ['indecoro', 'polêmica', 'sanções internacionais', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/university.svg"

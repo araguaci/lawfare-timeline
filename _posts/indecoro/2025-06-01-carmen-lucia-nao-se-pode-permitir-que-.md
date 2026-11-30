@@ -3,7 +3,7 @@ layout: post
 title: Cármen Lúcia - Não se pode permitir que nós estejamos numa ágora onde haja 213 milhões de pequenos tiranos soberanos...
 categories: indecoro
 description: Frase dita por Cármen Lúcia em sobre regulação de redes sociais, gerando críticas por ofender a população
-tags: ['indecoro', 'polêmica', 'crítica à sociedade']
+tags: ['indecoro', 'polêmica', 'crítica à sociedade', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/users.svg"

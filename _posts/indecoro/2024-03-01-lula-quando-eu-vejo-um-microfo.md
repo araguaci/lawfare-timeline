@@ -3,7 +3,7 @@ layout: post
 title: Lula - Quando eu vejo um microfone, me dá coceira nos dentes....
 categories: indecoro
 description: Frase dita por lula em Aniversário de 44 anos do PT, Brasília
-tags: ['indecoro', 'lula', 'lula', 'comportamento pessoal', 'fala pública']
+tags: ['indecoro', 'lula', 'lula', 'comportamento pessoal', 'fala pública', 'sem-padrao']
 faicon: fas fa-microphone
 gravidade: baixa
 cor: yellow

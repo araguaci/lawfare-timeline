@@ -3,7 +3,7 @@ layout: post
 title: Edson Fachin - A Justiça Eleitoral pode estar sob ataque de hackers, com origem principal na Rússia...
 categories: indecoro
 description: Frase dita por Edson Fachin em criticando interferências externas nas eleições
-tags: ['indecoro', 'polêmica', 'ameaça cibernética']
+tags: ['indecoro', 'polêmica', 'ameaça cibernética', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/hacker.svg"

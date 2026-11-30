@@ -3,7 +3,7 @@ layout: post
 title: Alexandre de Moraes - Pseudopatriotas atuam por meio coação contra o STF com a finalidade de obter um súbito, inexiste e inconstitucional arquivamento de ações penais propostas pelo procurador-geral da República....
 categories: indecoro
 description: Frase dita por Alexandre de Moraes em Sessão do STF
-tags: ['indecoro', 'polêmica', 'coação']
+tags: ['indecoro', 'polêmica', 'coação', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/gavel.svg"

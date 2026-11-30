@@ -3,7 +3,7 @@ layout: post
 title: André Mendonça - O Judiciário não pode ser o fator de criação e inovação legislativa. O Estado de Direito impõe autocontenção, o que se contrapõe ao ativismo judicial. O ativismo suprime, desconsidera e supera os consensos
 categories: indecoro
 description: Frase dita por André Mendonça em Evento no Rio de Janeiro
-tags: ['indecoro', 'polêmica', 'ativismo judicial']
+tags: ['indecoro', 'polêmica', 'ativismo judicial', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/balance-scale.svg"
