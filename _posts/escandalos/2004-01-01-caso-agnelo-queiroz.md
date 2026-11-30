@@ -3,7 +3,7 @@ layout: post
 title:  Caso Agnelo Queiroz
 categories: escandalos
 description: Diárias indevidas.
-tags: ['governo-lula', '2004']
+tags: ['governo-lula', '2004', 'p05', 'p11']
 date: 2004-01-01
 ---
 

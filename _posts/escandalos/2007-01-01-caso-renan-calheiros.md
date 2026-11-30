@@ -3,7 +3,7 @@ layout: post
 title:  Caso Renan Calheiros
 categories: escandalos
 description: Acusações éticas.
-tags: ['governo-lula', '2007']
+tags: ['governo-lula', '2007', 'sem-padrao']
 date: 2007-01-01
 ---
 

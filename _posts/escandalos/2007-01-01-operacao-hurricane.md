@@ -3,7 +3,7 @@ layout: post
 title:  Operação Hurricane
 categories: escandalos
 description: Jogos ilegais.
-tags: ['governo-lula', '2007']
+tags: ['governo-lula', '2007', 'sem-padrao']
 date: 2007-01-01
 ---
 

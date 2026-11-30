@@ -4,7 +4,7 @@ description: "O Banco Central enviou denúncia formal ao MPF em 17 de novembro d
 date: 2025-11-17T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["compliance-zero", "carbono-oculto", "banco-master", "pcc", "reag-dtvm", "trustee-dtvm", "banco-central", "mpf", "biomm", "fundo-cartago", "lavagem-de-dinheiro", "crime-organizado"]
+tags: ["compliance-zero", "carbono-oculto", "banco-master", "pcc", "reag-dtvm", "trustee-dtvm", "banco-central", "mpf", "biomm", "fundo-cartago", "lavagem-de-dinheiro", "crime-organizado", "p10", "p08"]
 categories: escandalos
 permalink: /posts/2025-11-17-compliance-zero-carbono-oculto-compartilham-evidencias-elo-masterpcc-via-fundos-de-investi/
 id_corpus: "1543"

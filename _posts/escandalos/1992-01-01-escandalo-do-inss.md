@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do INSS
 categories: escandalos
 description: Desvios na previdência social.
-tags: ['governo-fernando-collor', '1992']
+tags: ['governo-fernando-collor', '1992', 'p05']
 date: 1992-01-01
 ---
 

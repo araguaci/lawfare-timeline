@@ -4,7 +4,7 @@ description: "A juíza Tula Corrêa de Mello, da 3ª Vara Criminal do Rio de Jan
 date: 2026-07-31T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "desclassificacao-penal", "medida-cautelar"]
+tags: ["escandalos", "desclassificacao-penal", "medida-cautelar", "p09"]
 categories: escandalos
 permalink: /posts/2026-07-31-justica-do-rio-revoga-prisao-preventiva-de-oruam-por-tentativa-de-homicidio-mas-rapper-per/
 id_corpus: "1798"

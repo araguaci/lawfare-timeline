@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Vasp
 categories: escandalos
 description: Favorecimentos à companhia aérea.
-tags: ['governo-fernando-collor', '1992']
+tags: ['governo-fernando-collor', '1992', 'p05']
 date: 1992-01-01
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo dos Fiscais de São Paulo
 categories: escandalos
 description: Máfia dos fiscais.
-tags: ['governo-fhc', '1999']
+tags: ['governo-fhc', '1999', 'sem-padrao']
 date: 1999-01-01
 ---
 

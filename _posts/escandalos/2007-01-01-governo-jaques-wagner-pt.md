@@ -3,7 +3,7 @@ layout: post
 title:  governo Jaques Wagner (PT)
 categories: escandalos
 description: O então governador da Bahia, Jaques Wagner, foi mencionado em denúncias relacionadas ao DERBA (Departamento de Infraestrutura de Transportes da Bahia), com supostos esquemas de superfaturamento e favorecimento político em obras rodoviárias.
-tags: ['governo-lula', '2007']
+tags: ['governo-lula', '2007', 'p05']
 date: 2007-01-01
 ---
 

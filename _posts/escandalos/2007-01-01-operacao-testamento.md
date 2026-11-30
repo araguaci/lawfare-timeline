@@ -3,7 +3,7 @@ layout: post
 title:  Operação Testamento
 categories: escandalos
 description: Fraudes em testamentos.
-tags: ['governo-lula', '2007']
+tags: ['governo-lula', '2007', 'sem-padrao']
 date: 2007-01-01
 ---
 

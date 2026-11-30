@@ -4,7 +4,7 @@ description: "No âmbito da Operação Carbono Oculto, são identificados que os
 date: 2025-08-28T12:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['escandalos', 'revelação-investigativa', 'lavagem-dinheiro', 'corinthians', 'anp', 'postos', 'lavagem', 'futebol']
+tags: ['escandalos', 'revelação-investigativa', 'lavagem-dinheiro', 'corinthians', 'anp', 'postos', 'lavagem', 'futebol', 'p10']
 categories: escandalos
 timeline_id: 137
 source_data: lawfare-timeline-124-145.json

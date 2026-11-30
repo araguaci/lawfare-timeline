@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Suposta Ligação do PT com o MLST
 categories: escandalos
 description: Alegações não comprovadas.
-tags: ['governo-lula', '2006']
+tags: ['governo-lula', '2006', 'sem-padrao']
 date: 2006-01-01
 ---
 

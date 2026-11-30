@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo dos Grampos Contra FHC e Aliados
 categories: escandalos
 description: Espionagem ilegal.
-tags: ['governo-fhc', '2002']
+tags: ['governo-fhc', '2002', 'sem-padrao']
 date: 2002-01-01
 ---
 

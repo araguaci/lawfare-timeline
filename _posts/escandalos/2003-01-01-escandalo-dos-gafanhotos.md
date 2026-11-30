@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo dos Gafanhotos
 categories: escandalos
 description: Desvios agrícolas.
-tags: ['governo-lula', '2003']
+tags: ['governo-lula', '2003', 'p05']
 date: 2003-01-01
 ---
 

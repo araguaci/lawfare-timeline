@@ -3,7 +3,7 @@ layout: post
 title:  Caso Chiarelli
 categories: escandalos
 description: Dossiê contra senador por corrupção.
-tags: ['governo-sarney', '1986']
+tags: ['governo-sarney', '1986', 'p04']
 date: 1986-01-01
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Caso do grupo Delfim
 categories: escandalos
 description: Acusações de favorecimento a empresas ligadas ao ministro Delfim Netto.
-tags: ['governo-joao-figueiredo', '1980']
+tags: ['governo-joao-figueiredo', '1980', 'p05']
 date: 1980-01-01
 ---
 

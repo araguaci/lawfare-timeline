@@ -3,7 +3,7 @@ layout: post
 title:  Palocci é o primeiro
 categories: escandalos
 description: Aumento patrimonial suspeito.
-tags: ['governo-lula', '2011']
+tags: ['governo-lula', '2011', 'p13']
 date: 2011-01-01
 ---
 

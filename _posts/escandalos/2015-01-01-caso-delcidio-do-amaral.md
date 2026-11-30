@@ -3,7 +3,7 @@ layout: post
 title:  Caso Delcídio do Amaral
 categories: escandalos
 description: Tentativa de obstruir Lava Jato.
-tags: ['governo-dilma', '2015']
+tags: ['governo-dilma', '2015', 'p02']
 date: 2015-01-01
 ---
 

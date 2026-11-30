@@ -4,7 +4,7 @@ description: "A Justiça da Bahia rejeitou embargos de declaração e confirmou 
 date: 2026-05-05T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos"]
+tags: ["escandalos", "sem-padrao"]
 categories: escandalos
 permalink: /posts/2026-05-05-condenacao-de-eden-marcio-lima-de-almeida-por-morte-da-esposa-e-confirmada-ex-tabeliao-per/
 id_corpus: "1817"

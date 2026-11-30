@@ -3,7 +3,7 @@ layout: post
 title:  Operação Navalha
 categories: escandalos
 description: Desvios em obras.
-tags: ['governo-lula', '2007']
+tags: ['governo-lula', '2007', 'p05']
 date: 2007-01-01
 ---
 

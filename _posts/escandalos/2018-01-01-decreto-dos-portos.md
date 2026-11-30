@@ -3,7 +3,7 @@ layout: post
 title:  Decreto dos Portos
 categories: escandalos
 description: Suspeita de favorecimento a empresas portuárias em troca de propina.
-tags: ['governo-temer', '2018']
+tags: ['governo-temer', '2018', 'p05']
 date: 2018-01-01
 ---
 

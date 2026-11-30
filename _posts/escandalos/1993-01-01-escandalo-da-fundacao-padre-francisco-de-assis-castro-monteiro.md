@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Fundação Padre Francisco de Assis Castro Monteiro
 categories: escandalos
 description: Desvios em fundação no CE.
-tags: ['governo-itamar-franco', '1993']
+tags: ['governo-itamar-franco', '1993', 'sem-padrao']
 date: 1993-01-01
 ---
 

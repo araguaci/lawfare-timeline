@@ -4,7 +4,7 @@ description: "Em junho de 2024, o conselho de administração da Biomm registra 
 date: 2024-06-01T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["biomm", "insider-trading", "periodo-vedado", "cvm", "rcvm-44", "conselho-de-administracao", "pochmann", "venda-acoes", "biom3", "mercado-de-capitais"]
+tags: ["biomm", "insider-trading", "periodo-vedado", "cvm", "rcvm-44", "conselho-de-administracao", "pochmann", "venda-acoes", "biom3", "mercado-de-capitais", "sem-padrao"]
 categories: escandalos
 permalink: /posts/2024-06-01-conselho-da-biomm-realiza-pico-historico-de-428-operacoes-de-venda-em-junho-de-2024-period/
 id_corpus: "1530"

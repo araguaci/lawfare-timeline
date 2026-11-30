@@ -4,7 +4,7 @@ description: "Em 26 de abril de 2024, o presidente Lula participa da inaugura√ß√
 date: 2024-04-26T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["lula", "biomm", "nova-lima", "inauguracao", "mares-guia", "banco-master", "sus", "insulina", "politica-industrial", "saude-publica"]
+tags: ["lula", "biomm", "nova-lima", "inauguracao", "mares-guia", "banco-master", "sus", "insulina", "politica-industrial", "saude-publica", "sem-padrao"]
 categories: escandalos
 permalink: /posts/2024-04-26-lula-inaugura-planta-da-biomm-em-nova-lima-mg-banco-master-e-o-maior-acionista-vorcaro-nao/
 id_corpus: "1529"

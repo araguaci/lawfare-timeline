@@ -3,7 +3,7 @@ layout: post
 title:  Esquema PC
 categories: escandalos
 description: Compra de apoio político.
-tags: ['governo-fernando-collor', '1992']
+tags: ['governo-fernando-collor', '1992', 'p05']
 date: 1992-01-01
 ---
 

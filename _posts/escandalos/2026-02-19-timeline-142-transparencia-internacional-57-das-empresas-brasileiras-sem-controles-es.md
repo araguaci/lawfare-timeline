@@ -4,7 +4,7 @@ description: "Pesquisa da Transparência Internacional Brasil com o Datafolha, r
 date: 2026-02-19T12:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['escandalos', 'dado-institucional', 'integridade-empresarial', 'compliance', 'crime-organizado', 'empresas', 'transparencia-internacional', 'due-diligence']
+tags: ['escandalos', 'dado-institucional', 'integridade-empresarial', 'compliance', 'crime-organizado', 'empresas', 'transparencia-internacional', 'due-diligence', 'sem-padrao']
 categories: escandalos
 timeline_id: 142
 source_data: lawfare-timeline-124-145.json

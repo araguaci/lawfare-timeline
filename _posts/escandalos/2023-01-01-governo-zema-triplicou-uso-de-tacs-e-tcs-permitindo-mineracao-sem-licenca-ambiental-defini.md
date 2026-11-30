@@ -4,7 +4,7 @@ description: "O governo Zema expandiu de forma sistemática o uso de Termos de A
 date: 2023-01-01T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["tac", "tc", "licenciamento-ambiental", "tamisa", "victoria-falls", "banco-master", "vorcaro", "zettel", "zema", "doacao-eleitoral", "serra-do-curral", "mineracao"]
+tags: ["tac", "tc", "licenciamento-ambiental", "tamisa", "victoria-falls", "banco-master", "vorcaro", "zettel", "zema", "doacao-eleitoral", "serra-do-curral", "mineracao", "p06"]
 categories: escandalos
 permalink: /posts/2023-01-01-governo-zema-triplicou-uso-de-tacs-e-tcs-permitindo-mineracao-sem-licenca-ambiental-defini/
 id_corpus: "1548"

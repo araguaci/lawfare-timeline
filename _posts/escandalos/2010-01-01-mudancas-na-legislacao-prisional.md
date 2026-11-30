@@ -3,7 +3,7 @@ layout: post
 title:  Mudanças na legislação prisional
 categories: escandalos
 description: Redução da população carcerária.
-tags: ['governo-lula', '2010']
+tags: ['governo-lula', '2010', 'sem-padrao']
 date: 2010-01-01
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Operação Águas Profundas (Caso Petrobras)
 categories: escandalos
 description: Parte da Lava Jato.
-tags: ['governo-dilma', '2015']
+tags: ['governo-dilma', '2015', 'p05']
 date: 2015-01-01
 ---
 

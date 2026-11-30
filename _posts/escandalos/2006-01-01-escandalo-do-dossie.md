@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Dossiê
 categories: escandalos
 description: Dossiê falso.
-tags: ['governo-lula', '2006']
+tags: ['governo-lula', '2006', 'p04']
 date: 2006-01-01
 ---
 

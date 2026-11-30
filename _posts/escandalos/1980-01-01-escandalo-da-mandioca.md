@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Mandioca
 categories: escandalos
 description: Fraudes em financiamentos agrícolas para plantações de mandioca.
-tags: ['governo-joao-figueiredo', '1980']
+tags: ['governo-joao-figueiredo', '1980', 'p05']
 date: 1980-01-01
 ---
 

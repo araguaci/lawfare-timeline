@@ -3,7 +3,7 @@ layout: post
 title:  Petrolão (Lava Jato)
 categories: escandalos
 description: Esquema de corrupção na Petrobras com propinas de empreiteiras.
-tags: ['governo-dilma-2011-2016', '2015']
+tags: ['governo-dilma-2011-2016', '2015', 'p05']
 date: 2015-01-01
 ---
 

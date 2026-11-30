@@ -3,7 +3,7 @@ layout: post
 title:  Caso Coroa-Brastel
 categories: escandalos
 description: Fraudes em contratos de telecomunicações.
-tags: ['governo-joao-figueiredo', '1983']
+tags: ['governo-joao-figueiredo', '1983', 'sem-padrao']
 date: 1983-01-01
 ---
 

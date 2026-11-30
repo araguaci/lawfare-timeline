@@ -3,7 +3,7 @@ layout: post
 title:  Irregularidades no Programa Nacional de Desestatização
 categories: escandalos
 description: Fraudes em privatizações.
-tags: ['governo-itamar-franco', '1993']
+tags: ['governo-itamar-franco', '1993', 'p05']
 date: 1993-01-01
 ---
 

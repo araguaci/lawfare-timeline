@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo das Comunicações
 categories: escandalos
 description: Concessões irregulares.
-tags: ['governo-fernando-collor', '1991']
+tags: ['governo-fernando-collor', '1991', 'p05']
 date: 1991-01-01
 ---
 

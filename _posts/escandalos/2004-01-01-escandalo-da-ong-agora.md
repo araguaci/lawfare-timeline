@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da ONG Ágora
 categories: escandalos
 description: Desvios em convênios.
-tags: ['governo-lula', '2004']
+tags: ['governo-lula', '2004', 'p05']
 date: 2004-01-01
 ---
 

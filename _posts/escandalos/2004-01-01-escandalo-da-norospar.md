@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Norospar
 categories: escandalos
 description: Irregularidades em saúde no PR.
-tags: ['governo-lula', '2004']
+tags: ['governo-lula', '2004', 'sem-padrao']
 date: 2004-01-01
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  CPI do Tráfico de Armas
 categories: escandalos
 description: Armas ilegais.
-tags: ['governo-lula', '2006']
+tags: ['governo-lula', '2006', 'sem-padrao']
 date: 2006-01-01
 ---
 

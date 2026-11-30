@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Corinthians
 categories: escandalos
 description: Lavagem em futebol.
-tags: ['governo-lula', '2007']
+tags: ['governo-lula', '2007', 'p10']
 date: 2007-01-01
 ---
 

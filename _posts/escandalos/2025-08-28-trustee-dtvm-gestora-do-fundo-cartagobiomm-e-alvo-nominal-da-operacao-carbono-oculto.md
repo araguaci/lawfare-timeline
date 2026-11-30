@@ -4,7 +4,7 @@ description: "Em 28 de agosto de 2025, a Operação Carbono Oculto é deflagrada
 date: 2025-08-28T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["carbono-oculto", "trustee-dtvm", "fundo-cartago", "biomm", "banco-master", "lavagem-de-dinheiro", "pcc", "gaeco", "mpsp", "receita-federal", "fundos-de-investimento", "crime-organizado"]
+tags: ["carbono-oculto", "trustee-dtvm", "fundo-cartago", "biomm", "banco-master", "lavagem-de-dinheiro", "pcc", "gaeco", "mpsp", "receita-federal", "fundos-de-investimento", "crime-organizado", "p10", "p08"]
 categories: escandalos
 permalink: /posts/2025-08-28-trustee-dtvm-gestora-do-fundo-cartagobiomm-e-alvo-nominal-da-operacao-carbono-oculto/
 id_corpus: "1542"

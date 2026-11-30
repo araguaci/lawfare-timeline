@@ -4,7 +4,7 @@ description: "O MP junto ao TCU pede investigação para identificar autoridades
 date: 2025-12-01T00:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['escandalos', 'banco-master', 'indecoro', 'corrupcao', 'gravidade-alta']
+tags: ['escandalos', 'banco-master', 'indecoro', 'corrupcao', 'gravidade-alta', 'p10']
 categories: escandalos
 ---
 

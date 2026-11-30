@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do IRB
 categories: escandalos
 description: Fraudes em resseguros.
-tags: ['governo-lula', '2005']
+tags: ['governo-lula', '2005', 'p05']
 date: 2005-01-01
 ---
 

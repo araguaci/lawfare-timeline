@@ -3,7 +3,7 @@ layout: post
 title:  Crise da Varig
 categories: escandalos
 description: Falência.
-tags: ['governo-lula', '2006']
+tags: ['governo-lula', '2006', 'sem-padrao']
 date: 2006-01-01
 ---
 

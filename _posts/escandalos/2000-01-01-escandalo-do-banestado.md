@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Banestado
 categories: escandalos
 description: Evasão fiscal via banco.
-tags: ['governo-fhc', '2000']
+tags: ['governo-fhc', '2000', 'p10']
 date: 2000-01-01
 ---
 

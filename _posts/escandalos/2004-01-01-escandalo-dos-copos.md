@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo dos Copos
 categories: escandalos
 description: Licitação para copos de luxo.
-tags: ['governo-lula', '2004']
+tags: ['governo-lula', '2004', 'p05', 'p11']
 date: 2004-01-01
 ---
 

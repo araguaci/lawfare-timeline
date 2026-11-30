@@ -4,7 +4,7 @@ description: "Layla Lima Ayub, empossada com Tarcísio em dezembro de 2025, é p
 date: 2026-01-16T00:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['escandalos', 'seguranca-publica', 'crime-organizado', 'pcc', 'corrupcao', 'gravidade-alta']
+tags: ['escandalos', 'seguranca-publica', 'crime-organizado', 'pcc', 'corrupcao', 'gravidade-alta', 'p10']
 categories: escandalos
 ---
 

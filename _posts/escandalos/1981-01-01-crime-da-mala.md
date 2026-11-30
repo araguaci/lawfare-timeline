@@ -3,7 +3,7 @@ layout: post
 title:  Crime da Mala
 categories: escandalos
 description: Assassinato ligado a contrabando e corrupção.
-tags: ['governo-joao-figueiredo', '1981']
+tags: ['governo-joao-figueiredo', '1981', 'sem-padrao']
 date: 1981-01-01
 ---
 

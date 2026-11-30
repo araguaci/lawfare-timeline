@@ -3,7 +3,7 @@ layout: post
 title:  CPI do Detran
 categories: escandalos
 description: Fraudes no Detran de SC.
-tags: ['governo-itamar-franco', '1993']
+tags: ['governo-itamar-franco', '1993', 'p05']
 date: 1993-01-01
 ---
 

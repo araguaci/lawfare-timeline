@@ -4,7 +4,7 @@ description: "Em abril de 2026, M√°rcio Pochmann deixa o Conselho de Administra√
 date: 2026-04-01T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["pochmann", "biomm", "fundo-cartago", "brb", "saida-coordenada", "banco-master", "alaska", "cvm", "conflito-de-interesses", "ibge"]
+tags: ["pochmann", "biomm", "fundo-cartago", "brb", "saida-coordenada", "banco-master", "alaska", "cvm", "conflito-de-interesses", "ibge", "p13"]
 categories: escandalos
 permalink: /posts/pochmann-deixa-o-conselho-da-biomm-saida-coincide-exatamente-com-transferencia-do-fundo-ca/
 id_corpus: "1539"

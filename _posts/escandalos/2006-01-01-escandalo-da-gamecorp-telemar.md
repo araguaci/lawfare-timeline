@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Gamecorp-Telemar
 categories: escandalos
 description: Contratos suspeitos.
-tags: ['governo-lula', '2006']
+tags: ['governo-lula', '2006', 'sem-padrao']
 date: 2006-01-01
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Previdência
 categories: escandalos
 description: Desvios na previdência.
-tags: ['governo-fhc', '1999']
+tags: ['governo-fhc', '1999', 'p05']
 date: 1999-01-01
 ---
 

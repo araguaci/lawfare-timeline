@@ -4,7 +4,7 @@ description: "Em 30 de junho de 2025, a Biomm firma contrato de R$ 142 milhões 
 date: 2025-06-30T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["biomm", "ministerio-da-saude", "sus", "insulina", "contrato-publico", "pdp", "parceria-desenvolvimento-produtivo", "lula", "vorcaro", "banco-master"]
+tags: ["biomm", "ministerio-da-saude", "sus", "insulina", "contrato-publico", "pdp", "parceria-desenvolvimento-produtivo", "lula", "vorcaro", "banco-master", "p05"]
 categories: escandalos
 permalink: /posts/2025-06-30-biomm-firma-contrato-de-r-142-milhoes-com-ministerio-da-saude-para-insulina-humana-ao-sus/
 id_corpus: "1533"

@@ -3,7 +3,7 @@ layout: post
 title:  Caso Morel
 categories: escandalos
 description: Acusações de corrupção no Ministério da Educação.
-tags: ['governo-joao-figueiredo', '1980']
+tags: ['governo-joao-figueiredo', '1980', 'p05']
 date: 1980-01-01
 ---
 

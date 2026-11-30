@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Mensalão
 categories: escandalos
 description: Compra de votos.
-tags: ['governo-lula', '2005']
+tags: ['governo-lula', '2005', 'p05']
 date: 2005-05-01
 ---
 

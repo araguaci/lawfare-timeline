@@ -3,7 +3,7 @@ layout: post
 title:  Caso Nilo Coelho
 categories: escandalos
 description: Acusações de corrupção em Pernambuco.
-tags: ['governo-itamar-franco', '1993']
+tags: ['governo-itamar-franco', '1993', 'sem-padrao']
 date: 1993-01-01
 ---
 

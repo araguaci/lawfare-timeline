@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do INAMPS
 categories: escandalos
 description: Desvios na previdência social.
-tags: ['governo-itamar-franco', '1994']
+tags: ['governo-itamar-franco', '1994', 'p05']
 date: 1994-01-01
 ---
 

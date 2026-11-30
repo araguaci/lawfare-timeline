@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo das Joias (continuação)
 categories: escandalos
 description: Venda ilegal de joias recebidas como presentes oficiais, envolvendo ex-presidente Bolsonaro, mas com implicações em auditorias federais.
-tags: ['governo-lula', '2024']
+tags: ['governo-lula', '2024', 'p05']
 date: 2024-08-11
 ---
 

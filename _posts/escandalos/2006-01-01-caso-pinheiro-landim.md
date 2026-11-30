@@ -3,7 +3,7 @@ layout: post
 title:  Caso Pinheiro Landim
 categories: escandalos
 description: Propina.
-tags: ['governo-lula', '2006']
+tags: ['governo-lula', '2006', 'sem-padrao']
 date: 2006-01-01
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  CPI da Imigração Ilegal
 categories: escandalos
 description: Tráfico humano.
-tags: ['governo-lula', '2006']
+tags: ['governo-lula', '2006', 'sem-padrao']
 date: 2006-01-01
 ---
 
