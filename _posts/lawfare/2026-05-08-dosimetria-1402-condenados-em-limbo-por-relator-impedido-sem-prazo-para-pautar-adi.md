@@ -4,7 +4,7 @@ description: "Sequestro de pauta: 1.402 condenados aguardam julgamento de ADI co
 date: 2026-05-08T12:00:00.000Z
 image:
   path: "/assets/solid/weight-scale.svg"
-tags: ["lawfare", "stf", "alexandre-de-moraes", "justica"]
+tags: ["lawfare", "stf", "alexandre-de-moraes", "justica", "p03", "p06"]
 categories: lawfare
 permalink: /posts/dosimetria-1402-condenados-em-limbo-por-relator-impedido-sem-prazo-para-pautar-adi/
 id_corpus: "1519"

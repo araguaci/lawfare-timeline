@@ -3,7 +3,7 @@ layout: post
 title:  Indiciamento de Bolsonaro por incitação ao 8/1
 categories: dossie
 description: Ação em 2023/07/06 com violações, envolvidos, fontes e gravidade alta
-tags: ['liberdade-de-expressao', 'devido-processo-legal', 'presuncao-de-inocencia', 'alexandre-de-moraes', 'jair-bolsonaro', 'gravidade-alta']
+tags: ['liberdade-de-expressao', 'devido-processo-legal', 'presuncao-de-inocencia', 'alexandre-de-moraes', 'jair-bolsonaro', 'gravidade-alta', 'sem-padrao']
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

@@ -4,7 +4,7 @@ description: "Jornalista David Ágape afirma que ação judicial repete padrão 
 date: 2025-11-12T10:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ['lawfare', 'david-agape', 'perseguicao-jornalistas', 'censura', 'stf', 'vazatoga', 'liberdade de expressão']
+tags: ['lawfare', 'david-agape', 'perseguicao-jornalistas', 'censura', 'stf', 'vazatoga', 'liberdade de expressão', 'p02', 'p03']
 categories: lawfare
 ---
 

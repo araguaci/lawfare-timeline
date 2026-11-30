@@ -3,7 +3,7 @@ layout: post
 title:  Bloqueio de bens de Ibaneis Rocha por atos de 8/1
 categories: dossie
 description: Ação em 2023/01/20 com violações, envolvidos, fontes e gravidade media
-tags: ['direito-a-propriedade', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'ibaneis-rocha', 'gravidade-media']
+tags: ['direito-a-propriedade', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'ibaneis-rocha', 'gravidade-media', 'sem-padrao']
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

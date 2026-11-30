@@ -3,7 +3,7 @@ layout: post
 title:  Bloqueio nacional do X (Twitter) por não nomear representante legal
 categories: dossie
 description: Ação em 2024/08/29 com violações, envolvidos, fontes e gravidade media
-tags: ['liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'censura', 'direito-ao-acesso-a-informacao', 'alexandre-de-moraes', 'x-twitter', 'gravidade-media']
+tags: ['liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'censura', 'direito-ao-acesso-a-informacao', 'alexandre-de-moraes', 'x-twitter', 'gravidade-media', 'p03']
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

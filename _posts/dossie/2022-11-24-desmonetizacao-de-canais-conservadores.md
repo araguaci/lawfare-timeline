@@ -3,7 +3,7 @@ layout: post
 title:  Desmonetização de canais conservadores
 categories: dossie
 description: Ação em 2022/11/24 com violações, envolvidos, fontes e gravidade media
-tags: ['liberdade-de-expressao', 'direito-a-propriedade', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'canais-conservadores', 'gravidade-media']
+tags: ['liberdade-de-expressao', 'direito-a-propriedade', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'canais-conservadores', 'gravidade-media', 'p03']
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

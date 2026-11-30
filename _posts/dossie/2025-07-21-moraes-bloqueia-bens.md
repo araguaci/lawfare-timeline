@@ -3,7 +3,7 @@ layout: post
 title:  Moraes bloqueia bens, contas e Pix de Eduardo Bolsonaro e sua mulher nos EUA por incitar tarifaço de Trump
 categories: dossie
 description: Ação em 2025/07/21 com violações, envolvidos, fontes e gravidade alta
-tags: ['devido-processo-legal', 'direito-a-propriedade', 'proporcionalidade', 'imparcialidade', 'liberdade-de-locomocao', 'alexandre-de-moraes', 'eduardo-bolsonaro', 'heloisa-bolsonaro', 'donald-trump', 'gravidade-alta']
+tags: ['devido-processo-legal', 'direito-a-propriedade', 'proporcionalidade', 'imparcialidade', 'liberdade-de-locomocao', 'alexandre-de-moraes', 'eduardo-bolsonaro', 'heloisa-bolsonaro', 'donald-trump', 'gravidade-alta', 'p03', 'p05-b']
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

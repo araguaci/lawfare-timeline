@@ -3,7 +3,7 @@ layout: post
 title:  Ordena prisão de Anderson Torres por omissão nos atos de 8/1
 categories: dossie
 description: Ação em 2023/01/09 com violações, envolvidos, fontes e gravidade alta
-tags: ['devido-processo-legal', 'presuncao-de-inocencia', 'proporcionalidade', 'alexandre-de-moraes', 'anderson-torres', 'gravidade-alta']
+tags: ['devido-processo-legal', 'presuncao-de-inocencia', 'proporcionalidade', 'alexandre-de-moraes', 'anderson-torres', 'gravidade-alta', 'sem-padrao']
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

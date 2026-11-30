@@ -3,7 +3,7 @@ layout: post
 title:  Censura a rádio Jovem Pan
 categories: dossie
 description: Ação em 2022/10/21 com violações, envolvidos, fontes e gravidade media
-tags: ['censura', 'liberdade-de-imprensa', 'liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'radio-jovem-pan', 'gravidade-media']
+tags: ['censura', 'liberdade-de-imprensa', 'liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'radio-jovem-pan', 'gravidade-media', 'p03']
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

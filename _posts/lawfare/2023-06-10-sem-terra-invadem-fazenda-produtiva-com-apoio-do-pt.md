@@ -6,7 +6,7 @@ image:
   path: "/assets/solid/gavel.svg"
 article_id: id140
 description: 2023-06-10-comprerural-MST-Invasão
-tags: ['lawfare', 'mst', 'invasao']
+tags: ['lawfare', 'mst', 'invasao', 'sem-padrao']
 ---
 
 # Sem-terra invadem fazenda produtiva com apoio do PT.

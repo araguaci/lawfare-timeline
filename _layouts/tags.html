@@ -20,7 +20,7 @@ layout: page
     {% assign tag_name = pair | split: '|' | first %}
     {% assign tag_count = pair | split: '|' | last %}
     <div>
-      <a class="tag" href="{{ tag_name | slugify | url_encode | prepend: '/tags/' | append: '/' | relative_url }}">
+      <a class="tag" href="{{ tag_name | slugify | url_encode | prepend: '/tags/' | append: '/' | relative_url }}#tag-archive">
         {{ tag_name }}
         <span class="text-muted">{{ tag_count }}</span>
       </a>

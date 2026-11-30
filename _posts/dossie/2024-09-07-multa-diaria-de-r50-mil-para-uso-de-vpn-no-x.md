@@ -3,7 +3,7 @@ layout: post
 title:  Multa diária de R$50 mil para uso de VPN no X
 categories: dossie
 description: Ação em 2024/09/07 com violações, envolvidos, fontes e gravidade alta
-tags: ['direito-a-privacidade', 'liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'legalidade', 'alexandre-de-moraes', 'usuarios-do-x', 'gravidade-alta']
+tags: ['direito-a-privacidade', 'liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'legalidade', 'alexandre-de-moraes', 'usuarios-do-x', 'gravidade-alta', 'p03']
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

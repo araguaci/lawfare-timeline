@@ -3,7 +3,7 @@ layout: post
 title:  Inclusão de Bolsonaro no inquérito das fake news por lives sobre urnas
 categories: dossie
 description: Ação em 2021/08/04 com violações, envolvidos, fontes e gravidade media
-tags: ['liberdade-de-expressao', 'devido-processo-legal', 'separacao-de-poderes', 'imunidade-de-opiniao', 'alexandre-de-moraes', 'jair-bolsonaro', 'gravidade-media']
+tags: ['liberdade-de-expressao', 'devido-processo-legal', 'separacao-de-poderes', 'imunidade-de-opiniao', 'alexandre-de-moraes', 'jair-bolsonaro', 'gravidade-media', 'p03']
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

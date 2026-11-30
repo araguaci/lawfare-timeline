@@ -3,7 +3,7 @@ layout: post
 title:  Bloqueio de pagamentos a canais conservadores no YouTube
 categories: dossie
 description: Ação em 2021/09/04 com violações, envolvidos, fontes e gravidade media
-tags: ['liberdade-de-expressao', 'direito-a-propriedade', 'devido-processo-legal', 'proporcionalidade', 'censura', 'alexandre-de-moraes', 'canais-conservadores', 'gravidade-media']
+tags: ['liberdade-de-expressao', 'direito-a-propriedade', 'devido-processo-legal', 'proporcionalidade', 'censura', 'alexandre-de-moraes', 'canais-conservadores', 'gravidade-media', 'p03']
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

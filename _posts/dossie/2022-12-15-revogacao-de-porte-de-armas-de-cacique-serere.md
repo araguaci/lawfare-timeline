@@ -3,7 +3,7 @@ layout: post
 title:  Revogação de porte de armas de Cacique Serere
 categories: dossie
 description: Ação em 2022/12/15 com violações, envolvidos, fontes e gravidade alta
-tags: ['direito-a-propriedade', 'devido-processo-legal', 'proporcionalidade', 'direitos-indigenas', 'alexandre-de-moraes', 'cacique-serere', 'gravidade-alta']
+tags: ['direito-a-propriedade', 'devido-processo-legal', 'proporcionalidade', 'direitos-indigenas', 'alexandre-de-moraes', 'cacique-serere', 'gravidade-alta', 'p03']
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

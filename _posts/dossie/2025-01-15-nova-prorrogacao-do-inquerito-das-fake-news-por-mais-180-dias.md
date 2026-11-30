@@ -3,7 +3,7 @@ layout: post
 title:  Nova prorrogação do inquérito das fake news por mais 180 dias
 categories: dossie
 description: Ação em 2025/01/15 com violações, envolvidos, fontes e gravidade media
-tags: ['duracao-razoavel-do-processo', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'investigados-no-inquerito', 'gravidade-media']
+tags: ['duracao-razoavel-do-processo', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'investigados-no-inquerito', 'gravidade-media', 'p03', 'p06']
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

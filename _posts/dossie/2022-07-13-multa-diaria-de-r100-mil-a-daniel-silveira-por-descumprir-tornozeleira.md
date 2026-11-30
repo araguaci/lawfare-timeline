@@ -3,7 +3,7 @@ layout: post
 title:  Multa diária de R$100 mil a Daniel Silveira por descumprir tornozeleira
 categories: dossie
 description: Ação em 2022/07/13 com violações, envolvidos, fontes e gravidade media
-tags: ['prerrogativas-parlamentares', 'devido-processo-legal', 'proporcionalidade', 'direito-a-propriedade', 'alexandre-de-moraes', 'daniel-silveira', 'gravidade-media']
+tags: ['prerrogativas-parlamentares', 'devido-processo-legal', 'proporcionalidade', 'direito-a-propriedade', 'alexandre-de-moraes', 'daniel-silveira', 'gravidade-media', 'p03']
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

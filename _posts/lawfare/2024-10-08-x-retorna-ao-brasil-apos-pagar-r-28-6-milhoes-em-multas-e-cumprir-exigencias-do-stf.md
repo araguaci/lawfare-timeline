@@ -4,7 +4,7 @@ description: "Moraes autoriza desbloqueio do X após 39 dias de suspensão, paga
 date: 2024-10-08T14:00:00.000Z
 image:
   path: "/assets/solid/ban.svg"
-tags: ['lawfare', 'stf', 'alexandre-de-moraes', 'X', 'twitter', 'plataformas', 'multas']
+tags: ['lawfare', 'stf', 'alexandre-de-moraes', 'X', 'twitter', 'plataformas', 'multas', 'p03']
 categories: lawfare
 ---
 

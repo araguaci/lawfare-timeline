@@ -4,7 +4,7 @@ description: "Letícia Sallorenzo apresenta petição criminal contra jornalista
 date: 2025-10-25T14:00:00.000Z
 image:
   path: "/assets/solid/shield.svg"
-tags: ['lawfare', 'david-agape', 'eli-vieira', 'vazatoga', 'perseguicao-jornalistas', 'censura', 'stf', 'alexandre-de-moraes']
+tags: ['lawfare', 'david-agape', 'eli-vieira', 'vazatoga', 'perseguicao-jornalistas', 'censura', 'stf', 'alexandre-de-moraes', 'p02', 'p03']
 categories: lawfare
 ---
 
