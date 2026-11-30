@@ -4,7 +4,7 @@ title: "Camargo Corrêa anuncia venda de seus 23% na CPFL Energia à State Grid 
 description: "Em 1º/jul/2016 a Camargo Corrêa anuncia a venda de sua participação de 23% na CPFL Energia ao grupo estatal chinês State Grid, por cerca de R$ 6 bilhões (R$ ..."
 date: 2016-07-01T12:00:00.000Z
 image: /assets/img/dragao-onca.webp
-tags: ["dragao-onca", "china", "state-grid", "lava-jato", "suntzu", "p05", "p10"]
+tags: ["dragao-onca", "china", "state-grid", "lava-jato", "suntzu", "p10"]
 categories: dragao-onca
 timeline_id: 2025
 status: documentado

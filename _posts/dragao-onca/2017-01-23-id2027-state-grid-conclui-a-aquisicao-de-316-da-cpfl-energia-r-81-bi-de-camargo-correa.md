@@ -4,7 +4,7 @@ title: "State Grid conclui a aquisição de 31,6% da CPFL Energia (R$ 8,1 bi) de
 description: "Em 23/jan/2017 a State Grid Brazil Power Participações conclui a aquisição de participação de 31,6% na CPFL Energia (CPFE3), conforme acordo de 28/set/2016 n..."
 date: 2017-01-23T12:00:00.000Z
 image: /assets/img/dragao-onca.webp
-tags: ["dragao-onca", "china", "state-grid", "cpfl", "lava-jato", "suntzu", "p05", "p10"]
+tags: ["dragao-onca", "china", "state-grid", "cpfl", "lava-jato", "suntzu", "p10"]
 categories: dragao-onca
 timeline_id: 2027
 status: documentado

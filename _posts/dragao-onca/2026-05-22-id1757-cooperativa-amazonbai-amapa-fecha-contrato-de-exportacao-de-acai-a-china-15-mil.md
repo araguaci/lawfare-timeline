@@ -4,7 +4,7 @@ title: "Cooperativa Amazonbai (Amapá) fecha contrato de exportação de açaí 
 description: "Cooperativa dos Produtores Extrativistas do Estado do Amapá (Amazonbai) firmou acordo com a segunda maior rede de distribuição de alimentos da China, durante a Sial China 2026 (Xangai, 18–20/mai), par..."
 date: 2026-05-22
 image: /assets/img/dragao-onca-amapa.webp
-tags: ["dragao-onca", "2026", "amapa", "p05"]
+tags: ["dragao-onca", "2026", "amapa", "sem-padrao"]
 categories: dragao-onca
 timeline_id: 1757
 status: documentado
