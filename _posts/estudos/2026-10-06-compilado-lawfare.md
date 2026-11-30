@@ -3151,17 +3151,9 @@ Relatórios da PF e do UNODC documentam que o PCC acessa cocaína colombiana por
 - Polícia Federal
 - UNODC
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
-
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P10](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime organizado transnacional — alianças e rotas internacionais |
-
-*Referência cruzada:* [artigo na timeline](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados, e foi retirada em 30/11/2026. Para a taxonomia atual, ver [padrões sistêmicos](/posts/padroes-sistemicos/) e o METHODOLOGY.md §7b.
 
 ## 🔗 Registros relacionados
 
@@ -3213,18 +3205,9 @@ Relatórios do GAFILAT e do COAF brasileiro apontam sobreposição de uso de câ
 - Hezbollah
 - FATF/GAFI
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
-
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P08](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Lavagem via mercado de capitais — fundos, fintechs, FIDCs como camadas de opacidade |
-| [P10](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime organizado transnacional — alianças e rotas internacionais |
-
-*Referência cruzada:* [artigo na timeline](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados, e foi retirada em 30/11/2026. Para a taxonomia atual, ver [padrões sistêmicos](/posts/padroes-sistemicos/) e o METHODOLOGY.md §7b.
 
 ## 🔗 Registros relacionados
 
@@ -3281,17 +3264,9 @@ A Procuradoria Distrital Antimáfia de Turim enquadrou formalmente dois brasilei
 - Polícia Federal Brasil
 - Carabinieri
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
-
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P10](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime organizado transnacional — alianças e rotas internacionais |
-
-*Referência cruzada:* [artigo na timeline](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados, e foi retirada em 30/11/2026. Para a taxonomia atual, ver [padrões sistêmicos](/posts/padroes-sistemicos/) e o METHODOLOGY.md §7b.
 
 ## 🔗 Registros relacionados
 
@@ -3342,18 +3317,9 @@ O WSJ e a PJ portuguesa documentam a sofisticação técnica do PCC: hackers inv
 - Polícia Judiciária Portugal
 - Polícia Federal Brasil
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
-
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P08](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Lavagem via mercado de capitais — fundos, fintechs, FIDCs como camadas de opacidade |
-| [P10](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime organizado transnacional — alianças e rotas internacionais |
-
-*Referência cruzada:* [artigo na timeline](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados, e foi retirada em 30/11/2026. Para a taxonomia atual, ver [padrões sistêmicos](/posts/padroes-sistemicos/) e o METHODOLOGY.md §7b.
 
 ## 🔗 Registros relacionados
 
@@ -3405,17 +3371,9 @@ Parlamentar europeu protocolou pergunta formal P-002759/2025 à Comissão Europe
 - Comissão Europeia
 - Europol
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
-
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P10](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime organizado transnacional — alianças e rotas internacionais |
-
-*Referência cruzada:* [artigo na timeline](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados, e foi retirada em 30/11/2026. Para a taxonomia atual, ver [padrões sistêmicos](/posts/padroes-sistemicos/) e o METHODOLOGY.md §7b.
 
 ## 🔗 Registros relacionados
 
@@ -3469,18 +3427,9 @@ A Polícia Judiciária portuguesa identificou 87 membros do PCC em Portugal. Um 
 - Polícia Judiciária Portugal
 - Conselho de Disciplina FPF
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
-
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P07](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Captura institucional — infiltração de órgãos do Estado |
-| [P10](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime organizado transnacional — alianças e rotas internacionais |
-
-*Referência cruzada:* [artigo na timeline](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados, e foi retirada em 30/11/2026. Para a taxonomia atual, ver [padrões sistêmicos](/posts/padroes-sistemicos/) e o METHODOLOGY.md §7b.
 
 ## 🔗 Registros relacionados
 
@@ -3532,18 +3481,9 @@ A documentação da Narco Fluxo revela que o uso do funk pelo PCC vai além da l
 - PCC
 - Polícia Federal
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
-
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P09](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime branding — construção de narrativa de legitimidade cultural/social |
-| [P11](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Cultura de massa como vetor — funk/entretenimento para lavagem e recrutamento |
-
-*Referência cruzada:* [artigo na timeline](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados, e foi retirada em 30/11/2026. Para a taxonomia atual, ver [padrões sistêmicos](/posts/padroes-sistemicos/) e o METHODOLOGY.md §7b.
 
 ## 🔗 Registros relacionados
 
@@ -3699,17 +3639,9 @@ O WSJ publicou em abril de 2026 reportagem extensa comparando o PCC 'à dimensã
 - PM-SP
 - Departamento de Estado EUA
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
-
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P10](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime organizado transnacional — alianças e rotas internacionais |
-
-*Referência cruzada:* [artigo na timeline](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados, e foi retirada em 30/11/2026. Para a taxonomia atual, ver [padrões sistêmicos](/posts/padroes-sistemicos/) e o METHODOLOGY.md §7b.
 
 ## 🔗 Registros relacionados
 
@@ -3769,17 +3701,9 @@ O WSJ documenta que o PCC estabeleceu alianças com a Yakuza japonesa para distr
 - Wall Street Journal
 - Europol
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
-
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P10](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime organizado transnacional — alianças e rotas internacionais |
-
-*Referência cruzada:* [artigo na timeline](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados, e foi retirada em 30/11/2026. Para a taxonomia atual, ver [padrões sistêmicos](/posts/padroes-sistemicos/) e o METHODOLOGY.md §7b.
 
 ## 🔗 Registros relacionados
 

@@ -1,0 +1,313 @@
+{
+  "_meta": {
+    "data": "2026-11-30",
+    "escopo": "Posts com a seção 'Padrões sistêmicos (P01–P12)' de um glossário antigo, em que os códigos tinham outros significados (P01 judicialização instrumental, P07 captura institucional, P08 lavagem via mercado de capitais, P10 alianças e rotas internacionais, P11 cultura de massa, P12 administração fiduciária opaca...).",
+    "criterio": "Nos posts que correspondem a entradas do corpus, a seção passa a mostrar a classificação atual do JSON e as tags do post passam a bater com ela. Nas entradas cujo padrão no JSON vinha do glossário antigo, a classificação foi refeita pela taxonomia atual (campo 'reclassificadas'). Nos estudos temáticos, a seção foi retirada e substituída por nota.",
+    "reclassificadas": {
+      "1497": {
+        "antes": [
+          "P04",
+          "P05",
+          "P09",
+          "P11"
+        ],
+        "depois": [
+          "P09",
+          "P10"
+        ],
+        "motivo": "Funk e perfil de mídia como escudo de legitimidade (P09) e setor legal usado como infraestrutura de lavagem (P10)."
+      },
+      "1498": {
+        "antes": [
+          "P09",
+          "P11"
+        ],
+        "depois": [
+          "P07",
+          "P09"
+        ],
+        "motivo": "Patrocínio de artistas desde a infância e bailes como recrutamento (P07) e glorificação da facção como legitimidade cultural (P09)."
+      },
+      "1499": {
+        "antes": [
+          "P08",
+          "P10",
+          "P12"
+        ],
+        "depois": [
+          "P08",
+          "P10"
+        ],
+        "motivo": "FIDCs, FIPs e administradora fiduciária usados para ocultar dinheiro do PCC; o P12 antigo ('administração fiduciária opaca') não é o P12 atual."
+      },
+      "1500": {
+        "antes": [
+          "P12",
+          "P08"
+        ],
+        "depois": [
+          "P10"
+        ],
+        "motivo": "Agência de fomento estadual com recursos nos mesmos fundos e na mesma administradora usados pela rede investigada na Carbono Oculto."
+      },
+      "1504": {
+        "antes": [
+          "P10"
+        ],
+        "depois": [
+          "sem-padrao"
+        ],
+        "motivo": "Ato de Estado estrangeiro (enquadramento na lei antimáfia italiana); o P10 antigo designava 'alianças e rotas internacionais'."
+      },
+      "1505": {
+        "antes": [
+          "P07",
+          "P09",
+          "P08"
+        ],
+        "depois": [
+          "P05",
+          "P08"
+        ],
+        "motivo": "A CPI documenta captura de contratos municipais (P05) e fintechs como camada financeira (P08); P07 e P09 vinham do glossário antigo."
+      }
+    },
+    "posts_corpus": [
+      {
+        "id": 1481,
+        "post": "_posts/escandalos/1989-01-01-torsi-ndrangheta-moldaram-estrutura-pcc.md",
+        "padroes": [
+          "sem-padrao"
+        ]
+      },
+      {
+        "id": 1482,
+        "post": "_posts/escandalos/2021-04-08-morabito-pasquino-ndrangheta-presos-joao-pessoa.md",
+        "padroes": [
+          "sem-padrao"
+        ]
+      },
+      {
+        "id": 1483,
+        "post": "_posts/escandalos/2024-01-01-pasquino-delacao-conexao-ndrangheta-pcc.md",
+        "padroes": [
+          "sem-padrao"
+        ]
+      },
+      {
+        "id": 1488,
+        "post": "_posts/escandalos/2024-03-14-ofac-sanciona-diego-carmo-lavagem-r12bi-pcc.md",
+        "padroes": [
+          "P10"
+        ]
+      },
+      {
+        "id": 1484,
+        "post": "_posts/escandalos/2024-06-01-giuseppe-palermo-ndrangheta-clan-golfo-pcc-preso-bogota.md",
+        "padroes": [
+          "sem-padrao"
+        ]
+      },
+      {
+        "id": 1505,
+        "post": "_posts/escandalos/2025-01-01-cpi-crime-organizado-mapeamento-pcc-cv-infiltracao-municipal.md",
+        "padroes": [
+          "P05",
+          "P08"
+        ]
+      },
+      {
+        "id": 1496,
+        "post": "_posts/escandalos/2025-01-01-eua-indicia-18-brasileiros-pcc-trafico-armas-fentanil-massachusetts.md",
+        "padroes": [
+          "sem-padrao"
+        ]
+      },
+      {
+        "id": 1490,
+        "post": "_posts/escandalos/2025-02-01-cimeira-luso-brasileira-acordos-investigacao-pcc.md",
+        "padroes": [
+          "sem-padrao"
+        ]
+      },
+      {
+        "id": 1485,
+        "post": "_posts/escandalos/2025-06-24-acordo-pgr-italia-investigacao-conjunta-pcc-ndrangheta.md",
+        "padroes": [
+          "sem-padrao"
+        ]
+      },
+      {
+        "id": 1495,
+        "post": "_posts/escandalos/2026-02-01-pcc-infiltracao-eleitoral-fintech-campanha-municipal-2024-contratos.md",
+        "padroes": [
+          "P05",
+          "P08"
+        ]
+      },
+      {
+        "id": 1500,
+        "post": "_posts/escandalos/2026-05-11-desenvolve-sp-r951mi-fundos-genial-carbono-oculto.md",
+        "padroes": [
+          "P10"
+        ]
+      },
+      {
+        "id": 1502,
+        "post": "_posts/estudos/2023-01-01-pcc-farc-clan-golfo-rotas-amazonia-ms-cocaina.md",
+        "padroes": [
+          "sem-padrao"
+        ]
+      },
+      {
+        "id": 1501,
+        "post": "_posts/estudos/2024-01-01-gafilat-coaf-sobreposicao-pcc-hezbollah-tri-fronteira.md",
+        "padroes": [
+          "P08",
+          "P10"
+        ]
+      },
+      {
+        "id": 1504,
+        "post": "_posts/estudos/2024-01-01-italia-enquadra-pcc-legislacao-antimafia-primeira-vez-organizacao-brasileira.md",
+        "padroes": [
+          "sem-padrao"
+        ]
+      },
+      {
+        "id": 1493,
+        "post": "_posts/estudos/2024-01-01-pcc-hackers-sistemas-portuarios-mergulhadores-cocaina-cascos-navios.md",
+        "padroes": [
+          "sem-padrao"
+        ]
+      },
+      {
+        "id": 1491,
+        "post": "_posts/estudos/2025-01-01-parlamento-europeu-pergunta-p002759-pcc-europol.md",
+        "padroes": [
+          "sem-padrao"
+        ]
+      },
+      {
+        "id": 1489,
+        "post": "_posts/estudos/2025-03-11-pcc-portugal-87-membros-operacoes-portuarias-lavagem.md",
+        "padroes": [
+          "P10"
+        ]
+      },
+      {
+        "id": 1498,
+        "post": "_posts/estudos/2025-03-15-funk-infraestrutura-recrutamento-propaganda-pcc-crime-branding.md",
+        "padroes": [
+          "P07",
+          "P09"
+        ]
+      },
+      {
+        "id": 1503,
+        "post": "_posts/estudos/2026-04-20-wsj-alianca-pcc-yakuza-portos-europeus-gangues-balcanicas.md",
+        "padroes": [
+          "sem-padrao"
+        ]
+      },
+      {
+        "id": 1494,
+        "post": "_posts/estudos/2026-04-20-wsj-pcc-mafia-italiana-multinacional-40mil-membros-30-paises.md",
+        "padroes": [
+          "sem-padrao"
+        ]
+      },
+      {
+        "id": 1497,
+        "post": "_posts/operacoes/2025-03-15-operacao-narco-fluxo-pcc-choquei-mc-ryan-r163bi.md",
+        "padroes": [
+          "P09",
+          "P10"
+        ]
+      },
+      {
+        "id": 1499,
+        "post": "_posts/operacoes/2025-08-28-carbono-oculto-pge-sp-bloqueia-r176mi-genial-investimentos-pcc-faria-lima.md",
+        "padroes": [
+          "P08",
+          "P10"
+        ]
+      },
+      {
+        "id": 1486,
+        "post": "_posts/operacoes/2025-08-28-operacao-carbono-oculto-pcc-faria-lima-r30bi.md",
+        "padroes": [
+          "P08",
+          "P10"
+        ]
+      },
+      {
+        "id": 1487,
+        "post": "_posts/operacoes/2025-08-28-operacao-tank-pr-postos-combustivel-r600mi-pcc.md",
+        "padroes": [
+          "P08",
+          "P10"
+        ]
+      },
+      {
+        "id": 1492,
+        "post": "_posts/operacoes/2025-11-01-corumba-br262-corredor-cocaina-pcc-bolivia-santos-europa.md",
+        "padroes": [
+          "sem-padrao"
+        ]
+      },
+      {
+        "id": 1624,
+        "post": "_posts/stf/2026-05-08-bolsonaro-revisao-criminal-stf-dosimetria-erro-judiciario.md",
+        "padroes": [
+          "sem-padrao"
+        ]
+      }
+    ],
+    "estudos_tematicos": [
+      {
+        "post": "_posts/estudos/2026-10-06-compilado-lawfare.md",
+        "id_corpus": null,
+        "colide_com": null
+      },
+      {
+        "post": "_posts/lawfare/2022-12-12-benedito-goncalves-missao-dada-missao-cumprida.md",
+        "id_corpus": 166,
+        "colide_com": "Licitação Para a Compra de Gêneros Básicos"
+      },
+      {
+        "post": "_posts/lawfare/2026-05-08-lei-15402-2026-lei-dosimetria-promulgada-alcolumbre.md",
+        "id_corpus": 173,
+        "colide_com": "Câmara Compra Cadeiras Ergonômicas"
+      },
+      {
+        "post": "_posts/lawfare/2026-05-09-geometria-535x1-quatro-atos-quatro-dias-poder-institucional-brasileiro.md",
+        "id_corpus": 183,
+        "colide_com": "Escândalo do Ministério do Trabalho"
+      },
+      {
+        "post": "_posts/stf/2026-05-08-adis-abi-psol-lei-dosimetria-sorteadas-moraes-prevencao.md",
+        "id_corpus": 174,
+        "colide_com": "Caso Agnelo Queiroz"
+      },
+      {
+        "post": "_posts/stf/2026-05-08-sequestro-pauta-dosimetria-1402-condenados-limbo-processual.md",
+        "id_corpus": 175,
+        "colide_com": "Caso Cássio Casseb"
+      },
+      {
+        "post": "_posts/stf/2026-05-09-acumulacao-funcoes-moraes-julgou-condenou-relator-lei-reduziria-penas-8j.md",
+        "id_corpus": 182,
+        "colide_com": "Escândalo das Fotos de Herzog"
+      },
+      {
+        "post": "_posts/stf/2026-05-09-moraes-suspende-lei-dosimetria-monocraticamente-10-execucoes-penais-8j.md",
+        "id_corpus": 181,
+        "colide_com": "Escândalo da ONG Ágora"
+      }
+    ],
+    "colisao_de_id": "Os estudos temáticos listados têm id_corpus igual ao de entradas do corpus sem relação (campo colide_com); os ids devem ser revistos."
+  },
+  "classificacao": {},
+  "pendentes": []
+}

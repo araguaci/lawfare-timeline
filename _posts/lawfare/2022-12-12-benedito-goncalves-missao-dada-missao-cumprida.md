@@ -4,7 +4,7 @@ description: "Microfone aberto captou Benedito Gonçalves abraçando Alexandre d
 date: 2022-12-12T12:00:00.000Z
 image:
   path: "/assets/solid/weight-scale.svg"
-tags: ["benedito-goncalves", "cnj", "tse", "moraes", "circuito-recompensa", "inelegibilidade-bolsonaro", "p01", "p03", "p08", "p12"]
+tags: ["benedito-goncalves", "cnj", "tse", "moraes", "circuito-recompensa", "inelegibilidade-bolsonaro"]
 categories: lawfare
 permalink: /posts/benedito-goncalves-missao-dada-missao-cumprida/
 id_corpus: "166"
@@ -48,18 +48,9 @@ Microfone aberto captou Benedito Gonçalves abraçando Alexandre de Moraes na di
 - CNJ
 - Presidência da República
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
-
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P03](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Captura judicial de emergência — bloqueio de ameaça eleitoral via judiciário |
-| [P08](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Lavagem via mercado de capitais — fundos, fintechs, FIDCs como camadas de opacidade |
-
-*Referência cruzada:* [artigo na timeline](/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados, e foi retirada em 30/11/2026. Para a taxonomia atual, ver [padrões sistêmicos](/posts/padroes-sistemicos/) e o METHODOLOGY.md §7b.
 
 ## 🔗 Registros relacionados
 

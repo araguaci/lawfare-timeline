@@ -4,7 +4,7 @@ description: "A PF deflagrou a Operação Narco Fluxo em março de 2025, terceir
 date: 2025-03-15T12:00:00.000Z
 image:
   path: "/assets/solid/pills.svg"
-tags: ["pcc", "narco-fluxo", "choquei", "mc-ryan-sp", "funk", "lavagem-dinheiro", "policia-federal", "cultura-massa", "p01", "p12"]
+tags: ["pcc", "narco-fluxo", "choquei", "mc-ryan-sp", "funk", "lavagem-dinheiro", "policia-federal", "cultura-massa", "p09", "p10"]
 categories: operacoes
 permalink: /posts/operacao-narco-fluxo-pcc-choquei-mc-ryan-r163bi/
 id_corpus: "1497"
@@ -45,20 +45,11 @@ A PF deflagrou a Operação Narco Fluxo em março de 2025, terceira fase da Tril
 - Polícia Federal
 - MPSP
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
+Classificação atual (METHODOLOGY.md §7b, v2.5): **P09 · Captura cultural e legitimidade simbólica**; **P10 · Infraestrutura de serviço compartilhada**.
 
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P04](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Uso de mídia como vetor — plataformas de comunicação como instrumento de operação |
-| [P05](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Operações financeiras encobertas — uso de setores legais para lavagem |
-| [P09](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime branding — construção de narrativa de legitimidade cultural/social |
-| [P11](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Cultura de massa como vetor — funk/entretenimento para lavagem e recrutamento |
-
-*Referência cruzada:* [artigo na timeline](/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados; foi substituída em 30/11/2026. Síntese: [padrões sistêmicos](/posts/padroes-sistemicos/).
 
 ## 🔗 Registros relacionados
 

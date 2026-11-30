@@ -4,7 +4,7 @@ description: "Relatórios do GAFILAT e do COAF brasileiro apontam sobreposição
 date: 2024-01-01T12:00:00.000Z
 image:
   path: "/assets/solid/dollar-sign.svg"
-tags: ["pcc", "hezbollah", "tri-fronteira", "gafilat", "coaf", "hawala", "lavagem-dinheiro", "terrorismo", "p01", "p12"]
+tags: ["pcc", "hezbollah", "tri-fronteira", "gafilat", "coaf", "hawala", "lavagem-dinheiro", "terrorismo", "p08", "p10"]
 categories: estudos
 permalink: /posts/gafilat-coaf-sobreposicao-pcc-hezbollah-tri-fronteira/
 id_corpus: "1501"
@@ -41,18 +41,11 @@ Relatórios do GAFILAT e do COAF brasileiro apontam sobreposição de uso de câ
 - Hezbollah
 - FATF/GAFI
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
+Classificação atual (METHODOLOGY.md §7b, v2.5): **P08 · Infiltração em fintechs e criptoativos**; **P10 · Infraestrutura de serviço compartilhada**.
 
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P08](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Lavagem via mercado de capitais — fundos, fintechs, FIDCs como camadas de opacidade |
-| [P10](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime organizado transnacional — alianças e rotas internacionais |
-
-*Referência cruzada:* [artigo na timeline](/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados; foi substituída em 30/11/2026. Síntese: [padrões sistêmicos](/posts/padroes-sistemicos/).
 
 ## 🔗 Registros relacionados
 

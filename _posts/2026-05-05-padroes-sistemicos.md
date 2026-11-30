@@ -316,17 +316,17 @@ O valor analítico das lacunas é maior que o dos fatos confirmados: elas indica
 | P5 · recurso público | 356 | 68 |
 | P3 · captura judicial | 262 | 52 |
 | P2 · inversão / retaliação | 112 | 42 |
-| P11 · loop de extração | 131 | 36 |
-| P10 · infraestrutura compartilhada | 149 | 34 |
+| P11 · loop de extração | 129 | 36 |
+| P10 · infraestrutura compartilhada | 150 | 35 |
 | P6 · silêncio e prescrição | 78 | 25 |
 | P4b · both-sidesism | 43 | 21 |
-| P4 · narrativa | 66 | 17 |
-| P9 · captura cultural | 48 | 14 |
-| P8 · fintechs | 33 | 14 |
+| P4 · narrativa | 65 | 17 |
+| P9 · captura cultural | 47 | 14 |
+| P8 · fintechs | 32 | 13 |
 | P1 · anulação processual | 47 | 8 |
 | P7 · captura transgeracional | 19 | 8 |
 | P13 · porta giratória | 16 | 3 |
-| P12 · capacidade analítica | 4 | 3 |
+| P12 · capacidade analítica | 2 | 2 |
 
 Uma primeira contagem, feita só com as tags existentes, dava **P5, P3 e P2** como os padrões dominantes de 2026: o eixo STF–Banco Master–INQ 4.781. Ela subestimava um quarto eixo. Das 23 entradas de penduricalhos de 2026, só 3 tinham tag de padrão; o corpus também não registrava nada do tema depois de 08/08/2026, nem o que ocorreu fora do Judiciário. Corrigidas as duas lacunas, **P11 passa de 14 para 36 entradas em 2026** e P5 de 55 para 72. No corpus inteiro, P11 vai de 26 para 130 entradas. Os penduricalhos registrados desde 2023 são a instância mais numerosa do loop de extração no corpus: auxílios, licenças indenizáveis, supersalários em tribunais de contas e na Justiça Militar, viagens em aviões da FAB.
 
@@ -341,7 +341,7 @@ O retrato de 2026 fica assim: **o sistema capturado não é só protegido (P3, P
 
 O custo agregado citado pela sociedade civil foi de **R$ 24,3 bilhões acima do teto em 2025**, cerca de 39% do déficit primário (ID 2058).
 
-**O que a contagem ainda não mede.** **Todas as 1.945 entradas** estão classificadas; 1.001 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, as 314. A cobertura completa não encerra o trabalho: os registros de cada rodada em `_data/classificacao-padroes/` listam as entradas a revisar.
+**O que a contagem ainda não mede.** **Todas as 1.945 entradas** estão classificadas; 1.002 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, as 314. A cobertura completa não encerra o trabalho: os registros de cada rodada em `_data/classificacao-padroes/` listam as entradas a revisar.
 
 **Categoria decano (Gilmar Mendes), classificada em 29/11/2026.** Das 97 entradas, 23 acionam padrão e 74 não:
 
@@ -465,6 +465,8 @@ Registros em `_data/classificacao-padroes/`: `vazatoga-2026-11-30.json`, `govern
 **Duplicatas de indecoro, fundidas em 30/11/2026.** As ids 1225 e 1293 repetiam as frases das ids 1067 ("mulherzinha", sobre a diretora-geral do FMI) e 1068 ("um cara sem dente e ainda negro") e saíram do corpus. As datas provisórias das duas foram corrigidas: 08/04/2025, no Encontro Internacional da Indústria da Construção, em São Paulo, e 21/08/2025, em Sorocaba. A 1068 ganhou o contexto da fala: segundo a cobertura, Lula relembrava ter repreendido um ministro por aprovar aquela foto em material oficial, e um vídeo editado sem esse trecho circulou a partir de 23/08/2025; a entrada segue em indecoro com essa ressalva. Registro em `_data/classificacao-padroes/indecoro-fusao-2026-11-30.json`.
 
 **Novas entradas de crise diplomática, 30/11/2026.** A varredura sobre a ação militar e política dos EUA na América Latina acrescentou 8 entradas (ids 2062–2069): a captura de Nicolás Maduro em Caracas (03/01/2026); o lançamento do Escudo das Américas em Doral, sem Brasil e México (07/03/2026); a adesão da Colômbia (12/08/2026); as medidas conjuntas contra 24 organizações "narcoterroristas", entre elas PCC e Comando Vermelho (22/09/2026); a promessa de Flávio Bolsonaro de aderir ao Escudo (07/10/2026); a intensificação dos ataques a cartéis e o envio de 600 militares ao Panamá (14/10/2026); a viagem de Pete Hegseth à Venezuela, à Colômbia e ao Equador (18/11/2026); e a convocação do TIAR pela OEA por 14 a 2, com votos contrários de Brasil e Uruguai (20/11/2026). Pela regra da rodada crise diplomática, todas ficam `sem-padrao`.
+
+**Glossário antigo, revisto em 30/11/2026.** Trinta e quatro posts traziam uma seção "Padrões sistêmicos (P01–P12)" de um glossário anterior, em que os códigos tinham outros significados: P01 era judicialização instrumental, P07 captura institucional, P08 lavagem via mercado de capitais, P10 alianças e rotas do crime transnacional, P11 cultura de massa e P12 administração fiduciária opaca. Nos 26 posts que correspondem a entradas do corpus, a seção passou a mostrar a classificação atual e as tags do post passaram a bater com o JSON; nos 8 estudos temáticos, a seção foi retirada. Seis entradas tinham no próprio JSON padrões com o sentido antigo e foram reclassificadas: a Operação Narco Fluxo passa a P9 + P10; o funk como recrutamento do PCC, a P7 + P9; o bloqueio de fundos da Genial pela PGE-SP, a P8 + P10; os fundos da Desenvolve SP administrados pela Genial, a P10; o mapeamento da CPI do Crime Organizado, a P5 + P8; e o enquadramento do PCC na lei antimáfia italiana, a `sem-padrao`. Registro em `_data/classificacao-padroes/glossario-antigo-2026-11-30.json`.
 
 **Candidatos em observação**, ainda sem formalização (exigem três instâncias-âncora independentes):
 

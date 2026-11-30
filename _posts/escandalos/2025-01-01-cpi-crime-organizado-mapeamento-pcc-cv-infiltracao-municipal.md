@@ -4,7 +4,7 @@ description: "A CPI do Crime Organizado do Senado produziu mapeamento detalhado 
 date: 2025-01-01T12:00:00.000Z
 image:
   path: "/assets/solid/credit-card.svg"
-tags: ["pcc", "cv", "cpi-crime-organizado", "senado", "mapeamento-territorial", "captura-politica", "fintechs", "p01", "p12"]
+tags: ["pcc", "cv", "cpi-crime-organizado", "senado", "mapeamento-territorial", "captura-politica", "fintechs", "p05", "p08"]
 categories: escandalos
 permalink: /posts/cpi-crime-organizado-mapeamento-pcc-cv-infiltracao-municipal/
 id_corpus: "1505"
@@ -42,19 +42,11 @@ A CPI do Crime Organizado do Senado produziu mapeamento detalhado da presença t
 - COAF
 - STF
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
+Classificação atual (METHODOLOGY.md §7b, v2.5): **P05 · Uso de recursos públicos como vetor**; **P08 · Infiltração em fintechs e criptoativos**.
 
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P07](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Captura institucional — infiltração de órgãos do Estado |
-| [P08](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Lavagem via mercado de capitais — fundos, fintechs, FIDCs como camadas de opacidade |
-| [P09](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime branding — construção de narrativa de legitimidade cultural/social |
-
-*Referência cruzada:* [artigo na timeline](/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados; foi substituída em 30/11/2026. Síntese: [padrões sistêmicos](/posts/padroes-sistemicos/).
 
 ## 🔗 Registros relacionados
 

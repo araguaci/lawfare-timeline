@@ -44,17 +44,11 @@ O WSJ documenta que o PCC estabeleceu alianças com a Yakuza japonesa para distr
 - Wall Street Journal
 - Europol
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
+`sem-padrao`: a entrada foi examinada e não aciona nenhum dos treze padrões.
 
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| — | `sem-padrao` na taxonomia atual (METHODOLOGY.md v2.5). O P10 desta tabela seguia a numeração antiga, em que designava alianças e rotas do crime transnacional; hoje o P10 é infraestrutura de serviço compartilhada. Revisto em 30/11/2026. |
-
-*Referência cruzada:* [artigo na timeline](/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados; foi substituída em 30/11/2026. Síntese: [padrões sistêmicos](/posts/padroes-sistemicos/).
 
 ## 🔗 Registros relacionados
 

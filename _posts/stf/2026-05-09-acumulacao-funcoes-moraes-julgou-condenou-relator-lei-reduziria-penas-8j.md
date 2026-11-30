@@ -4,7 +4,7 @@ description: "Alexandre de Moraes acumula três funções no mesmo conjunto de c
 date: 2026-05-09T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["moraes", "acumulacao-funcoes", "nemo-judex", "juiz-natural", "lei-dosimetria", "8-janeiro", "stf", "impedimento", "p01", "p12"]
+tags: ["moraes", "acumulacao-funcoes", "nemo-judex", "juiz-natural", "lei-dosimetria", "8-janeiro", "stf", "impedimento"]
 categories: stf
 permalink: /posts/acumulacao-funcoes-moraes-julgou-condenou-relator-lei-reduziria-penas-8j/
 id_corpus: "182"
@@ -41,18 +41,9 @@ Alexandre de Moraes acumula três funções no mesmo conjunto de casos: (1) cond
 
 - STF
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
-
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P03](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Captura judicial de emergência — bloqueio de ameaça eleitoral via judiciário |
-| [P07](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Captura institucional — infiltração de órgãos do Estado |
-
-*Referência cruzada:* [artigo na timeline](/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados, e foi retirada em 30/11/2026. Para a taxonomia atual, ver [padrões sistêmicos](/posts/padroes-sistemicos/) e o METHODOLOGY.md §7b.
 
 ## 🔗 Registros relacionados
 

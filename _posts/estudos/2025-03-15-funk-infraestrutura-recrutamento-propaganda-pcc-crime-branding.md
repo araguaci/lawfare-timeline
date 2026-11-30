@@ -4,7 +4,7 @@ description: "A documentação da Narco Fluxo revela que o uso do funk pelo PCC 
 date: 2025-03-15T12:00:00.000Z
 image:
   path: "/assets/solid/music.svg"
-tags: ["pcc", "funk", "cultura-massa", "recrutamento", "lavagem-dinheiro", "crime-branding", "streaming", "policia-federal", "p01", "p12"]
+tags: ["pcc", "funk", "cultura-massa", "recrutamento", "lavagem-dinheiro", "crime-branding", "streaming", "policia-federal", "p07", "p09"]
 categories: estudos
 permalink: /posts/funk-infraestrutura-recrutamento-propaganda-pcc-crime-branding/
 id_corpus: "1498"
@@ -38,18 +38,11 @@ A documentação da Narco Fluxo revela que o uso do funk pelo PCC vai além da l
 - PCC
 - Polícia Federal
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
+Classificação atual (METHODOLOGY.md §7b, v2.5): **P07 · Captura transgeracional**; **P09 · Captura cultural e legitimidade simbólica**.
 
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P09](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime branding — construção de narrativa de legitimidade cultural/social |
-| [P11](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Cultura de massa como vetor — funk/entretenimento para lavagem e recrutamento |
-
-*Referência cruzada:* [artigo na timeline](/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados; foi substituída em 30/11/2026. Síntese: [padrões sistêmicos](/posts/padroes-sistemicos/).
 
 ## 🔗 Registros relacionados
 

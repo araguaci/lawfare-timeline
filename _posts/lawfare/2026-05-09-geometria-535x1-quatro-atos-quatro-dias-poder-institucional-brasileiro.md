@@ -4,7 +4,7 @@ description: "Entre 29 de abril e 9 de maio de 2026: (1) 29/04 — Senado rejeit
 date: 2026-05-09T12:00:00.000Z
 image:
   path: "/assets/solid/weight-scale.svg"
-tags: ["geometria-poder", "lei-dosimetria", "moraes", "congresso", "535-parlamentares", "rejeicao-sabatina", "jorge-messias", "desequilibrio-institucional", "p01", "p12"]
+tags: ["geometria-poder", "lei-dosimetria", "moraes", "congresso", "535-parlamentares", "rejeicao-sabatina", "jorge-messias", "desequilibrio-institucional"]
 categories: lawfare
 permalink: /posts/geometria-535x1-quatro-atos-quatro-dias-poder-institucional-brasileiro/
 id_corpus: "183"
@@ -47,19 +47,9 @@ Entre 29 de abril e 9 de maio de 2026: (1) 29/04 — Senado rejeita Jorge Messia
 - Câmara dos Deputados
 - Presidência da República
 
-## 📐 Padrões sistêmicos (P01–P12)
+## 📐 Padrões sistêmicos
 
-Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese editorial: [Matriz de indulgência sistêmica](/posts/padroes-sistemicos/) (mirror: [https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/)); painel interativo: [https://gosurf.site/padroes-sistemicos-dashboard](https://gosurf.site/padroes-sistemicos-dashboard).
-
-
-| Código | Descrição (corpus) |
-| --- | --- |
-| [P03](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Captura judicial de emergência — bloqueio de ameaça eleitoral via judiciário |
-| [P07](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Captura institucional — infiltração de órgãos do Estado |
-| [P09](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime branding — construção de narrativa de legitimidade cultural/social |
-
-*Referência cruzada:* [artigo na timeline](/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
-
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados, e foi retirada em 30/11/2026. Para a taxonomia atual, ver [padrões sistêmicos](/posts/padroes-sistemicos/) e o METHODOLOGY.md §7b.
 
 ## 🔗 Registros relacionados
 
