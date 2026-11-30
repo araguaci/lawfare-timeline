@@ -7,7 +7,7 @@ description: >
   Judiciário Brasileiro - Compliance & Accountability.
 hide_description: true
 categories: estudos
-tags: ['estudos', analise-ai]
+tags: ['estudos', analise-ai, 'sem-padrao']
 ---
 
 - &nbsp;

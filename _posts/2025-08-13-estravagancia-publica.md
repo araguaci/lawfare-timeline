@@ -4,7 +4,7 @@ description: "Investigação sobre Compras Extravagantes de Órgãos Públicos n
 date: 2025-08-13T03:04:59.851Z
 image:
   path: /assets/img/gasto-publico.webp
-tags: ['estudos', extravagancia]
+tags: ['estudos', extravagancia, 'sem-padrao']
 categories: estudos
 ---
 

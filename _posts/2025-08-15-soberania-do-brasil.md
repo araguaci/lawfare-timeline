@@ -7,7 +7,7 @@ description: >
   Visão geral do dossiê investigativo e recomendações estratégicas.
 hide_description: true
 categories: estudos
-tags: ['estudos', analise-ai]
+tags: ['estudos', analise-ai, 'sem-padrao']
 ---
 
 - &nbsp;
