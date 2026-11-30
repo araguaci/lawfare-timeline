@@ -324,7 +324,7 @@ O valor analítico das lacunas é maior que o dos fatos confirmados: elas indica
 | P9 · captura cultural | 47 | 14 |
 | P8 · fintechs | 32 | 13 |
 | P1 · anulação processual | 47 | 8 |
-| P7 · captura transgeracional | 19 | 8 |
+| P7 · captura transgeracional | 18 | 8 |
 | P13 · porta giratória | 16 | 3 |
 | P12 · capacidade analítica | 2 | 2 |
 
@@ -466,7 +466,9 @@ Registros em `_data/classificacao-padroes/`: `vazatoga-2026-11-30.json`, `govern
 
 **Novas entradas de crise diplomática, 30/11/2026.** A varredura sobre a ação militar e política dos EUA na América Latina acrescentou 8 entradas (ids 2062–2069): a captura de Nicolás Maduro em Caracas (03/01/2026); o lançamento do Escudo das Américas em Doral, sem Brasil e México (07/03/2026); a adesão da Colômbia (12/08/2026); as medidas conjuntas contra 24 organizações "narcoterroristas", entre elas PCC e Comando Vermelho (22/09/2026); a promessa de Flávio Bolsonaro de aderir ao Escudo (07/10/2026); a intensificação dos ataques a cartéis e o envio de 600 militares ao Panamá (14/10/2026); a viagem de Pete Hegseth à Venezuela, à Colômbia e ao Equador (18/11/2026); e a convocação do TIAR pela OEA por 14 a 2, com votos contrários de Brasil e Uruguai (20/11/2026). Pela regra da rodada crise diplomática, todas ficam `sem-padrao`.
 
-**Glossário antigo, revisto em 30/11/2026.** Trinta e quatro posts traziam uma seção "Padrões sistêmicos (P01–P12)" de um glossário anterior, em que os códigos tinham outros significados: P01 era judicialização instrumental, P07 captura institucional, P08 lavagem via mercado de capitais, P10 alianças e rotas do crime transnacional, P11 cultura de massa e P12 administração fiduciária opaca. Nos 26 posts que correspondem a entradas do corpus, a seção passou a mostrar a classificação atual e as tags do post passaram a bater com o JSON; nos 8 estudos temáticos, a seção foi retirada. Seis entradas tinham no próprio JSON padrões com o sentido antigo e foram reclassificadas: a Operação Narco Fluxo passa a P9 + P10; o funk como recrutamento do PCC, a P7 + P9; o bloqueio de fundos da Genial pela PGE-SP, a P8 + P10; os fundos da Desenvolve SP administrados pela Genial, a P10; o mapeamento da CPI do Crime Organizado, a P5 + P8; e o enquadramento do PCC na lei antimáfia italiana, a `sem-padrao`. Registro em `_data/classificacao-padroes/glossario-antigo-2026-11-30.json`.
+**Glossário antigo, revisto em 30/11/2026.** Trinta e quatro posts traziam uma seção "Padrões sistêmicos (P01–P12)" de um glossário anterior, em que os códigos tinham outros significados: P01 era judicialização instrumental, P07 captura institucional, P08 lavagem via mercado de capitais, P10 alianças e rotas do crime transnacional, P11 cultura de massa e P12 administração fiduciária opaca. Nos 26 posts que correspondem a entradas do corpus, a seção passou a mostrar a classificação atual e as tags do post passaram a bater com o JSON; nos 8 estudos temáticos, a seção foi retirada. Seis entradas tinham no próprio JSON padrões com o sentido antigo e foram reclassificadas: a Operação Narco Fluxo passa a P9 + P10; o funk como recrutamento do PCC, a P7 + P9; o bloqueio de fundos da Genial pela PGE-SP, a P8 + P10; os fundos da Desenvolve SP administrados pela Genial, a P10; o mapeamento da CPI do Crime Organizado, a P5 + P8; e o enquadramento do PCC na lei antimáfia italiana, a `sem-padrao`. Registro em `_data/classificacao-padroes/glossario-antigo-2026-11-30.json`.
+
+**P7 da Operação Acrônimo, revisto em 30/11/2026.** A entrada da deflagração da Acrônimo (id 1595) tinha P7, captura transgeracional, sem justificativa: o caso é um empréstimo do BNDES intermediado em troca de caixa dois, e a análise do próprio post só fundamenta o P5. Fica só P5, como a entrada gêmea. Registro em `_data/classificacao-padroes/operacoes-revisao-1595-2026-11-30.json`.
 
 **Candidatos em observação**, ainda sem formalização (exigem três instâncias-âncora independentes):
 
