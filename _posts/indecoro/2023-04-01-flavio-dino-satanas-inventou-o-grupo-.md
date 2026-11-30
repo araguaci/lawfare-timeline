@@ -3,7 +3,7 @@ layout: post
 title: Flávio Dino - Satanás inventou o grupo de WhatsApp, a fake news, político que se elege com fake news....
 categories: indecoro
 description: Frase dita por Flávio Dino em Sobre fake news, no Pronasci
-tags: ['indecoro', 'polêmica', 'fake news']
+tags: ['indecoro', 'polêmica', 'fake news', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/devil-horn.svg"

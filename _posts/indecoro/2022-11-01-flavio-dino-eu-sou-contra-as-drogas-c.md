@@ -3,7 +3,7 @@ layout: post
 title: Flávio Dino - Eu sou contra as drogas como princípio [...] não temos condições para descriminalizar....
 categories: indecoro
 description: Frase dita por Flávio Dino em Contra descriminalização, à BBC
-tags: ['indecoro', 'polêmica', 'drogas']
+tags: ['indecoro', 'polêmica', 'drogas', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/ban.svg"

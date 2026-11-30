@@ -3,7 +3,7 @@ layout: post
 title: Edson Fachin - Os atos golpistas são resultado de um movimento subterrâneo que buscava um golpe de Estado...
 categories: indecoro
 description: Frase dita por Edson Fachin em sobre os eventos de 8/1/2023
-tags: ['indecoro', 'polêmica', 'golpe de estado']
+tags: ['indecoro', 'polêmica', 'golpe de estado', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/exclamation-triangle.svg"

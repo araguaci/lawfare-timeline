@@ -3,7 +3,7 @@ layout: post
 title: Luís Roberto Barroso - Perdeu, mané, não amola...
 categories: indecoro
 description: Frase dita por Luís Roberto Barroso em a manifestante em NY questionando urnas eletrônicas
-tags: ['indecoro', 'polêmica', 'indecoro']
+tags: ['indecoro', 'polêmica', 'indecoro', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/thumbs-down.svg"

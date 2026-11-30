@@ -4,7 +4,7 @@ description: "Em entrevista sobre o Caso Banco Master, Gilmar Mendes diz que cr√
 date: 2026-04-22T12:00:00.000Z
 image:
   path: "/assets/solid/building-columns.svg"
-tags: [indecoro, 'gilmar-mendes', stf, 'banco-master', corrupcao, gravidade-alta]
+tags: [indecoro, 'gilmar-mendes', stf, 'banco-master', corrupcao, gravidade-alta, 'p04']
 categories: indecoro
 timeline_id: FPA-2026-003
 source_data: lawfare-export-timeline-15abr2026.json

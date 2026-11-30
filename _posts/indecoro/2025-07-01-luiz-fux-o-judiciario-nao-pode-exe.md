@@ -3,7 +3,7 @@ layout: post
 title: Luiz Fux - O Judiciário não pode exercer função inibitória da liberdade de expressão...
 categories: indecoro
 description: Frase dita por Luiz Fux em criticando censura em medidas contra Bolsonaro
-tags: ['indecoro', 'polêmica', 'censura']
+tags: ['indecoro', 'polêmica', 'censura', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/microphone-slash.svg"

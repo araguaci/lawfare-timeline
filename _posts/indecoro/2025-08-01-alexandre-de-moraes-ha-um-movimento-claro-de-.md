@@ -3,7 +3,7 @@ layout: post
 title: Alexandre de Moraes - Há um movimento claro de chantagem para pressionar o Legislativo a aprovar medidas de anistia para Jair Bolsonaro e outros investigados....
 categories: indecoro
 description: Frase dita por Alexandre de Moraes em Declaração sobre sanções externas
-tags: ['indecoro', 'polêmica', 'chantagem']
+tags: ['indecoro', 'polêmica', 'chantagem', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/exclamation-triangle.svg"

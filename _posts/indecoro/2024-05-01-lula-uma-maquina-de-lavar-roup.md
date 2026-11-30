@@ -3,7 +3,7 @@ layout: post
 title: Lula - Uma máquina de lavar roupa é uma coisa muito importante para as mulheres....
 categories: indecoro
 description: Frase dita por lula em Anúncio de medidas para o RS
-tags: ['indecoro', 'lula', 'lula', 'sexismo', 'estereótipos de gênero']
+tags: ['indecoro', 'lula', 'lula', 'sexismo', 'estereótipos de gênero', 'sem-padrao']
 faicon: fas fa-washing-machine
 gravidade: media
 cor: orange

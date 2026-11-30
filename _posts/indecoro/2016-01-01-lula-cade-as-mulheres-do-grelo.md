@@ -3,7 +3,7 @@ layout: post
 title: Lula - Cadê as mulheres do grelo duro do nosso partido?...
 categories: indecoro
 description: Frase dita por lula em Áudio interceptado (Lava Jato)
-tags: ['indecoro', 'lula', 'lula', 'sexismo', 'linguagem vulgar']
+tags: ['indecoro', 'lula', 'lula', 'sexismo', 'linguagem vulgar', 'sem-padrao']
 faicon: fas fa-female
 gravidade: alta
 cor: red

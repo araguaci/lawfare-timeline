@@ -3,7 +3,7 @@ layout: post
 title: Flávio Dino - A democracia do 'piti' eu nunca tinha visto....
 categories: indecoro
 description: Frase dita por Flávio Dino em Criticando Congresso por reação a decisão no STF, em evento
-tags: ['indecoro', 'polêmica', 'crítica ao Congresso']
+tags: ['indecoro', 'polêmica', 'crítica ao Congresso', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/comment-slash.svg"

@@ -3,7 +3,7 @@ layout: post
 title: Alexandre de Moraes - Aplicar sanções dos EUA aqui é ilegal; bancos podem ser punidos se aplicarem sanções estrangeiras sem decisão judicial....
 categories: indecoro
 description: Frase dita por Alexandre de Moraes em Declaração sobre sanções da Lei Magnitsky
-tags: ['indecoro', 'polêmica', 'soberania']
+tags: ['indecoro', 'polêmica', 'soberania', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/gavel.svg"

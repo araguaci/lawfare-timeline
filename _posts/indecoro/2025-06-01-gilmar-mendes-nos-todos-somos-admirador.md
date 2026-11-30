@@ -3,7 +3,7 @@ layout: post
 title: Gilmar Mendes - Nós todos somos admiradores do regime chinês... A cor do gato não importa, o importante é que ele cace o rato...
 categories: indecoro
 description: Frase dita por Gilmar Mendes em em julgamento sobre redes sociais, gerando críticas
-tags: ['indecoro', 'polêmica', 'admiração regime autoritário']
+tags: ['indecoro', 'polêmica', 'admiração regime autoritário', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/cat.svg"

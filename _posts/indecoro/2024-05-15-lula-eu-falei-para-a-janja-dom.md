@@ -3,7 +3,7 @@ layout: post
 title: Lula - Eu falei para a Janja domingo- é impressionante, eu não tinha noção que no Rio Grande do Sul tinha tanta gente negra. E no Fantástico apareceu muita gente, eu falei 'não é possível'. E aí, a Janja me falou- 'É porqu
 categories: indecoro
 description: Frase dita por lula em Anúncio de medidas para vítimas de enchentes no Rio Grande do Sul
-tags: ['indecoro', 'lula', 'lula', 'racismo', 'desigualdade social']
+tags: ['indecoro', 'lula', 'lula', 'racismo', 'desigualdade social', 'sem-padrao']
 faicon: fas fa-users
 gravidade: media
 cor: orange

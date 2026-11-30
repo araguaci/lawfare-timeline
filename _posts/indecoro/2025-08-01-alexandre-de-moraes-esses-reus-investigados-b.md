@@ -3,7 +3,7 @@ layout: post
 title: Alexandre de Moraes - Esses réus investigados brasileiros que estão induzindo, instigando e auxiliando a prática dessas condutas nefastas contra a sociedade brasileira, criminosas contra as autoridades públicas, não estão 
 categories: indecoro
 description: Frase dita por Alexandre de Moraes em Sessão do STF
-tags: ['indecoro', 'indecoro', 'polêmica']
+tags: ['indecoro', 'indecoro', 'polêmica', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/shield-alt.svg"

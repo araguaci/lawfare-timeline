@@ -3,7 +3,7 @@ layout: post
 title: Cristiano Zanin - Não tenho nenhum sentimento negativo contra Bolsonaro...
 categories: indecoro
 description: Frase dita por Cristiano Zanin em negando impedimento em julgar o ex-presidente, o que gerou dúvidas sobre sua isenção devido à proximidade com Lula
-tags: ['indecoro', 'polêmica', 'isenção judicial']
+tags: ['indecoro', 'polêmica', 'isenção judicial', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/balance-scale.svg"

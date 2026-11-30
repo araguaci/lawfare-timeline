@@ -3,7 +3,7 @@ layout: post
 title: André Mendonça - Reconheceu ser 'minoria num STF que insiste em legislar, como na destruição do Marco Civil da Internet.'...
 categories: indecoro
 description: Frase dita por André Mendonça em 
-tags: ['indecoro', 'polêmica', 'ativismo judicial']
+tags: ['indecoro', 'polêmica', 'ativismo judicial', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/gavel.svg"

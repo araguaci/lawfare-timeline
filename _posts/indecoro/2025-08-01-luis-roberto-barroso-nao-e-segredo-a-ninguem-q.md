@@ -3,7 +3,7 @@ layout: post
 title: Luís Roberto Barroso - Não é segredo a ninguém que os ataques à nossa soberania foram estimulados por radicais inconformados com a derrota política do seu grupo nas últimas eleições presidenciais. Entre eles, um deputado [
 categories: indecoro
 description: Frase dita por Luís Roberto Barroso em Sessão do STF
-tags: ['indecoro', 'polêmica', 'indecoro']
+tags: ['indecoro', 'polêmica', 'indecoro', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/gavel.svg"

@@ -3,7 +3,7 @@ layout: post
 title: Lula - Afirmou que mudou sua dieta e agora ingere ovo de pata e ema por ter mais 'sustância'....
 categories: indecoro
 description: Frase dita por lula em Cerimônia de entrega de terras da União ao Amapá
-tags: ['indecoro', 'lula', 'lula', 'meio ambiente', 'hábitos pessoais']
+tags: ['indecoro', 'lula', 'lula', 'meio ambiente', 'hábitos pessoais', 'sem-padrao']
 faicon: fas fa-apple-alt
 gravidade: baixa
 cor: yellow

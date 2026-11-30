@@ -3,7 +3,7 @@ layout: post
 title: Alexandre de Moraes - A democracia foi atacada, aviltada, mas sobreviveu...
 categories: indecoro
 description: Frase dita por Alexandre de Moraes em Após eleições, em conferência
-tags: ['indecoro', 'polêmica', 'defesa democracia']
+tags: ['indecoro', 'polêmica', 'defesa democracia', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/shield.svg"

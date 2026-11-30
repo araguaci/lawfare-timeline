@@ -3,7 +3,7 @@ layout: post
 title: Flávio Dino - Um país que valoriza a sua Constituição não pode aceitar medidas de força que ameacem seus cidadãos, cidadãs e empresas....
 categories: indecoro
 description: Frase dita por Flávio Dino em Declaração sobre sanções estrangeiras
-tags: ['indecoro', 'polêmica', 'soberania nacional']
+tags: ['indecoro', 'polêmica', 'soberania nacional', 'sem-padrao']
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/shield.svg"
