@@ -4,7 +4,7 @@ description: "Dados do estudo Ayú/Pedro Marcos: 18.245 domínios ativos em orde
 date: 2025-06-01T12:00:00.000Z
 image:
   path: "/assets/solid/weight-scale.svg"
-tags: ["lawfare", "bloqueio-internet", "efeito-colateral", "infraestrutura", "CDN", "dano-colateral"]
+tags: ["lawfare", "bloqueio-internet", "efeito-colateral", "infraestrutura", "CDN", "dano-colateral", "sem-padrao"]
 categories: lawfare
 permalink: /posts/2025-06-01-18000-dominios-bloqueados-tem-potencial-de-derrubar-250-milhoes-de-dominios-colateralmente/
 id_corpus: "1591"
