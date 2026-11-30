@@ -4,7 +4,7 @@ description: "Em 30/07/2025, o Departamento do Tesouro dos EUA (OFAC) designou A
 date: 2025-07-30T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "p04", "p10"]
+tags: ["crise-diplomatica", "sem-padrao"]
 categories: crise-diplomatica
 permalink: /posts/2025-07-30-ofac-sanciona-alexandre-de-moraes-sob-a-lei-magnitsky-global-citando-censura-e-detencoes-a/
 id_corpus: "1795"

@@ -4,7 +4,7 @@ description: "O juiz Junior da Luz Miranda, da 2ª Vara Criminal de Jales/SP, co
 date: 2026-04-27T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["homeschooling", "abandono-intelectual", "ativismo-judicial", "conduta-judicial", "CNJ", "educação-domiciliar", "violência-institucional-de-gênero", "quebra-de-imparcialidade", "TJSP", "magistratura"]
+tags: ["homeschooling", "abandono-intelectual", "ativismo-judicial", "conduta-judicial", "CNJ", "educação-domiciliar", "violência-institucional-de-gênero", "quebra-de-imparcialidade", "TJSP", "magistratura", "sem-padrao"]
 categories: justica
 permalink: /posts/juiz-condena-casal-por-homeschooling-contrariando-mp-stf-e-stj/
 id_corpus: "1551"

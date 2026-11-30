@@ -4,7 +4,7 @@ description: "Reportagem do Infobae registra que a viagem de Flávio Bolsonaro a
 date: 2026-05-27T12:00:00.000Z
 image:
   path: "/assets/solid/weight-scale.svg"
-tags: ["lawfare", "p09", "p08", "flavio-bolsonaro-vorcaro-peso-eleitoral"]
+tags: ["lawfare", "flavio-bolsonaro-vorcaro-peso-eleitoral", "sem-padrao"]
 categories: lawfare
 permalink: /posts/2026-05-27-flavio-bolsonaro-vorcaro-peso-eleitoral/
 id_corpus: "1574"

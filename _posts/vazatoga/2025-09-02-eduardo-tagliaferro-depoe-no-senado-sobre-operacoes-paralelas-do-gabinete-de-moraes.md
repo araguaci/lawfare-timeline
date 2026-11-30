@@ -4,7 +4,7 @@ description: "Ex-assessor confirma no Senado legitimidade do material da Vaza To
 date: 2025-09-02T14:00:00.000Z
 image:
   path: "/assets/solid/shield.svg"
-tags: ['vazatoga', 'tagliaferro', 'stf', 'tse', 'gabinete-paralelo', 'alexandre-de-moraes', 'censura', 'senado']
+tags: ['vazatoga', 'tagliaferro', 'stf', 'tse', 'gabinete-paralelo', 'alexandre-de-moraes', 'censura', 'senado', 'sem-padrao']
 categories: vazatoga
 ---
 

@@ -4,7 +4,7 @@ description: "Série de reportagens 'Vaza Toga' revelou operações de gabinete 
 date: 2025-08-15T12:00:00.000Z
 image:
   path: "/assets/solid/shield.svg"
-tags: ['vazatoga', 'gabinete-paralelo', 'alexandre-de-moraes', 'stf', 'tse', 'censura']
+tags: ['vazatoga', 'gabinete-paralelo', 'alexandre-de-moraes', 'stf', 'tse', 'censura', 'p02', 'p03']
 categories: vazatoga
 ---
 

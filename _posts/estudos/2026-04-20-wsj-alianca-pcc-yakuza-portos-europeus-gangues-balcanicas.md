@@ -4,7 +4,7 @@ description: "O WSJ documenta que o PCC estabeleceu alianças com a Yakuza japon
 date: 2026-04-20T12:00:00.000Z
 image:
   path: "/assets/solid/newspaper.svg"
-tags: ["pcc", "yakuza", "portos-europeus", "antuérpia", "roterdã", "hamburgo", "gangues-albanesas", "wsj", "p01", "p12"]
+tags: ["pcc", "yakuza", "portos-europeus", "antuérpia", "roterdã", "hamburgo", "gangues-albanesas", "wsj", "sem-padrao"]
 categories: estudos
 permalink: /posts/wsj-alianca-pcc-yakuza-portos-europeus-gangues-balcanicas/
 id_corpus: "1503"
@@ -51,7 +51,7 @@ Os códigos **P01** a **P12** seguem o glossário do corpus unificado. Síntese 
 
 | Código | Descrição (corpus) |
 | --- | --- |
-| [P10](https://lawfare-timeline.vercel.app/posts/padroes-sistemicos/) · [dashboard](https://gosurf.site/padroes-sistemicos-dashboard) | Crime organizado transnacional — alianças e rotas internacionais |
+| — | `sem-padrao` na taxonomia atual (METHODOLOGY.md v2.5). O P10 desta tabela seguia a numeração antiga, em que designava alianças e rotas do crime transnacional; hoje o P10 é infraestrutura de serviço compartilhada. Revisto em 30/11/2026. |
 
 *Referência cruzada:* [artigo na timeline](/posts/padroes-sistemicos/) · [dashboard Gosurf](https://gosurf.site/padroes-sistemicos-dashboard)
 

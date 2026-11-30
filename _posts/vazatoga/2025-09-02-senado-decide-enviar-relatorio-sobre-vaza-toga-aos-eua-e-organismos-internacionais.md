@@ -4,7 +4,7 @@ description: "Comissão de Segurança Pública decide enviar denúncias de Tagli
 date: 2025-09-02T18:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ['vazatoga', 'senado', 'relacoes-internacionais', 'stf', 'alexandre-de-moraes', 'tagliaferro']
+tags: ['vazatoga', 'senado', 'relacoes-internacionais', 'stf', 'alexandre-de-moraes', 'tagliaferro', 'sem-padrao']
 categories: vazatoga
 ---
 

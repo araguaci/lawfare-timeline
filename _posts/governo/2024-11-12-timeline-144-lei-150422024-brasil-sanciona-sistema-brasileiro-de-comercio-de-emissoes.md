@@ -4,7 +4,7 @@ description: "O presidente Lula sanciona a Lei 15.042/2024, que regulamenta o Si
 date: 2024-11-12T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ['governo', 'ato-legislativo', 'regulação-ambiental', 'sbce', 'carbono', 'mercado-regulado', 'lei-15042', 'cop29']
+tags: ['governo', 'ato-legislativo', 'regulação-ambiental', 'sbce', 'carbono', 'mercado-regulado', 'lei-15042', 'cop29', 'sem-padrao']
 categories: governo
 timeline_id: 144
 source_data: lawfare-timeline-124-145.json

@@ -4,7 +4,7 @@ description: "Flávio Bolsonaro afirma a Trump que o Brasil, por suas grandes re
 date: 2026-05-27T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "p09", "p11", "minerais-criticos-brasil-eua-alternativa"]
+tags: ["crise-diplomatica", "minerais-criticos-brasil-eua-alternativa", "sem-padrao"]
 categories: crise-diplomatica
 permalink: /posts/2026-05-27-minerais-criticos-brasil-eua-alternativa-china/
 id_corpus: "1575"

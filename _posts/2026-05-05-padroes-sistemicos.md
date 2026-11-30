@@ -309,21 +309,21 @@ O valor analítico das lacunas é maior que o dos fatos confirmados: elas indica
 
 **O que mudou neste texto:** P12 passou a seguir a definição canônica (assimetria de capacidade analítica, T-223); entraram P13 (porta giratória) e P6-B (encerramento sem relatório); P10 deixou de ser hipótese; o INQ 4.781 e o Compliance Zero foram atualizados; os números do painel e os dados macroeconômicos do P11 ganharam data.
 
-**Frequência dos padrões no corpus.** Contagem pelas tags das 1.940 entradas do `lawfare.json` em 30/11/2026, depois da remoção de 63 páginas de tópico sem conteúdo e de 19 entradas de dossiê sem lastro, já com a varredura de penduricalhos (IDs 2050–2061), com as 74 entradas de penduricalhos de 2023–2026 que estavam sem padrão marcadas a partir do conteúdo e com as categorias decano (97 entradas), lawfare (244 entradas pendentes), dossiê (139 entradas), escândalos (325 entradas pendentes), STF (103 entradas pendentes), operações (93 entradas pendentes), indecoro (91 entradas), justiça (87 entradas pendentes), extravagância (58 entradas), impunidade (52 entradas pendentes), crise diplomática (51 entradas pendentes), TSE (43 entradas pendentes), bancos (39 entradas pendentes), dragão-onça (27 entradas pendentes), estudos (22 entradas pendentes) e geral (21 entradas) classificadas. Os subpadrões entram na linha do padrão-mãe (P3-A e P3-B em P3, P5-B em P5, P6-B em P6, P1-B em P1, P12-B em P12) e cada entrada conta uma vez por linha. O cálculo é reproduzível com `python tools/count_patterns.py --markdown`.
+**Frequência dos padrões no corpus.** Contagem pelas tags das 1.939 entradas do `lawfare.json` em 30/11/2026, depois da remoção de 63 páginas de tópico sem conteúdo, de 19 entradas de dossiê sem lastro e de uma duplicata de crise diplomática, já com a varredura de penduricalhos (IDs 2050–2061), com as 74 entradas de penduricalhos de 2023–2026 que estavam sem padrão marcadas a partir do conteúdo e com as categorias decano (97 entradas), lawfare (244 entradas pendentes), dossiê (139 entradas), escândalos (325 entradas pendentes), STF (103 entradas pendentes), operações (93 entradas pendentes), indecoro (91 entradas), justiça (87 entradas pendentes), extravagância (58 entradas), impunidade (52 entradas pendentes), crise diplomática (51 entradas pendentes), TSE (43 entradas pendentes), bancos (39 entradas pendentes), dragão-onça (27 entradas pendentes), estudos (22 entradas pendentes) e geral (21 entradas) classificadas. Os subpadrões entram na linha do padrão-mãe (P3-A e P3-B em P3, P5-B em P5, P6-B em P6, P1-B em P1, P12-B em P12) e cada entrada conta uma vez por linha. O cálculo é reproduzível com `python tools/count_patterns.py --markdown`.
 
 | Padrão | Entradas | Em 2026 |
 |---|---|---|
-| P5 · recurso público | 357 | 68 |
-| P3 · captura judicial | 258 | 51 |
-| P2 · inversão / retaliação | 107 | 40 |
+| P5 · recurso público | 356 | 68 |
+| P3 · captura judicial | 262 | 52 |
+| P2 · inversão / retaliação | 112 | 42 |
 | P11 · loop de extração | 131 | 36 |
-| P10 · infraestrutura compartilhada | 157 | 35 |
-| P6 · silêncio e prescrição | 79 | 25 |
+| P10 · infraestrutura compartilhada | 149 | 34 |
+| P6 · silêncio e prescrição | 78 | 25 |
 | P4b · both-sidesism | 43 | 21 |
-| P4 · narrativa | 70 | 19 |
-| P9 · captura cultural | 49 | 15 |
-| P8 · fintechs | 38 | 14 |
-| P1 · anulação processual | 46 | 8 |
+| P4 · narrativa | 66 | 17 |
+| P9 · captura cultural | 48 | 14 |
+| P8 · fintechs | 33 | 14 |
+| P1 · anulação processual | 47 | 8 |
 | P7 · captura transgeracional | 19 | 8 |
 | P13 · porta giratória | 16 | 3 |
 | P12 · capacidade analítica | 4 | 3 |
@@ -341,7 +341,7 @@ O retrato de 2026 fica assim: **o sistema capturado não é só protegido (P3, P
 
 O custo agregado citado pela sociedade civil foi de **R$ 24,3 bilhões acima do teto em 2025**, cerca de 39% do déficit primário (ID 2058).
 
-**O que a contagem ainda não mede.** **1.917 das 1.940 entradas** (99%) estão classificadas; 967 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, 296 de 306 (97%). Seguem sem classificação vazatoga (13), governo (4), 5 entradas sem categoria e uma entrada sem título (id 1551).
+**O que a contagem ainda não mede.** **Todas as 1.939 entradas** estão classificadas; 995 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, as 306. A cobertura completa não encerra o trabalho: os registros de cada rodada em `_data/classificacao-padroes/` listam as entradas a revisar.
 
 **Categoria decano (Gilmar Mendes), classificada em 29/11/2026.** Das 97 entradas, 23 acionam padrão e 74 não:
 
@@ -451,6 +451,16 @@ Quebras de bancos privados, fraude contábil das Americanas, pirâmide e golpe c
 **Revisão do P5 na série Dragão-Onça, 30/11/2026.** Das 81 entradas da série com P5, 70 perderam o padrão. Eram acordos e memorandos com a China, missões de governadores, fábricas e aquisições privadas, leilões e licitações regulares, danos socioambientais e tramitação de projetos de lei: em nenhuma um terceiro captura dinheiro público. Dessas 70, 49 passam a `sem-padrao` e 21 mantêm o padrão que já tinham (P10, P11, P9, P4b ou P6). Ficam com P5 as 11 entradas em que recurso, ativo ou financiamento público nomeado vai para empresa: o Programa Estrutura, que converte até 40% do que a Vale deve ao Pará em obras escolhidas com o governo; o Fundo Garantidor da Atividade Mineral, com até R$ 2 bilhões da União, e os R$ 5 bilhões em incentivos do PL 2.780/2024; o Fundo Clima liberado ao BNDES para a mineração; o aporte público de R$ 5,3 bilhões na PPP da Ponte Salvador–Itaparica e a liberação de R$ 3 bilhões do Novo PAC para ela; e, como casos limítrofes, os custos da CoronaVac arcados pelo Butantan sem propriedade intelectual, a parceria Bahiafarma–Hotgen pelo programa do Ministério da Saúde, o estaleiro da Petrobras cedido ao consórcio da ponte, o financiamento de R$ 5 bilhões do BNDES com a CRRC e o terreno desapropriado para a GWM. O P5 do corpus cai de 426 para 356. Registro em `_data/classificacao-padroes/dragao-onca-revisao-p05-2026-11-30.json`.
 
 **Categoria crime organizado transnacional, classificada em 30/11/2026.** Das 16 entradas, 5 acionam padrão e 11 não. Recebem P8 + P10 a Carbono Oculto, com 40 fundos e fintechs da Faria Lima blindando R$ 30 bilhões do PCC, e a Operação Tank, em que postos e uma fintech lavaram R$ 600 milhões; P10, o operador que lavou R$ 1,2 bilhão para o PCC e a lavagem do PCC em Portugal por imobiliário e futebol; P5 + P8, a fintech do PCC que financiou campanhas municipais de 2024 em troca de contratos de lixo, transporte e combustível. A origem do PCC com a ʼNdrangheta, prisões, rotas e logística do tráfico, alianças com máfias e cartéis, acordos de cooperação e indiciamentos nos EUA ficam `sem-padrao`. As alianças entre organizações criminosas que a categoria estudos marcou com P10 (ids 1502 e 1503) ficam para revisão. Registro em `_data/classificacao-padroes/crime-organizado-transnacional-2026-11-30.json`.
+
+**Últimas categorias e revisões, 30/11/2026.** Com elas o corpus chega a 100% de classificação.
+
+- **Vazatoga (13):** recebem padrão a publicação da série pela Folha, com o inquérito contra o ex-assessor e a inclusão dos jornalistas no inquérito das fake news (P2 + P3); o gabinete paralelo monitorando críticos (P2 + P3); o ex-assessor Eduardo Tagliaferro tornado réu (P2); a destituição monocrática dos advogados dele (P2 + P3) e a acusação de abandono de causa que a precedeu (P2); o áudio da colaboradora informal do TSE (P1 + P3, como a id 1870). Páginas de síntese, o depoimento no Senado e o arquivamento a favor dos jornalistas ficam `sem-padrao`.
+- **Governo (4):** veto à Dosimetria, convergência das CPIs no caso Master, norma da Receita que leva as fintechs à e-Financeira e lei do mercado regulado de carbono. São respostas a esquemas, não o mecanismo deles: `sem-padrao`.
+- **Entradas fora do esquema:** a id 1551, sem título, data nem fonte, foi recuperada a partir do post que a cita (juiz de Jales condena casal por homeschooling contra o MP e precedentes do TJSP, STF e STJ) e fica `sem-padrao`; as ids 1572–1576, no formato antigo, ganharam categoria, tags e arquivo de origem.
+- **Revisão de crise diplomática:** pela regra da rodada, ato de governo estrangeiro não aciona padrão. Passam a `sem-padrao` a sanção Magnitsky a Moraes e sua remoção, o visto revogado da embaixadora, as cinco entradas de Flávio Bolsonaro na Casa Branca, os atos americanos contra cartéis (ordem executiva, designações, confissão de Ovidio Guzmán, bancos mexicanos, memorando Bondi) e a fala de Trump sobre Flávio. A duplicata do visto da embaixadora saiu do corpus. P8 e P10 caem cinco entradas cada.
+- **Revisão de estudos:** as alianças do PCC com dissidências das FARC e com a Yakuza tinham P10 herdado de um glossário antigo, em que P10 significava "alianças e rotas internacionais"; passam a `sem-padrao`, como as alianças equivalentes da rodada crime organizado transnacional.
+
+Registros em `_data/classificacao-padroes/`: `vazatoga-2026-11-30.json`, `governo-2026-11-30.json`, `normalizacao-2026-11-30.json`, `crise-diplomatica-revisao-2026-11-30.json` e `estudos-revisao-2026-11-30.json`.
 
 **Candidatos em observação**, ainda sem formalização (exigem três instâncias-âncora independentes):
 

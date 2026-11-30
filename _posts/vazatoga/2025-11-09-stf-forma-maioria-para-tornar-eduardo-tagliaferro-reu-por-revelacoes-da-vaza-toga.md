@@ -4,7 +4,7 @@ description: "Primeira Turma do STF forma maioria para aceitar denúncia contra 
 date: 2025-11-09T12:00:00.000Z
 image:
   path: "/assets/solid/balance-scale.svg"
-tags: ['vazatoga', 'tagliaferro', 'stf', 'lawfare', 'perseguicao-jornalistas', 'alexandre-de-moraes', 'censura']
+tags: ['vazatoga', 'tagliaferro', 'stf', 'lawfare', 'perseguicao-jornalistas', 'alexandre-de-moraes', 'censura', 'p02']
 categories: vazatoga
 ---
 
