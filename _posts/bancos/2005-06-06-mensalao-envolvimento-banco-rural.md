@@ -5,7 +5,7 @@ title: Mensalão - Envolvimento Banco Rural
 categories: bancos
 description: > 
   Banco Rural usado para empréstimos fictícios e lavagem de dinheiro no esquema do Mensalão.
-tags: ['corrupcao-financeira', 'financeiro', 'nacional']
+tags: ['corrupcao-financeira', 'financeiro', 'nacional', 'p05']
 ---
 
 # Mensalão - Envolvimento Banco Rural
