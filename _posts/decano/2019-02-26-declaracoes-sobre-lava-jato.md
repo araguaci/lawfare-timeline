@@ -6,7 +6,7 @@ faicon: fa-user-tie
 image:
   path: "/assets/solid/user-tie.svg"
 description: "Ator Político ou Ministro da Suprema Corte?"
-tags: ['gilmar-mendes', 'rio-de-janeiro', 'brasil']
+tags: ['gilmar-mendes', 'rio-de-janeiro', 'brasil', 'p02', 'p04']
 ---
 
 # Declarações sobre Lava-Jato

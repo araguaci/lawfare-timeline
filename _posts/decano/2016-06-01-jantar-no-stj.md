@@ -6,7 +6,7 @@ faicon: fa-user-tie
 image:
   path: "/assets/solid/user-tie.svg"
 description: "Ator Político ou Ministro da Suprema Corte?"
-tags: ['gilmar-mendes', 'casa-do-presidente-do-stj', 'brasilia', 'brasil']
+tags: ['gilmar-mendes', 'casa-do-presidente-do-stj', 'brasilia', 'brasil', 'sem-padrao']
 ---
 
 # Jantar no STJ

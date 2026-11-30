@@ -6,7 +6,7 @@ faicon: fa-user-tie
 image:
   path: "/assets/solid/user-tie.svg"
 description: "Ator Político ou Ministro da Suprema Corte?"
-tags: ['gilmar-mendes', 'Gabinete no STF']
+tags: ['gilmar-mendes', 'Gabinete no STF', 'sem-padrao']
 ---
 
 # Encontro com jornalistas em seu gabinete

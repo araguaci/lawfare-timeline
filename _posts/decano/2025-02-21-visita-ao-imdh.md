@@ -6,7 +6,7 @@ faicon: fa-user-tie
 image:
   path: "/assets/solid/user-tie.svg"
 description: "Ator Político ou Ministro da Suprema Corte?"
-tags: ['gilmar-mendes', 'varjao', 'brasilia', 'brasil']
+tags: ['gilmar-mendes', 'varjao', 'brasilia', 'brasil', 'sem-padrao']
 ---
 
 # Visita ao IMDH

@@ -6,7 +6,7 @@ faicon: fa-user-tie
 image:
   path: "/assets/solid/user-tie.svg"
 description: "Ator Político ou Ministro da Suprema Corte?"
-tags: ['gilmar-mendes', 'lisboa', 'portugal']
+tags: ['gilmar-mendes', 'lisboa', 'portugal', 'p10']
 ---
 
 # Almoço em homenagem a Temer

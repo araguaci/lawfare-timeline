@@ -48,7 +48,7 @@ Pendências:
 - Situação dos vetos de fevereiro.
 - Contestação do acórdão do TCU de 15/07.
 - ~~Entradas de penduricalhos de 2023–2025 sem padrão~~: resolvido. As 64 entradas foram marcadas com P05+P11 (a 1028, PL dos Supersalários, com P06+P11).
-- Cobertura geral de padrões: 492 de 2.022 entradas (24%). Sem nenhuma tag: dossiê, decano, indecoro e extravagância. Recontar com `python tools/count_patterns.py --markdown`.
+- Cobertura geral de padrões: 589 de 2.022 entradas classificadas (29%), 74 delas `sem-padrao`. Decano foi classificado em 29/11 (23 com padrão, 74 sem; registro em `_data/classificacao-padroes/decano-2026-11-29.json`). Ainda sem classificação: dossiê, indecoro, extravagância (inteiras), escândalos e lawfare (quase inteiras). Recontar com `python tools/count_patterns.py --markdown`.
 
 ## Rodada 29/11/2026 ✅ — Varredura nacional 26/10–29/11
 

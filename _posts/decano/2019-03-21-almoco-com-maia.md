@@ -6,7 +6,7 @@ faicon: fa-user-tie
 image:
   path: "/assets/solid/user-tie.svg"
 description: "Ator Político ou Ministro da Suprema Corte?"
-tags: ['gilmar-mendes', 'residencia-oficial-de-rodrigo-maia', 'brasilia', 'brasil']
+tags: ['gilmar-mendes', 'residencia-oficial-de-rodrigo-maia', 'brasilia', 'brasil', 'sem-padrao']
 ---
 
 # Almoço com Maia

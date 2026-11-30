@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "categoria": "decano",
+    "data": "2026-11-29",
+    "total": 97,
+    "criterio": "Definições do METHODOLOGY.md §7b (v2.5) e precedentes do corpus. Tag 'sem-padrao' = entrada classificada que não aciona padrão sistêmico (entrevista, palestra, visita, opinião, encontro social sem processo em pauta). Ausência de tag = entrada ainda não classificada.",
+    "observacao": "Manifestações sobre causas pendentes (918, 1105, 1110, 1125, 1126) foram marcadas sem-padrao: podem tensionar a LOMAN art. 36, III, mas não correspondem a nenhum padrão canônico. Ficam registradas como possível candidato, sem código."
+  },
+  "regras": {
+    "P03": "Decisão monocrática que trava investigação ou protege a própria Corte; ou encontro com investigados ou decisores tratando de casos cujo destino depende do STF.",
+    "P03-B": "Monocrática que suspende ad personam a eficácia de norma geral (candidato).",
+    "P02": "Quem investiga ou fiscaliza passa a ser alvo.",
+    "P02+P04": "Ataque público do julgador a investigadores cujos atos ele próprio revê, em canal de mídia.",
+    "P04": "Narrativa que desqualifica prova ou investigação.",
+    "P10": "Infraestrutura de acesso a autoridades financiada por partes com interesse em processos (precedente: id 1973)."
+  },
+  "classificacao": {
+    "2016": {"tags": ["P03"], "motivo": "21 solturas monocráticas da Lava Jato no Rio em 30 dias, sem turma ou plenário."},
+    "2019": {"tags": ["P03", "P10"], "motivo": "Anula duas vezes, monocraticamente, quebra de sigilo da CPI no caso Master; viagem em jato operado por empresa de Vorcaro."},
+    "2020": {"tags": ["P03", "P03-B"], "motivo": "Suspende monocraticamente a Lei de Impeachment e eleva o quórum para processar ministro do STF; era alvo de 18 pedidos."},
+    "1087": {"tags": ["P03"], "motivo": "Anuncia que o STF derrubaria medidas do Congresso que avancem sobre a Corte."},
+    "390": {"tags": ["P03"], "motivo": "Jantar com Temer, então citado na Lava Jato, para discutir o quadro após a morte do relator Teori Zavascki."},
+    "391": {"tags": ["P03"], "motivo": "Oferece jantar a Temer, Aécio, Serra e outros citados na lista da Odebrecht."},
+    "400": {"tags": ["P03"], "motivo": "Encontro fora da agenda com Temer para discutir sucessão da PGR."},
+    "1140": {"tags": ["P03"], "motivo": "Jantar com líderes da Câmara para discutir investigações no STF e a suspensão do caso Ramagem."},
+    "2015": {"tags": ["P02"], "motivo": "Auditores da Receita punidos após relatório com indícios contra o ministro e a esposa."},
+    "434": {"tags": ["P02", "P04"], "motivo": "Declarações contra a força-tarefa da Lava Jato no Rio."},
+    "465": {"tags": ["P02", "P04"], "motivo": "Cobra publicamente explicações de Moro e Dallagnol."},
+    "817": {"tags": ["P02", "P04"], "motivo": "Critica a Lava Jato em entrevista."},
+    "917": {"tags": ["P02", "P04"], "motivo": "Defende Comissão da Verdade para a Lava Jato."},
+    "955": {"tags": ["P02", "P04"], "motivo": "Diz que Moro e a Lava Jato 'gostavam muito de dinheiro'."},
+    "1107": {"tags": ["P02", "P04"], "motivo": "Diz que seu mérito foi 'tirar Moro de Curitiba e devolvê-lo ao nada'."},
+    "1127": {"tags": ["P02", "P04"], "motivo": "Orgulho de participar do 'desmanche' da Lava Jato, chamada de 'organização criminosa'."},
+    "403": {"tags": ["P04"], "motivo": "Desqualifica as gravações de Joesley Batista, que eram prova."},
+    "2017": {"tags": ["P10"], "motivo": "IDP recebe R$ 7 mi de empresas com processos no gabinete, parte com cláusula de confidencialidade."},
+    "2018": {"tags": ["P10"], "motivo": "Fórum de Lisboa: cúpula do poder com empresas com interesses no STF."},
+    "959": {"tags": ["P10"], "motivo": "Fórum de Lisboa 2024."},
+    "1164": {"tags": ["P10"], "motivo": "Abertura do Fórum de Lisboa 2025."},
+    "1165": {"tags": ["P10"], "motivo": "Almoço a Temer nos bastidores do Fórum de Lisboa, com ministros de Lula e MDB."},
+    "1167": {"tags": ["P10"], "motivo": "Mediação de painel no Fórum de Lisboa 2025."}
+  },
+  "sem_padrao_padrao": "Todas as demais entradas da categoria decano recebem a tag 'sem-padrao'."
+}

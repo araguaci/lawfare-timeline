@@ -6,7 +6,7 @@ faicon: fa-user-tie
 image:
   path: "/assets/solid/user-tie.svg"
 description: "Ator Político ou Ministro da Suprema Corte?"
-tags: ['gilmar-mendes', 'paris', 'franca']
+tags: ['gilmar-mendes', 'paris', 'franca', 'sem-padrao']
 ---
 
 # Declaração a jornalistas

@@ -6,6 +6,8 @@ Rules:
   P1-B -> P1, P12-B -> P12, P11-B -> P11). P4b stays a row of its own.
 - Each entry counts once per row, even with several tags folding into it.
 - Year comes from data_iso, falling back to data_evento.
+- The tag "sem-padrao" marks an entry that was classified and activates no pattern.
+  Coverage counts it as classified; it adds to no pattern row.
 
 Usage: python tools/count_patterns.py [--year 2026] [--markdown]
 """
@@ -44,16 +46,19 @@ def main():
 
     entries = json.load(open("_data/lawfare.json", encoding="utf-8"))["assuntos"]
     total, in_year = collections.Counter(), collections.Counter()
-    tagged = tagged_year = year_entries = 0
+    tagged = tagged_year = year_entries = no_pattern = 0
     by_cat = collections.defaultdict(lambda: [0, 0])
     for e in entries:
         year = str(e.get("data_iso") or e.get("data_evento") or "")[:4]
-        rows = {r for r in (row_of(t) for t in e.get("tags", [])) if r}
+        tags = [str(t).strip().lower() for t in e.get("tags", [])]
+        rows = {r for r in (row_of(t) for t in tags) if r}
+        classified = bool(rows) or "sem-padrao" in tags
+        no_pattern += classified and not rows
         is_year = year == args.year
         year_entries += is_year
         cat = by_cat[e.get("categoria") or "(sem)"]
         cat[0] += 1
-        if rows:
+        if classified:
             tagged += 1
             tagged_year += is_year
             cat[1] += 1
@@ -69,11 +74,12 @@ def main():
     else:
         for r in order:
             print(f"{r:4} {NAMES[r]:30} {total[r]:5} {in_year[r]:5}")
-    print(f"\nentries: {len(entries)}  with pattern tag: {tagged} ({tagged / len(entries):.0%})")
-    print(f"{args.year}: {year_entries}  with pattern tag: {tagged_year} ({tagged_year / max(year_entries, 1):.0%})")
-    print("\nuncovered categories (entries without pattern tag, top 10):")
+    print(f"\nentries: {len(entries)}  classified: {tagged} ({tagged / len(entries):.0%})"
+          f"  of which sem-padrao: {no_pattern}")
+    print(f"{args.year}: {year_entries}  classified: {tagged_year} ({tagged_year / max(year_entries, 1):.0%})")
+    print("\nunclassified by category (top 10):")
     for cat, (n, t) in sorted(by_cat.items(), key=lambda x: -(x[1][0] - x[1][1]))[:10]:
-        print(f"  {cat:22} {n - t:5} of {n:5} untagged")
+        print(f"  {cat:22} {n - t:5} of {n:5} unclassified")
 
 
 if __name__ == "__main__":

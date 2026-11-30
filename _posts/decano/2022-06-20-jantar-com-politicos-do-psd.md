@@ -6,7 +6,7 @@ faicon: fa-user-tie
 image:
   path: "/assets/solid/user-tie.svg"
 description: "Ator Político ou Ministro da Suprema Corte?"
-tags: ['gilmar-mendes', 'tratoria-da-rosario', 'brasilia', 'brasil']
+tags: ['gilmar-mendes', 'tratoria-da-rosario', 'brasilia', 'brasil', 'sem-padrao']
 ---
 
 # Jantar com políticos do PSD

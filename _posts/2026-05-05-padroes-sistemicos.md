@@ -309,18 +309,18 @@ O valor analítico das lacunas é maior que o dos fatos confirmados: elas indica
 
 **O que mudou neste texto:** P12 passou a seguir a definição canônica (assimetria de capacidade analítica, T-223); entraram P13 (porta giratória) e P6-B (encerramento sem relatório); P10 deixou de ser hipótese; o INQ 4.781 e o Compliance Zero foram atualizados; os números do painel e os dados macroeconômicos do P11 ganharam data.
 
-**Frequência dos padrões no corpus.** Contagem pelas tags das 2.022 entradas do `lawfare.json` em 29/11/2026, já com a varredura de penduricalhos (IDs 2050–2061) e com as 74 entradas de penduricalhos de 2023–2026 que estavam sem padrão marcadas a partir do conteúdo. Os subpadrões entram na linha do padrão-mãe (P3-A e P3-B em P3, P5-B em P5, P6-B em P6, P1-B em P1, P12-B em P12) e cada entrada conta uma vez por linha. O cálculo é reproduzível com `python tools/count_patterns.py --markdown`.
+**Frequência dos padrões no corpus.** Contagem pelas tags das 2.022 entradas do `lawfare.json` em 29/11/2026, já com a varredura de penduricalhos (IDs 2050–2061), com as 74 entradas de penduricalhos de 2023–2026 que estavam sem padrão marcadas a partir do conteúdo e com a categoria decano (97 entradas) classificada. Os subpadrões entram na linha do padrão-mãe (P3-A e P3-B em P3, P5-B em P5, P6-B em P6, P1-B em P1, P12-B em P12) e cada entrada conta uma vez por linha. O cálculo é reproduzível com `python tools/count_patterns.py --markdown`.
 
 | Padrão | Entradas | Em 2026 |
 |---|---|---|
 | P5 · recurso público | 216 | 72 |
-| P3 · captura judicial | 80 | 45 |
-| P2 · inversão / retaliação | 67 | 38 |
+| P3 · captura judicial | 88 | 45 |
+| P2 · inversão / retaliação | 75 | 38 |
 | P11 · loop de extração | 112 | 36 |
 | P6 · silêncio e prescrição | 53 | 24 |
-| P10 · infraestrutura compartilhada | 93 | 22 |
+| P10 · infraestrutura compartilhada | 100 | 22 |
 | P4b · both-sidesism | 43 | 21 |
-| P4 · narrativa | 43 | 18 |
+| P4 · narrativa | 51 | 18 |
 | P9 · captura cultural | 30 | 14 |
 | P8 · fintechs | 30 | 13 |
 | P1 · anulação processual | 30 | 8 |
@@ -341,7 +341,15 @@ O retrato de 2026 fica assim: **o sistema capturado não é só protegido (P3, P
 
 O custo agregado citado pela sociedade civil foi de **R$ 24,3 bilhões acima do teto em 2025**, cerca de 39% do déficit primário (ID 2058).
 
-**O que a contagem ainda não mede.** Só **492 das 2.022 entradas** (24%) têm tag de padrão; em 2026 são 204 de 306 (67%). Categorias inteiras seguem sem marcação: escândalos (325 de 364 sem tag), lawfare (244 de 261), dossiê (139 de 139), STF (103 de 191), decano (97 de 97), operações (93 de 128), indecoro (91 de 91) e extravagância (58 de 58). A tabela mostra o que já foi classificado, não a distribuição real dos padrões no material catalogado: qualquer ranking entre padrões vale só para a parte marcada. A linha de P12 já reflete a retirada da tag de quatro entradas.
+**O que a contagem ainda não mede.** **589 das 2.022 entradas** (29%) estão classificadas; 74 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, 204 de 306 (67%). Seguem sem classificação: escândalos (325 de 364), lawfare (244 de 261), dossiê (139 de 139), STF (103 de 191), operações (93 de 128), indecoro (91 de 91) e extravagância (58 de 58).
+
+**Categoria decano (Gilmar Mendes), classificada em 29/11/2026.** Das 97 entradas, 23 acionam padrão e 74 não:
+
+- **P3:** solturas monocráticas, anulação da quebra de sigilo da CPI do Master e suspensão da Lei de Impeachment (também candidata a P3-B); e jantares com investigados, ou com quem decide sobre investigações, tratando de casos que dependem do STF.
+- **P2 + P4:** ataques públicos aos investigadores da Lava Jato, cujos atos ele próprio revê, e a punição dos auditores da Receita.
+- **P10:** o IDP patrocinado por partes com processos no gabinete e o Fórum de Lisboa.
+
+A maior parte da categoria é atividade extrajudicial (entrevistas, palestras, visitas, opiniões) que documenta o perfil do ministro, mas não constitui padrão sistêmico. O registro entrada a entrada está em `_data/classificacao-padroes/decano-2026-11-29.json`. A tabela mostra o que já foi classificado, não a distribuição real dos padrões no material catalogado: qualquer ranking entre padrões vale só para a parte marcada. A linha de P12 já reflete a retirada da tag de quatro entradas.
 
 **Candidatos em observação**, ainda sem formalização (exigem três instâncias-âncora independentes):
 
