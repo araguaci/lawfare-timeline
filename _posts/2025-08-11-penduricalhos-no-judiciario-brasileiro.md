@@ -1,4 +1,11 @@
-# Penduricalhos no Judiciário Brasileiro (2005-2025)
+---
+title: "Penduricalhos no Judiciário Brasileiro (2005-2025)"
+description: "Síntese de cerca de 100 casos de penduricalhos em 20 anos (indenizações por férias, bônus, auxílios e licenças compensatórias) que levam juízes, desembargadores, procuradores e promotores acima do teto constitucional, com pico em 2024."
+date: 2025-08-11T12:00:00.000Z
+categories: penduricalhos
+tags: ['penduricalhos', 'supersalarios', 'judiciario', 'teto-constitucional', 'sem-padrao']
+id_corpus: "1248"
+---
 
 Os penduricalhos, benefícios extras concedidos a juízes, procuradores, desembargadores e promotores no Brasil, representam uma prática recorrente que ultrapassa o teto salarial constitucional, gerando supersalários e desigualdades no serviço público. Nos últimos 20 anos, foram identificados pelo menos 100 casos, concentrados em estados como São Paulo, Rondônia, Maranhão e Amazonas, além de tribunais superiores como o Superior Tribunal Militar (STM) e o Tribunal Superior do Trabalho (TST). Esses benefícios incluem indenizações por férias não usufruídas, bônus, auxílios e licenças compensatórias, frequentemente pagos em valores que excedem R$100 mil mensais, violando princípios éticos de equidade e transparência no funcionalismo público. A análise revela um padrão sistêmico, com picos em 2024, onde dezenas de magistrados receberam acima de R$1 milhão em um único mês.
 
