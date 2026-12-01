@@ -1,0 +1,469 @@
+{
+  "_meta": {
+    "rodada": "lote-2074-2113",
+    "data": "2026-12-01",
+    "escopo": "Cinco lotes (2074–2113), estudo T-281 e patch da 1632.",
+    "criterio": "Classificação feita nos próprios lotes (METHODOLOGY §7b e §7c) e mantida no merge. Padrões só em 2076 (P02), 2093 e 2094 (P05) e 2100 (P01); estas quatro também levam dimensão e gravidade.",
+    "processamento": [
+      "scripts/sync_todo_current.py; o script corta tags em 10 e põe em minúsculas, então as tags completas (com D/G em maiúsculas) foram restauradas em lawfare.json e nos posts.",
+      "Conexões inteiras do lote 2109–2113 convertidas para 'id_N' antes do merge.",
+      "T-281 publicado a partir do post escrito à mão (o JSON temático tem lacunas em lista, que o renderizador não aceita); retirada da tabela a linha '2017 · 7 de 11 ministros · Poder360', sem fonte em nenhuma entrada.",
+      "patch-1632: descrição completada com a versão da ministra, relatório do relator rejeitado (28/03/2026) e data do depoimento (23/01/2026); tags P08+P10 → P10, D05, D12; duas fontes acrescentadas."
+    ],
+    "lotes": {
+      "lawfare-batch-autoridade-vitima-correicao-2109-2113.json": {
+        "lote": "autoridade-como-vitima-e-correicao-2026",
+        "conclusao_do_lote": "ev-inference: os dados de jan–dez/2026 não sustentam 'judiciário contra a população por banalidades' como fenômeno amplo. Sustentam duas coisas mais estreitas: (1) quando a ofensa vem por escrito contra autoridade de topo, a via penal é usada e a pena é alta para o tipo (Linhares/Dino); (2) a correição é assimétrica: reverte arquivamento em caso de humilhação a vítima (Olair) e derruba ação de juíza contra jornalistas (Olinda), mas arquiva sumariamente acusação de venda de decisão e devolve ao denunciante a pecha de 'viés corporativo' (quadriciclo).",
+        "descartados": [
+          {
+            "caso": "Juiz Francisco Tojal Dantas Matos, Porto Alegre (fato 06/10/2026)",
+            "motivo": "Em 30/11/2026 a Polícia Civil do RS indiciou o suspeito por xenofobia e injúria, com testemunha do restaurante e imagens de câmeras; o suspeito nega. O magistrado é vítima com corroboração independente, não autor de abuso. Reavaliar só se houver denúncia ou sentença desproporcional."
+          },
+          {
+            "caso": "Paulo de Faria-SP, 9 meses em semiaberto por desacato a juiz em audiência virtual (sentença noticiada em 28/10/2026)",
+            "motivo": "A linha de base desmonta a tese do privilégio: no mesmo período, desacato contra PMs em Cuiabá rendeu 9 meses e 15 dias em semiaberto (30/11/2026), contra agentes penais em Riolândia 9 meses e 15 dias em semiaberto (31/07/2026), contra PMs em Jales 7 meses em semiaberto. A pena é a dosimetria comum do art. 331 do CP, não tratamento especial ao magistrado. Fica como dado de controle."
+          },
+          {
+            "caso": "Juiz Milton Lívio Salles (TJMG), afastado em 11/08/2026",
+            "motivo": "Conduta do próprio magistrado em sessão e vídeo contra tribunais superiores; não envolve ação contra cidadão."
+          },
+          {
+            "caso": "Blog Domingos Costa condenado a R$ 50 mil em favor do desembargador José Jorge Figueiredo dos Anjos (São Luís, ~fev/2026)",
+            "motivo": "Fonte única até agora (direitoeordem.com.br). Pendente de segunda fonte; candidato forte para o próximo lote."
+          },
+          {
+            "caso": "Juiz José Fernando Steinberg (TJSP) determina prisão em regime aberto de jornalista por indenização não paga a ex-deputada (jun/2026)",
+            "motivo": "Vítima não é magistrada; pertence ao eixo de expressão (batch 2074-2082), não a este."
+          },
+          {
+            "caso": "Juiz Joaquim Solon Mota Junior (CE) e advogada Sabrina Veras",
+            "motivo": "Republicação no Jusbrasil com data de 2026, mas o fato aparenta ser antigo; data não confirmada."
+          }
+        ]
+      },
+      "lawfare-batch-humor-alvo-penal-2074-2082.json": {
+        "lote": "humor-alvo-penal",
+        "classificacao": "Padrões pela METHODOLOGY §7b; só 2076 aciona padrão catalogado (P02). Demais: sem-padrao. Dimensão e gravidade pela §7c. Atos corretivos (2079, 2081) e a lei (2077) são G0.",
+        "candidato_subpadrao": {
+          "status": "proposta — não formalizado",
+          "nome_provisorio": "Punição pelo processo (humor e sátira)",
+          "mecanismo": "Medida restritiva contra humor ou sátira (remoção, cautelar, inquérito, condenação) imposta em instância inferior ou por ato de governo e revertida em instância superior depois que o efeito já se produziu: conteúdo fora do ar, custo de defesa, manchete de condenação, aviso aos demais. A rubrica de gravidade 7c pontua C = 0 (corrigido) e, por isso, registra G3 ou G4 em todos os casos, embora o efeito difuso seja anterior à correção.",
+          "instancias": [
+            "2074 (anulada)",
+            "2075 (cassada)",
+            "2076 (arquivado)",
+            "2078 (cassada)",
+            "2080 (reformada)",
+            "2082 (restabelecida)"
+          ],
+          "independencia": "Seis instâncias, cinco tribunais ou órgãos distintos (JF-SP, TJ-RJ, MJ/PF, TJ-SP, TSE), dois campos políticos de origem do pedido. Atende o critério de três âncoras independentes da §2.2.",
+          "relacao": "Próximo do P06 (prazo como punição), mas o mecanismo aqui não é a demora: é a assimetria entre a visibilidade da medida e a da correção. Pode ser subpadrão do P06 ou do P04 (a manchete como instrumento). Decisão do mantenedor.",
+          "lacuna": "Não há medição da assimetria de cobertura (condenação × absolvição). Dado necessário para promover: contagem de matérias por evento em amostra fixa de veículos."
+        }
+      },
+      "lawfare-batch-nomeacoes-confianca-inss-2085-2094.json": {
+        "lote": "nomeacoes-de-confianca-e-rede-inss",
+        "candidato_padrao": {
+          "status": "proposta — não formalizado",
+          "nome_provisorio": "Nomeação de confiança pessoal para órgão de controle",
+          "mecanismo": "O nomeante leva a tribunal ou corte de contas alguém de seu serviço pessoal, partidário ou de governo (advogado do próprio presidente ou do partido, ministro da Justiça, AGU, assessor da família, advogada de ministra), e o órgão passa a julgar causas do grupo que o nomeou. A norma (aprovação por maioria absoluta do Senado) existe; o filtro aprovou 8 de 9 casos desde 2009, e o único veto (Messias) teve motivação de disputa entre Planalto e presidência do Senado, não de impedimento.",
+          "instancias": {
+            "Lula": [
+              "2085 Toffoli",
+              "2090 Zanin",
+              "2091 Dino",
+              "2092 Messias (rejeitado)",
+              "2083 Sterman (STM)"
+            ],
+            "Temer": [
+              "2086 Moraes"
+            ],
+            "Bolsonaro": [
+              "2088 Jorge Oliveira (TCU)",
+              "2089 Mendonça"
+            ]
+          },
+          "controle": "2087 Kassio — magistrado de carreira sem vínculo de serviço, mas com alinhamento declarado em público pelo nomeante.",
+          "independencia": "Três presidentes, três partidos, três órgãos (STF, TCU, STM). Atende o critério de três âncoras independentes.",
+          "relacao": "Espelho do P13 (Porta Giratória): lá a autoridade pública vai ao privado; aqui o serviço privado ou de governo vai à magistratura. Pode ser formalizado como P13-B ou padrão próprio. Decisão do mantenedor.",
+          "lacuna": "Falta medir o efeito: taxa de impedimento ou suspeição declarada por esses ministros em causas do grupo que os nomeou."
+        }
+      },
+      "lawfare-batch-parentes-escritorios-2095-2108.json": {
+        "lote": "parentes-escritorios-tribunais-superiores"
+      },
+      "lawfare-batch-stm-sterman-2083-2084.json": {
+        "lote": "stm-sterman-acx"
+      }
+    }
+  },
+  "classificacao": {
+    "2109": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G3",
+      "evidencia": "ev-confirmed"
+    },
+    "2110": {
+      "padroes": [],
+      "dimensoes": [
+        "D03",
+        "D12"
+      ],
+      "gravidade": "G3",
+      "evidencia": "ev-contested"
+    },
+    "2111": {
+      "padroes": [],
+      "dimensoes": [
+        "D01",
+        "D08"
+      ],
+      "gravidade": "G3",
+      "evidencia": "ev-confirmed"
+    },
+    "2112": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G0",
+      "evidencia": "ev-confirmed"
+    },
+    "2113": {
+      "padroes": [],
+      "dimensoes": [
+        "D01",
+        "D12"
+      ],
+      "gravidade": "G0",
+      "evidencia": "ev-confirmed"
+    },
+    "2074": {
+      "padroes": [],
+      "dimensoes": [
+        "D01",
+        "D08"
+      ],
+      "gravidade": "G4",
+      "evidencia": "ev-confirmed"
+    },
+    "2075": {
+      "padroes": [],
+      "dimensoes": [
+        "D01"
+      ],
+      "gravidade": "G3",
+      "evidencia": "ev-confirmed"
+    },
+    "2076": {
+      "padroes": [
+        "P02"
+      ],
+      "dimensoes": [
+        "D01",
+        "D08"
+      ],
+      "gravidade": "G3",
+      "evidencia": "ev-confirmed"
+    },
+    "2077": {
+      "padroes": [],
+      "dimensoes": [
+        "D01"
+      ],
+      "gravidade": "G0",
+      "evidencia": "ev-confirmed"
+    },
+    "2078": {
+      "padroes": [],
+      "dimensoes": [
+        "D01",
+        "D08"
+      ],
+      "gravidade": "G4",
+      "evidencia": "ev-confirmed"
+    },
+    "2079": {
+      "padroes": [],
+      "dimensoes": [
+        "D01"
+      ],
+      "gravidade": "G0",
+      "evidencia": "ev-confirmed"
+    },
+    "2080": {
+      "padroes": [],
+      "dimensoes": [
+        "D01",
+        "D08"
+      ],
+      "gravidade": "G4",
+      "evidencia": "ev-confirmed"
+    },
+    "2081": {
+      "padroes": [],
+      "dimensoes": [
+        "D01"
+      ],
+      "gravidade": "G0",
+      "evidencia": "ev-confirmed"
+    },
+    "2082": {
+      "padroes": [],
+      "dimensoes": [
+        "D01"
+      ],
+      "gravidade": "G2",
+      "evidencia": "ev-confirmed"
+    },
+    "2085": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G2",
+      "evidencia": "ev-confirmed"
+    },
+    "2086": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G2",
+      "evidencia": "ev-confirmed"
+    },
+    "2087": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G2",
+      "evidencia": "ev-confirmed"
+    },
+    "2088": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G2",
+      "evidencia": "ev-confirmed"
+    },
+    "2089": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G2",
+      "evidencia": "ev-confirmed"
+    },
+    "2090": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G2",
+      "evidencia": "ev-confirmed"
+    },
+    "2091": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G2",
+      "evidencia": "ev-confirmed"
+    },
+    "2092": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G0",
+      "evidencia": "ev-confirmed"
+    },
+    "2093": {
+      "padroes": [
+        "P05"
+      ],
+      "dimensoes": [
+        "D05"
+      ],
+      "gravidade": "G2",
+      "evidencia": "ev-confirmed"
+    },
+    "2094": {
+      "padroes": [
+        "P05"
+      ],
+      "dimensoes": [
+        "D05"
+      ],
+      "gravidade": "G2",
+      "evidencia": "ev-confirmed"
+    },
+    "2095": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G0",
+      "evidencia": "ev-confirmed"
+    },
+    "2096": {
+      "padroes": [],
+      "dimensoes": [
+        "D03",
+        "D12"
+      ],
+      "gravidade": "G2",
+      "evidencia": "ev-confirmed"
+    },
+    "2097": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G3",
+      "evidencia": "ev-confirmed"
+    },
+    "2098": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G2",
+      "evidencia": "ev-confirmed"
+    },
+    "2099": {
+      "padroes": [],
+      "dimensoes": [
+        "D03",
+        "D12"
+      ],
+      "gravidade": "G2",
+      "evidencia": "ev-confirmed"
+    },
+    "2100": {
+      "padroes": [
+        "P01"
+      ],
+      "dimensoes": [
+        "D03",
+        "D12"
+      ],
+      "gravidade": "G1",
+      "evidencia": "ev-confirmed"
+    },
+    "2101": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G3",
+      "evidencia": "ev-confirmed"
+    },
+    "2102": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G1",
+      "evidencia": "ev-confirmed"
+    },
+    "2103": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G3",
+      "evidencia": "ev-confirmed"
+    },
+    "2104": {
+      "padroes": [],
+      "dimensoes": [
+        "D03",
+        "D12"
+      ],
+      "gravidade": "G3",
+      "evidencia": "ev-confirmed"
+    },
+    "2105": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G3",
+      "evidencia": "ev-confirmed"
+    },
+    "2106": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G3",
+      "evidencia": "ev-confirmed"
+    },
+    "2107": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G1",
+      "evidencia": "ev-confirmed"
+    },
+    "2108": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G2",
+      "evidencia": "ev-confirmed"
+    },
+    "2083": {
+      "padroes": [],
+      "dimensoes": [
+        "D12"
+      ],
+      "gravidade": "G3",
+      "evidencia": "ev-confirmed"
+    },
+    "2084": {
+      "padroes": [],
+      "dimensoes": [
+        "D12",
+        "D05"
+      ],
+      "gravidade": "G4",
+      "evidencia": "ev-confirmed"
+    }
+  },
+  "patch_1632": {
+    "padroes": [
+      "P10"
+    ],
+    "dimensoes": [
+      "D05",
+      "D12"
+    ],
+    "gravidade": null,
+    "motivo": "ACX é empresa de fachada, não fintech nem cripto: P08 removido. Sem G porque as entradas com padrão ainda não foram graduadas."
+  },
+  "revisoes_01_12": {
+    "2107": {
+      "de": "G2 (A2 N2 M0 C1)",
+      "para": "G1 (A2 N2 M1 C2)",
+      "motivo": "Em 21/10/2026 o voto de desempate de Luiz Fux fixou o Tema 118 (RE 592.616), tese que decide as ações patrocinadas pelo filho, sem declaração de suspeição; mérito consolidado. Fontes: ConJur 21/10/2026, Jornal do Comércio. A carteira de Rodrigo Fux segue com fonte única (Broadcast)."
+    },
+    "2100": {
+      "motivo": "Lacuna resolvida: extinção da ação penal e anulação da delação de Diniz na 1ª Vara Criminal Especializada do RJ, 04/04/2022 (Migalhas). Gravidade mantida (G1)."
+    },
+    "2112": {
+      "motivo": "Relator Silvio Amorim; afastamento cautelar negado; revisão disciplinar do MPDFT contra arquivamento do Conselho Especial do TJDFT (Jurinews). Gravidade mantida (G0, ato corretivo)."
+    },
+    "T-281": {
+      "motivo": "Lacunas 2 e 3 marcadas como resolvidas; capa tribunal-de-familia-frontmatter-hero.webp."
+    }
+  }
+}

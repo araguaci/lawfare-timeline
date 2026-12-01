@@ -1,6 +1,6 @@
 # Próximos passos · lawfare-timeline
 
-**Atualizado:** 2026-11-29 (main 2061 · T-277)
+**Atualizado:** 2026-12-01 (main 2113 · T-281)
 
 > Espelho: `docs/TODO.md` · Notas: `_data/processados/todo.md` · Legado: `docs/TODO-LEGACY.md`
 
@@ -10,8 +10,8 @@
 
 | Track | Last | Próximo | Validação |
 |-------|------|---------|-----------|
-| Main | **2049** | **2050** | lawfare.json **2010** entradas · sem IDs duplicados · validate-ids 0 erros |
-| Thematic | **T-277** | **T-278** | sync 100–277 contínuo · T-270 Compilado intacto · T-276 Sun Tzu intacto |
+| Main | **2113** | **2114** | lawfare.json **1.977** entradas · sem IDs duplicados · validate-ids 0 erros |
+| Thematic | **T-281** | **T-282** | sync 100–281 contínuo · T-270 Compilado intacto · T-276 Sun Tzu intacto |
 | Dragão e a Onça | **2031** / **T-276** | — | `dragao-onca.json` capítulo 19 Sun Tzu |
 | Fila `_data/todo/` | `_staging/` HTML/MD | — | varredura 2041–2049 arquivada 29/11 |
 
@@ -51,6 +51,7 @@ Pendências:
 - Cobertura geral de padrões: 1.934 de 1.934 entradas classificadas (100%), 989 delas `sem-padrao`. Em 30/11 saíram do corpus 63 páginas de tópico sem conteúdo (ids 1340–1402), 19 entradas de dossiê sem lastro, as duplicatas 1971, 1225 e 1293 e os 12 textos de reflexão (ids 1–12) (listas em `_data/classificacao-padroes/`). Candidatos sem código em aberto: "governo por liminar" (30), "venda de decisão judicial" (52), "indenização assimétrica por erro judiciário" (1512, 1513, 1836, 1838) e, como possibilidade, bloqueio em massa de sites sob sigilo (1590–1594). Recontar com `python tools/count_patterns.py --markdown`.
 - **Dimensões e gravidade (METHODOLOGY v2.7, §7c):** as 989 entradas `sem-padrao` receberam dimensão (D00–D12) e gravidade (G0–G4) em 30/11 (`_data/classificacao-padroes/sem-padrao-dimensoes-2026-11-30.json`; artigo `_posts/2026-11-30-sem-padrao-nao-e-sem-gravidade.md`). Pendências: (1) **fila de resgate**, 147 entradas G1/G2 sem fonte própria, a começar por 898 e 1077, que não têm nenhuma URL (`python tools/count_dimensions.py --fila 147`); (2) aplicar os dois eixos às 945 entradas com padrão; (3) fundir a id 1152, sem título nem descrição, com a 1156; (4) testar as URLs do corpus e registrar quantas já retornam 404.
 - **USAID Files × Brasil (01/12/2026):** entradas 2071–2073 publicadas a partir dos quatro PDFs originais (snapshots do Wayback de 25/11/2026, SHA-256 no `_meta` do lote em `_data/processados/lawfare-batch-usaid-files-2071-2073.json`). Pendente: varrer os outros 244 arquivos (Fase 2.4 do `_data/todo/todo-usaid-files-brasil.md`), documentar repasse ao Brasil ligado ao relatório (sobe M de 2071) e o relato da reunião com a Meta.
+- **Lote de 01/12/2026 (2074–2113, T-281, patch 1632):** cinco lotes e o estudo T-281 publicados (registro em `_data/classificacao-padroes/lote-2074-2113-2026-12-01.json`). Resolvido no mesmo dia: Fux deu o voto de desempate no Tema 118 (21/10/2026, 6 a 5), sem suspeição, e a 2107 subiu para G1; E$quema S foi extinta na Justiça estadual do RJ em 04/04/2022, com anulação da delação de Diniz (2100); o PAD de Olair Sampaio teve o afastamento negado e o juiz segue em atividade (2112); capa do T-281 em `assets/img/estudos/tribunal-de-familia-frontmatter-hero.webp`. Pendências: (1) três candidatos a padrão aguardam decisão do mantenedor: "punição pelo processo" (2074, 2075, 2076, 2078, 2080, 2082; subpadrão de P06 ou P04?), "nomeação de confiança pessoal para órgão de controle" (2083, 2085–2092; P13-B ou padrão próprio?) e "canal de acesso familiar" (2096, 2099/2100, 2105/1330; P15 ou subpadrão de P13?); (2) segunda fonte ainda não localizada em 01/12/2026 para a inadmissão dos recursos do MPF no caso Léo Lins (2081, só O Fator), para a carteira de Rodrigo Fux no Tema 118 (2107, só Broadcast) e para o caso Domingos Costa × desembargador José Jorge Figueiredo dos Anjos (busca sem resultado; continua fora); (3) sem novidade pública em 01/12/2026: PP do CNJ sobre o desembargador Cogan (2109, sigiloso), recurso de Linhares ao TJMA (2111), vaga de Barroso no STF sem novo indicado (2092), AImp 45 Janot × Gilmar (2098), código de conduta do STF ainda com a relatora (2108), modulação do Tema 118 em embargos (2107); (4) `_data/automacao/guardiao-wayback.json` e `monitor-tribunal-de-familia.json` são especificações de automação, não lotes: saíram da fila e ainda não têm script.
 - **Revisar 1843 e 1846:** tipificadas como P02+P07 e P02+P06 antes das regras atuais. Os mesmos fatos aparecem como 1330/1339 (P10) e 1326 (P03+P10), coerentes com o T-271.
 - **Dossiê, revisão de evidência:** 22 entradas pendentes. São 10 sem fonte (992, 997, 1000, 1001, 1064, 1111, 1115, 1117, 1124, 1130), 8 com fonte que não sustenta o fato (570, 798, 868, 885, 965, 985, 1166, 1196) e 4 que contradizem o corpus (546, 648, 614, 676). Verificar, corrigir ou remover. O campo `pessoas_envolvidas` da categoria está corrompido (contém os rótulos 'Data', 'Ano', 'Fontes').
 

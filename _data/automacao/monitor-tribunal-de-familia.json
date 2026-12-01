@@ -1,0 +1,214 @@
+{
+  "_meta": {
+    "nome": "monitor-tribunal-de-familia",
+    "versao": "1.0.0",
+    "criado": "2026-12-01",
+    "tematico": "T-281",
+    "entradas_base": "2095-2108",
+    "licenca": "CC0 1.0",
+    "mantenedor": "@araguaci",
+    "proposito": "Varredura contínua de escritórios de cônjuges e parentes (até 3º grau) de julgadores atuando perante o próprio tribunal ou tribunais vinculados, em todas as instâncias e UFs. Gera candidatos para triagem humana; nunca publica nem grava no corpus diretamente.",
+    "local": "_data/automacao/ (fora de _data/todo/ para não ser lido pelo merge)"
+  },
+  "escopo": {
+    "janela": {
+      "principal": "2015-03-16 (CPC) até hoje",
+      "retroativa": "2008-08-21 (Súmula Vinculante 13) a 2015, em fase posterior"
+    },
+    "orgaos": {
+      "superiores": [
+        "STF",
+        "STJ",
+        "TST",
+        "TSE",
+        "STM"
+      ],
+      "contas": [
+        "TCU",
+        "27 TCEs",
+        "TCMs de SP, RJ, BA, GO, PA, CE"
+      ],
+      "regionais": [
+        "TRF1",
+        "TRF2",
+        "TRF3",
+        "TRF4",
+        "TRF5",
+        "TRF6"
+      ],
+      "estaduais": "27 TJs",
+      "eleitorais_trabalho": "fase 3 (TREs, TRTs)"
+    },
+    "prioridade_inicial": [
+      "STJ",
+      "TJBA",
+      "TJRJ",
+      "TJSP",
+      "TJMT",
+      "TJMS",
+      "TJTO",
+      "TCU"
+    ],
+    "pessoas": "Julgadores em exercício ou aposentados há menos de 5 anos (ministros, desembargadores, conselheiros) e seus cônjuges, companheiros e parentes até 3º grau que sejam advogados."
+  },
+  "fases": [
+    {
+      "id": "F1",
+      "nome": "Cadastro de julgadores",
+      "cadencia": "trimestral",
+      "fontes": [
+        "páginas de composição dos tribunais",
+        "DOU/DOEs (nomeações e posses)",
+        "Agência Senado (sabatinas)"
+      ],
+      "saida": "julgadores.csv — nome, órgão, cargo, data de posse, data de saída, origem da vaga (carreira, quinto, livre escolha), quem nomeou"
+    },
+    {
+      "id": "F2",
+      "nome": "Mapa de parentesco advogado",
+      "cadencia": "trimestral",
+      "fontes": [
+        "reportagens e levantamentos já publicados (Folha 2016, UOL 2024 e 2026, BBC 2026, O Globo 2026, Estadão 2026)",
+        "QSA de sociedades de advogados na Receita (CNPJ)",
+        "Cadastro Nacional dos Advogados da OAB (consulta manual; tem captcha)",
+        "sabatinas, discursos de posse, notas oficiais dos tribunais"
+      ],
+      "regra": "Parentesco só entra com fonte que o afirme. Sobrenome igual é hipótese (status 'a_confirmar'), nunca dado.",
+      "saida": "parentes.csv — advogado, OAB/UF, vínculo, julgador, fonte do vínculo, data de confirmação"
+    },
+    {
+      "id": "F3",
+      "nome": "Monitoramento processual",
+      "cadencia": "mensal",
+      "fontes": [
+        {
+          "nome": "DJEN — Diário de Justiça Eletrônico Nacional",
+          "url": "https://comunica.pje.jus.br",
+          "uso": "busca por nome do advogado e número da OAB; retorna tribunal, órgão julgador, número do processo e partes",
+          "nota": "único canal nacional com nome de advogado; conferir limites de uso e endpoint de API antes de automatizar"
+        },
+        {
+          "nome": "API pública DataJud (CNJ)",
+          "url": "https://api-publica.datajud.cnj.jus.br/api_publica_{sigla}/_search",
+          "uso": "metadados do processo (classe, assunto, órgão julgador, movimentos) a partir do número obtido no DJEN",
+          "nota": "chave pública no wiki do DataJud; respeitar o Termo de Uso, inclusive a cláusula que obriga a dar ciência ao CNJ de estudos publicados com os dados"
+        },
+        {
+          "nome": "portais de jurisprudência dos tribunais",
+          "uso": "relator e composição do julgamento"
+        }
+      ],
+      "saida": "processos.csv — processo, tribunal, órgão julgador, relator, advogado-parente, polo, data"
+    },
+    {
+      "id": "F4",
+      "nome": "Cruzamento e sinais",
+      "cadencia": "mensal",
+      "sinais": [
+        {
+          "codigo": "C1",
+          "canal": "parente nos autos",
+          "regra": "julgador relatou ou votou em processo com o parente na procuração",
+          "base_legal": "CPC art. 144, III; CPP art. 252",
+          "gravidade_previa": "alta — indica violação de regra vigente"
+        },
+        {
+          "codigo": "C2",
+          "canal": "cliente do parente em outra causa",
+          "regra": "parte do processo do julgador aparece como cliente do escritório do parente em outro processo (via DJEN)",
+          "base_legal": "art. 144, VIII (derrubado pela ADI 5953); art. 145 (suspeição)",
+          "gravidade_previa": "média — legal desde 2023; registrar como dado do canal"
+        },
+        {
+          "codigo": "C3",
+          "canal": "fora dos autos",
+          "regra": "só detectável por reportagem, delação ou contrato público; varrer notícias",
+          "gravidade_previa": "depende da fonte"
+        },
+        {
+          "codigo": "C4",
+          "canal": "tese de efeito geral",
+          "regra": "parente patrocina ação cujo tema o julgador decide com repercussão geral ou recurso repetitivo",
+          "gravidade_previa": "média"
+        },
+        {
+          "codigo": "C5",
+          "canal": "crescimento pós-posse",
+          "regra": "carteira do parente no tribunal 24 meses antes × 24 meses depois da posse do julgador",
+          "gravidade_previa": "indicador agregado, não entrada individual"
+        },
+        {
+          "codigo": "C6",
+          "canal": "contrato público",
+          "regra": "escritório do parente contratado por ente público ou estatal jurisdicionado do órgão (TCE/TCU)",
+          "fontes": [
+            "Portal da Transparência",
+            "PNCP",
+            "Diários oficiais"
+          ],
+          "gravidade_previa": "alta em tribunais de contas"
+        }
+      ],
+      "saida": "candidatos.json em _data/staging/tribunal-de-familia/"
+    },
+    {
+      "id": "F5",
+      "nome": "Vigilância de notícias",
+      "cadencia": "semanal",
+      "consultas": [
+        "\"filho de ministro\" advogado STJ",
+        "\"esposa de desembargador\" escritório",
+        "\"parentes de ministros\" processos",
+        "impedimento desembargador escritório parente",
+        "\"nepotismo processual\"",
+        "arguição de impedimento parente advogado",
+        "\"filho do conselheiro\" tribunal de contas escritório",
+        "código de conduta STF parentes"
+      ],
+      "saida": "noticias.csv — data, veículo, URL, nomes, tribunal; arquivar cada URL no Wayback Machine no ato da coleta"
+    },
+    {
+      "id": "F6",
+      "nome": "Triagem humana e entrada no corpus",
+      "cadencia": "sob demanda",
+      "regra": "Somente após revisão manual. Candidato vira entrada no schema do batch 2095–2108 (id, date, title, summary, analise ev-inference, D/G, patterns, sources, lacuna_investigativa).",
+      "destino": "_data/todo/ com próximo ID livre do claude.ai-corpus-ids-sync.json"
+    }
+  ],
+  "regras_evidenciais": [
+    "Nenhum sinal automático é ev-confirmed. Saída da automação = status 'candidato'.",
+    "Sobrenome coincidente não prova parentesco; exige fonte.",
+    "Mínimo de duas fontes independentes para eventos com menos de 90 dias.",
+    "Atuação de parente é legal na maior parte dos canais desde 2023: registrar o fato e o canal, não imputar crime.",
+    "Acusação sem julgamento de mérito permanece ev-alleged, com o desfecho processual registrado.",
+    "Registrar contraexemplos: julgadores que se declararam impedidos, parentes que fecharam escritório (ex.: família Fachin, id_2105).",
+    "Tratar os dois campos políticos com o mesmo critério."
+  ],
+  "protecao_juridica": {
+    "lgpd": "Tratamento de dados pessoais com finalidade jornalística (Lei 13.709/2018, art. 4º, II, a). Coletar só o necessário: nome, OAB, vínculo, processo. Sem endereço, CPF ou dado familiar além do vínculo.",
+    "termos_de_uso": "Respeitar limites de requisição e termos do DataJud e do DJEN; sem contornar captcha ou controle de acesso.",
+    "redacao": "Formulação factual: 'X atua em N processos no tribunal onde o pai é ministro'; nunca 'X vende acesso' sem decisão judicial."
+  },
+  "publicacao": {
+    "redes_sociais": false,
+    "destino": "somente o portal do projeto (lawfare-timeline / gosurf.site)",
+    "preservacao": "espelhar cada página publicada e cada fonte no archive.org (item T-164 pendente)"
+  },
+  "indicadores_do_painel": [
+    "proporção de julgadores com parente advogando no próprio tribunal, por órgão e por ano",
+    "processos com parente por julgador (antes e depois da posse)",
+    "sinais C1 por tribunal",
+    "arguições de impedimento por parentesco: propostas × julgadas × acolhidas"
+  ],
+  "lacunas_herdadas_T281": [
+    "AImp 45 (Janot × Gilmar, 2017)",
+    "destino de E$quema S na Justiça estadual do RJ",
+    "voto de Fux no tema ISS-PIS/Cofins",
+    "carteira de clientes dos escritórios de parentes"
+  ],
+  "execucao": {
+    "implementacao_sugerida": "scripts/monitor_tribunal_familia.py (Python, requests, pandas)",
+    "agendamento": "pode rodar como tarefa agendada mensal; F5 semanal",
+    "status": "especificação — script ainda não escrito"
+  }
+}
