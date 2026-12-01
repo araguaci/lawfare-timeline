@@ -68,6 +68,7 @@ ev-inference: o documento mostra a USAID como ouvinte de um briefing organizado 
 - [991 · Relatório sobre papel do governo EUA no complexo de censura no Brasil](/posts/relatorio-sobre-papel-do-governo-eua-no-complexo-de-censura-no-brasil/)
 - [1092 · Declarações de Mike Benz sobre influência da USAID nas eleições brasile…](/posts/declaracoes-de-mike-benz-sobre-influencia-da-usaid-nas-eleicoes-brasileiras/)
 - [1243 · Interferência Externa nas Eleições](/posts/interferencia-externa-nas-eleicoes/)
+- [2114 · Meta relata à USAID que trabalha com a autoridade eleitoral para as…](/posts/2022-07-01-meta-relata-a-usaid-que-trabalha-com-a-autoridade-eleitoral-para-as-eleicoes-no-brasil-e-v/)
 
 ## Lacunas investigativas
 

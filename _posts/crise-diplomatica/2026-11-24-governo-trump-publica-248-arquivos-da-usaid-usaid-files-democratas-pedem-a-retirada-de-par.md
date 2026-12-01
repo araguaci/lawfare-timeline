@@ -62,6 +62,8 @@ ev-inference: os dois lados da disputa sobre os arquivos agem sobre a mesma cois
 - [1092 · Declarações de Mike Benz sobre influência da USAID nas eleições brasile…](/posts/declaracoes-de-mike-benz-sobre-influencia-da-usaid-nas-eleicoes-brasileiras/)
 - [1094 · Acusação de Eduardo Bolsonaro contra ONGs e USAID por interferência ele…](/posts/acusacao-de-eduardo-bolsonaro-contra-ongs-e-usaid-por-interferencia-eleitoral/)
 - [1099 · Denúncia sobre atuação da USAID contra Bolsonaro envolvendo ONGs como I…](/posts/denuncia-sobre-atuacao-da-usaid-contra-bolsonaro-envolvendo-ongs-como-instituto-vero/)
+- [2114 · Meta relata à USAID que trabalha com a autoridade eleitoral para as…](/posts/2022-07-01-meta-relata-a-usaid-que-trabalha-com-a-autoridade-eleitoral-para-as-eleicoes-no-brasil-e-v/)
+- [2115 · White paper do YouTube contra dispositivos do PL das Fake News está no…](/posts/2022-03-01-white-paper-do-youtube-contra-dispositivos-do-pl-das-fake-news-esta-no-acervo-da-usaid/)
 
 ## Lacunas investigativas
 

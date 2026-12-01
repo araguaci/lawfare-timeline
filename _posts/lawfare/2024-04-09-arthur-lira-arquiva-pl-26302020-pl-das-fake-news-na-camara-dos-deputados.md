@@ -58,6 +58,7 @@ Arquivamento por decisão unilateral do Presidente da Câmara, sem votação em 
 
 - [808 · Censura a Telegram por campanha contra PL das Fake News](/posts/censura-a-telegram-por-campanha-contra-pl-das-fake-news/)
 - [981 · STF determina suspensão do X (Twitter) por descumprimento de ordens jud…](/posts/stf-determina-suspensao-do-x-twitter-por-descumprimento-de-ordens-judiciais/)
+- [2115 · White paper do YouTube contra dispositivos do PL das Fake News está no…](/posts/2022-03-01-white-paper-do-youtube-contra-dispositivos-do-pl-das-fake-news-esta-no-acervo-da-usaid/)
 
 ## Lacunas investigativas
 
