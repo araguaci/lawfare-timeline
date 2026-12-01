@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "rodada": "usaid-files-brasil",
+    "data": "2026-12-01",
+    "escopo": "Entradas novas 2071–2073 (USAID Files × Brasil)",
+    "criterio": "Atos de governo estrangeiro ficam sem padrão (regra de 30/11/2026). Dimensão e gravidade pela METHODOLOGY §7c.",
+    "tabela_do_todo_descartada": "A Fase 4 de _data/todo/todo-usaid-files-brasil.md propunha P05, P08, P10, P11, P02 e P03. São códigos do glossário antigo: hoje P05 é recurso público capturado, P08 é fintech/cripto, P10 é infraestrutura de serviço compartilhada e P11 é o loop de extração. Nenhum descreve um relatório de contratada estrangeira ou um briefing de plataforma."
+  },
+  "classificacao": {
+    "2071": {
+      "padroes": [],
+      "dimensoes": ["D02"],
+      "gravidade": "G3",
+      "rubrica": {"A": 1, "N": 1, "M": 0, "C": 1},
+      "motivo": "Lista de prioridades de investimento em democracia feita por contratada da USAID, justificada pelo resultado da eleição brasileira. Alcance sobre um país (A1), agência federal estrangeira que não é chefe de governo (N1), sem repasse documentado com base nele (M0), sem desfecho (C1). Rever M se aparecer repasse."
+    },
+    "2072": {
+      "padroes": [],
+      "dimensoes": ["D02", "D01"],
+      "gravidade": "G4",
+      "rubrica": {"A": 0, "N": 1, "M": 0, "C": 1},
+      "motivo": "Briefing informativo da Alphabet ao Departamento de Estado, com a USAID presente. O Brasil aparece numa frase e numa citação do boletim público do TAG. Regra do ato simbólico (A0 e M0)."
+    },
+    "2073": {
+      "padroes": [],
+      "dimensoes": ["D02"],
+      "gravidade": "G4",
+      "rubrica": {"A": 0, "N": 1, "M": 0, "C": 1},
+      "motivo": "Publicação dos arquivos e pedido de retirada nos EUA; sem efeito material no Brasil. Registrada pelo risco de 404 das fontes primárias."
+    }
+  }
+}

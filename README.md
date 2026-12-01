@@ -24,7 +24,7 @@ Valores abaixo vêm de `_data/lawfare.json` e `_data/claude.ai-corpus-ids-sync.j
 
 | Track | Último ID | Próximo | Fonte de verdade |
 |---|---:|---:|---|
-| **Main timeline** | **2070** | 2071 | `_data/lawfare.json` → `assuntos[].id` (**1.934** assuntos) |
+| **Main timeline** | **2073** | 2074 | `_data/lawfare.json` → `assuntos[].id` (**1.937** assuntos) |
 | **Temático (T-)** | **280** | 281 | `_data/claude.ai-corpus-ids-sync.json` + `_posts/` |
 | **Estudos T em disco** | — | — | 138 posts em `_posts/estudos/` (registry ≤500) |
 | **Posts `_posts/`** | — | — | ~2.200 arquivos `.md` |
@@ -60,13 +60,14 @@ Posts **corpus-bridge** (T-205–T-209) ligam artefatos HTML do [gosurf.site](ht
 | **1889–2061** | Publicados | Batches set–nov/2026 (penduricalhos, Vorcaro/Master, Dosimetria, INQ 4.781, entre outros) |
 | **2062–2069** | Publicados | Crise diplomática: ações dos EUA na América Latina, Escudo das Américas, CV/PCC, OEA/TIAR (nov/2026) |
 | **2070** | Publicados | HCs do STF na Operação Farol da Colina (colegiados, `sem-padrao`) |
-| **2071+** | Disponível | Próximo ID main livre (`sync.tracks.main.next_available`) |
+| **2071–2073** | Publicados | USAID Files × Brasil: relatório *Democratic Openings*, briefing da Alphabet no Departamento de Estado e publicação dos 248 arquivos (`sem-padrao`, D02; dez/2026) |
+| **2074+** | Disponível | Próximo ID main livre (`sync.tracks.main.next_available`) |
 
 Gap esperado em `lawfare.json`: **1449–1510** (62 slots) — aviso normal em `validate-ids.ps1`.
 
 ### Classificação concluída (30/11/2026)
 
-Todas as **1.934** entradas de `lawfare.json` estão classificadas: **945** com pelo menos um padrão (P01–P14) e **989** marcadas `sem-padrao` (examinadas, sem padrão). Em 2026, 314 de 314. Contagem: `python tools/count_patterns.py --markdown`.
+Todas as **1.937** entradas de `lawfare.json` estão classificadas: **945** com pelo menos um padrão (P01–P14) e **992** marcadas `sem-padrao` (examinadas, sem padrão). Em 2026, 315 de 315. Contagem: `python tools/count_patterns.py --markdown`.
 
 | Padrão | Entradas | Em 2026 |
 |---|---:|---:|
@@ -88,14 +89,14 @@ Todas as **1.934** entradas de `lawfare.json` estão classificadas: **945** com 
 
 Uma entrada pode ter mais de um padrão; a soma passa de 945.
 
-### Dimensões e gravidade (30/11/2026)
+### Dimensões e gravidade (30/11/2026; atualizado em 01/12/2026)
 
-**Aplicadas a 989 das 1.934 entradas:** todas as `sem-padrao`. As 945 entradas com padrão ainda não têm dimensão nem gravidade. Por grau: **10 G1 · 216 G2 · 385 G3 · 225 G4 · 153 G0**. Contagem: `python tools/count_dimensions.py --markdown`.
+**Aplicadas a 992 das 1.937 entradas:** todas as `sem-padrao`. As 945 entradas com padrão ainda não têm dimensão nem gravidade. Por grau: **10 G1 · 216 G2 · 386 G3 · 227 G4 · 153 G0**. Contagem: `python tools/count_dimensions.py --markdown`.
 
 | Dimensão | G1 | G2 | G3 | G4 | G0 | Total |
 |---|---:|---:|---:|---:|---:|---:|
-| D01 · censura e controle da informação | 3 | 6 | 14 | 9 | 8 | 40 |
-| D02 · soberania e interferência externa | 1 | 32 | 81 | 39 | 10 | 163 |
+| D01 · censura e controle da informação | 3 | 6 | 14 | 10 | 8 | 41 |
+| D02 · soberania e interferência externa | 1 | 32 | 82 | 41 | 10 | 166 |
 | D03 · mercado de decisões judiciais | 2 | 50 | 2 | 0 | 0 | 54 |
 | D04 · separação de poderes e governo por liminar | 3 | 51 | 3 | 45 | 5 | 107 |
 | D05 · desvio e corrupção | 0 | 22 | 77 | 0 | 7 | 106 |
@@ -108,7 +109,7 @@ Uma entrada pode ter mais de um padrão; a soma passa de 945.
 | D12 · imparcialidade e decoro de autoridades | 0 | 1 | 49 | 121 | 0 | 171 |
 | D00 · outras dimensões e contexto | 0 | 7 | 25 | 4 | 80 | 116 |
 
-Uma entrada pode ter duas dimensões; a soma passa de 989.
+Uma entrada pode ter duas dimensões; a soma passa de 992.
 
 **Estado da documentação** das entradas graduadas: G1 tem 6 com fonte própria, 2 com fonte fraca e 2 sem fonte; G2 tem 73, 106 e 37. A **fila de resgate** (G1/G2 sem fonte própria) tem **147 entradas**: `python tools/count_dimensions.py --fila 147`.
 
