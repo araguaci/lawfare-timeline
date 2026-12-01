@@ -1,7 +1,7 @@
 # METHODOLOGY.md
 ## Lawfare Timeline — Framework Analítico
 
-**Versão:** 2.5  
+**Versão:** 2.6  
 **Última atualização:** 2026-11-29  
 **Repositório:** lawfare-timeline.vercel.app  
 **Próximo ID disponível (main track):** 2062  
@@ -241,6 +241,7 @@ Padrões são documentados com casos, fontes e lacunas. Não são hipóteses —
 | P11 | Loop de Extração Perpétua | Selic + desindustrialização + transferências + captura do fluxo = ciclo auto-reprodutivo |
 | **P12** | **Assimetria de Capacidade Analítica** | Transparência formal (dado público aberto) coexiste com opacidade funcional (custo de processamento analítico). Subvariante **P12-B (Paywall Eleitoral)**: plataformas privadas vendem inteligência preditiva sobre microdados do TSE; assimetria é de capacidade, não de acesso ao insumo bruto. Ver T-223. |
 | **P13** | **Porta Giratória** | Conversão de autoridade pública em capital relacional privado: quem decidiu sobre um setor (compra, regulação, concessão) passa a servir ao agente beneficiado, com quarentena cumprida no limite, dispensada ou contornada por familiares. A norma existe (Lei 12.813/2013, Lei 14.133/2021, quarentena de seis meses); o padrão persiste por ausência de execução, não por vácuo normativo. Âncoras: IDs 1859–1864 (Baptista Júnior/Airbus, AEL Sistemas, Campos Neto/Nubank, Fábio Faria/BTG, contratos com empresas de militares). Promovido em 2026-08 (T-254). |
+| **P14** | **Espionagem de Estado contra Adversários** | Órgão de inteligência, de segurança ou de governo usado para grampear, rastrear ou fichar adversários políticos, críticos, jornalistas ou servidores, fora de investigação legítima ou com finalidade política. Âncoras: escutas da Secretaria de Segurança da Bahia (2001–2002, id 161); Abin paralela (2019–2022, ids 479, 907, 924); dossiê da Seopi/Ministério da Justiça contra 579 servidores antifascistas (2020, id 541, ADPF 722). Ver nota taxonômica (nov/2026) — P14. |
 
 **Regra de aplicação:** um evento pode ativar múltiplos padrões. Registrar todos os padrões aplicáveis no campo `padroes_sistemicos` do schema JSON estendido.
 
@@ -252,6 +253,8 @@ Padrões são documentados com casos, fontes e lacunas. Não são hipóteses —
 
 **Nota taxonômica (ago/2026) — P13:** a versão 2.4 registrou P13 como arquivado; o T-254 (18/08/2026) o promoveu a padrão autônomo com cinco âncoras `ev-confirmed` em três domínios (defesa, regulação financeira, telecomunicações) e uma entrada quantitativa (ID 1864). Lacuna declarada: não há contraexemplo documentado de quarentena que tenha bloqueado uma contratação.
 
+**Nota taxonômica (nov/2026) — P14:** promovido de candidato sem código a padrão em 30/11/2026, com três âncoras independentes e confirmadas: (1) escutas ilegais da Secretaria de Segurança Pública da Bahia em 2001–2002, com denúncia do MPF contra delegado, agente e ex-secretária (o inquérito contra ACM foi arquivado pelo STF por 9 a 2); (2) Abin paralela, com indiciamento pela PF em 17/06/2025 de Ramagem, Carlos e Jair Bolsonaro e mais de 30 pessoas, uso do First Mile e monitoramento de ministros do STF, parlamentares e jornalistas; (3) dossiê da Secretaria de Operações Integradas do Ministério da Justiça sobre 579 servidores antifascistas, suspenso pelo STF por 9 a 1 em 20/08/2020 e declarado ilegal no mérito em 13/05/2022 (ADPF 722). Quarta instância, de legalidade contestada: uso informal do setor de desinformação do TSE pelo gabinete de Moraes para relatórios sobre críticos (2022–2023, ids 1262, 1874, 1884, 1886), dentro de inquéritos judiciais, com os pedidos confirmados pelo gabinete. Não entram como âncora: Satiagraha 2008 (ids 283 e 284, grampo de Gilmar Mendes não comprovado), grampos no TSE em 2006 (246, não comprovados), caso Kroll (177 e 208, espionagem privada) e a id 897 (não localizada). Distinção: P14 é o órgão de Estado vigiando adversários; P02 é a retaliação contra investigador ou crítico, e P03 a medida judicial monocrática; um mesmo evento pode acionar os três.
+
 **Candidatos a subpadrão (nov/2026) — não formalizados.** Usar a tag apenas com a ressalva de candidato; a promoção exige três instâncias-âncora independentes, como em P06-B.
 
 | Código | Mecanismo | Instâncias |
@@ -261,7 +264,6 @@ Padrões são documentados com casos, fontes e lacunas. Não são hipóteses —
 | P05-B | Bloqueio patrimonial de terceiro sem processo próprio instaurado | IDs 1937, 1938, 1973 |
 | P11-B | Autorremuneração dos órgãos de controle: restrição → burla → liberação parcial pelos próprios beneficiários → nova burla, com o controlador entre os favorecidos | T-226 (Judiciário); IDs 1633, 1634, 2051–2057, 2060 (TCU, Legislativo, MPs, TCE-RJ, TJs). Já tem instâncias em cinco instituições distintas; candidato mais próximo de promoção |
 | (sem código) | Governo por liminar: decisão monocrática que suspende ou substitui ato do Executivo ou do Legislativo. Não é P03, que trata de investigações; pode ser extensão do P03-B sem o elemento *ad personam* | 25 entradas da categoria lawfare (2019–2021), a id 504 (dossiê), as ids 459, 1577 e 1578 (STF) e a id 930 (impunidade, ADPF 635), listadas nos arquivos de `_data/classificacao-padroes/` |
-| (sem código) | Espionagem de Estado contra adversários: grampos e monitoramento por órgão de inteligência ou de Estado | Dois episódios confirmados: id 161 (escutas da Secretaria de Segurança da Bahia, 2001–2002; denúncia do MPF contra delegado, agente e ex-secretária; inquérito contra ACM arquivado pelo STF) e ids 479, 907 e 924 (Abin paralela; indiciamento da PF em jun/2025, monitoramento com o First Mile de ministros do STF, parlamentares e jornalistas). Alegado: ids 283 e 284 (Satiagraha, 2008: participação de 52 agentes da Abin confirmada, grampo de Gilmar Mendes não comprovado). Não localizada: id 897 (Operação Penumbra). Revisto em 30/11/2026: a promoção a padrão aguarda uma terceira âncora independente confirmada |
 | (sem código) | Venda de decisão judicial: mercado de sentenças, liminares e habeas corpus em tribunais estaduais, regionais e no STJ, com advogados, lobistas e filhos de magistrados como intermediários | 52 ids da categoria justiça (lista em `_data/classificacao-padroes/justica-2026-11-30.json`); Anaconda (172) e Faroeste (473) em operações |
 | (sem código) | Indenização assimétrica por erro judiciário: o inocente preso por erro do Estado tem a indenização negada ("exercício regular da atividade repressiva", "risco normal da atividade judiciária") e pode ser condenado a pagar a sucumbência, enquanto magistrados obtêm indenização por danos menores | IDs 1512, 1513 (caso Biazucci), 1836, 1838; contraste 1834/1835 e contraexemplo 1837; estudo T-250 |
 | (sem código) | Interferência processual no calendário eleitoral: medidas contra candidatos ou pré-candidatos cujo efeito principal recai sobre a campanha | IDs 1614, 1616, 1618, 1619, 1621 |
@@ -283,6 +285,7 @@ Padrões são documentados com casos, fontes e lacunas. Não são hipóteses —
 | 2.3 | 2026-07 | P10 promovido a padrão autônomo (T-222); P12/P12-B instanciados (T-223); main track 1620; posts Jekyll 1577–1578 publicados |
 | 2.4 | 2026-07 | P06-B formalizado (CPMI Banestado, CPMI INSS, CPI Crime Organizado); P10/P11 distinção fechada; P13 arquivado; dashboard v3.3; main 1627 |
 | 2.5 | 2026-11-29 | P13 (Porta Giratória) incorporado à referência canônica (T-254, ago/2026); candidatos P01-B, P03-B, P05-B, P11-B e "interferência no calendário eleitoral" listados; P12-B retirado das entradas 1614, 1618, 1619 e 1621; candidato P11-B ampliado com a varredura de penduricalhos (2050–2061); main 2061, temático T-277 |
+| 2.6 | 2026-11-30 | P14 (Espionagem de Estado contra Adversários) promovido de candidato sem código, com três âncoras confirmadas (Bahia 2001–02, Abin paralela, dossiê do MJ/ADPF 722) e o uso informal do TSE como quarta instância de legalidade contestada; corpus 100% classificado; candidato "indenização assimétrica por erro judiciário" listado |
 
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Abin Espionagem Ilegal
 categories: escandalos
 description: Uso da Abin para monitorar ilegalmente adversários e família.
-tags: ['governo-bolsonaro', '2020', 'sem-padrao']
+tags: ['governo-bolsonaro', '2020', 'p14']
 date: 2020-01-01
 ---
 

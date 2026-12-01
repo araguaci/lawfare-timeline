@@ -1,4 +1,4 @@
-"""Count systemic-pattern tags (P01–P13) across _data/lawfare.json.
+"""Count systemic-pattern tags (P01–P14) across _data/lawfare.json.
 
 Rules:
 - A tag counts if it matches P<n>, P0<n> or P<n>-<suffix> (case-insensitive).
@@ -22,7 +22,7 @@ NAMES = {
     "P4": "narrativa", "P4b": "both-sidesism", "P5": "recurso público", "P6": "silêncio e prescrição",
     "P7": "captura transgeracional", "P8": "fintechs", "P9": "captura cultural",
     "P10": "infraestrutura compartilhada", "P11": "loop de extração", "P12": "capacidade analítica",
-    "P13": "porta giratória",
+    "P13": "porta giratória", "P14": "espionagem de Estado",
 }
 
 
@@ -31,7 +31,7 @@ def row_of(tag):
     if not m:
         return None
     n, suffix = int(m.group(1)), (m.group(2) or "").lower()
-    if not 1 <= n <= 13:
+    if not 1 <= n <= 14:
         return None
     if n == 4 and suffix == "b":
         return "P4b"

@@ -1,6 +1,6 @@
 ---
-title: "Treze padrões, vinte e cinco anos: a matriz de indulgência sistêmica que não para de se repetir"
-description: "P1 a P13 — da anulação processual à porta giratória. Treze padrões e dois subpadrões formalizados no corpus até 29/11/2026, cinco candidatos em observação e uma hipótese incômoda: a falha não é acidental."
+title: "Catorze padrões, vinte e cinco anos: a matriz de indulgência sistêmica que não para de se repetir"
+description: "P1 a P14 — da anulação processual à espionagem de Estado. Catorze padrões e dois subpadrões formalizados no corpus até 29/11/2026, cinco candidatos em observação e uma hipótese incômoda: a falha não é acidental."
 date: 2026-05-05T12:00:00.000Z
 image:
   path: "/assets/img/og-padroes-sistemicos-dashboard.webp"
@@ -25,7 +25,7 @@ O painel interativo *Matriz de Indulgência Sistêmica* ([Padrões × Operaçõe
 
 ---
 
-## Treze padrões — o catálogo
+## Catorze padrões — o catálogo
 
 ![](/assets/img/og-padroes-sistemicos-dashboard.webp)
 
@@ -214,6 +214,20 @@ O achado transversal é que **a norma não faltava** em nenhum caso: Lei 12.813/
 
 → *Aprofunde: [T-254 · P13 promovido a padrão: Porta Giratória](/posts/2026-08-18-t-254-p13-porta-giratoria/)*
 
+### P14 — Espionagem de Estado contra adversários *(promovido nov/2026)*
+
+O Estado tem órgãos feitos para vigiar: inteligência, segurança, operações integradas. O P14 é o momento em que essa capacidade se volta contra quem disputa o poder ou o critica, fora de investigação legítima ou com finalidade política. Ele atravessa governos e níveis da federação:
+
+- **Bahia, 2001–2002:** a Secretaria de Segurança Pública fez escutas ilegais em políticos sob o pretexto de investigar uma extorsão mediante sequestro. O MPF denunciou o delegado, um agente e a ex-secretária; o inquérito contra Antonio Carlos Magalhães foi arquivado pelo STF (ID 161).
+- **Abin paralela, 2019–2022:** a PF indiciou em junho de 2025 Alexandre Ramagem, Carlos e Jair Bolsonaro e mais de 30 pessoas. Segundo a investigação, a agência rastreou mais de 30 mil celulares com o programa First Mile e monitorou ministros do STF, parlamentares e jornalistas (IDs 479, 907, 924).
+- **Ministério da Justiça, 2020:** a Secretaria de Operações Integradas montou um dossiê sobre 579 servidores e professores identificados com o movimento antifascista. O STF suspendeu a produção por 9 a 1 e declarou os atos ilegais no mérito (ADPF 722; ID 541).
+
+Uma quarta instância vem do lado oposto e de outro Poder: em 2022 e 2023, o gabinete de Alexandre de Moraes pediu informalmente ao setor de desinformação do TSE relatórios sobre críticos, usados em inquéritos do STF (IDs 1262, 1874, 1884, 1886). O gabinete confirmou os pedidos e defendeu a regularidade; a ilegalidade é contestada, não declarada.
+
+**Fronteiras:** não entram a Satiagraha de 2008 (o grampo de Gilmar Mendes atribuído à Abin nunca foi comprovado), os grampos no TSE em 2006 (a PF não os encontrou) nem o caso Kroll (espionagem privada, sem órgão de Estado).
+
+→ *Registro da promoção: `_data/classificacao-padroes/p14-promocao-2026-11-30.json`*
+
 ---
 
 ## O que a matriz P × Ops confirma
@@ -327,6 +341,7 @@ O valor analítico das lacunas é maior que o dos fatos confirmados: elas indica
 | P7 · captura transgeracional | 18 | 8 |
 | P13 · porta giratória | 16 | 3 |
 | P12 · capacidade analítica | 2 | 2 |
+| P14 · espionagem de Estado | 9 | 0 |
 
 Uma primeira contagem, feita só com as tags existentes, dava **P5, P3 e P2** como os padrões dominantes de 2026: o eixo STF–Banco Master–INQ 4.781. Ela subestimava um quarto eixo. Das 23 entradas de penduricalhos de 2026, só 3 tinham tag de padrão; o corpus também não registrava nada do tema depois de 08/08/2026, nem o que ocorreu fora do Judiciário. Corrigidas as duas lacunas, **P11 passa de 14 para 36 entradas em 2026** e P5 de 55 para 72. No corpus inteiro, P11 vai de 26 para 130 entradas. Os penduricalhos registrados desde 2023 são a instância mais numerosa do loop de extração no corpus: auxílios, licenças indenizáveis, supersalários em tribunais de contas e na Justiça Militar, viagens em aviões da FAB.
 
@@ -341,7 +356,7 @@ O retrato de 2026 fica assim: **o sistema capturado não é só protegido (P3, P
 
 O custo agregado citado pela sociedade civil foi de **R$ 24,3 bilhões acima do teto em 2025**, cerca de 39% do déficit primário (ID 2058).
 
-**O que a contagem ainda não mede.** **Todas as 1.934 entradas** estão classificadas; 994 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, as 314. A cobertura completa não encerra o trabalho: os registros de cada rodada em `_data/classificacao-padroes/` listam as entradas a revisar.
+**O que a contagem ainda não mede.** **Todas as 1.934 entradas** estão classificadas; 989 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, as 314. A cobertura completa não encerra o trabalho: os registros de cada rodada em `_data/classificacao-padroes/` listam as entradas a revisar.
 
 **Categoria decano (Gilmar Mendes), classificada em 29/11/2026.** Das 97 entradas, 23 acionam padrão e 74 não:
 
@@ -479,6 +494,8 @@ Registros em `_data/classificacao-padroes/`: `vazatoga-2026-11-30.json`, `govern
 **Textos de reflexão fora do corpus, 30/11/2026.** As ids 1 a 12 (Carta do Chefe Seattle, Marco Aurélio, Os Quatro Compromissos, Sabedoria Viking e outros) não são eventos nem fatos institucionais: são textos da seção "sabedoria" do site. Saíram do `lawfare.json` e continuam publicados nessa seção. Nenhum tinha padrão. Registro em `_data/classificacao-padroes/geral-reflexao-removida-2026-11-30.json`.
 
 **Decisões do STF na Farol da Colina, 30/11/2026.** A nova entrada 2070 registra as decisões do STF sobre as preventivas da operação: a 2ª Turma, por unanimidade e com relatoria de Gilmar Mendes, revogou a de um investigado (HC 85615, 14/12/2005), e a 1ª Turma, com relatoria de Sepúlveda Pertence, tornou sem efeito a de outros dois (HCs 86758 e 86916, 02/05/2006). Por serem decisões colegiadas e fundamentadas, a entrada fica `sem-padrao`, pela regra das solturas, e não forma candidato próprio. Ela entra como ponto de dados no estudo HC Seletivo, na linha dos crimes de colarinho branco. Registro em `_data/classificacao-padroes/stf-farol-da-colina-2026-11-30.json`.
+
+**P14 promovido em 30/11/2026.** O candidato "espionagem de Estado contra adversários" virou o P14, com três âncoras independentes e confirmadas: as escutas da Secretaria de Segurança da Bahia (2001–2002), a Abin paralela (indiciamento pela PF em junho de 2025) e o dossiê do Ministério da Justiça contra 579 servidores antifascistas, declarado ilegal pelo STF (ADPF 722). O uso informal do setor de desinformação do TSE pelo gabinete de Moraes para relatórios sobre críticos entra como quarta instância, de legalidade contestada. A seção do padrão está no catálogo acima. Registro em `_data/classificacao-padroes/p14-promocao-2026-11-30.json`.
 
 **Candidatos em observação**, ainda sem formalização (exigem três instâncias-âncora independentes):
 
