@@ -1,11 +1,11 @@
 # METHODOLOGY.md
 ## Lawfare Timeline — Framework Analítico
 
-**Versão:** 2.5  
-**Última atualização:** 2026-11-29  
+**Versão:** 2.7  
+**Última atualização:** 2026-11-30  
 **Repositório:** lawfare-timeline.vercel.app  
-**Próximo ID disponível (main track):** 2062  
-**Próximo ID disponível (temático T):** T-278  
+**Próximo ID disponível (main track):** 2071  
+**Próximo ID disponível (temático T):** T-281  
 **IDs protegidos:** 1449–1511 (PCC/Ndrangheta — merge somente com validação explícita)
 
 ---
@@ -241,6 +241,7 @@ Padrões são documentados com casos, fontes e lacunas. Não são hipóteses —
 | P11 | Loop de Extração Perpétua | Selic + desindustrialização + transferências + captura do fluxo = ciclo auto-reprodutivo |
 | **P12** | **Assimetria de Capacidade Analítica** | Transparência formal (dado público aberto) coexiste com opacidade funcional (custo de processamento analítico). Subvariante **P12-B (Paywall Eleitoral)**: plataformas privadas vendem inteligência preditiva sobre microdados do TSE; assimetria é de capacidade, não de acesso ao insumo bruto. Ver T-223. |
 | **P13** | **Porta Giratória** | Conversão de autoridade pública em capital relacional privado: quem decidiu sobre um setor (compra, regulação, concessão) passa a servir ao agente beneficiado, com quarentena cumprida no limite, dispensada ou contornada por familiares. A norma existe (Lei 12.813/2013, Lei 14.133/2021, quarentena de seis meses); o padrão persiste por ausência de execução, não por vácuo normativo. Âncoras: IDs 1859–1864 (Baptista Júnior/Airbus, AEL Sistemas, Campos Neto/Nubank, Fábio Faria/BTG, contratos com empresas de militares). Promovido em 2026-08 (T-254). |
+| **P14** | **Espionagem de Estado contra Adversários** | Órgão de inteligência, de segurança ou de governo usado para grampear, rastrear ou fichar adversários políticos, críticos, jornalistas ou servidores, fora de investigação legítima ou com finalidade política. Âncoras: escutas da Secretaria de Segurança da Bahia (2001–2002, id 161); Abin paralela (2019–2022, ids 479, 907, 924); dossiê da Seopi/Ministério da Justiça contra 579 servidores antifascistas (2020, id 541, ADPF 722). Ver nota taxonômica (nov/2026) — P14. |
 
 **Regra de aplicação:** um evento pode ativar múltiplos padrões. Registrar todos os padrões aplicáveis no campo `padroes_sistemicos` do schema JSON estendido.
 
@@ -252,6 +253,8 @@ Padrões são documentados com casos, fontes e lacunas. Não são hipóteses —
 
 **Nota taxonômica (ago/2026) — P13:** a versão 2.4 registrou P13 como arquivado; o T-254 (18/08/2026) o promoveu a padrão autônomo com cinco âncoras `ev-confirmed` em três domínios (defesa, regulação financeira, telecomunicações) e uma entrada quantitativa (ID 1864). Lacuna declarada: não há contraexemplo documentado de quarentena que tenha bloqueado uma contratação.
 
+**Nota taxonômica (nov/2026) — P14:** promovido de candidato sem código a padrão em 30/11/2026, com três âncoras independentes e confirmadas: (1) escutas ilegais da Secretaria de Segurança Pública da Bahia em 2001–2002, com denúncia do MPF contra delegado, agente e ex-secretária (o inquérito contra ACM foi arquivado pelo STF por 9 a 2); (2) Abin paralela, com indiciamento pela PF em 17/06/2025 de Ramagem, Carlos e Jair Bolsonaro e mais de 30 pessoas, uso do First Mile e monitoramento de ministros do STF, parlamentares e jornalistas; (3) dossiê da Secretaria de Operações Integradas do Ministério da Justiça sobre 579 servidores antifascistas, suspenso pelo STF por 9 a 1 em 20/08/2020 e declarado ilegal no mérito em 13/05/2022 (ADPF 722). Quarta instância, de legalidade contestada: uso informal do setor de desinformação do TSE pelo gabinete de Moraes para relatórios sobre críticos (2022–2023, ids 1262, 1874, 1884, 1886), dentro de inquéritos judiciais, com os pedidos confirmados pelo gabinete. Não entram como âncora: Satiagraha 2008 (ids 283 e 284, grampo de Gilmar Mendes não comprovado), grampos no TSE em 2006 (246, não comprovados), caso Kroll (177 e 208, espionagem privada) e a id 897 (não localizada). Distinção: P14 é o órgão de Estado vigiando adversários; P02 é a retaliação contra investigador ou crítico, e P03 a medida judicial monocrática; um mesmo evento pode acionar os três.
+
 **Candidatos a subpadrão (nov/2026) — não formalizados.** Usar a tag apenas com a ressalva de candidato; a promoção exige três instâncias-âncora independentes, como em P06-B.
 
 | Código | Mecanismo | Instâncias |
@@ -261,7 +264,6 @@ Padrões são documentados com casos, fontes e lacunas. Não são hipóteses —
 | P05-B | Bloqueio patrimonial de terceiro sem processo próprio instaurado | IDs 1937, 1938, 1973 |
 | P11-B | Autorremuneração dos órgãos de controle: restrição → burla → liberação parcial pelos próprios beneficiários → nova burla, com o controlador entre os favorecidos | T-226 (Judiciário); IDs 1633, 1634, 2051–2057, 2060 (TCU, Legislativo, MPs, TCE-RJ, TJs). Já tem instâncias em cinco instituições distintas; candidato mais próximo de promoção |
 | (sem código) | Governo por liminar: decisão monocrática que suspende ou substitui ato do Executivo ou do Legislativo. Não é P03, que trata de investigações; pode ser extensão do P03-B sem o elemento *ad personam* | 25 entradas da categoria lawfare (2019–2021), a id 504 (dossiê), as ids 459, 1577 e 1578 (STF) e a id 930 (impunidade, ADPF 635), listadas nos arquivos de `_data/classificacao-padroes/` |
-| (sem código) | Espionagem de Estado contra adversários: grampos e monitoramento por órgão de inteligência ou de Estado | Três episódios independentes: id 161 (grampos de políticos na Bahia, 2003); ids 283 e 284 (Abin na Satiagraha, 2008); ids 479, 897, 907 e 924 (Abin paralela e operações da PF). Revisto em 30/11/2026: saíram 177 e 208 (caso Kroll, espionagem privada), 246 (grampos no TSE em 2006, não comprovados pela PF) e 147 (sem corroboração). Com três instâncias independentes, atende ao requisito para avaliar a promoção |
 | (sem código) | Venda de decisão judicial: mercado de sentenças, liminares e habeas corpus em tribunais estaduais, regionais e no STJ, com advogados, lobistas e filhos de magistrados como intermediários | 52 ids da categoria justiça (lista em `_data/classificacao-padroes/justica-2026-11-30.json`); Anaconda (172) e Faroeste (473) em operações |
 | (sem código) | Indenização assimétrica por erro judiciário: o inocente preso por erro do Estado tem a indenização negada ("exercício regular da atividade repressiva", "risco normal da atividade judiciária") e pode ser condenado a pagar a sucumbência, enquanto magistrados obtêm indenização por danos menores | IDs 1512, 1513 (caso Biazucci), 1836, 1838; contraste 1834/1835 e contraexemplo 1837; estudo T-250 |
 | (sem código) | Interferência processual no calendário eleitoral: medidas contra candidatos ou pré-candidatos cujo efeito principal recai sobre a campanha | IDs 1614, 1616, 1618, 1619, 1621 |
@@ -269,6 +271,72 @@ Padrões são documentados com casos, fontes e lacunas. Não são hipóteses —
 **Nota taxonômica (nov/2026) — uso de P12-B:** as entradas 1614, 1618, 1619 e 1621 tinham a tag P12-B no sentido de "interferência no calendário eleitoral", que não corresponde à definição acima. A tag foi retirada em 2026-11-29 e o mecanismo foi registrado como candidato sem código. As entradas 1594 (bloqueio seletivo de sites) e 1857 (filtro de candidatos no algoritmo do X) também usam P12-B em sentido próprio e aguardam revisão.
 
 **Nota taxonômica (abr/2026, reconfirmada jul/2026) — P10 vs P11:** P10 = infraestrutura de serviço (quem presta lavagem jurídico-financeira); P11 = substrato macroeconômico (o que torna essa prestação lucrativa). Distintos e complementares — questão ~~P10 autônomo ou substrato?~~ **RESOLVIDA**.
+
+---
+
+## 7c. Dimensões e gravidade — o que o evento atinge e com que tamanho
+
+Os padrões (§7b) respondem a *como* um mecanismo se repete. Metade do corpus não aciona nenhum: em 30/11/2026, 989 das 1.934 entradas tinham a tag `sem-padrao`. Isso quer dizer que o fato não repete um mecanismo catalogado, não que seja menos grave. Venda de sentença, bloqueio de sites sob sigilo e decisão do STF que substitui política do Executivo estão entre elas. Esta seção acrescenta dois eixos independentes dos padrões:
+
+- **Dimensão** — o bem institucional ou democrático atingido;
+- **Gravidade** — a magnitude do efeito institucional do evento.
+
+Os dois eixos valem para qualquer entrada. A primeira rodada (30/11/2026) cobriu as 989 entradas `sem-padrao`; as entradas com padrão ficam para a rodada seguinte.
+
+### Dimensões
+
+| Código | Dimensão | Entra aqui |
+|---|---|---|
+| D00 | Outras dimensões e contexto | Dano fora de D01–D12 (ambiental, fraude privada, letalidade policial) e entradas de síntese, opinião ou contexto |
+| D01 | Censura e controle da informação | Remoção de conteúdo, bloqueio de perfis e sites, ação contra veículo, regra sobre o que pode circular nas redes |
+| D02 | Soberania e interferência externa | Ato de governo ou organismo estrangeiro sobre o país, financiamento estrangeiro com efeito interno, controle estrangeiro de infraestrutura ou recurso estratégico, articulação de atores nacionais com governo estrangeiro |
+| D03 | Mercado de decisões judiciais | Venda de sentença, liminar ou habeas corpus; fraude na distribuição; compra de vaga em tribunal ou tribunal de contas |
+| D04 | Separação de poderes e governo por liminar | Decisão judicial que suspende, substitui ou impõe ato do Executivo ou do Legislativo; Executivo legislando por medida provisória; tutela militar sobre outro Poder |
+| D05 | Desvio e corrupção | Desvio de recurso público, propina, fraude em contrato ou em órgão público |
+| D06 | Privilégio e gasto perdulário | Gasto de luxo, penduricalho, autoaumento, punição que preserva vencimentos |
+| D07 | Crime organizado e leniência penal | Expansão de facção, soltura ou absolvição de acusado de crime grave, decisão que favorece o crime organizado |
+| D08 | Seletividade penal e persecução política | Medida penal ou investigativa contra ator político (de qualquer campo), impunidade de agente público, assimetria no tratamento de inocentes |
+| D09 | Vigilância e dados pessoais | Quebra de sigilo, monitoramento financeiro ou digital, uso de base de dados (biometria, prontuários), espionagem que não forma o P14 |
+| D10 | Captura do ecossistema de opinião | Mobilização paga ou coordenada de influenciadores, artistas e ONGs; perfis falsos; eventos culturais com viés eleitoral |
+| D11 | Mandato e representação | Compra de votos ou mandatos, descumprimento de promessa de campanha, manipulação eleitoral, violação do processo legislativo |
+| D12 | Imparcialidade e decoro de autoridades | Fala partidária de juiz, encontro reservado de julgador com parte, conflito de interesse, conduta indecorosa |
+
+Uma entrada recebe uma ou duas dimensões, a principal primeiro. D08 descreve o domínio, não um juízo de mérito: a busca contra um opositor e a condenação de um ex-presidente entram em D08 sem que a entrada afirme que foram injustas. A assimetria, quando existir, aparece no agregado (quem é alvo, quem é solto), não na tag de uma entrada.
+
+### Gravidade
+
+A nota soma quatro critérios, de 0 a 2 cada:
+
+| Critério | 0 | 1 | 2 |
+|---|---|---|---|
+| **A — Alcance** | Uma pessoa, ou ato simbólico | Grupo, setor, uma instituição ou um ente federativo | O país inteiro, ou direito de uma coletividade indeterminada |
+| **N — Nível do agente** | Particular, facção ou agente local | Órgão estadual, tribunal de segunda instância, órgão federal de linha, Forças Armadas | Presidência, ministros de Estado, STF, tribunais superiores, cúpula do Congresso, chefe de governo estrangeiro |
+| **M — Efeito material** | Nenhum (declaração, encontro, conduta) | Limitado ou reversível (gasto pontual, prazo, cautelar breve, decisão revista) | Privação de liberdade, mortes, perda pública relevante, sanção econômica ao país, supressão de direito em massa |
+| **C — Correção** | Corrigido (revertido, punido, ressarcido) | Em curso ou sem informação | Consolidado sem correção, ou vetor de correção bloqueado |
+
+| Grau | Soma | Leitura |
+|---|---|---|
+| **G1** | 7–8 | Crítico: altera o funcionamento de uma instituição ou atinge o país inteiro, sem correção |
+| **G2** | 5–6 | Grave |
+| **G3** | 3–4 | Moderado |
+| **G4** | 0–2 | Registro: ato simbólico ou de efeito mínimo |
+| **G0** | — | Sem dano a graduar: síntese, contexto, opinião de terceiros ou ato corretivo |
+
+**Regra do ato simbólico:** A = 0 e M = 0 dão G4 qualquer que seja o nível do agente. A fala isolada de um presidente ou ministro é registro; o peso de cem falas aparece na contagem por dimensão, não na nota de cada uma.
+
+**A gravidade mede magnitude, não mérito.** A condenação de um ex-presidente é G1 pelo tamanho do efeito institucional, seja ela justa ou não. A nota recai sobre o fato que o título identifica; quando a descrição é curta demais para sustentá-la, o motivo diz isso.
+
+**Correção baixa a nota.** Venda de sentença com condenação (C = 0) fica abaixo da que segue sem desfecho. É intencional: o eixo mede o que o sistema deixou de corrigir.
+
+### Estado da documentação
+
+O terceiro eixo é medido, não atribuído: `python tools/count_dimensions.py` classifica cada entrada graduada em **fonte própria** (ao menos uma URL que não seja compilação e descrição autossuficiente de 80 caracteres ou mais), **fonte fraca** (só fontes de compilação, ou descrição curta ou em formato de *slug*) ou **sem fonte**. Compilação é uma URL citada por quatro ou mais entradas de anos diferentes, como uma lista de escândalos; uma URL compartilhada pelas entradas de um mesmo episódio é fonte da série.
+
+**Fila de resgate:** entradas G1 e G2 sem fonte própria. São os fatos mais graves com a prova mais frágil, os primeiros a buscar em fonte primária e a arquivar (Wayback Machine, archive.today) antes que a URL vire 404. `python tools/count_dimensions.py --fila N` lista os N primeiros.
+
+**Registro:** cada rodada grava dimensão, grau, rubrica e motivo de cada entrada em `_data/classificacao-padroes/`. A primeira está em `sem-padrao-dimensoes-2026-11-30.json`.
+
+**Relação com os padrões:** dimensão e gravidade não promovem padrão. Um conjunto grande numa mesma dimensão (por exemplo, 54 entradas em D03) é onde procurar candidatos, mas a promoção continua exigindo três âncoras independentes com o mesmo mecanismo (§2.2). Os candidatos sem código "venda de decisão judicial" e "governo por liminar" (§7b) correspondem a D03 e D04.
 
 ---
 
@@ -283,12 +351,14 @@ Padrões são documentados com casos, fontes e lacunas. Não são hipóteses —
 | 2.3 | 2026-07 | P10 promovido a padrão autônomo (T-222); P12/P12-B instanciados (T-223); main track 1620; posts Jekyll 1577–1578 publicados |
 | 2.4 | 2026-07 | P06-B formalizado (CPMI Banestado, CPMI INSS, CPI Crime Organizado); P10/P11 distinção fechada; P13 arquivado; dashboard v3.3; main 1627 |
 | 2.5 | 2026-11-29 | P13 (Porta Giratória) incorporado à referência canônica (T-254, ago/2026); candidatos P01-B, P03-B, P05-B, P11-B e "interferência no calendário eleitoral" listados; P12-B retirado das entradas 1614, 1618, 1619 e 1621; candidato P11-B ampliado com a varredura de penduricalhos (2050–2061); main 2061, temático T-277 |
+| 2.6 | 2026-11-30 | P14 (Espionagem de Estado contra Adversários) promovido de candidato sem código, com três âncoras confirmadas (Bahia 2001–02, Abin paralela, dossiê do MJ/ADPF 722) e o uso informal do TSE como quarta instância de legalidade contestada; corpus 100% classificado; candidato "indenização assimétrica por erro judiciário" listado |
+| 2.7 | 2026-11-30 | Seção 7c: dimensões (D00–D12) e gravidade (G0–G4, rubrica alcance × nível × efeito × correção) como eixos independentes dos padrões; estado da documentação e fila de resgate de fontes medidos por `tools/count_dimensions.py`; primeira rodada nas 989 entradas `sem-padrao` |
 
 ---
 
 ## 9. Convenções de nomenclatura
 
-**IDs:** Sequencial a partir de 1. ID atual main track: **2061**. Próximo disponível main track: **2062**. Track temático: **T-277** confirmado; próximo **T-278**. Faixa **1449–1510** com gaps permanentes aceitos (1449–1480, 1506–1510). IDs nunca são reutilizados — entradas corrigidas recebem nota no campo `meta.observacao` com referência ao ID original.
+**IDs:** Sequencial a partir de 1. ID atual main track: **2070**. Próximo disponível main track: **2071**. Track temático: **T-280** confirmado; próximo **T-281**. Faixa **1449–1510** com gaps permanentes aceitos (1449–1480, 1506–1510). IDs nunca são reutilizados — entradas corrigidas recebem nota no campo `meta.observacao` com referência ao ID original.
 
 **Tags:** Kebab-case, minúsculas, sem acentos. Máximo 15 por entrada. Devem incluir: nome(s) do(s) ator(es) principal(is), nome da operação ou caso quando aplicável, categoria do mecanismo operacional, nome da instituição afetada.
 

@@ -2,6 +2,9 @@
 title: "Sem padrão não é sem gravidade: 989 fatos que não repetem um mecanismo, e o que eles atingem"
 description: "Metade do corpus não aciona nenhum dos 14 padrões sistêmicos. Isso não diz nada sobre o tamanho do dano. A metodologia ganha dois eixos: a dimensão atingida (D00–D12) e a gravidade (G0–G4), e passa a medir quais fatos graves estão com a prova mais frágil."
 date: 2026-11-30T12:00:00.000Z
+image:
+  path: "/assets/img/og-sem-padrao-gravidade.webp"
+  alt: "Matriz dimensão × gravidade das 989 entradas sem padrão: 10 críticas (G1), 216 graves (G2) e 147 na fila de resgate de fontes"
 tags: [metodologia, sem-padrao, gravidade, censura, soberania, venda-de-sentencas, governo-por-liminar, impunidade, crime-organizado, vigilancia, fontes, preservacao-de-evidencias]
 categories: estudos
 mermaid: false
