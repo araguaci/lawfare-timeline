@@ -1,0 +1,75 @@
+{
+  "_meta": {
+    "lote": "usaid-files-brasil-varredura",
+    "data": "2026-12-01",
+    "ids": "2114-2115",
+    "origem": "_data/todo/todo-usaid-files-brasil.md (item 2.4)",
+    "metodo": "Varredura de 222 dos 248 USAID Files com tools/usaid_files_scan.py (PDFs dos snapshots id_ do Wayback de 25/11/2026). O SHA-256 de cada arquivo começa pelos 12 caracteres hexadecimais do nome do arquivo na USAID. Texto conferido com pdftotext nas páginas citadas.",
+    "classificacao": "Relatos de empresas privadas a agência de governo estrangeiro, sem ato da USAID sobre o Brasil: sem padrão. Dimensões e gravidade pela METHODOLOGY §7c.",
+    "hashes_sha256": {
+      "meta-northern-triangle-28-8cfe8a4c1c69.pdf": "8cfe8a4c1c69c3d7745b034051d821113e92222afdde41b88c2a4a859d7454c1",
+      "brazil-fta-youtube-white-paper-485524789f38.pdf": "485524789f383e0ba2e06734a89b81e3818ace418a0fda42ed5e939366951ee7"
+    },
+    "acesso": "2026-12-01"
+  },
+  "assuntos": [
+    {
+      "id": 2114,
+      "date": "2022-07-01",
+      "date_precision": "month",
+      "title": "Meta relata à USAID que trabalha com a autoridade eleitoral para as eleições no Brasil e vai direcionar usuários a informação oficial",
+      "summary": "Entre os USAID Files há uma nota da Meta intitulada 'Northern Triangle Deep Dive Follow-Up', escrita para as missões da USAID em El Salvador, Guatemala e Honduras depois de uma reunião sobre a América Central. O texto não traz data; diz que o próximo relatório trimestral de ameaças da Meta 'will be published August 4', o que situa a nota em julho de 2022. Na seção 'Elections and Integrity Efforts' (p. 3), ao lado de exemplos da Costa Rica e do México, a Meta escreve: 'Towards the upcoming elections in Brazil, we are working with the Electoral Authority to protect the democratic process, identify and act on threats and help people gain access to reliable information about the vote', e que vai direcionar quem usa Facebook e Instagram no Brasil 'to official information about the voting system and articles countering misinformation about the electoral process'. Essa cooperação já era pública: o TSE e a Meta assinaram em 15/02/2022 o Memorando de Entendimento 03/2022, que previa rótulo eleitoral com link para informação oficial, canal de denúncias para o TSE e a ferramenta 'megafone'. O que o arquivo acrescenta é que a Meta relatou essa cooperação à USAID. A nota não registra pedido, orientação ou financiamento da USAID sobre o Brasil.",
+      "category": "interferencia_externa",
+      "jekyll_category": "crise-diplomatica",
+      "tags": ["usaid", "usaid-files", "meta", "tse", "eleicoes-2022", "sem-padrao", "D01", "D02", "G4"],
+      "actors": [
+        {"name": "Meta Platforms", "role": "Autora da nota enviada à USAID", "institution": "Empresa privada (EUA)"}
+      ],
+      "institutions": ["USAID", "Meta", "TSE"],
+      "patterns": [],
+      "evidence_status": "ev-confirmed",
+      "evidence_note": "Conferido no PDF original, p. 3. SHA-256 8cfe8a4c1c69c3d7745b034051d821113e92222afdde41b88c2a4a859d7454c1. A data (julho de 2022) é inferida da menção ao relatório de ameaças de 4 de agosto; 'Electoral Authority' não é nomeada, mas o único acordo da Meta com a Justiça Eleitoral para 2022 é o memorando com o TSE.",
+      "sources": [
+        {"title": "Northern Triangle Deep Dive Follow-Up (PDF original)", "url": "https://www.usaid.gov/files/meta-northern-triangle-28-8cfe8a4c1c69.pdf", "outlet": "USAID", "date": "2022-07-01"},
+        {"title": "Northern Triangle Deep Dive Follow-Up (snapshot)", "url": "https://web.archive.org/web/20261125063844/https://www.usaid.gov/files/meta-northern-triangle-28-8cfe8a4c1c69.pdf", "outlet": "Wayback Machine", "date": "2026-11-25"},
+        {"title": "TSE e plataformas digitais assinam acordo nesta terça-feira (15)", "url": "https://www.tse.jus.br/imprensa/noticias-tse/2022/Fevereiro/tse-e-plataformas-digitais-assinam-acordo-nesta-terca-feira-15", "outlet": "TSE", "date": "2022-02-15"},
+        {"title": "Memorando de entendimento TSE–Facebook e Instagram", "url": "https://www.justicaeleitoral.jus.br/desinformacao/arquivos/termos-de-cooperacao-plataformas-digitais/facebook-e-instagram.pdf", "outlet": "Justiça Eleitoral", "date": "2022-02-15"},
+        {"title": "Facebook e Instagram terão canal dedicado ao TSE para denúncias", "url": "https://about.fb.com/br/news/2022/02/facebook-e-instagram-terao-canal-dedicado-ao-tse-para-denuncias/", "outlet": "Meta", "date": "2022-02-15"}
+      ],
+      "result": "Sem registro, nos arquivos varridos, de resposta ou ação da USAID sobre o trecho do Brasil.",
+      "analise": "ev-inference: o documento mostra o fluxo de informação da plataforma para a agência americana sobre a eleição brasileira, não o contrário. Ele não sustenta a tese de que a USAID dirigiu a moderação no Brasil (ver 2072, item 2.7 do TODO), mas registra que a cooperação com o TSE era tratada pela Meta como tema a reportar ao governo dos EUA.",
+      "connections": ["id_2071", "id_2072", "id_2073", "id_2115"],
+      "status": "pendente",
+      "lacuna_investigativa": ["Data exata da nota e da reunião com as missões da USAID na América Central.", "Se a USAID respondeu ou pediu detalhes sobre o Brasil."]
+    },
+    {
+      "id": 2115,
+      "date": "2022-03-01",
+      "date_precision": "month",
+      "title": "White paper do YouTube contra dispositivos do PL das Fake News está no acervo da USAID",
+      "summary": "Entre os USAID Files está o white paper do YouTube 'Rethinking the Freedom & Transparency Act: Content Moderation, Transparency, and Due Process at YouTube', de março de 2022 (19 páginas). O texto não cita o número do projeto, mas os dispositivos que discute correspondem ao substitutivo do relator Orlando Silva ao PL 2630/2020, a 'Lei Brasileira de Liberdade, Responsabilidade e Transparência na Internet': art. 15 (devido processo para 'reduction of reach' e sinalizações), art. 38 (remuneração de conteúdo jornalístico, 'added ... in late 2021'), arts. 5 e 10 (ferramentas de busca) e art. 9 (relatórios de transparência). Na p. 4, o YouTube diz ter um plano 'to support the integrity of the upcoming Presidential election in Brazil', mas se diz preocupado com 'unintended consequences' de vários dispositivos. O arquivo mostra que o documento de posição da plataforma contra o projeto brasileiro chegou à USAID; o acervo não mostra quem o enviou, a que pedido respondia, nem o que a agência fez com ele. O PL 2630 foi arquivado na Câmara (1865).",
+      "category": "interferencia_externa",
+      "jekyll_category": "crise-diplomatica",
+      "tags": ["usaid", "usaid-files", "youtube", "google", "pl-2630", "sem-padrao", "D01", "D02", "G4"],
+      "actors": [
+        {"name": "YouTube (Google)", "role": "Autor do white paper", "institution": "Empresa privada (EUA)"},
+        {"name": "Orlando Silva", "role": "Relator do PL 2630/2020 na Câmara", "institution": "Câmara dos Deputados"}
+      ],
+      "institutions": ["USAID", "YouTube", "Google", "Câmara dos Deputados"],
+      "patterns": [],
+      "evidence_status": "ev-confirmed",
+      "evidence_note": "Conferido no PDF original (p. 1 e 4; artigos citados ao longo do texto). SHA-256 485524789f383e0ba2e06734a89b81e3818ace418a0fda42ed5e939366951ee7. A identificação do 'Freedom & Transparency Act' com o PL 2630 é ev-inference pelo conteúdo (art. 38 de remuneração jornalística no substitutivo de Orlando Silva) e pelo nome 'brazil-fta' do arquivo; o white paper não cita o número do projeto.",
+      "sources": [
+        {"title": "Rethinking the Freedom & Transparency Act (PDF original)", "url": "https://www.usaid.gov/files/brazil-fta-youtube-white-paper-485524789f38.pdf", "outlet": "USAID", "date": "2022-03-01"},
+        {"title": "Rethinking the Freedom & Transparency Act (snapshot)", "url": "https://web.archive.org/web/20261125061832/https://www.usaid.gov/files/brazil-fta-youtube-white-paper-485524789f38.pdf", "outlet": "Wayback Machine", "date": "2026-11-25"},
+        {"title": "Veja o que diz o PL das Fake News sobre a remuneração de conteúdos jornalísticos nas redes sociais", "url": "https://www.congressoemfoco.com.br/noticia/10015/veja-o-que-diz-o-pl-das-fake-news-sobre-a-remuneracao-de-conteudos-jornalisticos-nas-redes-sociais", "outlet": "Congresso em Foco", "date": "2022-03-01"},
+        {"title": "Nova versão do relatório do PL da fake news iguala redes sociais a meios de comunicação", "url": "https://teletime.com.br/24/03/2022/nova-versao-do-relatorio-do-pl-da-fake-news-iguala-redes-sociais-a-meios-de-comunicacao/", "outlet": "Teletime", "date": "2022-03-24"}
+      ],
+      "result": "PL 2630 não foi votado em 2022 e acabou arquivado na Câmara (1865).",
+      "analise": "ev-inference: o arquivo é um documento de lobby de uma plataforma americana contra um projeto de lei brasileiro, guardado por uma agência do governo americano. Isso põe a USAID no circuito do debate sobre regulação de plataformas no Brasil, mas os arquivos não mostram atuação da agência sobre o projeto. Não confundir com a tese oposta, de que a USAID financiou a defesa do PL (não há registro nos arquivos varridos).",
+      "connections": ["id_1865", "id_2071", "id_2073", "id_2114"],
+      "status": "pendente",
+      "lacuna_investigativa": ["Quem enviou o white paper à USAID e em que contexto.", "Data exata da versão do substitutivo que o texto comenta."]
+    }
+  ]
+}
