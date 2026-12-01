@@ -21,7 +21,7 @@ source_data: "lawfare-batch-parentes-escritorios-2095-2108.json"
 
 ## Resumo
 
-Em 10/08/2021, a 2ª Turma do STF, em reclamação de seccionais da OAB (DF, SP, RJ e AL), declarou a incompetência absoluta da Justiça Federal para o caso, por entender que as entidades do Sistema S são pessoas jurídicas de direito privado com recursos próprios, anulou os atos de Marcelo Bretas e remeteu os autos à Justiça estadual do Rio. Votaram nesse sentido Gilmar Mendes (relator, que em abril já apontara fishing expedition e falta de elementos na delação), Nunes Marques e Ricardo Lewandowski; Edson Fachin ficou vencido. A decisão anulou o recebimento das denúncias, invalidou as provas da operação e liberou R$ 784,1 milhões em bens bloqueados. O ministro do STJ Napoleão Nunes Maia Filho também havia acionado o STF alegando investigação indireta e ilegal de ministros do STJ por meio de seus filhos.
+Em 10/08/2021, a 2ª Turma do STF, em reclamação de seccionais da OAB (DF, SP, RJ e AL), declarou a incompetência absoluta da Justiça Federal para o caso, por entender que as entidades do Sistema S são pessoas jurídicas de direito privado com recursos próprios, anulou os atos de Marcelo Bretas e remeteu os autos à Justiça estadual do Rio. Votaram nesse sentido Gilmar Mendes (relator, que em abril já apontara fishing expedition e falta de elementos na delação), Nunes Marques e Ricardo Lewandowski; Edson Fachin ficou vencido. A decisão anulou o recebimento das denúncias, invalidou as provas da operação e liberou R$ 784,1 milhões em bens bloqueados. O ministro do STJ Napoleão Nunes Maia Filho também havia acionado o STF alegando investigação indireta e ilegal de ministros do STJ por meio de seus filhos. Na Justiça estadual, em 04/04/2022, o juiz Marcello Rubioli (1ª Vara Criminal Especializada do RJ) extinguiu a ação penal contra os advogados por falta de prova e anulou a colaboração premiada de Orlando Diniz com o MPF, escrevendo que a investigação tinha 'o nítido intuito de criminalizar o exercício da advocacia'.
 
 ***
 
@@ -50,7 +50,7 @@ Em 10/08/2021, a 2ª Turma do STF, em reclamação de seccionais da OAB (DF, SP,
 
 ## Resultado documentado
 
-Autos remetidos à Justiça estadual do RJ. Sem desfecho de mérito localizado.
+Autos remetidos à Justiça estadual do RJ. Em 04/04/2022, a 1ª Vara Criminal Especializada (juiz Marcello Rubioli, processo 0213990-37.2021.8.19.0001) extinguiu a ação penal contra os advogados e anulou a delação de Orlando Diniz. A pergunta de mérito (houve venda de acesso ao STJ e ao TCU?) não foi respondida em nenhuma instância.
 
 ## Ponto de inflexao
 
@@ -73,7 +73,8 @@ ev-inference: P01 aplicado a um caso cujo objeto era a influência sobre tribuna
 
 ## Lacunas investigativas
 
-- O que a Justiça estadual do RJ fez com os autos depois de 2021? Houve nova denúncia, arquivamento ou prescrição?
+- A sentença de 04/04/2022 alcançou todos os denunciados (Eduardo Martins, Caio Rocha, Tiago Cedraz)? A matéria não nomeia os réus.
+- Houve recurso do MP-RJ contra a extinção?
 
 ## Fontes verificaveis
 
@@ -81,3 +82,4 @@ ev-inference: P01 aplicado a um caso cujo objeto era a influência sobre tribuna
 2. [STF invalida operação contra advogados de Lula e Bolsonaro](https://revistaoeste.com/politica/stf-invalida-operacao-contra-advogados-de-lula-e-bolsonaro/)
 3. [2ª turma do STF: Não cabe a Bretas julgar ações sobre Sistema S](https://www.migalhas.com.br/quentes/349878/2-turma-do-stf-nao-cabe-a-bretas-julgar-acoes-sobre-sistema-s)
 4. [STF declara a incompetência de Bretas em ações sobre o Sistema S no Rio](https://www.cartacapital.com.br/?p=223671)
+5. [Justiça tranca ação penal contra advogados da operação E$quema S (Migalhas, 06/04/2022)](https://www.migalhas.com.br/quentes/363267/justica-tranca-acao-penal-contra-advogados-da-operacao-e-quema-s)

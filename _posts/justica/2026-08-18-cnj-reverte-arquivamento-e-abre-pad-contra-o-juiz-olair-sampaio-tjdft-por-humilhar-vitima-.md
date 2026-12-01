@@ -21,7 +21,7 @@ source_data: "lawfare-batch-autoridade-vitima-correicao-2109-2113.json"
 
 ## Resumo
 
-Em 18/08/2026 o Plenário do CNJ decidiu por unanimidade abrir processo administrativo disciplinar contra o juiz de Direito Olair Teixeira Oliveira Sampaio, do TJDFT. Em audiência de instrução por videoconferência, em dezembro de 2023, ele interrompeu sucessivamente uma mulher que depunha sobre a tentativa de feminicídio cometida pelo ex-companheiro, advertiu-a a não fazer 'comentários subjetivos', ameaçou excluir o depoimento dos autos e disse à promotora de Justiça que tentou intervir: 'eu não quero ouvir a voz da senhora'. A Corregedoria do TJDFT chegou a reconhecer indícios de infração e votar pelo prosseguimento, mas o caso havia sido arquivado; a decisão do CNJ reverteu o arquivamento.
+Em 18/08/2026 o Plenário do CNJ decidiu por unanimidade abrir processo administrativo disciplinar contra o juiz de Direito Olair Teixeira Oliveira Sampaio, do TJDFT. Em audiência de instrução por videoconferência, em dezembro de 2023, ele interrompeu sucessivamente uma mulher que depunha sobre a tentativa de feminicídio cometida pelo ex-companheiro, advertiu-a a não fazer 'comentários subjetivos', ameaçou excluir o depoimento dos autos e disse à promotora de Justiça que tentou intervir: 'eu não quero ouvir a voz da senhora'. A Corregedoria do TJDFT chegou a reconhecer indícios de infração e votar pelo prosseguimento, mas o caso havia sido arquivado; a decisão do CNJ reverteu o arquivamento. O relator, conselheiro Silvio Amorim, negou o afastamento cautelar pela falta de contemporaneidade dos fatos. A revisão disciplinar foi pedida pelo MPDFT contra a decisão do Conselho Especial do TJDFT que arquivara o caso (processo CNJ 0006788-83.2025.2.00.0000). O juiz atua na Vara Criminal e do Tribunal do Júri de Brazlândia (DF).
 
 ***
 
@@ -49,7 +49,7 @@ Band e ABC Mais. Fato de dez/2023 (fora da janela); o ato registrado é o PAD de
 
 ## Resultado documentado
 
-PAD instaurado; desfecho pendente.
+PAD instaurado por unanimidade em 18/08/2026 (relator Silvio Amorim); afastamento cautelar negado; o juiz segue em atividade. Desfecho pendente.
 
 ## Ponto de inflexao
 
@@ -70,9 +70,11 @@ ev-inference: este é o caso do ano em que o magistrado de fato se voltou contra
 
 ## Lacunas investigativas
 
-- Quem arquivou no TJDFT e com que fundamento; se o juiz segue em atividade durante o PAD; pena aplicada ao final.
+- Pena aplicada ao final do PAD.
+- Fundamento do arquivamento pelo Conselho Especial do TJDFT.
 
 ## Fontes verificaveis
 
 1. [CNJ abre processo contra juiz por humilhação contra vítima no DF](https://www.band.com.br/noticias/juiz-e-investigado-por-humilhar-vitima-de-tentativa-de-feminicidio-em-audiencia-no-df-202608192248)
 2. ['Não quero ouvir a voz da senhora': Juiz é investigado por humilhar vítima de tentativa de feminicídio](https://www.abcmais.com/pais/nao-quero-ouvir-a-voz-da-senhora-juiz-e-investigado-por-humilhar-vitima-de-tentativa-de-feminicidio/)
+3. [CNJ abre processo disciplinar contra juiz por tratamento hostil a vítima de tentativa de feminicídio (Jurinews, 19/08/2026)](https://jurinews.com.br/destaques-ultimas/cnj-abre-processo-disciplinar-contra-juiz-por-tratamento-hostil-a-vitima-de-tentativa-de-feminicidio)

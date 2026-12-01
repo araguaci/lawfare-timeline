@@ -3,7 +3,8 @@ title: "T-281 · Tribunal de família: escritórios de parentes nos tribunais su
 description: "Como o canal 'parente advogado' passou de regra de impedimento a mercado aberto: CPC 2015, Cedraz, Eike/Gilmar, E$quema S, ADI 5953 e a série 10/33 → 19/33 no STJ."
 date: 2026-12-01T12:00:00.000Z
 image:
-  path: "/assets/solid/scale-balanced.svg"
+  path: "/assets/img/estudos/tribunal-de-familia-frontmatter-hero.webp"
+  alt: "Ministros do STJ com parentes advogando no tribunal: 10 de 33 em 2016, 16 de 31 em 2024, 19 de 33 em 2026. Quatro canais de acesso: parente nos autos (vedado), cliente do parente em outra causa (vedado até a ADI 5953, 7 a 4), parente fora dos autos e tese de repercussão geral (nunca vedados)"
 tags: ["estudos", "parentes-de-ministros", "escritorios-de-familia", "adi-5953", "stj", "stf", "tcu", "nemo-judex"]
 categories: estudos
 permalink: /posts/2026-12-01-t-281-tribunal-de-familia-escritorios-de-parentes-nos-tribunais-superiores/
@@ -37,7 +38,7 @@ O direito romano proibia o juiz de julgar a si mesmo. O sistema brasileiro mante
 | **1. Parente nos autos** | Falcão decide processo do filho (id_2097) | Vedado (CPC art. 144, III). Violações sem consequência registrada |
 | **2. Cliente do parente em outra causa** | Eike, cliente cível do escritório da esposa de Gilmar, solto por HC do ministro (id_2098) | Vedado de 2016 a 2023 (art. 144, VIII). **Derrubado pela ADI 5953** (id_2102) |
 | **3. Parente fora dos autos** | Filhos de ministros do STJ como consultores sem procuração, os "príncipes" (id_2104); contratos da Fecomércio (id_2099) | **Nunca vedado**. Invisível para a parte contrária |
-| **4. Tese de repercussão geral** | Rodrigo Fux patrocina ações sobre ISS-PIS/Cofins que o STF julga com efeito geral (id_2107) | **Nunca vedado**. O ministro julga a tese que decide o processo do filho |
+| **4. Tese de repercussão geral** | Rodrigo Fux patrocina ações sobre ISS-PIS/Cofins; em 21/10/2026 o voto de desempate do pai fixou a tese a favor dos contribuintes, 6 a 5 (id_2107) | **Nunca vedado**. O ministro julga a tese que decide o processo do filho |
 
 Desde agosto de 2023, só o canal 1 está fechado, e é o único que exige o nome do parente no processo.
 
@@ -89,8 +90,8 @@ O argumento contrário mais forte: a maioria dos parentes já advogava antes das
 ## 🕳️ Lacunas
 
 1. Desfecho da arguição de impedimento 45 (Janot × Gilmar, 2017).
-2. O que a Justiça estadual do RJ fez com E$quema S depois de 2021.
-3. Se Fux votou no tema ISS-PIS/Cofins com repercussão geral.
+2. ~~Destino de E$quema S na Justiça estadual do RJ~~: em 04/04/2022, a 1ª Vara Criminal Especializada extinguiu a ação penal contra os advogados e anulou a delação de Orlando Diniz (id_2100). Falta saber se a sentença alcançou todos os denunciados e se o MP-RJ recorreu.
+3. ~~Se Fux votou no tema ISS-PIS/Cofins~~: votou e desempatou. Em 21/10/2026 o STF fixou o Tema 118 por 6 a 5 a favor dos contribuintes, sem registro de suspeição (id_2107, revista para G1).
 4. Carteira de clientes dos escritórios de parentes: dado inexistente em fonte pública, e o que tornaria o canal 2 auditável.
 
 ## 🗺️ Fase 2 — instâncias e UFs

@@ -92,7 +92,7 @@ Uma entrada pode ter mais de um padrão; a soma passa de 949.
 
 ### Dimensões e gravidade (30/11/2026; atualizado em 01/12/2026)
 
-**Aplicadas a 1.032 das 1.977 entradas:** as 1.028 `sem-padrao` e quatro entradas com padrão do lote de 01/12/2026 (2076, 2093, 2094, 2100). As outras 945 entradas com padrão ainda não têm dimensão nem gravidade. Por grau: **12 G1 · 231 G2 · 398 G3 · 231 G4 · 160 G0**. Contagem: `python tools/count_dimensions.py --markdown`.
+**Aplicadas a 1.032 das 1.977 entradas:** as 1.028 `sem-padrao` e quatro entradas com padrão do lote de 01/12/2026 (2076, 2093, 2094, 2100). As outras 945 entradas com padrão ainda não têm dimensão nem gravidade. Por grau: **13 G1 · 230 G2 · 398 G3 · 231 G4 · 160 G0**. Contagem: `python tools/count_dimensions.py --markdown`.
 
 | Dimensão | G1 | G2 | G3 | G4 | G0 | Total |
 |---|---:|---:|---:|---:|---:|---:|
@@ -107,12 +107,12 @@ Uma entrada pode ter mais de um padrão; a soma passa de 949.
 | D09 · vigilância e dados pessoais | 0 | 7 | 11 | 0 | 1 | 19 |
 | D10 · captura do ecossistema de opinião | 0 | 0 | 14 | 4 | 0 | 18 |
 | D11 · mandato e representação | 1 | 6 | 4 | 0 | 2 | 13 |
-| D12 · imparcialidade e decoro de autoridades | 2 | 13 | 58 | 122 | 4 | 199 |
+| D12 · imparcialidade e decoro de autoridades | 3 | 12 | 58 | 122 | 4 | 199 |
 | D00 · outras dimensões e contexto | 0 | 7 | 25 | 4 | 80 | 116 |
 
 Uma entrada pode ter duas dimensões; a soma passa de 1.032.
 
-**Estado da documentação** das entradas graduadas: G1 tem 8 com fonte própria, 2 com fonte fraca e 2 sem fonte; G2 tem 88, 106 e 37. A **fila de resgate** (G1/G2 sem fonte própria) tem **147 entradas**: `python tools/count_dimensions.py --fila 147`.
+**Estado da documentação** das entradas graduadas: G1 tem 9 com fonte própria, 2 com fonte fraca e 2 sem fonte; G2 tem 87, 106 e 37. A **fila de resgate** (G1/G2 sem fonte própria) tem **147 entradas**: `python tools/count_dimensions.py --fila 147`.
 
 **O que mudou na rodada de 30/11/2026** (PRs #3–#45):
 
