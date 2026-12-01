@@ -1,0 +1,171 @@
+{
+  "_meta": {
+    "nome": "guardiao-wayback",
+    "versao": "1.0.0",
+    "criado": "2026-12-01",
+    "licenca": "CC0 1.0",
+    "mantenedor": "@araguaci",
+    "proposito": "Varredura semanal de todos os links do projeto (fontes externas e páginas próprias): verifica se continuam no ar, salva no Wayback Machine o que ainda não tem cópia, recupera a última cópia de cada link que virou 404 e registra o desaparecimento como dado do corpus ('404 como arma').",
+    "relacionados": [
+      "T-146 Mare Liberum",
+      "T-163 404 como arma",
+      "T-164 espelhamento IPFS/archive.org (pendente)",
+      "tools/archive_org_mirror.py",
+      "tools/preservar_fontes.py",
+      "_data/preservacao/inventario-fontes-8jan-inq4781.json"
+    ],
+    "local": "_data/automacao/ (fora de _data/todo/)"
+  },
+  "dimensao_medida_em_2026_12_01": {
+    "urls_unicas_validas": 6476,
+    "fontes_externas": 3603,
+    "paginas_proprias": 2873,
+    "posts_md": 2205,
+    "snapshots_ja_registrados_no_corpus": 4,
+    "custo_primeira_passada": "cerca de 11 h a 1 pedido a cada 6 s; dividir em 4 noites",
+    "custo_semanal_estimado": "verificação de status de todas + salvamento só das novas e alteradas: 1 a 2 h"
+  },
+  "coleta_de_urls": {
+    "fontes": [
+      "_data/lawfare.json (campo fontes)",
+      "_data/**/*.json (sources[].url nos batches e temáticos)",
+      "_posts/**/*.md",
+      "*.html na raiz (dossiês)",
+      "_data/preservacao/*.json"
+    ],
+    "paginas_proprias": "URL canônica de cada post (permalink) e de cada dossiê HTML em lawfare-timeline.vercel.app e gosurf.site",
+    "excluir": [
+      "google.com/search",
+      "perplexity.ai",
+      "links de compartilhamento (facebook sharer, twitter/x intent, whatsapp, telegram, linkedin)",
+      "CDNs, fontes tipográficas, w3.org, schema.org",
+      "wikipedia e wikimedia (já preservadas pela própria Wikimedia)",
+      "URLs que já são snapshots (web.archive.org/web/)"
+    ],
+    "normalizar": "remover parâmetros utm_*, fbclid e gclid; manter âncora apenas se for de PDF ou página de processo",
+    "expandir": "resolver encurtadores (tinyurl.com, bit.ly) e guardar original e destino"
+  },
+  "ciclo_semanal": [
+    {
+      "passo": 1,
+      "nome": "Inventário",
+      "acao": "coletar e normalizar URLs; marcar as novas desde a última execução"
+    },
+    {
+      "passo": 2,
+      "nome": "Verificação de status",
+      "acao": "HEAD, com GET de reserva; seguir redirecionamentos; no máximo 1 pedido por segundo por domínio; timeout de 20 s",
+      "classificacao": {
+        "vivo": "2xx",
+        "redirecionado": "3xx para outro caminho (guardar destino)",
+        "removido": "404 ou 410",
+        "bloqueado": "401, 403 ou 451",
+        "instavel": "5xx ou timeout (repetir na semana seguinte antes de concluir)",
+        "soft_404": "200 com página genérica de 'conteúdo não encontrado' ou redirecionamento para a home"
+      }
+    },
+    {
+      "passo": 3,
+      "nome": "Consulta de cópia existente",
+      "acao": "API de disponibilidade e CDX do Wayback para cada URL ainda sem snapshot no registro",
+      "endpoints": {
+        "disponibilidade": "https://archive.org/wayback/available?url={url}",
+        "cdx": "https://web.archive.org/cdx/search/cdx?url={url}&output=json&limit=-1"
+      }
+    },
+    {
+      "passo": 4,
+      "nome": "Salvamento",
+      "acao": "Save Page Now para: URLs vivas sem snapshot; URLs novas; páginas próprias alteradas desde o último snapshot; fontes oficiais (stf.jus.br, planalto.gov.br, senado.leg.br, camara.leg.br, cnj.jus.br, gov.br) a cada 90 dias",
+      "endpoint": "https://web.archive.org/save/{url}",
+      "autenticacao": "chaves S3 de conta archive.org (cabeçalho 'Authorization: LOW chave:segredo') guardadas como segredo do executor; sem chave, o limite é menor",
+      "ritmo": "1 pedido a cada 6 s, fila única, pausa de 5 min após qualquer 429; conferir os limites vigentes na documentação do Wayback antes da primeira execução"
+    },
+    {
+      "passo": 5,
+      "nome": "Recuperação de 404",
+      "acao": "para cada URL classificada como removida: registrar o snapshot mais recente com status 200 anterior à data da remoção; se não houver nenhum, marcar 'perdida' e listar as entradas do corpus que dependem dela"
+    },
+    {
+      "passo": 6,
+      "nome": "Registro",
+      "acao": "atualizar o registro e gerar o relatório da semana"
+    }
+  ],
+  "saidas": {
+    "registro": {
+      "arquivo": "_data/preservacao/registro-wayback.json",
+      "campos_por_url": [
+        "url",
+        "url_final",
+        "dominio",
+        "tipo (externa|propria|oficial)",
+        "ids_corpus (entradas que citam)",
+        "status_atual",
+        "primeira_verificacao",
+        "ultima_verificacao",
+        "primeira_falha",
+        "snapshot_mais_recente",
+        "snapshots_total",
+        "salvo_por_nos (bool)",
+        "perdida (bool)"
+      ]
+    },
+    "relatorio_semanal": {
+      "arquivo": "_data/preservacao/relatorio-wayback-AAAA-MM-DD.md",
+      "conteudo": [
+        "URLs novas e salvas",
+        "URLs que viraram 404 nesta semana, com domínio e entradas afetadas",
+        "URLs perdidas sem nenhuma cópia",
+        "ranking de domínios por remoções acumuladas",
+        "fila pendente para a próxima execução"
+      ]
+    },
+    "patch_corpus": {
+      "arquivo": "_data/preservacao/patch-fontes-arquivadas.json",
+      "regra": "nunca substituir a URL original; acrescentar o par original → snapshot (campo 'fonte_arquivada') para o site exibir o link de cópia quando a original cair"
+    }
+  },
+  "404_como_arma": {
+    "objetivo": "Transformar desaparecimento de fonte em dado do corpus.",
+    "gatilhos_de_candidato": [
+      "matéria jornalística removida que é fonte única de uma entrada do corpus",
+      "remoção concentrada: mais de 3 URLs do mesmo domínio sobre o mesmo tema ou pessoa no mesmo mês",
+      "página oficial (tribunal, ministério, Congresso) removida ou alterada sobre fato documentado no corpus",
+      "remoção coincidente, em até 30 dias, com decisão judicial, acordo ou mudança de cargo envolvendo o alvo da matéria"
+    ],
+    "regra": "Remoção é ev-confirmed (status HTTP + snapshot anterior). O motivo da remoção é desconhecido até haver fonte: nunca atribuir censura sem documento. O candidato vai para triagem humana e, se aprovado, para _data/todo/ com o próximo ID livre."
+  },
+  "executor": {
+    "opcao_recomendada": {
+      "nome": "GitHub Actions",
+      "motivo": "o repositório já tem .github/workflows; roda sem depender de máquina ligada; registro versionado em commit",
+      "agendamento": "cron '17 6 * * 1' (segunda, 03h17 em Brasília)",
+      "limite": "6 h por job: a primeira passada vai em 4 lotes; depois, uma execução semanal cobre o incremental",
+      "segredos": [
+        "IA_ACCESS_KEY",
+        "IA_SECRET_KEY"
+      ],
+      "commit": "registro, relatório e patch em um commit por execução, autor 'guardiao-wayback'"
+    },
+    "opcao_alternativa": {
+      "nome": "labmini (miniPC de homologação)",
+      "agendamento": "cron local semanal",
+      "vantagem": "permite guardar cópia local com SHA-256 dos PDFs de fontes oficiais, como já faz tools/preservar_fontes.py"
+    },
+    "script": "tools/guardiao_wayback.py — unifica archive_org_mirror.py e preservar_fontes.py; só biblioteca padrão; parâmetros --lote, --so-novas, --so-proprias, --dry-run",
+    "status": "especificação — script e workflow ainda não escritos"
+  },
+  "preservacao_adicional": {
+    "archive_today": "manual, para fontes oficiais de alta relevância (exige captcha)",
+    "copia_local": "PDFs de decisões e documentos oficiais com SHA-256 no registro; arquivos fora do repositório principal (repositório-acervo separado ou IPFS, item T-164)",
+    "proprio_site": "cada novo post publicado entra no ciclo da semana seguinte; dossiês HTML são salvos a cada alteração"
+  },
+  "regras": [
+    "Respeitar os termos e limites do Internet Archive; sem paralelismo agressivo e sem contornar bloqueios.",
+    "User-Agent identificado: 'lawfare-timeline-guardiao/1.0 (+https://lawfare-timeline.vercel.app)'.",
+    "Não salvar páginas que exigem login, nem conteúdo sob sigilo judicial.",
+    "Fonte perdida sem cópia é registrada como lacuna da entrada (campo lacuna_investigativa), não apagada.",
+    "Nada é publicado em redes sociais; resultados ficam no repositório e no portal."
+  ]
+}

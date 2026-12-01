@@ -11,20 +11,20 @@
     "tracks": {
       "main": {
         "description": "Track principal — eventos institucionais, decisões judiciais, episódios políticos",
-        "id_range": "1–2073 (confirmed)",
+        "id_range": "1–2113 (confirmed)",
         "id_format": "integer",
-        "last_confirmed": 2073,
-        "last_jekyll_published": 2073,
+        "last_confirmed": 2113,
+        "last_jekyll_published": 2113,
         "last_session_produced": 1762,
-        "notes": "lawfare.json confirmado até 2073. Próximo ID livre: 2074."
+        "notes": "lawfare.json confirmado até 2113. Próximo ID livre: 2114."
       },
       "thematic": {
         "description": "Sub-corpus temático — análise estrutural de operações e padrões",
-        "id_range": "100–280",
+        "id_range": "100–281",
         "id_format": "integer",
-        "last_confirmed": 280,
-        "last_session_produced": 280,
-        "notes": "T-280 confirmado. Próximo thematic livre: T-281."
+        "last_confirmed": 281,
+        "last_session_produced": 281,
+        "notes": "T-281 confirmado. Próximo thematic livre: T-282."
       }
     }
   },
@@ -653,14 +653,22 @@
           ],
           "status": "confirmed",
           "notes": "Merge todo 2026-12-01: main IDs 2071-2073."
+        },
+        {
+          "range": [
+            2074,
+            2113
+          ],
+          "status": "confirmed",
+          "notes": "Merge todo 2026-12-01: main IDs 2074-2113."
         }
       ],
-      "last_id": 2073,
-      "last_jekyll_published": 2073,
+      "last_id": 2113,
+      "last_jekyll_published": 2113,
       "last_produced": 1770,
-      "next_available": 2074,
+      "next_available": 2114,
       "merge_queue": [],
-      "last_confirmed": 2073,
+      "last_confirmed": 2113,
       "last_session_produced": 1770
     },
     "thematic": {
@@ -2010,13 +2018,20 @@
           "artifact": "2026-05-08-sequestro-pauta-dosimetria-1402-condenados-limbo-processual",
           "date": "2026-05-08",
           "notes": "Renumerado de 175 sem prefixo T- em 2026-11-30: colidia com a entrada 175 do corpus principal e com o T-175 da trilha temática (pandemia)."
+        },
+        {
+          "id": 281,
+          "status": "confirmed",
+          "topic": "T-281 (thematic-T281-tribunal-de-familia.json)",
+          "artifact": "2026-12-01-t-281-tribunal-de-familia-escritorios-de-parentes-nos-tribunais-superiores.md",
+          "notes": "Estudo Jekyll _posts/estudos/2026-12-01-t-281-tribunal-de-familia-escritorios-de-parentes-nos-tribunais-superiores.md (post escrito à mão; síntese de 2095–2108 e cluster Master)"
         }
       ],
-      "last_id": 280,
-      "next_available": 281,
+      "last_id": 281,
+      "next_available": 282,
       "pending": [],
       "pending_notes": {},
-      "last_confirmed": 280,
+      "last_confirmed": 281,
       "mislabeled_on_disk": [
         {
           "id": 1512,
@@ -2082,8 +2097,8 @@
     "thematic_track_last_sync": "2026-12-01",
     "dragao_onca_series_sync": "2026-11-11",
     "ids_confirmed_total": {
-      "main_track": "2073 (Jekyll + lawfare.json)",
-      "thematic_track": 280
+      "main_track": "2113 (Jekyll + lawfare.json)",
+      "thematic_track": 281
     },
     "ids_pending_production": [],
     "artifacts_without_thematic_id": [],
@@ -2766,7 +2781,8 @@
       "T-220 PCC-OFAC Arpar publicado (2026-12-01)",
       "T-221 Nemo judex DPU publicado (2026-12-01)",
       "T-196 Radar Top 30 publicado em estudos/ (2026-12-01)",
-      "Próximo thematic: T-281; main next=2074"
+      "lawfare.json last_id=2113; próximo ID livre=2114",
+      "Próximo thematic: T-282; main next=2114"
     ],
     "notes": [
       "Correção 2026-07-18: ID 1520→P04b imprensa; revisão criminal Bolsonaro→1621; duplicata lawfare/ removida.",
@@ -3338,16 +3354,16 @@
       "date": "2026-12-01",
       "session": "cursor — sync corpus IDs + Drive",
       "produced": [
-        "Main track sync last_id=2073 next=2074",
-        "Thematic sync last=T-280 next=T-281",
+        "Main track sync last_id=2113 next=2114",
+        "Thematic sync last=T-281 next=T-282",
         "Export gdrive_sync_export.py (claude.ai-corpus-ids-sync.json + lawfare.json)"
       ],
       "summary": {
-        "lawfare_max_id": 2073,
-        "next_main_id": 2074,
-        "thematic_last": "T-280",
-        "next_thematic": "T-281",
-        "t_studies_on_disk": 62,
+        "lawfare_max_id": 2113,
+        "next_main_id": 2114,
+        "thematic_last": "T-281",
+        "next_thematic": "T-282",
+        "t_studies_on_disk": 63,
         "thematic_mislabeled_ignored": [
           "T-1512",
           "T-1765",
@@ -3355,9 +3371,25 @@
         ]
       },
       "status": "completed"
+    },
+    {
+      "date": "2026-12-01",
+      "session": "cursor — fila todo sem colisao de ID",
+      "produced": [
+        "Main track 2074-2113",
+        "Thematic T-281"
+      ],
+      "summary": {
+        "lawfare_max_id": 2113,
+        "next_main_id": 2114,
+        "thematic_last": "T-281",
+        "next_thematic": "T-282",
+        "t_studies_on_disk": 139
+      },
+      "status": "completed"
     }
   ],
-  "last_main_id": 2073,
-  "next_available": 2074,
+  "last_main_id": 2113,
+  "next_available": 2114,
   "updated": "2026-12-01"
 }

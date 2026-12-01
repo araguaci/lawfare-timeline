@@ -1,0 +1,469 @@
+{
+  "_meta": {
+    "lote": "autoridade-como-vitima-e-correicao-2026",
+    "data": "2026-12-01",
+    "ids": "2109-2113",
+    "pressupoe": "batches 2074-2108 mesclados antes; se não, renumerar a partir do próximo livre",
+    "origem": "Varredura jan–dez/2026 pedida na sessão: magistrados como vítimas ou autores de ações contra cidadãos, e a resposta dos órgãos de correição. Ponto de partida: caso Tojal (Porto Alegre).",
+    "metodo": "Buscas na web por desacato a magistrado, ação de juiz contra jornalista, voz de prisão em audiência, PADs e arquivamentos no CNJ. Linha de base de dosimetria: condenações por desacato contra agentes não magistrados no mesmo período.",
+    "criterio_de_entrada": "Entra quem tem ato institucional verificável (sentença, PAD, arquivamento, decisão colegiada) com duas fontes. Ofensa entre particulares sem ato institucional fica fora.",
+    "descartados": [
+      {
+        "caso": "Juiz Francisco Tojal Dantas Matos, Porto Alegre (fato 06/10/2026)",
+        "motivo": "Em 30/11/2026 a Polícia Civil do RS indiciou o suspeito por xenofobia e injúria, com testemunha do restaurante e imagens de câmeras; o suspeito nega. O magistrado é vítima com corroboração independente, não autor de abuso. Reavaliar só se houver denúncia ou sentença desproporcional."
+      },
+      {
+        "caso": "Paulo de Faria-SP, 9 meses em semiaberto por desacato a juiz em audiência virtual (sentença noticiada em 28/10/2026)",
+        "motivo": "A linha de base desmonta a tese do privilégio: no mesmo período, desacato contra PMs em Cuiabá rendeu 9 meses e 15 dias em semiaberto (30/11/2026), contra agentes penais em Riolândia 9 meses e 15 dias em semiaberto (31/07/2026), contra PMs em Jales 7 meses em semiaberto. A pena é a dosimetria comum do art. 331 do CP, não tratamento especial ao magistrado. Fica como dado de controle."
+      },
+      {
+        "caso": "Juiz Milton Lívio Salles (TJMG), afastado em 11/08/2026",
+        "motivo": "Conduta do próprio magistrado em sessão e vídeo contra tribunais superiores; não envolve ação contra cidadão."
+      },
+      {
+        "caso": "Blog Domingos Costa condenado a R$ 50 mil em favor do desembargador José Jorge Figueiredo dos Anjos (São Luís, ~fev/2026)",
+        "motivo": "Fonte única até agora (direitoeordem.com.br). Pendente de segunda fonte; candidato forte para o próximo lote."
+      },
+      {
+        "caso": "Juiz José Fernando Steinberg (TJSP) determina prisão em regime aberto de jornalista por indenização não paga a ex-deputada (jun/2026)",
+        "motivo": "Vítima não é magistrada; pertence ao eixo de expressão (batch 2074-2082), não a este."
+      },
+      {
+        "caso": "Juiz Joaquim Solon Mota Junior (CE) e advogada Sabrina Veras",
+        "motivo": "Republicação no Jusbrasil com data de 2026, mas o fato aparenta ser antigo; data não confirmada."
+      }
+    ],
+    "conclusao_do_lote": "ev-inference: os dados de jan–dez/2026 não sustentam 'judiciário contra a população por banalidades' como fenômeno amplo. Sustentam duas coisas mais estreitas: (1) quando a ofensa vem por escrito contra autoridade de topo, a via penal é usada e a pena é alta para o tipo (Linhares/Dino); (2) a correição é assimétrica: reverte arquivamento em caso de humilhação a vítima (Olair) e derruba ação de juíza contra jornalistas (Olinda), mas arquiva sumariamente acusação de venda de decisão e devolve ao denunciante a pecha de 'viés corporativo' (quadriciclo).",
+    "acesso": "2026-12-01"
+  },
+  "assuntos": [
+    {
+      "id": 2109,
+      "date": "2026-03-19",
+      "date_precision": "day",
+      "title": "CNJ abre Pedido de Providências sobre o desembargador Marco Antônio Cogan (TJSP), chamado pelo tenente-coronel Geraldo Neto ao apartamento onde a soldado Gisele Alves Santana morreu",
+      "summary": "Em 18/02/2026 a soldado da PM Gisele Alves Santana foi encontrada morta no apartamento em que vivia com o marido, o tenente-coronel Geraldo Leite Rosa Neto, no Brás, em São Paulo. Segundo as investigações, o tenente-coronel ligou para o desembargador Marco Antônio Pinheiro Machado Cogan, do TJSP, seu amigo pessoal, antes de acionar o socorro; o magistrado foi ao local enquanto polícia e bombeiros atuavam, e imagens de câmeras corporais registraram a interação entre os dois. A perícia descartou a hipótese de suicídio sustentada pelo militar e apontou que ele alterou a cena; contra a recomendação dos colegas, ele tomou banho. Cogan declarou que não o viu entrar no banheiro porque já estava no corredor. Geraldo Neto tornou-se réu por feminicídio e fraude processual. A pedido da deputada Sâmia Bomfim (PSOL-SP), que apontou possível quebra de imparcialidade, a Corregedoria Nacional abriu em 19/03/2026 um Pedido de Providências junto ao TJSP, sob sigilo. O relatório final da Polícia Civil considerou o depoimento do desembargador coerente com um ato de lealdade pessoal.",
+      "category": "mecanismo_sistemico",
+      "jekyll_category": "justica",
+      "tags": [
+        "autoridade-como-vitima",
+        "caso-pm-gisele",
+        "cnj",
+        "tjsp",
+        "acesso-privilegiado",
+        "sem-padrao",
+        "D12",
+        "G3"
+      ],
+      "actors": [
+        {
+          "name": "Marco Antônio Pinheiro Machado Cogan",
+          "role": "Desembargador; compareceu à cena a pedido do amigo",
+          "institution": "TJSP"
+        },
+        {
+          "name": "Geraldo Leite Rosa Neto",
+          "role": "Tenente-coronel; réu por feminicídio e fraude processual",
+          "institution": "PM-SP"
+        },
+        {
+          "name": "Gisele Alves Santana",
+          "role": "Vítima; soldado da PM",
+          "institution": "PM-SP"
+        },
+        {
+          "name": "Sâmia Bomfim",
+          "role": "Deputada; acionou o CNJ",
+          "institution": "Câmara dos Deputados (PSOL-SP)"
+        }
+      ],
+      "institutions": [
+        "CNJ",
+        "TJSP",
+        "PM-SP",
+        "Polícia Civil de SP"
+      ],
+      "legal_basis": [
+        "LC 35/1979 (Loman), deveres do magistrado",
+        "Código de Ética da Magistratura Nacional"
+      ],
+      "patterns": [],
+      "evidence_status": "ev-confirmed",
+      "evidence_note": "Abertura do PP, ligação prévia ao socorro e presença na cena: Band, SBT News, Migalhas, Folha de Pernambuco (Estadão), Rádio Bandeirantes. A Band atribuiu a uma defesa no caso a afirmação de que o desembargador intimidou os PMs; é alegação de parte (ev-alleged) e não consta como acusação formal. O PP tramita em sigilo; resultado não localizado.",
+      "sources": [
+        {
+          "title": "PM Gisele: CNJ investiga desembargador amigo de coronel em cena do crime",
+          "url": "https://www.migalhas.com.br/quentes/452493/pm-gisele-cnj-apura-desembargador-amigo-de-coronel-em-cena-do-crime",
+          "outlet": "Migalhas",
+          "date": "2026-03-24"
+        },
+        {
+          "title": "Caso PM Gisele: CNJ investiga desembargador amigo de tenente-coronel que esteve na cena do crime",
+          "url": "https://sbtnews.sbt.com.br/noticia/policia/caso-pm-gisele-cnj-investiga-desembargador-amigo-de-tenente-coronel-que-esteve-na-cena-do-crime",
+          "outlet": "SBT News",
+          "date": "2026-03-25"
+        },
+        {
+          "title": "Caso Gisele: CNJ determina investigação sobre conduta de desembargador",
+          "url": "https://www.band.com.br/noticias/brasil-urgente/ultimas/caso-gisele-cnj-determina-investigacao-sobre-conduta-de-desembargador-202603231939",
+          "outlet": "Band",
+          "date": "2026-03-23"
+        },
+        {
+          "title": "CNJ pede investigação de desembargador que esteve com tenente-coronel suspeito de matar esposa",
+          "url": "https://www.folhape.com.br/noticias/cnj-pede-investigacao-de-desembargador-que-esteve-com-tenente-coronel/475682/",
+          "outlet": "Folha de Pernambuco / Estadão",
+          "date": "2026-03-24"
+        },
+        {
+          "title": "Defesa: Desembargador amigo de coronel intimidou PMs após morte de Gisele",
+          "url": "https://www.band.com.br/noticias/jornal-da-band/ultimas/defesa-desembargador-amigo-de-tenente-intimidou-pms-apos-morte-de-gisele-202603242035",
+          "outlet": "Jornal da Band",
+          "date": "2026-03-24"
+        }
+      ],
+      "result": "Pedido de Providências aberto; sem desfecho público até 01/12/2026.",
+      "connections": [
+        "T-281"
+      ],
+      "status": "em_andamento",
+      "lacuna_investigativa": "Desfecho do PP no CNJ; teor do relatório da Polícia Civil sobre o papel do desembargador; se o TJSP abriu apuração própria.",
+      "ponto_de_inflexao": "O primeiro telefonema do suspeito foi para um desembargador, não para o socorro.",
+      "analise": "ev-inference: o caso não é de magistrado acionando o Estado contra cidadão, mas do mesmo eixo visto pelo avesso: a relação pessoal com um julgador como recurso disponível no momento crítico. Conecta com o candidato 'canal de acesso familiar' do T-281, aqui em versão de amizade. O teste é o desfecho do PP: arquivamento sigiloso sem explicação pública repetiria o padrão de correição assimétrica do id 2110."
+    },
+    {
+      "id": 2110,
+      "date": "2026-06-03",
+      "date_precision": "day",
+      "title": "Corregedor nacional Mauro Campbell arquiva sumariamente a apuração sobre o desembargador Francisco Carlos Jorge (TJPR), do 'caso do quadriciclo', e acusa a OAB-PR de 'viés corporativo'",
+      "summary": "Uma construtora acusou o desembargador Francisco Carlos Jorge, do TJPR, de reverter uma decisão em favor da parte contrária no quarto embargo de declaração apresentado no processo e apontou que um quadriciclo (avaliado entre R$ 52 mil e R$ 62,5 mil, conforme o veículo) teria sido comprado dois dias após a decisão favorável; como indício, anexou ao CNJ uma postagem com netos do magistrado usando o veículo. Em março de 2026 a presidente do TJPR, Lídia Maejima, suspendeu o processo. Em 27/05/2026 a OAB-PR pediu ao CNJ o afastamento cautelar do desembargador, alegando também que ele descumpriu ordem do tribunal para deixar de atuar em processos ligados à investigação; dois advogados ligados ao caso já estavam suspensos preventivamente pela Ordem. Na semana seguinte, Maejima pediu o arquivamento. Em decisão publicada em 03/06/2026, Campbell arquivou sumariamente: afirmou não haver prova ou indício de vantagem indevida, tratou a representação como tentativa de usar a via disciplinar como recurso e atribuiu à OAB-PR suposto viés corporativo em favor de uma das partes. A OAB-PR contestou. O desembargador nega e chama as acusações de ilações sem prova.",
+      "category": "mecanismo_sistemico",
+      "jekyll_category": "justica",
+      "tags": [
+        "cnj",
+        "tjpr",
+        "quadriciclo",
+        "venda-de-decisao",
+        "correicao",
+        "sem-padrao",
+        "D03",
+        "D12",
+        "G3"
+      ],
+      "actors": [
+        {
+          "name": "Francisco Carlos Jorge",
+          "role": "Desembargador investigado; nega",
+          "institution": "TJPR"
+        },
+        {
+          "name": "Mauro Campbell Marques",
+          "role": "Corregedor nacional; arquivou",
+          "institution": "CNJ"
+        },
+        {
+          "name": "Lídia Maejima",
+          "role": "Presidente do TJPR; suspendeu o processo e depois pediu arquivamento",
+          "institution": "TJPR"
+        },
+        {
+          "name": "Luiz Fernando Pereira",
+          "role": "Presidente da OAB-PR; pediu afastamento",
+          "institution": "OAB-PR"
+        }
+      ],
+      "institutions": [
+        "CNJ",
+        "TJPR",
+        "OAB-PR"
+      ],
+      "legal_basis": [
+        "CF/88 art. 103-B, §4º — competência disciplinar do CNJ",
+        "Regimento Interno do CNJ — arquivamento sumário de reclamação disciplinar"
+      ],
+      "patterns": [],
+      "evidence_status": "ev-contested",
+      "evidence_note": "O arquivamento e seus fundamentos são ev-confirmed (Migalhas, BandNews/Band B, Jurinews, TJPR via Ground News). A acusação de venda de decisão vem de parte interessada (a construtora) e foi arquivada: ev-contested. Valor do quadriciclo diverge entre veículos (R$ 52 mil, R$ 62 mil, R$ 62,5 mil).",
+      "sources": [
+        {
+          "title": "CNJ arquiva investigação contra desembargador suspeito de vender decisão em troca de quadriciclo",
+          "url": "https://www.migalhas.com.br/quentes/457485/cnj-arquiva-investigacao-de-desembargador-suspeito-de-vender-decisao",
+          "outlet": "Migalhas",
+          "date": "2026-06-05"
+        },
+        {
+          "title": "Corregedor do CNJ arquiva investigação contra desembargador do TJ-PR no caso do quadriciclo",
+          "url": "https://www.bandab.com.br/politica/corregedor-do-cnj-arquiva-investigacao-contra-desembargador-do-tj-pr-no-caso-do-quadriciclo/amp/",
+          "outlet": "Band B",
+          "date": "2026-06"
+        },
+        {
+          "title": "OAB-PR pede afastamento de desembargador suspeito de vender sentença por quadriciclo",
+          "url": "https://www.gazetadopovo.com.br/parana/oab-pr-afastamento-desembargador-tjpr-sentenca-quadriciclo/",
+          "outlet": "Gazeta do Povo",
+          "date": "2026-05-27"
+        },
+        {
+          "title": "CNJ arquiva investigação contra desembargador suspeito de vender decisão em troca de quadriciclo",
+          "url": "https://jurinews.com.br/destaque-nacional/cnj-arquiva-investigacao-contra-desembargador-suspeito-de-vender-decisao-em-troca-de-quadriciclo",
+          "outlet": "Jurinews",
+          "date": "2026-06"
+        }
+      ],
+      "result": "Arquivado na Corregedoria Nacional; apuração do Ministério Público mencionada pela imprensa sem desfecho localizado.",
+      "connections": [],
+      "status": "arquivado",
+      "lacuna_investigativa": "Se o MP-PR mantém investigação criminal; se a OAB-PR recorreu ao Plenário do CNJ; teor integral da decisão de Campbell; origem e data da compra do quadriciclo em documento primário.",
+      "ponto_de_inflexao": "O denunciante passou a ser o acusado: a decisão de arquivamento qualificou a OAB-PR como parcial.",
+      "analise": "ev-inference: no mesmo semestre em que Campbell afastou liminarmente desembargador do TJMT (referendado em 03/03/2026), aqui não houve sequer instrução: o arquivamento foi sumário, a pedido também da presidente do próprio tribunal. Não se afirma que houve venda de decisão; afirma-se que a pergunta não foi investigada pela via disciplinar. Quatro embargos de declaração até a virada do resultado é o dado objetivo que justificaria ao menos a instrução."
+    },
+    {
+      "id": 2111,
+      "date": "2026-07-21",
+      "date_precision": "day",
+      "title": "Jornalista José Fernandes Linhares Júnior é condenado a 2 anos e 15 dias de detenção por chamar Flávio Dino, então governador, de 'governador vagabundo'",
+      "summary": "Em 21/07/2026 o juiz Flávio Roberto Ribeiro Soares, da 6ª Vara Criminal de São Luís, condenou o jornalista José Fernandes Linhares Júnior, editor do Blog do Linhares, por injúria e difamação contra Flávio Dino, ex-governador do Maranhão e hoje ministro do STF. Na postagem, o jornalista chamou Dino de 'governador vagabundo' e afirmou que ele se atribuía o mérito da vacinação contra a Covid-19 em São Luís. A denúncia foi do Ministério Público do Maranhão, por ofensa a agente público no exercício da função. A pena ficou em 2 anos e 15 dias de detenção em regime aberto, substituída por prestação de serviços à comunidade, mais 36 dias-multa. O juiz recusou a tese de crítica política e afirmou que a postagem foi insulto pessoal; manteve a recusa do acordo de não persecução penal porque há outras ações penais contra o jornalista por crimes contra a honra. Linhares diz que se referiu ao cargo, não à pessoa, e recorre em liberdade.",
+      "category": "abuso_processual",
+      "jekyll_category": "lawfare",
+      "tags": [
+        "autoridade-como-vitima",
+        "flavio-dino",
+        "jornalista",
+        "crime-contra-honra",
+        "sem-padrao",
+        "D01",
+        "D08",
+        "G3"
+      ],
+      "actors": [
+        {
+          "name": "José Fernandes Linhares Júnior",
+          "role": "Jornalista condenado",
+          "institution": "Blog do Linhares"
+        },
+        {
+          "name": "Flávio Dino",
+          "role": "Vítima; ex-governador do MA, ministro do STF",
+          "institution": "STF"
+        },
+        {
+          "name": "Flávio Roberto Ribeiro Soares",
+          "role": "Juiz sentenciante",
+          "institution": "6ª Vara Criminal de São Luís (TJMA)"
+        },
+        {
+          "name": "Ministério Público do Maranhão",
+          "role": "Autor da denúncia",
+          "institution": "MPMA"
+        }
+      ],
+      "institutions": [
+        "TJMA",
+        "MPMA",
+        "STF"
+      ],
+      "legal_basis": [
+        "CP arts. 139 e 140 — difamação e injúria",
+        "CP art. 141, II — aumento de pena quando a vítima é funcionário público em razão da função",
+        "CPP art. 28-A — ANPP"
+      ],
+      "patterns": [],
+      "evidence_status": "ev-confirmed",
+      "evidence_note": "Sentença confirmada por O Antagonista, Brasil Paralelo, Terra Brasil Notícias, Revista Oeste e LatAm Journalism Review (Knight Center). Data da sentença (21/07) pela LJR; demais veículos noticiaram em 30/07/2026.",
+      "sources": [
+        {
+          "title": "Brazilian journalist convicted of insulting and defaming judge",
+          "url": "https://latamjournalismreview.org/news/brazilian-journalist-convicted-of-insulting-and-defaming-judge/",
+          "outlet": "LatAm Journalism Review",
+          "date": "2026-07"
+        },
+        {
+          "title": "Justiça condena jornalista a prisão por chamar Dino de 'governador vagabundo'",
+          "url": "https://oantagonista.com.br/brasil/justica-condena-jornalista-a-prisao-por-chamar-dino-de-governador-vagabundo/",
+          "outlet": "O Antagonista",
+          "date": "2026-07-30"
+        },
+        {
+          "title": "Jornalista é condenado por chamar Flávio Dino de 'vagabundo' durante a pandemia",
+          "url": "https://www.brasilparalelo.com.br/noticias/jornalista-e-condenado-por-causa-de-criticas-a-flavio-dino",
+          "outlet": "Brasil Paralelo",
+          "date": "2026-07"
+        },
+        {
+          "title": "Juiz condena jornalista a 2 anos de prisão por críticas a Flávio Dino",
+          "url": "https://revistaoeste.com/imprensa/juiz-condena-jornalista-a-2-anos-de-prisao-por-criticas-a-flavio-dino/",
+          "outlet": "Revista Oeste",
+          "date": "2026-07"
+        }
+      ],
+      "result": "Condenado em 1ª instância; pena substituída; embargos e recurso anunciados.",
+      "connections": [
+        "id_2074",
+        "id_2075",
+        "id_2076",
+        "id_2077",
+        "id_2078",
+        "id_2079",
+        "id_2080",
+        "id_2081",
+        "id_2082"
+      ],
+      "status": "em_recurso",
+      "lacuna_investigativa": "Quantas outras ações penais por crime contra a honra correm contra Linhares, quem são as vítimas e quem as propôs; se Dino ofereceu representação ou se o MP agiu de ofício; comparação com condenações por 'vagabundo' contra autoridades sem foro de destaque.",
+      "ponto_de_inflexao": "A recusa do ANPP fundada em outras ações por crime contra a honra converte o volume de processos em agravante.",
+      "analise": "ev-inference: é o caso do semestre que melhor se encaixa na hipótese do usuário, mas pelo eixo da expressão, não do incidente banal. O mecanismo é o mesmo do batch humor-alvo-penal: o processo e a recusa do acordo pesam mais que a pena final (substituída). Monark recebeu 1 ano e 2 meses por injúria contra o mesmo Dino em 2024 (não está no corpus). Contraponto: a injúria contra agente público é crime em vigor e a pena foi substituída; o registro é da assimetria potencial, não de ilegalidade."
+    },
+    {
+      "id": 2112,
+      "date": "2026-08-18",
+      "date_precision": "day",
+      "title": "CNJ reverte arquivamento e abre PAD contra o juiz Olair Sampaio (TJDFT) por humilhar vítima de tentativa de feminicídio em audiência",
+      "summary": "Em 18/08/2026 o Plenário do CNJ decidiu por unanimidade abrir processo administrativo disciplinar contra o juiz de Direito Olair Teixeira Oliveira Sampaio, do TJDFT. Em audiência de instrução por videoconferência, em dezembro de 2023, ele interrompeu sucessivamente uma mulher que depunha sobre a tentativa de feminicídio cometida pelo ex-companheiro, advertiu-a a não fazer 'comentários subjetivos', ameaçou excluir o depoimento dos autos e disse à promotora de Justiça que tentou intervir: 'eu não quero ouvir a voz da senhora'. A Corregedoria do TJDFT chegou a reconhecer indícios de infração e votar pelo prosseguimento, mas o caso havia sido arquivado; a decisão do CNJ reverteu o arquivamento.",
+      "category": "mecanismo_sistemico",
+      "jekyll_category": "justica",
+      "tags": [
+        "magistrado-contra-cidadao",
+        "cnj",
+        "tjdft",
+        "violencia-institucional",
+        "correicao",
+        "sem-padrao",
+        "D12",
+        "G0"
+      ],
+      "actors": [
+        {
+          "name": "Olair Teixeira Oliveira Sampaio",
+          "role": "Juiz; alvo do PAD",
+          "institution": "TJDFT"
+        },
+        {
+          "name": "Vítima (não identificada)",
+          "role": "Depoente em processo de tentativa de feminicídio",
+          "institution": "—"
+        },
+        {
+          "name": "Promotora de Justiça (não identificada)",
+          "role": "Interrompida pelo juiz",
+          "institution": "MPDFT"
+        }
+      ],
+      "institutions": [
+        "CNJ",
+        "TJDFT",
+        "MPDFT"
+      ],
+      "legal_basis": [
+        "LC 35/1979 (Loman) art. 35, IV — urbanidade",
+        "Lei 14.245/2021 (Lei Mariana Ferrer) — proteção da vítima em audiência"
+      ],
+      "patterns": [],
+      "evidence_status": "ev-confirmed",
+      "evidence_note": "Band e ABC Mais. Fato de dez/2023 (fora da janela); o ato registrado é o PAD de 18/08/2026.",
+      "sources": [
+        {
+          "title": "CNJ abre processo contra juiz por humilhação contra vítima no DF",
+          "url": "https://www.band.com.br/noticias/juiz-e-investigado-por-humilhar-vitima-de-tentativa-de-feminicidio-em-audiencia-no-df-202608192248",
+          "outlet": "Band",
+          "date": "2026-08-19"
+        },
+        {
+          "title": "'Não quero ouvir a voz da senhora': Juiz é investigado por humilhar vítima de tentativa de feminicídio",
+          "url": "https://www.abcmais.com/pais/nao-quero-ouvir-a-voz-da-senhora-juiz-e-investigado-por-humilhar-vitima-de-tentativa-de-feminicidio/",
+          "outlet": "ABC Mais",
+          "date": "2026-08-20"
+        }
+      ],
+      "result": "PAD instaurado; desfecho pendente.",
+      "connections": [
+        "id_2110"
+      ],
+      "status": "em_andamento",
+      "lacuna_investigativa": "Quem arquivou no TJDFT e com que fundamento; se o juiz segue em atividade durante o PAD; pena aplicada ao final.",
+      "ponto_de_inflexao": "A Lei Mariana Ferrer já vigia havia dois anos quando a audiência ocorreu.",
+      "analise": "ev-inference: este é o caso do ano em que o magistrado de fato se voltou contra o cidadão comum, e a vítima não tinha poder algum. A correição funcionou, mas dois anos e oito meses depois e só no CNJ, após arquivamento local. Comparado ao id 2110, mostra a assimetria: humilhação documentada em vídeo avança; acusação de venda de decisão, apoiada em indícios indiretos, é arquivada sem instrução."
+    },
+    {
+      "id": 2113,
+      "date": "2026-11-17",
+      "date_precision": "approx",
+      "title": "STF, 2ª Turma, encerra por unanimidade a ação da juíza Olinda Altomare (Cuiabá) contra jornalistas que revelaram sua dívida com empresário que ela julgava; Nunes Marques fala em censura indireta",
+      "summary": "A Segunda Turma do STF manteve, por unanimidade, a decisão do relator Kassio Nunes Marques que julgou improcedente a ação de indenização movida pela juíza Olinda de Quadros Altomare, da 11ª Vara Cível de Cuiabá, contra os jornalistas Guilherme Waltenberg e Mikhail Favalessa. Os dois haviam sido condenados pelo TJ-MT a pagar R$ 30 mil pela reportagem 'Juíza do caso Zezo Malouf deve R$ 1 milhão ao empresário que está julgando', publicada em 2017 no site O Livre, que apontava que a juíza não se declarou suspeita e decidiu a favor do credor. O relator classificou a tentativa de punição como forma de censura indireta e afirmou que reportagens baseadas em fatos verdadeiros sobre agentes públicos não geram dever de indenizar. Acompanharam André Mendonça, Dias Toffoli, Luiz Fux e Gilmar Mendes. O TJ-MT e a juíza não responderam ao Estadão.",
+      "category": "mecanismo_sistemico",
+      "jekyll_category": "stf",
+      "tags": [
+        "autoridade-como-vitima",
+        "assedio-judicial",
+        "liberdade-de-imprensa",
+        "stf",
+        "tjmt",
+        "correicao",
+        "sem-padrao",
+        "D01",
+        "D12",
+        "G0"
+      ],
+      "actors": [
+        {
+          "name": "Olinda de Quadros Altomare",
+          "role": "Juíza; autora da ação",
+          "institution": "11ª Vara Cível de Cuiabá (TJMT)"
+        },
+        {
+          "name": "Guilherme Waltenberg",
+          "role": "Jornalista; réu absolvido",
+          "institution": "O Livre"
+        },
+        {
+          "name": "Mikhail Favalessa",
+          "role": "Jornalista; réu absolvido",
+          "institution": "O Livre"
+        },
+        {
+          "name": "Kassio Nunes Marques",
+          "role": "Relator",
+          "institution": "STF"
+        }
+      ],
+      "institutions": [
+        "STF",
+        "TJMT"
+      ],
+      "legal_basis": [
+        "CF/88 art. 5º, IV, IX e XIV; art. 220",
+        "ADPF 130"
+      ],
+      "patterns": [],
+      "evidence_status": "ev-confirmed",
+      "evidence_note": "Plantão Brasil, Portal de Prefeitura (Estadão) e ICL Notícias (Folhapress). Data aproximada: notícias de 17/11/2026; a data exata do julgamento virtual não foi localizada. O Portal de Prefeitura chama a juíza de 'do Mato Grosso do Sul' por erro; ela é do TJMT.",
+      "sources": [
+        {
+          "title": "STF barra tentativa de censura e encerra processo de juíza contra jornalistas",
+          "url": "https://www.plantaobrasil.net/noticias/164135-stf-barra-tentativa-de-censura-e-encerra-processo-de-juiza-contra-jornalistas",
+          "outlet": "Plantão Brasil",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "STF encerra ação de juíza contra jornalistas por reportagem sobre dívida com empresário",
+          "url": "https://iclnoticias.com.br/?p=135374",
+          "outlet": "ICL Notícias / Folhapress",
+          "date": "2026-11"
+        },
+        {
+          "title": "STF encerra ação de juíza contra jornalistas que denunciaram dívida de mais de R$ 1 milhão com empresário",
+          "url": "https://portaldeprefeitura.com.br/bastidores-da-politica/stf-encerra-juiza-jornalistas-denunciaram-divida-empresario/636160/",
+          "outlet": "Portal de Prefeitura / Estadão",
+          "date": "2026-11-17"
+        }
+      ],
+      "result": "Ação improcedente, confirmada pela 2ª Turma.",
+      "connections": [
+        "id_2111"
+      ],
+      "status": "encerrado",
+      "lacuna_investigativa": "Número do processo no STF; se a suspeição da juíza no caso Zezo Malouf foi apurada pela corregedoria do TJMT; quanto tempo os jornalistas litigaram (2017–2026) e com que custo.",
+      "ponto_de_inflexao": "Nove anos de processo por uma reportagem verdadeira: a absolvição chega, a punição pelo processo já foi cumprida.",
+      "analise": "ev-inference: contraexemplo necessário à hipótese do usuário: a cúpula corrigiu. Mas o custo de nove anos ficou com os jornalistas e nenhuma consequência foi noticiada para a juíza que julgou o credor sem se declarar suspeita. É o mesmo mecanismo do candidato 'punição pelo processo' do batch 2074-2082."
+    }
+  ]
+}

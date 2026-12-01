@@ -24,9 +24,9 @@ Valores abaixo vêm de `_data/lawfare.json` e `_data/claude.ai-corpus-ids-sync.j
 
 | Track | Último ID | Próximo | Fonte de verdade |
 |---|---:|---:|---|
-| **Main timeline** | **2073** | 2074 | `_data/lawfare.json` → `assuntos[].id` (**1.937** assuntos) |
-| **Temático (T-)** | **280** | 281 | `_data/claude.ai-corpus-ids-sync.json` + `_posts/` |
-| **Estudos T em disco** | — | — | 138 posts em `_posts/estudos/` (registry ≤500) |
+| **Main timeline** | **2113** | 2114 | `_data/lawfare.json` → `assuntos[].id` (**1.977** assuntos) |
+| **Temático (T-)** | **281** | 282 | `_data/claude.ai-corpus-ids-sync.json` + `_posts/` |
+| **Estudos T em disco** | — | — | 139 posts em `_posts/estudos/` (registry ≤500) |
 | **Posts `_posts/`** | — | — | ~2.200 arquivos `.md` |
 | **Série Dragão e a Onça** | **1770** / **T-246** | — | `_posts/dragao-onca/` (151 posts); main pós-série usa **1888+** |
 | **Série Vaza Toga** | **1888** / **T-262** | T-263 | `_posts/vazatoga/` · hub [/vazatoga/](https://lawfare-timeline.vercel.app/vazatoga/) |
@@ -61,57 +61,58 @@ Posts **corpus-bridge** (T-205–T-209) ligam artefatos HTML do [gosurf.site](ht
 | **2062–2069** | Publicados | Crise diplomática: ações dos EUA na América Latina, Escudo das Américas, CV/PCC, OEA/TIAR (nov/2026) |
 | **2070** | Publicados | HCs do STF na Operação Farol da Colina (colegiados, `sem-padrao`) |
 | **2071–2073** | Publicados | USAID Files × Brasil: relatório *Democratic Openings*, briefing da Alphabet no Departamento de Estado e publicação dos 248 arquivos (`sem-padrao`, D02; dez/2026) |
-| **2074+** | Disponível | Próximo ID main livre (`sync.tracks.main.next_available`) |
+| **2074–2113** | Publicados | Humor como alvo penal (2074–2082), STM/Sterman (2083–2084), nomeações de confiança e Operação Sem Desconto (2085–2094), escritórios de parentes nos tribunais superiores (2095–2108, síntese no T-281), autoridade como vítima e correição (2109–2113); dez/2026 |
+| **2114+** | Disponível | Próximo ID main livre (`sync.tracks.main.next_available`) |
 
 Gap esperado em `lawfare.json`: **1449–1510** (62 slots) — aviso normal em `validate-ids.ps1`.
 
 ### Classificação concluída (30/11/2026)
 
-Todas as **1.937** entradas de `lawfare.json` estão classificadas: **945** com pelo menos um padrão (P01–P14) e **992** marcadas `sem-padrao` (examinadas, sem padrão). Em 2026, 315 de 315. Contagem: `python tools/count_patterns.py --markdown`.
+Todas as **1.977** entradas de `lawfare.json` estão classificadas: **949** com pelo menos um padrão (P01–P14) e **1.028** marcadas `sem-padrao` (examinadas, sem padrão). Em 2026, 328 de 328. Contagem: `python tools/count_patterns.py --markdown`.
 
 | Padrão | Entradas | Em 2026 |
 |---|---:|---:|
-| P05 · recurso público | 356 | 68 |
+| P05 · recurso público | 358 | 68 |
 | P03 · captura judicial | 260 | 51 |
 | P10 · infraestrutura compartilhada | 152 | 35 |
 | P11 · loop de extração | 127 | 35 |
-| P02 · inversão / retaliação | 112 | 42 |
+| P02 · inversão / retaliação | 113 | 42 |
 | P06 · silêncio e prescrição | 78 | 25 |
 | P04 · narrativa | 63 | 17 |
 | P09 · captura cultural | 47 | 14 |
-| P01 · anulação processual | 46 | 8 |
+| P01 · anulação processual | 47 | 8 |
 | P04b · both-sidesism | 43 | 21 |
-| P08 · fintechs | 32 | 13 |
+| P08 · fintechs | 31 | 12 |
 | P07 · captura transgeracional | 18 | 8 |
 | P13 · porta giratória | 16 | 3 |
 | P14 · espionagem de Estado | 9 | 0 |
 | P12 · capacidade analítica | 2 | 2 |
 
-Uma entrada pode ter mais de um padrão; a soma passa de 945.
+Uma entrada pode ter mais de um padrão; a soma passa de 949.
 
 ### Dimensões e gravidade (30/11/2026; atualizado em 01/12/2026)
 
-**Aplicadas a 992 das 1.937 entradas:** todas as `sem-padrao`. As 945 entradas com padrão ainda não têm dimensão nem gravidade. Por grau: **10 G1 · 216 G2 · 386 G3 · 227 G4 · 153 G0**. Contagem: `python tools/count_dimensions.py --markdown`.
+**Aplicadas a 1.032 das 1.977 entradas:** as 1.028 `sem-padrao` e quatro entradas com padrão do lote de 01/12/2026 (2076, 2093, 2094, 2100). As outras 945 entradas com padrão ainda não têm dimensão nem gravidade. Por grau: **12 G1 · 231 G2 · 398 G3 · 231 G4 · 160 G0**. Contagem: `python tools/count_dimensions.py --markdown`.
 
 | Dimensão | G1 | G2 | G3 | G4 | G0 | Total |
 |---|---:|---:|---:|---:|---:|---:|
-| D01 · censura e controle da informação | 3 | 6 | 14 | 10 | 8 | 41 |
+| D01 · censura e controle da informação | 3 | 7 | 17 | 13 | 12 | 52 |
 | D02 · soberania e interferência externa | 1 | 32 | 82 | 41 | 10 | 166 |
-| D03 · mercado de decisões judiciais | 2 | 50 | 2 | 0 | 0 | 54 |
+| D03 · mercado de decisões judiciais | 3 | 52 | 4 | 0 | 0 | 59 |
 | D04 · separação de poderes e governo por liminar | 3 | 51 | 3 | 45 | 5 | 107 |
-| D05 · desvio e corrupção | 0 | 22 | 77 | 0 | 7 | 106 |
+| D05 · desvio e corrupção | 0 | 24 | 77 | 1 | 7 | 109 |
 | D06 · privilégio e gasto perdulário | 0 | 6 | 50 | 0 | 4 | 60 |
 | D07 · crime organizado e leniência penal | 1 | 22 | 29 | 0 | 29 | 81 |
-| D08 · seletividade penal e persecução política | 1 | 24 | 62 | 3 | 8 | 98 |
+| D08 · seletividade penal e persecução política | 1 | 24 | 64 | 6 | 8 | 103 |
 | D09 · vigilância e dados pessoais | 0 | 7 | 11 | 0 | 1 | 19 |
 | D10 · captura do ecossistema de opinião | 0 | 0 | 14 | 4 | 0 | 18 |
 | D11 · mandato e representação | 1 | 6 | 4 | 0 | 2 | 13 |
-| D12 · imparcialidade e decoro de autoridades | 0 | 1 | 49 | 121 | 0 | 171 |
+| D12 · imparcialidade e decoro de autoridades | 2 | 13 | 58 | 122 | 4 | 199 |
 | D00 · outras dimensões e contexto | 0 | 7 | 25 | 4 | 80 | 116 |
 
-Uma entrada pode ter duas dimensões; a soma passa de 992.
+Uma entrada pode ter duas dimensões; a soma passa de 1.032.
 
-**Estado da documentação** das entradas graduadas: G1 tem 6 com fonte própria, 2 com fonte fraca e 2 sem fonte; G2 tem 73, 106 e 37. A **fila de resgate** (G1/G2 sem fonte própria) tem **147 entradas**: `python tools/count_dimensions.py --fila 147`.
+**Estado da documentação** das entradas graduadas: G1 tem 8 com fonte própria, 2 com fonte fraca e 2 sem fonte; G2 tem 88, 106 e 37. A **fila de resgate** (G1/G2 sem fonte própria) tem **147 entradas**: `python tools/count_dimensions.py --fila 147`.
 
 **O que mudou na rodada de 30/11/2026** (PRs #3–#45):
 
