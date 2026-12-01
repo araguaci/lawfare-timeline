@@ -4,7 +4,7 @@ description: "Em 20/10/2020, o plenário do Senado aprovou por 53 votos a 7 a in
 date: 2020-10-20T12:00:00.000Z
 image:
   path: "/assets/solid/circle-exclamation.svg"
-tags: ["governo", "indicacao-judicial", "nomeacao-de-confianca", "jorge-oliveira", "tcu", "bolsonaro", "sem-padrao", "d12", "g2"]
+tags: ["governo", "p13", "p13-b", "indicacao-judicial", "nomeacao-de-confianca", "jorge-oliveira", "tcu", "bolsonaro", "d12", "g2"]
 categories: governo
 permalink: /posts/2020-10-20-senado-aprova-por-53-a-7-jorge-oliveira-ministro-da-secretaria-geral-e-ex-assessor-de-jair/
 id_corpus: "2088"

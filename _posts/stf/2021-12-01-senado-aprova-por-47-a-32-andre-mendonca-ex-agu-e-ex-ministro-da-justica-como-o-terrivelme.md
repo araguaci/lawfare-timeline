@@ -4,7 +4,7 @@ description: "Jair Bolsonaro enviou em 13/07/2021 a indicação de André Mendon
 date: 2021-12-01T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "indicacao-judicial", "nomeacao-de-confianca", "andre-mendonca", "alcolumbre", "terrivelmente-evangelico", "sem-padrao", "d12", "g2"]
+tags: ["stf", "p13", "p13-b", "indicacao-judicial", "nomeacao-de-confianca", "andre-mendonca", "alcolumbre", "terrivelmente-evangelico", "d12", "g2"]
 categories: stf
 permalink: /posts/2021-12-01-senado-aprova-por-47-a-32-andre-mendonca-ex-agu-e-ex-ministro-da-justica-como-o-terrivelme/
 id_corpus: "2089"

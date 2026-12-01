@@ -4,7 +4,7 @@ description: "Em 09/09/2020, MPF, PF e Receita deflagraram a Operação E$quema 
 date: 2020-09-09T12:00:00.000Z
 image:
   path: "/assets/solid/bullseye.svg"
-tags: ["operacoes", "parentes-de-ministros", "escritorios-de-familia", "esquema-s", "stj", "tcu", "humberto-martins", "eduardo-martins", "zanin", "sem-padrao", "d03", "d12", "g2"]
+tags: ["operacoes", "p13", "p13-c", "parentes-de-ministros", "escritorios-de-familia", "esquema-s", "stj", "tcu", "humberto-martins", "eduardo-martins", "zanin", "d03", "d12", "g2"]
 categories: operacoes
 permalink: /posts/2020-09-09-operacao-equema-s-pf-faz-buscas-em-escritorios-de-filhos-de-ministros-do-stj-e-do-tcu-e-no/
 id_corpus: "2099"

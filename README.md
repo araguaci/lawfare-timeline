@@ -68,7 +68,7 @@ Gap esperado em `lawfare.json`: **1449–1510** (62 slots) — aviso normal em `
 
 ### Classificação concluída (30/11/2026)
 
-Todas as **1.977** entradas de `lawfare.json` estão classificadas: **949** com pelo menos um padrão (P01–P14) e **1.028** marcadas `sem-padrao` (examinadas, sem padrão). Em 2026, 328 de 328. Contagem: `python tools/count_patterns.py --markdown`.
+Todas as **1.977** entradas de `lawfare.json` estão classificadas: **973** com pelo menos um padrão (P01–P14) e **1.004** marcadas `sem-padrao` (examinadas, sem padrão). Em 2026, 328 de 328. Contagem: `python tools/count_patterns.py --markdown`.
 
 | Padrão | Entradas | Em 2026 |
 |---|---:|---:|
@@ -77,22 +77,22 @@ Todas as **1.977** entradas de `lawfare.json` estão classificadas: **949** com 
 | P10 · infraestrutura compartilhada | 152 | 35 |
 | P11 · loop de extração | 127 | 35 |
 | P02 · inversão / retaliação | 113 | 42 |
-| P06 · silêncio e prescrição | 78 | 25 |
+| P06 · silêncio e prescrição | 85 | 27 |
 | P04 · narrativa | 63 | 17 |
 | P09 · captura cultural | 47 | 14 |
 | P01 · anulação processual | 47 | 8 |
 | P04b · both-sidesism | 43 | 21 |
+| P13 · porta giratória | 35 | 7 |
 | P08 · fintechs | 31 | 12 |
 | P07 · captura transgeracional | 18 | 8 |
-| P13 · porta giratória | 16 | 3 |
 | P14 · espionagem de Estado | 9 | 0 |
 | P12 · capacidade analítica | 2 | 2 |
 
-Uma entrada pode ter mais de um padrão; a soma passa de 949.
+Uma entrada pode ter mais de um padrão; a soma passa de 973.
 
 ### Dimensões e gravidade (30/11/2026; atualizado em 01/12/2026)
 
-**Aplicadas a 1.032 das 1.977 entradas:** as 1.028 `sem-padrao` e quatro entradas com padrão do lote de 01/12/2026 (2076, 2093, 2094, 2100). As outras 945 entradas com padrão ainda não têm dimensão nem gravidade. Por grau: **13 G1 · 230 G2 · 398 G3 · 231 G4 · 160 G0**. Contagem: `python tools/count_dimensions.py --markdown`.
+**Aplicadas a 1.032 das 1.977 entradas:** as 1.004 `sem-padrao` e 28 entradas com padrão dos lotes de 01/12/2026. As outras 945 entradas com padrão ainda não têm dimensão nem gravidade. Por grau: **13 G1 · 230 G2 · 398 G3 · 231 G4 · 160 G0**. Contagem: `python tools/count_dimensions.py --markdown`.
 
 | Dimensão | G1 | G2 | G3 | G4 | G0 | Total |
 |---|---:|---:|---:|---:|---:|---:|
@@ -344,7 +344,7 @@ Pipeline de geração e merge — uso pontual ou batch. Cópias espelhadas em `d
 
 | Ficheiro | Função | Prioridade |
 |---|---|:---:|
-| **[METHODOLOGY.md](./METHODOLOGY.md)** | Framework P01–P14 (v2.7), dimensões e gravidade (§7c), schema JSON, protocolo LLM | 🔴 |
+| **[METHODOLOGY.md](./METHODOLOGY.md)** | Framework P01–P14 (v2.8), dimensões e gravidade (§7c), schema JSON, protocolo LLM | 🔴 |
 | **[prompt-sistema-lawfare-ai.md](./prompt-sistema-lawfare-ai.md)** | System prompt — taxonomia evidencial, anti-padrões | 🔴 |
 | **[prompt-ofac-lawfare-corpus.md](./prompt-ofac-lawfare-corpus.md)** | Análise OFAC/SDN — PCC/CV, P08/P10/P11 | 🟡 |
 | **[.cursorrules](./.cursorrules)** | Convenções Jekyll (tags, categorias, front matter) | 🟡 |
@@ -412,6 +412,7 @@ Definições completas em **`METHODOLOGY.md`**. Operacional:
 | P05 | Recursos públicos como vetor |
 | P06 | Silêncio e prescrição |
 | P06-B | Prescrição parlamentar / encerramento sem relatório |
+| P06-C | Punição pelo processo |
 | P07 | Captura transgeracional |
 | P08 | Infiltração em fintechs e criptoativos |
 | P09 | Captura cultural e simbólica |
@@ -419,6 +420,8 @@ Definições completas em **`METHODOLOGY.md`**. Operacional:
 | P11 | Loop de extração perpétua |
 | P12 | Assimetria de capacidade analítica (P12-B paywall eleitoral) |
 | P13 | Porta giratória |
+| P13-B | Nomeação de confiança pessoal para órgão de controle |
+| P13-C | Canal de acesso familiar |
 | P14 | Espionagem de Estado contra adversários |
 
 ### Dimensões e gravidade — referência rápida

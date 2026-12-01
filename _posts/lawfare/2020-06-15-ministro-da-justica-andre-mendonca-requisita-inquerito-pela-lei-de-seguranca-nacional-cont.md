@@ -4,7 +4,7 @@ description: "Em 15/06/2020, o ministro da Justiça e Segurança Pública, Andr�
 date: 2020-06-15T12:00:00.000Z
 image:
   path: "/assets/solid/weight-scale.svg"
-tags: ["lawfare", "p02", "humor-alvo-penal", "aroeira", "noblat", "lei-de-seguranca-nacional", "charge", "d01", "d08", "g3"]
+tags: ["lawfare", "p02", "p06", "p06-c", "humor-alvo-penal", "aroeira", "noblat", "lei-de-seguranca-nacional", "charge", "d01", "d08", "g3"]
 categories: lawfare
 permalink: /posts/2020-06-15-ministro-da-justica-andre-mendonca-requisita-inquerito-pela-lei-de-seguranca-nacional-cont/
 id_corpus: "2076"

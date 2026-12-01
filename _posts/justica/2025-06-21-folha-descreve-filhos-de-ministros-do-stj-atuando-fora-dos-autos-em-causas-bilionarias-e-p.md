@@ -4,7 +4,7 @@ description: "Em 21/06/2025, reportagem de José Marques na Folha de S.Paulo des
 date: 2025-06-21T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "parentes-de-ministros", "escritorios-de-familia", "stj", "folha", "principes", "atuacao-fora-dos-autos", "sem-padrao", "d03", "d12", "g3"]
+tags: ["justica", "p13", "p13-c", "parentes-de-ministros", "escritorios-de-familia", "stj", "folha", "principes", "atuacao-fora-dos-autos", "d03", "d12", "g3"]
 categories: justica
 permalink: /posts/2025-06-21-folha-descreve-filhos-de-ministros-do-stj-atuando-fora-dos-autos-em-causas-bilionarias-e-p/
 id_corpus: "2104"

@@ -4,7 +4,7 @@ description: "Em 24/05/2021, a Folha de S.Paulo mostrou que Rodrigo Fux, filho d
 date: 2021-05-24T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "parentes-de-ministros", "escritorios-de-familia", "luiz-fux", "rodrigo-fux", "sem-padrao", "d12", "g3"]
+tags: ["stf", "p13", "p13-c", "parentes-de-ministros", "escritorios-de-familia", "luiz-fux", "rodrigo-fux", "d12", "g3"]
 categories: stf
 permalink: /posts/2021-05-24-folha-mostra-que-luiz-fux-presidente-do-stf-julga-processos-de-empresas-que-sao-clientes-d/
 id_corpus: "2101"

@@ -4,7 +4,7 @@ description: "Em 2016, levantamento da Folha de S.Paulo apontou que parentes de 
 date: 2016-01-01T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "parentes-de-ministros", "escritorios-de-familia", "stj", "falcao", "levantamento", "sem-padrao", "d12", "g3"]
+tags: ["justica", "p13", "p13-c", "parentes-de-ministros", "escritorios-de-familia", "stj", "falcao", "levantamento", "d12", "g3"]
 categories: justica
 permalink: /posts/2016-01-01-folha-mostra-que-10-dos-33-ministros-do-stj-tem-parentes-advogando-no-tribunal-e-que-o-pre/
 id_corpus: "2097"

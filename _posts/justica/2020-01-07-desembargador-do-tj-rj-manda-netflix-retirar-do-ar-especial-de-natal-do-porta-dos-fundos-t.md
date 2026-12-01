@@ -4,7 +4,7 @@ description: "Em 07/01/2020, o desembargador Benedicto Abicair, da 6ª Câmara C
 date: 2020-01-07T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "humor-alvo-penal", "porta-dos-fundos", "netflix", "censura-previa", "satira-religiosa", "sem-padrao", "d01", "g3"]
+tags: ["justica", "p06", "p06-c", "humor-alvo-penal", "porta-dos-fundos", "netflix", "censura-previa", "satira-religiosa", "d01", "g3"]
 categories: justica
 permalink: /posts/2020-01-07-desembargador-do-tj-rj-manda-netflix-retirar-do-ar-especial-de-natal-do-porta-dos-fundos-t/
 id_corpus: "2075"

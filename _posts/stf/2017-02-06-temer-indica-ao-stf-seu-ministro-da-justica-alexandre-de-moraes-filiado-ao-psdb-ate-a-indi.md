@@ -4,7 +4,7 @@ description: "Em 06/02/2017, Michel Temer indicou o ministro da Justiça, Alexan
 date: 2017-02-06T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "indicacao-judicial", "nomeacao-de-confianca", "alexandre-de-moraes", "temer", "sem-padrao", "d12", "g2"]
+tags: ["stf", "p13", "p13-b", "indicacao-judicial", "nomeacao-de-confianca", "alexandre-de-moraes", "temer", "d12", "g2"]
 categories: stf
 permalink: /posts/2017-02-06-temer-indica-ao-stf-seu-ministro-da-justica-alexandre-de-moraes-filiado-ao-psdb-ate-a-indi/
 id_corpus: "2086"

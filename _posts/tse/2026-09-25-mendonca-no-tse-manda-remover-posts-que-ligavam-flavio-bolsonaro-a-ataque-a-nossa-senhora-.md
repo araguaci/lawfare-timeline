@@ -4,7 +4,7 @@ description: "Em decisão liminar publicada em 25/09/2026, o ministro André Men
 date: 2026-09-25T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["tse", "humor-alvo-penal", "antonio-tabet", "eleicoes-2026", "remocao-de-conteudo", "nossa-senhora-aparecida", "sem-padrao", "d01", "g2"]
+tags: ["tse", "p06", "p06-c", "humor-alvo-penal", "antonio-tabet", "eleicoes-2026", "remocao-de-conteudo", "nossa-senhora-aparecida", "d01", "g2"]
 categories: tse
 permalink: /posts/2026-09-25-mendonca-no-tse-manda-remover-posts-que-ligavam-flavio-bolsonaro-a-ataque-a-nossa-senhora-/
 id_corpus: "2082"

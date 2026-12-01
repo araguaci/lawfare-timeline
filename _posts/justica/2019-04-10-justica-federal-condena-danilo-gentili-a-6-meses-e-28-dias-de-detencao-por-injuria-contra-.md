@@ -4,7 +4,7 @@ description: "Em 10/04/2019, a juíza federal Maria Isabel do Prado, da 5ª Vara
 date: 2019-04-10T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "humor-alvo-penal", "danilo-gentili", "injuria", "liberdade-de-expressao", "sem-padrao", "d01", "d08", "g4"]
+tags: ["justica", "p06", "p06-c", "humor-alvo-penal", "danilo-gentili", "injuria", "liberdade-de-expressao", "d01", "d08", "g4"]
 categories: justica
 permalink: /posts/2019-04-10-justica-federal-condena-danilo-gentili-a-6-meses-e-28-dias-de-detencao-por-injuria-contra-/
 id_corpus: "2074"

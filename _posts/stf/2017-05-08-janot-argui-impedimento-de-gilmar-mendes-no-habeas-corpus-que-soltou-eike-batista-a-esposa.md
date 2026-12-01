@@ -4,7 +4,7 @@ description: "Em 28/04/2017, Gilmar Mendes concedeu liminar no HC 143.247 e solt
 date: 2017-05-08T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "parentes-de-ministros", "escritorios-de-familia", "gilmar-mendes", "eike-batista", "guiomar-mendes", "sergio-bermudes", "sem-padrao", "d12", "g2"]
+tags: ["stf", "p13", "p13-c", "parentes-de-ministros", "escritorios-de-familia", "gilmar-mendes", "eike-batista", "guiomar-mendes", "sergio-bermudes", "d12", "g2"]
 categories: stf
 permalink: /posts/2017-05-08-janot-argui-impedimento-de-gilmar-mendes-no-habeas-corpus-que-soltou-eike-batista-a-esposa/
 id_corpus: "2098"
