@@ -79,6 +79,8 @@ ev-inference: o critério do relatório amarra a prioridade de alocação de rec
 - [2008 · Barroso admite ter pedido declarações de apoio dos EUA para pressionar…](/posts/barroso-admite-ter-pedido-apoio-dos-eua-para-pressionar-militares/)
 - [2072 · Alphabet relata ao Departamento de Estado, com a USAID presente, as liç…](/posts/2022-12-07-alphabet-relata-ao-departamento-de-estado-com-a-usaid-presente-as-licoes-das-eleicoes-de-2/)
 - [2073 · Governo Trump publica 248 arquivos da USAID ('USAID Files'); democratas…](/posts/2026-11-24-governo-trump-publica-248-arquivos-da-usaid-usaid-files-democratas-pedem-a-retirada-de-par/)
+- [2114 · Meta relata à USAID que trabalha com a autoridade eleitoral para as…](/posts/2022-07-01-meta-relata-a-usaid-que-trabalha-com-a-autoridade-eleitoral-para-as-eleicoes-no-brasil-e-v/)
+- [2115 · White paper do YouTube contra dispositivos do PL das Fake News está no…](/posts/2022-03-01-white-paper-do-youtube-contra-dispositivos-do-pl-das-fake-news-esta-no-acervo-da-usaid/)
 
 ## Lacunas investigativas
 
