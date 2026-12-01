@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo dos Grampos Contra Políticos da Bahia
 categories: escandalos
 description: Gravações ilegais.
-tags: ['governo-lula', '2003', 'sem-padrao']
+tags: ['governo-lula', '2003', 'p14']
 date: 2003-01-01
 ---
 
