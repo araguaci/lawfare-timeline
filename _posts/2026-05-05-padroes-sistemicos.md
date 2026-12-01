@@ -320,7 +320,7 @@ O valor analítico das lacunas é maior que o dos fatos confirmados: elas indica
 | P11 · loop de extração | 127 | 35 |
 | P6 · silêncio e prescrição | 78 | 25 |
 | P4b · both-sidesism | 43 | 21 |
-| P4 · narrativa | 65 | 17 |
+| P4 · narrativa | 63 | 17 |
 | P9 · captura cultural | 47 | 14 |
 | P8 · fintechs | 32 | 13 |
 | P1 · anulação processual | 46 | 8 |
@@ -341,7 +341,7 @@ O retrato de 2026 fica assim: **o sistema capturado não é só protegido (P3, P
 
 O custo agregado citado pela sociedade civil foi de **R$ 24,3 bilhões acima do teto em 2025**, cerca de 39% do déficit primário (ID 2058).
 
-**O que a contagem ainda não mede.** **Todas as 1.945 entradas** estão classificadas; 1.005 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, as 314. A cobertura completa não encerra o trabalho: os registros de cada rodada em `_data/classificacao-padroes/` listam as entradas a revisar.
+**O que a contagem ainda não mede.** **Todas as 1.945 entradas** estão classificadas; 1.007 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, as 314. A cobertura completa não encerra o trabalho: os registros de cada rodada em `_data/classificacao-padroes/` listam as entradas a revisar.
 
 **Categoria decano (Gilmar Mendes), classificada em 29/11/2026.** Das 97 entradas, 23 acionam padrão e 74 não:
 
@@ -471,6 +471,8 @@ Registros em `_data/classificacao-padroes/`: `vazatoga-2026-11-30.json`, `govern
 **P7 da Operação Acrônimo, revisto em 30/11/2026.** A entrada da deflagração da Acrônimo (id 1595) tinha P7, captura transgeracional, sem justificativa: o caso é um empréstimo do BNDES intermediado em troca de caixa dois, e a análise do próprio post só fundamenta o P5. Fica só P5, como a entrada gêmea. Registro em `_data/classificacao-padroes/operacoes-revisao-1595-2026-11-30.json`.
 
 **Caso Biazucci, revisto em 30/11/2026.** As três entradas do dentista preso 210 dias por reconhecimento fotográfico viciado tinham P1 (a prisão) e P3 + P11 (a indenização negada pelo STJ e a petição à CIDH). Pela taxonomia atual nenhum se sustenta: o P1 é prova anulada gerando impunidade, e aqui um inocente é preso por prova viciada; o P3 é o STF bloqueando investigação, e aqui é o STJ numa ação de indenização; o P11 é o loop macroeconômico de extração. As três passam a `sem-padrao`. O mecanismo que o caso expõe entra como candidato sem código: **indenização assimétrica por erro judiciário**, em que o inocente preso tem a indenização negada e pode pagar a sucumbência ao Estado, enquanto magistrados são indenizados por danos menores (ids 1512, 1513, 1836, 1838; contraste 1834/1835; estudo T-250). Registro em `_data/classificacao-padroes/impunidade-revisao-biazucci-2026-11-30.json`.
+
+**Ids 730 e 737 (TSE), revistas em 30/11/2026.** As duas tinham P4 com base num único texto de site partidário. A 737, campanha que associou Bolsonaro à maçonaria e ao satanismo em outubro de 2022, é corroborada por Correio Braziliense, Congresso em Foco, Aos Fatos e CNN Brasil, mas desinformação eleitoral contra candidato, praticada também contra Lula segundo a Aos Fatos, não é o P4: passa a `sem-padrao`, com as fontes independentes. A 730, ataques de perfis e bots contra críticos do governo, não tem corroboração independente: passa a `sem-padrao`, marcada como alegação não confirmada. Registro em `_data/classificacao-padroes/tse-revisao-730-737-2026-11-30.json`.
 
 **Candidatos em observação**, ainda sem formalização (exigem três instâncias-âncora independentes):
 
