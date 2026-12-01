@@ -5,7 +5,7 @@ date: 2026-12-01T12:00:00.000Z
 image:
   path: "/assets/img/estudos/tribunal-de-familia-frontmatter-hero.webp"
   alt: "Ministros do STJ com parentes advogando no tribunal: 10 de 33 em 2016, 16 de 31 em 2024, 19 de 33 em 2026. Quatro canais de acesso: parente nos autos (vedado), cliente do parente em outra causa (vedado até a ADI 5953, 7 a 4), parente fora dos autos e tese de repercussão geral (nunca vedados)"
-tags: ["estudos", "parentes-de-ministros", "escritorios-de-familia", "adi-5953", "stj", "stf", "tcu", "nemo-judex"]
+tags: ["estudos", "parentes-de-ministros", "escritorios-de-familia", "adi-5953", "stj", "stf", "tcu", "nemo-judex", "p13", "p13-c"]
 categories: estudos
 permalink: /posts/2026-12-01-t-281-tribunal-de-familia-escritorios-de-parentes-nos-tribunais-superiores/
 id_corpus: "T-281"
@@ -71,13 +71,13 @@ A AMB pediu e o STF decidiu se juízes podem julgar clientes dos escritórios de
 
 Depois da decisão, as três medições de 2024–2026 registram crescimento. O código de conduta que poderia repor a regra avançou no CNJ, que não alcança o STF, e parou no próprio Supremo (id_2108).
 
-## 🧩 Candidato a padrão (não formalizado)
+## 🧩 Padrão: P13-C · Canal de acesso familiar
 
-**Canal de acesso familiar.** Escritório de cônjuge ou parente de julgador usado como meio de acesso ao tribunal — por procuração, por contrato em outra causa, por consultoria fora dos autos ou por tese de efeito geral —, com remuneração desproporcional ao serviço técnico e ausência de apuração pelo próprio órgão.
+**Formalizado em 01/12/2026** como subpadrão de P13 (Porta Giratória), METHODOLOGY v2.8. Escritório de cônjuge ou parente de julgador usado como meio de acesso ao tribunal (por procuração, por contrato em outra causa, por consultoria fora dos autos ou por tese de efeito geral), sem apuração pelo próprio órgão. É a carreira pública do pai convertida em capital privado do filho, a mesma direção do P13.
 
-- **Âncoras independentes:** Cedraz (TCU), E$quema S (STJ), Barci/Master (STF).
-- **Relações:** convive com P01 (anulação de E$quema S), P03 (a corte decide a própria regra), P13 (a carreira pública do pai vira capital privado do filho, espelho do caminho descrito em P13) e com o candidato "nomeação de confiança pessoal" (2085–2094; Zanin é ao mesmo tempo apontado em E$quema S e nomeado em 2023).
-- **Decisão do mantenedor:** P15 próprio ou subpadrão de P13.
+- **Âncoras independentes:** Cedraz (TCU, id_2096), E$quema S e levantamentos do STJ (id_2097, id_2099, id_2103, id_2104, id_2106), Bermudes, Fux e Barci/Master no STF (id_2098, id_2101, id_2105, id_2107, id_1330).
+- **Instância mais nítida:** o voto de desempate de Fux no Tema 118 (21/10/2026) fixou a tese que decide as ações do filho (id_2107, G1).
+- **Relações:** convive com P01 (anulação de E$quema S, id_2100), P03 (a corte decide a própria regra, id_2102) e com o subpadrão irmão P13-B, nomeação de confiança pessoal (2083, 2085–2092): Zanin aparece em E$quema S e é nomeado ao STF em 2023.
 
 ## ↔️ O que este capítulo não afirma
 

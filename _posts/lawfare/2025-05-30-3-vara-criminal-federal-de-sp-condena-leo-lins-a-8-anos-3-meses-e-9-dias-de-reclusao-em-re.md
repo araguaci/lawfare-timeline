@@ -4,7 +4,7 @@ description: "Em senten√ßa datada de 30/05/2025 e divulgada em 03/06/2025, a ju√
 date: 2025-05-30T12:00:00.000Z
 image:
   path: "/assets/solid/weight-scale.svg"
-tags: ["lawfare", "humor-alvo-penal", "leo-lins", "racismo-recreativo", "art-20-a", "sentenca", "sem-padrao", "d01", "d08", "g4"]
+tags: ["lawfare", "p06", "p06-c", "humor-alvo-penal", "leo-lins", "racismo-recreativo", "art-20-a", "sentenca", "d01", "d08", "g4"]
 categories: lawfare
 permalink: /posts/2025-05-30-3-vara-criminal-federal-de-sp-condena-leo-lins-a-8-anos-3-meses-e-9-dias-de-reclusao-em-re/
 id_corpus: "2080"

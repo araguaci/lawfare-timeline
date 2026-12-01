@@ -4,7 +4,7 @@ description: "Em 06/03/2026, a Broadcast (Estadão) identificou pelo menos 11 pr
 date: 2026-03-06T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "parentes-de-ministros", "escritorios-de-familia", "luiz-fux", "rodrigo-fux", "repercussao-geral", "iss-pis-cofins", "sem-padrao", "d12", "g1"]
+tags: ["stf", "p13", "p13-c", "parentes-de-ministros", "escritorios-de-familia", "luiz-fux", "rodrigo-fux", "repercussao-geral", "iss-pis-cofins", "d12", "g1"]
 categories: stf
 permalink: /posts/2026-03-06-rodrigo-fux-filho-de-luiz-fux-patrocina-acoes-de-empresas-sobre-exclusao-do-iss-da-base-do/
 id_corpus: "2107"

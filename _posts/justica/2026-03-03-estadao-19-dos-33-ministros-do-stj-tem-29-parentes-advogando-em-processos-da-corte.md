@@ -4,7 +4,7 @@ description: "Em 03/03/2026, levantamento do Estadão, reproduzido pelo Jornal d
 date: 2026-03-03T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "parentes-de-ministros", "escritorios-de-familia", "stj", "levantamento", "estadao", "sem-padrao", "d12", "g3"]
+tags: ["justica", "p13", "p13-c", "parentes-de-ministros", "escritorios-de-familia", "stj", "levantamento", "estadao", "d12", "g3"]
 categories: justica
 permalink: /posts/2026-03-03-estadao-19-dos-33-ministros-do-stj-tem-29-parentes-advogando-em-processos-da-corte/
 id_corpus: "2106"

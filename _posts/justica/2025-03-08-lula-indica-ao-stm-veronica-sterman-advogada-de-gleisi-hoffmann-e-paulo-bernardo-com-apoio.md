@@ -4,7 +4,7 @@ description: "Em 08/03/2025, Dia Internacional da Mulher, o presidente Lula anun
 date: 2025-03-08T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "stm", "veronica-sterman", "indicacao-judicial", "gleisi-hoffmann", "sem-padrao", "d12", "g3"]
+tags: ["justica", "p13", "p13-b", "stm", "veronica-sterman", "indicacao-judicial", "gleisi-hoffmann", "d12", "g3"]
 categories: justica
 permalink: /posts/2025-03-08-lula-indica-ao-stm-veronica-sterman-advogada-de-gleisi-hoffmann-e-paulo-bernardo-com-apoio/
 id_corpus: "2083"

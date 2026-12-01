@@ -4,7 +4,7 @@ description: "Em 17/09/2009, Lula indicou o advogado-geral da União, José Anto
 date: 2009-09-17T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "indicacao-judicial", "nomeacao-de-confianca", "toffoli", "sem-padrao", "d12", "g2"]
+tags: ["stf", "p13", "p13-b", "indicacao-judicial", "nomeacao-de-confianca", "toffoli", "d12", "g2"]
 categories: stf
 permalink: /posts/2009-09-17-lula-indica-ao-stf-jose-antonio-dias-toffoli-advogado-geral-da-uniao-ex-advogado-do-pt-e-d/
 id_corpus: "2085"

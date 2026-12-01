@@ -4,7 +4,7 @@ description: "Em 27/11/2023, Lula indicou o ministro da Justiça e Segurança P�
 date: 2023-11-27T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "indicacao-judicial", "nomeacao-de-confianca", "flavio-dino", "sem-padrao", "d12", "g2"]
+tags: ["stf", "p13", "p13-b", "indicacao-judicial", "nomeacao-de-confianca", "flavio-dino", "d12", "g2"]
 categories: stf
 permalink: /posts/2023-11-27-lula-indica-ao-stf-seu-ministro-da-justica-flavio-dino-senado-aprova-por-47-a-31/
 id_corpus: "2091"

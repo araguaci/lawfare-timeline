@@ -4,7 +4,7 @@ description: "Em 10/10/2018, a PGR (Raquel Dodge) denunciou o ministro do TCU Ar
 date: 2018-10-10T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "parentes-de-ministros", "escritorios-de-familia", "tcu", "cedraz", "angra-3", "lava-jato", "sem-padrao", "d03", "d12", "g2"]
+tags: ["escandalos", "p13", "p13-c", "parentes-de-ministros", "escritorios-de-familia", "tcu", "cedraz", "angra-3", "lava-jato", "d03", "d12", "g2"]
 categories: escandalos
 permalink: /posts/2018-10-10-pgr-denuncia-o-ministro-do-tcu-aroldo-cedraz-e-o-filho-advogado-tiago-cedraz-por-trafico-d/
 id_corpus: "2096"

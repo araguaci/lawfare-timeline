@@ -4,7 +4,7 @@ description: "Em janeiro e fevereiro de 2026, três levantamentos mediram a atua
 date: 2026-01-26T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "parentes-de-ministros", "escritorios-de-familia", "levantamento", "codigo-de-conduta", "fachin", "viviane-barci", "sem-padrao", "d12", "g3"]
+tags: ["stf", "p13", "p13-c", "parentes-de-ministros", "escritorios-de-familia", "levantamento", "codigo-de-conduta", "fachin", "viviane-barci", "d12", "g3"]
 categories: stf
 permalink: /posts/2026-01-26-levantamentos-mostram-1925-processos-de-parentes-de-ministros-do-stf-no-stf-e-no-stj-fachi/
 id_corpus: "2105"

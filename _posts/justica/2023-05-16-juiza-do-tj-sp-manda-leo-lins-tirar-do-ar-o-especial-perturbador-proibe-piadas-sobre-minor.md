@@ -4,7 +4,7 @@ description: "Em 16/05/2023, a juíza Gina Fonseca Corrêa, da Justiça estadual
 date: 2023-05-16T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "humor-alvo-penal", "leo-lins", "censura-previa", "medida-cautelar", "sem-padrao", "d01", "d08", "g4"]
+tags: ["justica", "p06", "p06-c", "humor-alvo-penal", "leo-lins", "censura-previa", "medida-cautelar", "d01", "d08", "g4"]
 categories: justica
 permalink: /posts/2023-05-16-juiza-do-tj-sp-manda-leo-lins-tirar-do-ar-o-especial-perturbador-proibe-piadas-sobre-minor/
 id_corpus: "2078"

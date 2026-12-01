@@ -4,7 +4,7 @@ description: "Em 29/11/2024, reportagem de Carolina Brígido no UOL revelou que 
 date: 2024-11-29T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "parentes-de-ministros", "escritorios-de-familia", "stj", "levantamento", "uol", "sem-padrao", "d12", "g3"]
+tags: ["justica", "p13", "p13-c", "parentes-de-ministros", "escritorios-de-familia", "stj", "levantamento", "uol", "d12", "g3"]
 categories: justica
 permalink: /posts/2024-11-29-uol-mostra-que-16-dos-31-ministros-do-stj-tem-familiares-com-escritorios-de-advocacia-atua/
 id_corpus: "2103"

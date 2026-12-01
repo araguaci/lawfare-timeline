@@ -4,7 +4,7 @@ description: "Lula anunciou em novembro de 2025 a indicação do advogado-geral 
 date: 2026-04-29T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "indicacao-judicial", "nomeacao-de-confianca", "jorge-messias", "alcolumbre", "rejeicao", "sem-padrao", "d12", "g0"]
+tags: ["stf", "p13", "p13-b", "indicacao-judicial", "nomeacao-de-confianca", "jorge-messias", "alcolumbre", "rejeicao", "d12", "g0"]
 categories: stf
 permalink: /posts/2026-04-29-senado-rejeita-por-42-a-34-jorge-messias-advogado-geral-da-uniao-indicado-por-lula-ao-stf-/
 id_corpus: "2092"

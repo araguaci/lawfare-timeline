@@ -3,7 +3,7 @@
 Rules:
 - A tag counts if it matches P<n>, P0<n> or P<n>-<suffix> (case-insensitive).
 - Sub-patterns fold into the parent row (P3-A/P3-B -> P3, P5-B -> P5, P6-B -> P6,
-  P1-B -> P1, P12-B -> P12, P11-B -> P11). P4b stays a row of its own.
+  P1-B -> P1, P12-B -> P12, P11-B -> P11, P6-C -> P6, P13-B/P13-C -> P13). P4b stays a row of its own.
 - Each entry counts once per row, even with several tags folding into it.
 - Year comes from data_iso, falling back to data_evento.
 - The tag "sem-padrao" marks an entry that was classified and activates no pattern.

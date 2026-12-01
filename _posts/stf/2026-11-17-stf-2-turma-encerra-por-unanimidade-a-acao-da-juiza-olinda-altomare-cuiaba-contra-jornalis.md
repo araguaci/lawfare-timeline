@@ -4,7 +4,7 @@ description: "A Segunda Turma do STF manteve, por unanimidade, a decisão do rel
 date: 2026-11-17T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "autoridade-como-vitima", "assedio-judicial", "liberdade-de-imprensa", "tjmt", "correicao", "sem-padrao", "d01", "d12", "g0"]
+tags: ["stf", "p06", "p06-c", "autoridade-como-vitima", "assedio-judicial", "liberdade-de-imprensa", "tjmt", "correicao", "d01", "d12", "g0"]
 categories: stf
 permalink: /posts/2026-11-17-stf-2-turma-encerra-por-unanimidade-a-acao-da-juiza-olinda-altomare-cuiaba-contra-jornalis/
 id_corpus: "2113"
