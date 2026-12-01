@@ -497,6 +497,8 @@ Registros em `_data/classificacao-padroes/`: `vazatoga-2026-11-30.json`, `govern
 
 **P14 promovido em 30/11/2026.** O candidato "espionagem de Estado contra adversários" virou o P14, com três âncoras independentes e confirmadas: as escutas da Secretaria de Segurança da Bahia (2001–2002), a Abin paralela (indiciamento pela PF em junho de 2025) e o dossiê do Ministério da Justiça contra 579 servidores antifascistas, declarado ilegal pelo STF (ADPF 722). O uso informal do setor de desinformação do TSE pelo gabinete de Moraes para relatórios sobre críticos entra como quarta instância, de legalidade contestada. A seção do padrão está no catálogo acima. Registro em `_data/classificacao-padroes/p14-promocao-2026-11-30.json`.
 
+**Dimensões e gravidade, 30/11/2026.** As 989 entradas `sem-padrao` não repetem um mecanismo catalogado, mas isso não as torna menos graves: estão entre elas a venda de sentenças no STJ, os cerca de 46 mil sites bloqueados e a decisão do STF sobre a responsabilidade das redes. A metodologia (v2.7, §7c) passou a registrar, para cada entrada, a dimensão atingida (D00–D12), a gravidade (G0–G4) e o estado da documentação. Resultado e critérios em [Sem padrão não é sem gravidade](/posts/sem-padrao-nao-e-sem-gravidade/).
+
 **Candidatos em observação**, ainda sem formalização (exigem três instâncias-âncora independentes):
 
 - **P1-B** — tráfico privilegiado aplicado a grandes quantidades de droga (IDs 1804–1809).
