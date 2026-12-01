@@ -314,16 +314,16 @@ O valor analítico das lacunas é maior que o dos fatos confirmados: elas indica
 | Padrão | Entradas | Em 2026 |
 |---|---|---|
 | P5 · recurso público | 356 | 68 |
-| P3 · captura judicial | 262 | 52 |
+| P3 · captura judicial | 260 | 51 |
 | P2 · inversão / retaliação | 112 | 42 |
-| P11 · loop de extração | 129 | 36 |
 | P10 · infraestrutura compartilhada | 150 | 35 |
+| P11 · loop de extração | 127 | 35 |
 | P6 · silêncio e prescrição | 78 | 25 |
 | P4b · both-sidesism | 43 | 21 |
 | P4 · narrativa | 65 | 17 |
 | P9 · captura cultural | 47 | 14 |
 | P8 · fintechs | 32 | 13 |
-| P1 · anulação processual | 47 | 8 |
+| P1 · anulação processual | 46 | 8 |
 | P7 · captura transgeracional | 18 | 8 |
 | P13 · porta giratória | 16 | 3 |
 | P12 · capacidade analítica | 2 | 2 |
@@ -341,7 +341,7 @@ O retrato de 2026 fica assim: **o sistema capturado não é só protegido (P3, P
 
 O custo agregado citado pela sociedade civil foi de **R$ 24,3 bilhões acima do teto em 2025**, cerca de 39% do déficit primário (ID 2058).
 
-**O que a contagem ainda não mede.** **Todas as 1.945 entradas** estão classificadas; 1.002 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, as 314. A cobertura completa não encerra o trabalho: os registros de cada rodada em `_data/classificacao-padroes/` listam as entradas a revisar.
+**O que a contagem ainda não mede.** **Todas as 1.945 entradas** estão classificadas; 1.005 delas foram examinadas e marcadas `sem-padrao`, porque não acionam nenhum padrão. Em 2026, as 314. A cobertura completa não encerra o trabalho: os registros de cada rodada em `_data/classificacao-padroes/` listam as entradas a revisar.
 
 **Categoria decano (Gilmar Mendes), classificada em 29/11/2026.** Das 97 entradas, 23 acionam padrão e 74 não:
 
@@ -469,6 +469,8 @@ Registros em `_data/classificacao-padroes/`: `vazatoga-2026-11-30.json`, `govern
 **Glossário antigo, revisto em 30/11/2026.** Trinta e quatro posts traziam uma seção "Padrões sistêmicos (P01–P12)" de um glossário anterior, em que os códigos tinham outros significados: P01 era judicialização instrumental, P07 captura institucional, P08 lavagem via mercado de capitais, P10 alianças e rotas do crime transnacional, P11 cultura de massa e P12 administração fiduciária opaca. Nos 26 posts que correspondem a entradas do corpus, a seção passou a mostrar a classificação atual e as tags do post passaram a bater com o JSON; nos 8 estudos temáticos, a seção foi retirada. Seis entradas tinham no próprio JSON padrões com o sentido antigo e foram reclassificadas: a Operação Narco Fluxo passa a P9 + P10; o funk como recrutamento do PCC, a P7 + P9; o bloqueio de fundos da Genial pela PGE-SP, a P8 + P10; os fundos da Desenvolve SP administrados pela Genial, a P10; o mapeamento da CPI do Crime Organizado, a P5 + P8; e o enquadramento do PCC na lei antimáfia italiana, a `sem-padrao`. Registro em `_data/classificacao-padroes/glossario-antigo-2026-11-30.json`.
 
 **P7 da Operação Acrônimo, revisto em 30/11/2026.** A entrada da deflagração da Acrônimo (id 1595) tinha P7, captura transgeracional, sem justificativa: o caso é um empréstimo do BNDES intermediado em troca de caixa dois, e a análise do próprio post só fundamenta o P5. Fica só P5, como a entrada gêmea. Registro em `_data/classificacao-padroes/operacoes-revisao-1595-2026-11-30.json`.
+
+**Caso Biazucci, revisto em 30/11/2026.** As três entradas do dentista preso 210 dias por reconhecimento fotográfico viciado tinham P1 (a prisão) e P3 + P11 (a indenização negada pelo STJ e a petição à CIDH). Pela taxonomia atual nenhum se sustenta: o P1 é prova anulada gerando impunidade, e aqui um inocente é preso por prova viciada; o P3 é o STF bloqueando investigação, e aqui é o STJ numa ação de indenização; o P11 é o loop macroeconômico de extração. As três passam a `sem-padrao`. O mecanismo que o caso expõe entra como candidato sem código: **indenização assimétrica por erro judiciário**, em que o inocente preso tem a indenização negada e pode pagar a sucumbência ao Estado, enquanto magistrados são indenizados por danos menores (ids 1512, 1513, 1836, 1838; contraste 1834/1835; estudo T-250). Registro em `_data/classificacao-padroes/impunidade-revisao-biazucci-2026-11-30.json`.
 
 **Candidatos em observação**, ainda sem formalização (exigem três instâncias-âncora independentes):
 
