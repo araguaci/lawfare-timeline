@@ -88,6 +88,30 @@ Todas as **1.934** entradas de `lawfare.json` estão classificadas: **945** com 
 
 Uma entrada pode ter mais de um padrão; a soma passa de 945.
 
+### Dimensões e gravidade (30/11/2026)
+
+**Aplicadas a 989 das 1.934 entradas:** todas as `sem-padrao`. As 945 entradas com padrão ainda não têm dimensão nem gravidade. Por grau: **10 G1 · 216 G2 · 385 G3 · 225 G4 · 153 G0**. Contagem: `python tools/count_dimensions.py --markdown`.
+
+| Dimensão | G1 | G2 | G3 | G4 | G0 | Total |
+|---|---:|---:|---:|---:|---:|---:|
+| D01 · censura e controle da informação | 3 | 6 | 14 | 9 | 8 | 40 |
+| D02 · soberania e interferência externa | 1 | 32 | 81 | 39 | 10 | 163 |
+| D03 · mercado de decisões judiciais | 2 | 50 | 2 | 0 | 0 | 54 |
+| D04 · separação de poderes e governo por liminar | 3 | 51 | 3 | 45 | 5 | 107 |
+| D05 · desvio e corrupção | 0 | 22 | 77 | 0 | 7 | 106 |
+| D06 · privilégio e gasto perdulário | 0 | 6 | 50 | 0 | 4 | 60 |
+| D07 · crime organizado e leniência penal | 1 | 22 | 29 | 0 | 29 | 81 |
+| D08 · seletividade penal e persecução política | 1 | 24 | 62 | 3 | 8 | 98 |
+| D09 · vigilância e dados pessoais | 0 | 7 | 11 | 0 | 1 | 19 |
+| D10 · captura do ecossistema de opinião | 0 | 0 | 14 | 4 | 0 | 18 |
+| D11 · mandato e representação | 1 | 6 | 4 | 0 | 2 | 13 |
+| D12 · imparcialidade e decoro de autoridades | 0 | 1 | 49 | 121 | 0 | 171 |
+| D00 · outras dimensões e contexto | 0 | 7 | 25 | 4 | 80 | 116 |
+
+Uma entrada pode ter duas dimensões; a soma passa de 989.
+
+**Estado da documentação** das entradas graduadas: G1 tem 6 com fonte própria, 2 com fonte fraca e 2 sem fonte; G2 tem 73, 106 e 37. A **fila de resgate** (G1/G2 sem fonte própria) tem **147 entradas**: `python tools/count_dimensions.py --fila 147`.
+
 **O que mudou na rodada de 30/11/2026** (PRs #3–#45):
 
 - **Limpeza do corpus:** saíram 63 stubs de tópico (ids 1340–1402), 19 entradas de dossiê sem evidência, 3 duplicatas (1971, 1225→1067, 1293→1068) e os 12 textos de reflexão (ids 1–12, os posts continuam no site). Cada remoção está registrada em `_data/classificacao-padroes/`.
@@ -394,6 +418,28 @@ Definições completas em **`METHODOLOGY.md`**. Operacional:
 | P12 | Assimetria de capacidade analítica (P12-B paywall eleitoral) |
 | P13 | Porta giratória |
 | P14 | Espionagem de Estado contra adversários |
+
+### Dimensões e gravidade — referência rápida
+
+Eixos independentes dos padrões (METHODOLOGY §7c). O padrão diz **como** um mecanismo se repete; a dimensão diz **o que** o evento atinge; a gravidade diz **de que tamanho** é o efeito.
+
+| Código | Dimensão |
+|---|---|
+| D00 | Outras dimensões e contexto |
+| D01 | Censura e controle da informação |
+| D02 | Soberania e interferência externa |
+| D03 | Mercado de decisões judiciais |
+| D04 | Separação de poderes e governo por liminar |
+| D05 | Desvio e corrupção |
+| D06 | Privilégio e gasto perdulário |
+| D07 | Crime organizado e leniência penal |
+| D08 | Seletividade penal e persecução política |
+| D09 | Vigilância e dados pessoais |
+| D10 | Captura do ecossistema de opinião |
+| D11 | Mandato e representação |
+| D12 | Imparcialidade e decoro de autoridades |
+
+**Gravidade:** soma de alcance + nível do agente + efeito material + correção, de 0 a 2 cada. **G1** 7–8 (crítico) · **G2** 5–6 (grave) · **G3** 3–4 (moderado) · **G4** 0–2 (registro) · **G0** sem dano a graduar (síntese, contexto, ato corretivo). Alcance e efeito iguais a zero dão G4, seja quem for o agente. A gravidade mede magnitude, não mérito.
 
 ### Protocolo para LLMs
 
