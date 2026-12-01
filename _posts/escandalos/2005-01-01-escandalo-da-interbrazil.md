@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Interbrazil
 categories: escandalos
 description: Acusações vagas.
-tags: ['governo-lula', '2005', 'sem-padrao']
+tags: ["governo-lula", "2005", "sem-padrao", "d05", "g3"]
 date: 2005-01-01
 ---
 

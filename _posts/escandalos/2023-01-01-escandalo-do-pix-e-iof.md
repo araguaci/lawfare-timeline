@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Pix e IOF
 categories: escandalos
 description: Rumores e confusões sobre novas regras fiscais para Pix e IOF, levando a desinformação.
-tags: ['governo-lula', '2023', 'sem-padrao']
+tags: ["governo-lula", "2023", "sem-padrao", "d09", "g2"]
 date: 2023-01-01
 ---
 

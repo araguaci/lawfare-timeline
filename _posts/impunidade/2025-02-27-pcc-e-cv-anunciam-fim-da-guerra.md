@@ -4,7 +4,7 @@ title:  Pcc E Cv Anunciam Fim Da Guerra
 categories: impunidade
 article_id: 20250227
 description: 2025-02-27-Brasil-Crime Organizado-Facções
-tags: ['fim-guerra', 'comunicado', 'sem-padrao']
+tags: ["fim-guerra", "comunicado", "sem-padrao", "d07", "g0"]
 ---
 
 # Pcc E Cv Anunciam Fim Da Guerra - PCC e Comando Vermelho anunciam fim da guerra entre grupos criminosos. - Acordo Entre Facções

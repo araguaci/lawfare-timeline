@@ -3,7 +3,7 @@ layout: post
 title: Cristiano Zanin - Moro deve desculpas...
 categories: indecoro
 description: Frase dita por Cristiano Zanin em entrevista à Veja, criticando Sergio Moro por supostos abusos na Lava Jato
-tags: ['indecoro', 'polêmica', 'crítica à Lava Jato', 'sem-padrao']
+tags: ["indecoro", "polêmica", "crítica à Lava Jato", "sem-padrao", "d12", "g4"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/apology.svg"

@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Administração do PT
 categories: escandalos
 description: Denúncias contra PT.
-tags: ['governo-fhc', '1998', 'sem-padrao']
+tags: ["governo-fhc", "1998", "sem-padrao", "d05", "g3"]
 date: 1998-01-01
 ---
 

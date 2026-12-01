@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo das Fotos de Herzog
 categories: escandalos
 description: Uso político de imagens.
-tags: ['governo-lula', '2004', 'sem-padrao']
+tags: ["governo-lula", "2004", "sem-padrao", "d00", "g4"]
 date: 2004-01-01
 ---
 

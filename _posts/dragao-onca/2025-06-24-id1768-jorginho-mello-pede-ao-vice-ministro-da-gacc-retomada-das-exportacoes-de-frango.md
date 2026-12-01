@@ -4,7 +4,7 @@ title: "Jorginho Mello pede ao vice-ministro da GACC retomada das exportações 
 description: "Em reunião com Zhao Zenglian, vice-ministro da Administração Geral das Alfândegas da China (GACC), o governador catarinense solicita a retomada das exportações de frango do Estado. O pedido ocorre no ..."
 date: 2025-06-24
 image: /assets/img/dragao-onca.webp
-tags: ["dragao-onca", "2025", "santa-catarina", "incidente_diplomatico", "sem-padrao"]
+tags: ["dragao-onca", "2025", "santa-catarina", "incidente_diplomatico", "sem-padrao", "d02", "g3"]
 categories: dragao-onca
 timeline_id: 1768
 status: confirmado

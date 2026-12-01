@@ -4,7 +4,7 @@ title:  Seis Traficantes Do Pcc Soltos Pela Justiça
 categories: impunidade
 article_id: 20230624
 description: 2023-06-24-Brasil-PCC-Trafico de Drogas
-tags: ['cupula-pcc', 'justica-brasileira', 'sem-padrao']
+tags: ["cupula-pcc", "justica-brasileira", "sem-padrao", "d07", "g2"]
 ---
 
 # Seis Traficantes Do Pcc Soltos Pela Justiça - Seis casos em que a Justiça permitiu a soltura de homens acusados de integrarem a cúpula do PCC. - Solturas

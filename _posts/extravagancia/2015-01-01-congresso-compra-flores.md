@@ -4,7 +4,7 @@ title:  Congresso Compra Flores
 categories: extravagancia
 article_id: 20150101
 description: 2015-01-01-Brasília, DF-legislativo-decoração
-tags: ['extravagancia', 'flores-luxo', 'gastos-desnecessarios', 'sem-padrao']
+tags: ["extravagancia", "flores-luxo", "gastos-desnecessarios", "sem-padrao", "d06", "g3"]
 ---
 
 # Congresso Compra Flores - Licitação para flores por R$ 1,2 milhões. - Gastos Extravagantes

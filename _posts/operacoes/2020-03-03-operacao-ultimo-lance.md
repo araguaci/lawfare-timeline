@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20200303_UltimoLance
 description: 2020-03-03-São Paulo, SP-fraude empresarial-lavagem
-tags: ['fraude', 'fraude-empresarial', 'lavagem', 'sem-padrao']
+tags: ["fraude", "fraude-empresarial", "lavagem", "sem-padrao", "d05", "g3"]
 permalink: /posts/2020-03-03-operacao-ultimo-lance/
 ---
 

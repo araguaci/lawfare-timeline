@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20170518_Patmos
 description: 2017-05-18-Brasília, DF-corrupção presidencial-propina
-tags: ['corrupcao', 'corrupcao-presidencial', 'propina', 'sem-padrao']
+tags: ["corrupcao", "corrupcao-presidencial", "propina", "sem-padrao", "d05", "g2"]
 ---
 
 # Operação Patmos - Delações JBS contra Temer. - Corrupção

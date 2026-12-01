@@ -3,7 +3,7 @@ layout: post
 title:  Faxina Ética de Dilma
 categories: escandalos
 description: Demissões de ministros por irregularidades.
-tags: ['governo-lula', '2011-2012', 'sem-padrao']
+tags: ["governo-lula", "2011-2012", "sem-padrao", "d00", "g0"]
 date: 2011-01-01
 ---
 

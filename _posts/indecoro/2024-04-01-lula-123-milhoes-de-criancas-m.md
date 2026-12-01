@@ -3,7 +3,7 @@ layout: post
 title: Lula - 12,3 milhões de crianças morreram em Gaza....
 categories: indecoro
 description: Frase dita por lula em 12ª Conferência Nacional dos Direitos da Criança e do Adolescente
-tags: ['indecoro', 'lula', 'lula', 'erro factual', 'conflito Gaza', 'sem-padrao']
+tags: ["indecoro", "lula", "lula", "erro factual", "conflito Gaza", "sem-padrao", "d02", "d12", "g3"]
 faicon: fas fa-child
 gravidade: baixa
 cor: yellow

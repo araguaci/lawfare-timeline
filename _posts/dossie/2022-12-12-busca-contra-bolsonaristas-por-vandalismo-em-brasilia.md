@@ -3,7 +3,7 @@ layout: post
 title:  Busca contra bolsonaristas por vandalismo em Brasília
 categories: dossie
 description: Ação em 2022/12/12 com violações, envolvidos, fontes e gravidade alta
-tags: ['devido-processo-legal', 'proporcionalidade', 'presuncao-de-inocencia', 'alexandre-de-moraes', 'bolsonaristas', 'gravidade-alta', 'sem-padrao']
+tags: ["devido-processo-legal", "proporcionalidade", "presuncao-de-inocencia", "alexandre-de-moraes", "bolsonaristas", "gravidade-alta", "sem-padrao", "d08", "g2"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

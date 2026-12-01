@@ -5,7 +5,7 @@ categories: tse
 description: > 
   "Instituto Vero apoiou campanhas contra Bolsonaro nas eleições de 2022, com financiamentos estrangeiros, configurando potencial interferência em mobilização eleitoral."
 faicon: fa-vote-yea
-tags: ['imparcialidade', 'presuncao-de-inocencia', 'principio-acusatorio', 'instituto-vero', 'felipe-neto', 'jair-bolsonaro', 'luiz-inacio-lula-da-silva', 'financiamento-internacional', 'campanha-eleitoral', 'sem-padrao']
+tags: ["imparcialidade", "presuncao-de-inocencia", "principio-acusatorio", "instituto-vero", "felipe-neto", "jair-bolsonaro", "luiz-inacio-lula-da-silva", "financiamento-internacional", "campanha-eleitoral", "sem-padrao", "d10", "d02", "g3"]
 image:
   path: "/assets/solid/vote-yea.svg"
 

@@ -4,7 +4,7 @@ description: "O presidente Lula sancionou sem vetos o PL 3066/2025 (autoria do d
 date: 2026-08-06T12:00:00.000Z
 image:
   path: "/assets/solid/weight-scale.svg"
-tags: ["lawfare", "ev-confirmed", "sem-padrao"]
+tags: ["lawfare", "ev-confirmed", "sem-padrao", "d09", "g2"]
 categories: lawfare
 permalink: /posts/2026-08-06-lula-sanciona-lei-154872026-que-endurece-penas-por-crimes-sexuais-digitais-contra-criancas/
 id_corpus: "1851"

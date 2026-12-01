@@ -3,7 +3,7 @@ layout: post
 title: Luiz Fux - Em 2022 não há espaço para ações contra o regime democrático...
 categories: indecoro
 description: Frase dita por Luiz Fux em discurso de abertura do STF, pedindo moderação
-tags: ['indecoro', 'polêmica', 'defesa democracia', 'sem-padrao']
+tags: ["indecoro", "polêmica", "defesa democracia", "sem-padrao", "d12", "g4"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/shield.svg"

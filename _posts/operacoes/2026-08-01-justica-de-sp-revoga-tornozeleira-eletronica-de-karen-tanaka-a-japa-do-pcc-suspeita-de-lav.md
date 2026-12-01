@@ -4,7 +4,7 @@ description: "A juíza Paula Regina Schempf Cattan, da Vara Estadual das Garanti
 date: 2026-08-01T12:00:00.000Z
 image:
   path: "/assets/solid/bullseye.svg"
-tags: ["operacoes", "medida-cautelar", "lavagem-de-dinheiro", "pcc", "sem-padrao"]
+tags: ["operacoes", "medida-cautelar", "lavagem-de-dinheiro", "pcc", "sem-padrao", "d07", "g3"]
 categories: operacoes
 permalink: /posts/2026-08-01-justica-de-sp-revoga-tornozeleira-eletronica-de-karen-tanaka-a-japa-do-pcc-suspeita-de-lav/
 id_corpus: "1799"

@@ -4,7 +4,7 @@ title:  Chefes Do Pcc Deixam Prisão Pela Porta Da Frente
 categories: impunidade
 article_id: 20231123
 description: 2023-11-23-São Paulo, SP-PCC-Crime Organizado
-tags: ['porta-da-frente', 'liderancas', 'sem-padrao']
+tags: ["porta-da-frente", "liderancas", "sem-padrao", "d07", "g2"]
 ---
 
 # Chefes Do Pcc Deixam Prisão Pela Porta Da Frente - Em 7 anos, mais de 30 chefes do PCC deixaram a prisão pela porta da frente. - Decisões Favoráveis

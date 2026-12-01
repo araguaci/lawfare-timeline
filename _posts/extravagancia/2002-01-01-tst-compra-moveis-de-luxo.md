@@ -4,7 +4,7 @@ title:  Tst Compra Móveis De Luxo
 categories: extravagancia
 article_id: 20020101
 description: 2002-01-01-Brasília, DF-judiciario-mobilia
-tags: ['extravagancia', 'moveis-luxo', 'gastos', 'sem-padrao']
+tags: ["extravagancia", "moveis-luxo", "gastos", "sem-padrao", "d06", "g3"]
 ---
 
 # Tst Compra Móveis De Luxo - Móveis por R$ 800 mil. - Gastos Extravagantes

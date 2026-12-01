@@ -3,7 +3,7 @@ layout: post
 title: Lula - Confundiu Emmanuel Macron com Nicolas Sarkozy durante evento de condecoração....
 categories: indecoro
 description: Frase dita por lula em Condecoração do líder indígena Raoni Metuktire por Macron
-tags: ['indecoro', 'lula', 'lula', 'erro factual', 'relações internacionais', 'sem-padrao']
+tags: ["indecoro", "lula", "lula", "erro factual", "relações internacionais", "sem-padrao", "d12", "g4"]
 faicon: fas fa-user-tie
 gravidade: baixa
 cor: yellow

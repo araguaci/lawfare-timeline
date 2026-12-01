@@ -3,7 +3,7 @@ layout: post
 title:  Sem-terra invadem fazenda produtiva com apoio do PT.
 categories: stf
 article_id: id140
-tags: ['stf', 'mst', 'pt', 'sem-padrao']
+tags: ["stf", "mst", "pt", "sem-padrao", "d00", "g3"]
 ---
 
 # Sem-terra invadem fazenda produtiva com apoio do PT.

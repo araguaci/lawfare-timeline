@@ -3,7 +3,7 @@ layout: post
 title: Alexandre de Moraes - O cabo, o soldado, o coronel, estão todos presos...
 categories: indecoro
 description: Frase dita por Alexandre de Moraes em Ironizando declaração de Eduardo Bolsonaro sobre fechar o STF
-tags: ['indecoro', 'polêmica', 'ironia', 'sem-padrao']
+tags: ["indecoro", "polêmica", "ironia", "sem-padrao", "d08", "d12", "g3"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/handcuffs.svg"

@@ -5,7 +5,7 @@ categories: crise-diplomatica
 description: > 
   "Por ordem de Trump, EUA impõem tarifa de 50% sobre importações do Brasil citando interferências judiciais, censura a empresas e aliados, processos judiciais e tratamento a Bolsonaro. Brasil reage com tarifação recíproca e leva disputa à OMC."
 faicon: fa-percentage
-tags: ['comercio-internacional', 'livre-concorrencia', 'governo-dos-eua', 'governo-do-brasil', 'omc', 'gravidade-alta', 'sem-padrao']
+tags: ["comercio-internacional", "livre-concorrencia", "governo-dos-eua", "governo-do-brasil", "omc", "gravidade-alta", "sem-padrao", "d02", "g1"]
 image:
   path: "/assets/solid/percentage.svg"
 ---

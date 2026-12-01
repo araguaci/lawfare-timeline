@@ -3,7 +3,7 @@ layout: post
 title:  Outro em 2012 - Rosemary Noronha
 categories: escandalos
 description: Tráfico de influência.
-tags: ['governo-lula', '2012', 'sem-padrao']
+tags: ["governo-lula", "2012", "sem-padrao", "d05", "g3"]
 date: 2012-01-01
 ---
 

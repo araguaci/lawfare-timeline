@@ -3,7 +3,7 @@ layout: post
 title:  Mensagem em computador de Raúl Reyes
 categories: escandalos
 description: Apoio da cúpula brasileira.
-tags: ['governo-lula', '2008', 'sem-padrao']
+tags: ["governo-lula", "2008", "sem-padrao", "d02", "g3"]
 date: 2008-01-01
 ---
 

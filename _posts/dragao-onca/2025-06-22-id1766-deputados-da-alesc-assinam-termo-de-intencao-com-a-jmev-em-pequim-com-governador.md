@@ -4,7 +4,7 @@ title: "Deputados da Alesc assinam termo de intenção com a JMEV em Pequim, com
 description: "Em Pequim, a comitiva de deputados da Alesc assina termo de intenção com a JMEV sinalizando o início de tratativas formais para instalação de fábrica de veículos elétricos em Santa Catarina. O governa..."
 date: 2025-06-22
 image: /assets/img/dragao-onca.webp
-tags: ["dragao-onca", "2025", "santa-catarina", "governador-negociador", "sem-padrao"]
+tags: ["dragao-onca", "2025", "santa-catarina", "governador-negociador", "sem-padrao", "d02", "g3"]
 categories: dragao-onca
 timeline_id: 1766
 status: confirmado

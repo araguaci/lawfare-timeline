@@ -3,7 +3,7 @@ layout: post
 title: Lula - Isso é fotografia para você colocar representando o Brasil no exterior? Um cara sem dente e ainda negro?...
 categories: indecoro
 description: Frase dita por Lula em Evento em Sorocaba (SP)
-tags: ['indecoro', 'lula', 'racismo', 'capacitismo', 'sem-padrao']
+tags: ["indecoro", "lula", "racismo", "capacitismo", "sem-padrao", "d12", "g4"]
 faicon: fas fa-frown
 gravidade: alta
 cor: red

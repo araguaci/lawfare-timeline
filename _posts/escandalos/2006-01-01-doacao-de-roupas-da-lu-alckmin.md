@@ -3,7 +3,7 @@ layout: post
 title:  Doação de Roupas da Lu Alckmin
 categories: escandalos
 description: Doações pessoais controversas.
-tags: ['governo-lula', '2006', 'sem-padrao']
+tags: ["governo-lula", "2006", "sem-padrao", "d12", "g4"]
 date: 2006-01-01
 ---
 

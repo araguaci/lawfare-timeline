@@ -4,7 +4,7 @@ description: "O CNJ afasta Magid Nauef Láuar do TJMG após investigação apont
 date: 2026-02-27T00:00:00.000Z
 image:
   path: "/assets/solid/balance-scale-left.svg"
-tags: ['justica', 'judiciario', 'crianca', 'impunidade', 'gravidade-alta', 'cnj', 'sem-padrao']
+tags: ["justica", "judiciario", "crianca", "impunidade", "gravidade-alta", "cnj", "sem-padrao", "d12", "g3"]
 categories: justica
 ---
 

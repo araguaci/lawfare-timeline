@@ -3,7 +3,7 @@ layout: post
 title: Lula - A taxa [inflação] está 'razoavelmente controlada'....
 categories: indecoro
 description: Frase dita por lula em Contexto de discussão sobre inflação
-tags: ['indecoro', 'lula', 'lula', 'economia', 'inflação', 'sem-padrao']
+tags: ["indecoro", "lula", "lula", "economia", "inflação", "sem-padrao", "d12", "g4"]
 faicon: fas fa-chart-line
 gravidade: media
 cor: orange

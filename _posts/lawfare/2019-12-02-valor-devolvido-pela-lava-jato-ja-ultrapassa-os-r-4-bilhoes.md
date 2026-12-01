@@ -6,7 +6,7 @@ image:
   path: "/assets/solid/gavel.svg"
 article_id: id150
 description: 2019-12-02-mpf-Lava Jato-
-tags: ['lawfare', 'lava-jato', 'corrupcao', 'sem-padrao']
+tags: ["lawfare", "lava-jato", "corrupcao", "sem-padrao", "d05", "g0"]
 ---
 
 # Valor devolvido pela Lava Jato já ultrapassa os R$ 4 bilhões.

@@ -4,7 +4,7 @@ title:  Judiciário Compra Computadores High-End
 categories: extravagancia
 article_id: 20000101
 description: 2000-01-01-Brasília, DF-judiciario-tecnologia
-tags: ['extravagancia', 'computadores-luxo', 'gastos', 'sem-padrao']
+tags: ["extravagancia", "computadores-luxo", "gastos", "sem-padrao", "d06", "g3"]
 ---
 
 # Judiciário Compra Computadores High-End - Computadores por R$ 2 milhões. - Gastos Extravagantes

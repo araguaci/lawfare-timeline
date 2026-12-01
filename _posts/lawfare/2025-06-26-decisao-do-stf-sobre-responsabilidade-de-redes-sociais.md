@@ -5,7 +5,7 @@ categories: lawfare
 description: > 
   "STF decide que redes sociais devem remover conteúdos ilegais imediatamente após notificação, responsabilizando plataformas por postagens."
 faicon: fa-ban
-tags: ['lawfare', 'liberdade-de-expressao', 'censura', 'proporcionalidade', 'stf', 'plataformas-de-redes-sociais', 'gravidade-alta', 'censura', 'redes-sociais', 'responsabilizacao', 'sem-padrao']
+tags: ["lawfare", "liberdade-de-expressao", "censura", "proporcionalidade", "stf", "plataformas-de-redes-sociais", "gravidade-alta", "censura", "redes-sociais", "responsabilizacao", "sem-padrao", "d01", "d04", "g1"]
 image:
   path: "/assets/solid/ban.svg"
 ---

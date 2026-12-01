@@ -4,7 +4,7 @@ title:  Senado Compra Poltronas
 categories: extravagancia
 article_id: 20130101
 description: 2013-01-01-Brasília, DF-legislativo-mobilia
-tags: ['extravagancia', 'poltronas-luxo', 'moveis', 'sem-padrao']
+tags: ["extravagancia", "poltronas-luxo", "moveis", "sem-padrao", "d06", "g3"]
 ---
 
 # Senado Compra Poltronas - Poltronas por R$ 2,5 milhões. - Gastos Extravagantes

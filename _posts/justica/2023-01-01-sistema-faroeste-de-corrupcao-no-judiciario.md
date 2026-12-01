@@ -5,7 +5,7 @@ categories: justica
 image:
   path: "/assets/solid/balance-scale-left.svg"
 description: Investigações sobre venda de decisões atingindo 14 tribunais de justiça.Magistrados de vários TJs estaduais.
-tags: ['judiciario', 'federal', 'sem-padrao']
+tags: ["judiciario", "federal", "sem-padrao", "d03", "g2"]
 ---
 
 # Investigações sobre venda de decisões atingindo 14 tribunais de justiça.

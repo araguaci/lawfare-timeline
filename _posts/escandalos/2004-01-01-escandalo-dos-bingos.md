@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo dos Bingos
 categories: escandalos
 description: Extorsão para campanhas.
-tags: ['governo-lula', '2004', 'sem-padrao']
+tags: ["governo-lula", "2004", "sem-padrao", "d05", "d07", "g3"]
 date: 2004-01-01
 ---
 

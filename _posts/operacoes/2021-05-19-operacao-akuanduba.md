@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20210519_Akuanduba
 description: 2021-05-19-Brasília, DF-ambiental-corrupção
-tags: ['ambiental', 'ambiental', 'corrupcao', 'sem-padrao']
+tags: ["ambiental", "ambiental", "corrupcao", "sem-padrao", "d05", "g2"]
 ---
 
 # Operação Akuanduba - Fraudes ambientais no Ibama. - Ambiental

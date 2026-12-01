@@ -4,7 +4,7 @@ description: "Após a expulsão compulsória de delegado da PF pelos EUA, nem o 
 date: 2026-04-20T18:00:00.000Z
 image:
   path: "/assets/solid/eye-slash.svg"
-tags: [crise-diplomatica, impunidade, lawfare, accountability, soberania, gravidade-alta, sem-padrao]
+tags: ["crise-diplomatica", "impunidade", "lawfare", "accountability", "soberania", "gravidade-alta", "sem-padrao", "d02", "g3"]
 categories: crise-diplomatica
 timeline_id: 150
 source_data: lawfare-export-timeline-15abr2026.json

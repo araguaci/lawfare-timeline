@@ -3,7 +3,7 @@ layout: post
 title:  Operação Tempus Veritatis com busca contra Bolsonaro por minuta do golpe
 categories: dossie
 description: Ação em 2024/02/08 com violações, envolvidos, fontes e gravidade alta
-tags: ['domicilio-violado', 'devido-processo-legal', 'proporcionalidade', 'liberdade-de-locomocao-retencao-de-passaporte', 'alexandre-de-moraes', 'jair-bolsonaro', 'gravidade-alta', 'sem-padrao']
+tags: ["domicilio-violado", "devido-processo-legal", "proporcionalidade", "liberdade-de-locomocao-retencao-de-passaporte", "alexandre-de-moraes", "jair-bolsonaro", "gravidade-alta", "sem-padrao", "d08", "g3"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

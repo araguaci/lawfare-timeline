@@ -3,7 +3,7 @@ layout: post
 title:  Operação Sétimo Céu
 categories: escandalos
 description: Fraudes em aviação.
-tags: ['governo-lula', '2007', 'sem-padrao']
+tags: ["governo-lula", "2007", "sem-padrao", "d05", "g3"]
 date: 2007-01-01
 ---
 

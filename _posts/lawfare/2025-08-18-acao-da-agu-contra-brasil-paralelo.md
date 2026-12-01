@@ -5,7 +5,7 @@ categories: lawfare
 description: > 
   "AGU amplia escopo de atuação com processo contra Brasil Paralelo por desinformação no documentário sobre Maria da Penha."
 faicon: fa-gavel
-tags: ['lawfare', 'liberdade-de-expressao', 'censura', 'agu', 'brasil-paralelo', 'gravidade-media', 'processo-judicial', 'desinformacao', 'maria-da-penha', 'sem-padrao']
+tags: ["lawfare", "liberdade-de-expressao", "censura", "agu", "brasil-paralelo", "gravidade-media", "processo-judicial", "desinformacao", "maria-da-penha", "sem-padrao", "d01", "g2"]
 image:
   path: "/assets/solid/gavel.svg"
 ---

@@ -4,7 +4,7 @@ description: "Democracia abalada... Democracia usurpada... Democracia fraudada..
 date: 2025-07-07T07:07:07.222Z
 image:
   path: /assets/img/abusos-federais1.png
-tags: ['estudos', 'projetos', 'sem-padrao']
+tags: ["estudos", "projetos", "sem-padrao", "d00", "g0"]
 categories: estudos
 ---
 

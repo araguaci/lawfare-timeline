@@ -3,7 +3,7 @@ layout: post
 title:  CPI do Crime Organizado
 categories: escandalos
 description: Crime organizado.
-tags: ['governo-fhc', '2001', 'sem-padrao']
+tags: ["governo-fhc", "2001", "sem-padrao", "d00", "g0"]
 date: 2001-01-01
 ---
 

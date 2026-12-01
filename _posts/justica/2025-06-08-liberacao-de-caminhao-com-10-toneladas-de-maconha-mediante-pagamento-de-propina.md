@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "Policiais civis e advogados negociam propina para liberar carga de 10 toneladas de maconha destinada ao Comando Vermelho no Rio de Janeiro."
 faicon: gavel
-tags: ['propina-policial', 'liberacao-de-drogas', 'corrupcao-advogados', 'comando-vermelho', 'falsificacao-relatorios', 'juan-felipe-alves', 'renan-guimaraes', 'alexandre-amazonas', 'eduardo-de-carvalho', 'deyvid-da-silveira', 'laercio-de-souza-filho', 'leonardo-galvao', 'jackson-da-fonseca', 'carlos-alberto-koerich', 'lucinara-koerich', 'marcelo-luiz-bertoldo', 'sociedade-rio-grandense', 'credibilidade-do-estado', 'liberacao-da-carga-para-distribuicao', 'prisoes-de-envolvidos-mas-maioria-liberada-pelo-stj-por-falta-de-prova-de-trafico', 'processos-administrativos-contra-policiais-com-risco-de-demissao', 'gravidade-alta', 'judiciario', 'sem-padrao']
+tags: ["propina-policial", "liberacao-de-drogas", "corrupcao-advogados", "comando-vermelho", "falsificacao-relatorios", "juan-felipe-alves", "renan-guimaraes", "alexandre-amazonas", "eduardo-de-carvalho", "deyvid-da-silveira", "laercio-de-souza-filho", "leonardo-galvao", "jackson-da-fonseca", "carlos-alberto-koerich", "lucinara-koerich", "marcelo-luiz-bertoldo", "sociedade-rio-grandense", "credibilidade-do-estado", "liberacao-da-carga-para-distribuicao", "prisoes-de-envolvidos-mas-maioria-liberada-pelo-stj-por-falta-de-prova-de-trafico", "processos-administrativos-contra-policiais-com-risco-de-demissao", "gravidade-alta", "judiciario", "sem-padrao", "d03", "d07", "g2"]
 image:
   path: "/assets/solid/gavel.svg"
 ---

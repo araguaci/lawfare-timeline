@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "PF abre inquérito para investigar suposta compra de vagas no Tribunal de Contas do Estado do Maranhão."
 faicon: gavel
-tags: ['compra-de-vagas', 'corrupcao-tce', 'investigacao-pf', 'aposentadorias-antecipadas', 'nomeacoes-politicas', 'conselheiros-do-tce-ma', 'governador-carlos-brandao-implicado-indiretamente', 'aliados-politicos', 'tribunal-de-contas-do-estado', 'sociedade-maranhense', 'integridade-institucional', 'abertura-de-inquerito-pela-pf', 'apuracao-de-esquema-de-corrupcao', 'duas-aposentadorias-antecipadas-sob-suspeita', 'gravidade-alta', 'judiciario', 'sem-padrao']
+tags: ["compra-de-vagas", "corrupcao-tce", "investigacao-pf", "aposentadorias-antecipadas", "nomeacoes-politicas", "conselheiros-do-tce-ma", "governador-carlos-brandao-implicado-indiretamente", "aliados-politicos", "tribunal-de-contas-do-estado", "sociedade-maranhense", "integridade-institucional", "abertura-de-inquerito-pela-pf", "apuracao-de-esquema-de-corrupcao", "duas-aposentadorias-antecipadas-sob-suspeita", "gravidade-alta", "judiciario", "sem-padrao", "d03", "g2"]
 image:
   path: "/assets/solid/gavel.svg"
 ---

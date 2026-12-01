@@ -11,7 +11,9 @@ tags:
     - justica 
     - dossie
     - censura
-    - sem-padrao
+    - sem-padrao    - d08
+    - g0
+
 ---
 
 - &nbsp;

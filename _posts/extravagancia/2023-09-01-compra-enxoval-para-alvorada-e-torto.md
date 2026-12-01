@@ -4,7 +4,7 @@ title:  Compra Enxoval Para Alvorada E Torto
 categories: extravagancia
 article_id: 20230901
 description: 2023-09-01-Brasília, DF-executivo-mobilia
-tags: ['extravagancia', 'enxoval-luxo', 'utensilios', 'sem-padrao']
+tags: ["extravagancia", "enxoval-luxo", "utensilios", "sem-padrao", "d06", "g3"]
 ---
 
 # Compra Enxoval Para Alvorada E Torto - Roupas de cama e banho por R$ 130 mil. - Gastos Extravagantes

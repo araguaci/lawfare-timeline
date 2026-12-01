@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Compra de Votos Para Emenda da Reeleição
 categories: escandalos
 description: Compra de votos para reeleição.
-tags: ['governo-fhc', '1997', 'sem-padrao']
+tags: ["governo-fhc", "1997", "sem-padrao", "d11", "g1"]
 date: 1997-01-01
 ---
 

@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20121123_PortoSeguro
 description: 2012-11-23-Brasília, DF-fraude administrativa-corrupção
-tags: ['corrupcao', 'fraude-administrativa', 'corrupcao', 'sem-padrao']
+tags: ["corrupcao", "fraude-administrativa", "corrupcao", "sem-padrao", "d05", "g3"]
 ---
 
 # Operação Porto Seguro - Fraudes em órgãos federais. - Corrupção

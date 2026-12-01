@@ -5,7 +5,7 @@ categories: justica
 image:
   path: "/assets/solid/balance-scale-left.svg"
 description: Investigação de venda de sentenças em gabinetes de ministros do STJ.Funcionários e ministros do STJ✧  advogados e lobistas.
-tags: ['judiciario', 'federal', 'venda-de-sentencas', 'sem-padrao']
+tags: ["judiciario", "federal", "venda-de-sentencas", "sem-padrao", "d03", "g1"]
 ---
 
 # Investigação de venda de sentenças em gabinetes de ministros do STJ.

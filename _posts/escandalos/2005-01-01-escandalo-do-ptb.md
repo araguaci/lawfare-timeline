@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do PTB
 categories: escandalos
 description: Oferta de cargos por apoio.
-tags: ['governo-lula', '2005', 'sem-padrao']
+tags: ["governo-lula", "2005", "sem-padrao", "d05", "g3"]
 date: 2005-01-01
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title: André Mendonça - Mas se o cidadão não puder chamar o político de ladrão…...
 categories: indecoro
 description: Frase dita por André Mendonça em discordando de pena maior por ofensas a agentes públicos
-tags: ['indecoro', 'polêmica', 'liberdade de expressão', 'sem-padrao']
+tags: ["indecoro", "polêmica", "liberdade de expressão", "sem-padrao", "d01", "g4"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/comment-dots.svg"

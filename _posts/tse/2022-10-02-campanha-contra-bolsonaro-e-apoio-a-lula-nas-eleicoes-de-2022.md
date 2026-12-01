@@ -5,7 +5,7 @@ categories: tse
 description: > 
   "Durante as eleições presidenciais de 2022, Felipe Neto atuou como influenciador crítico de Jair Bolsonaro, apoiando Lula, com conexões a financiamentos estrangeiros via Instituto Vero, potencialmente configurando interferência em mobilização de eleitores."
 faicon: fa-vote-yea
-tags: ['imparcialidade', 'principio-acusatorio', 'presuncao-de-inocencia', 'felipe-neto', 'jair-bolsonaro', 'luiz-inacio-lula-da-silva', 'usaid', 'open-society-foundations', 'gravidade-alta', 'eleicoes', 'influencia-politica', 'desinformacao', 'apoio-partidario', 'sem-padrao']
+tags: ["imparcialidade", "principio-acusatorio", "presuncao-de-inocencia", "felipe-neto", "jair-bolsonaro", "luiz-inacio-lula-da-silva", "usaid", "open-society-foundations", "gravidade-alta", "eleicoes", "influencia-politica", "desinformacao", "apoio-partidario", "sem-padrao", "d10", "g4"]
 image:
   path: "/assets/solid/vote-yea.svg"
 ---

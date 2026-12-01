@@ -4,7 +4,7 @@ description: "O ministro Flávio Dino concede liminar reintegrando ao concurso d
 date: 2025-11-12T00:00:00.000Z
 image:
   path: "/assets/solid/money-bill.svg"
-tags: ['stf', 'flavio-dino', 'seguranca-publica', 'crime-organizado', 'concurso-publico', 'gravidade-alta', 'sem-padrao']
+tags: ["stf", "flavio-dino", "seguranca-publica", "crime-organizado", "concurso-publico", "gravidade-alta", "sem-padrao", "d07", "g3"]
 categories: stf
 ---
 

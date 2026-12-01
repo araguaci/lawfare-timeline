@@ -3,7 +3,7 @@ layout: post
 title: Lula - Fui alertado pela primeira-dama sobre a ‘sensibilidade aguçada’ do público e decidi ler o discurso elaborado por minha assessoria para não criar 'problema'....
 categories: indecoro
 description: Frase dita por lula em Conferência Nacional dos Direitos da Pessoa com Deficiência, Brasília
-tags: ['indecoro', 'lula', 'lula', 'capacitismo', 'sensibilidade pública', 'sem-padrao']
+tags: ["indecoro", "lula", "lula", "capacitismo", "sensibilidade pública", "sem-padrao", "d12", "g4"]
 faicon: fas fa-exclamation-triangle
 gravidade: baixa
 cor: yellow

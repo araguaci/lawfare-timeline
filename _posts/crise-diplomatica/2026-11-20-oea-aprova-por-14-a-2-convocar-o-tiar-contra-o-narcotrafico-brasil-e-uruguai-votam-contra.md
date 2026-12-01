@@ -4,7 +4,7 @@ description: "Em 20/11/2026, o Conselho Permanente da OEA aprovou por 14 votos a
 date: 2026-11-20T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "sem-padrao"]
+tags: ["crise-diplomatica", "sem-padrao", "d02", "g3"]
 categories: crise-diplomatica
 permalink: /posts/2026-11-20-oea-aprova-por-14-a-2-convocar-o-tiar-contra-o-narcotrafico-brasil-e-uruguai-votam-contra/
 id_corpus: "2069"

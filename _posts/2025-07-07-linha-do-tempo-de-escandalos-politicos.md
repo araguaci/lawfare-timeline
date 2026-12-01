@@ -4,7 +4,7 @@ description: "Uma retrospectiva dos casos que revelaram as falhas sistêmicas no
 date: 2025-07-07T07:07:07.222Z
 image:
   path: /assets/img/futuroroubado1.png
-tags: ['estudos', projetos, escandalos, 'sem-padrao']
+tags: ["estudos", "projetos", "escandalos", "sem-padrao", "d05", "g0"]
 categories: estudos
 ---
 

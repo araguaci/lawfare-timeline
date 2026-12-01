@@ -3,7 +3,7 @@ layout: post
 title:  Privatização das Estatais no Primeiro Ano do Governo Lula
 categories: escandalos
 description: Continuação de privatizações.
-tags: ['governo-lula', '2003', 'sem-padrao']
+tags: ["governo-lula", "2003", "sem-padrao", "d00", "g3"]
 date: 2003-01-01
 ---
 

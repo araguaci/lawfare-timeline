@@ -4,7 +4,7 @@ description: "Secretário de Estado Marco Rubio anunciou revogação de vistos d
 date: 2025-07-18T14:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ['crise-diplomatica', 'stf', 'vistos', 'diplomacia', 'sem-padrao']
+tags: ["crise-diplomatica", "stf", "vistos", "diplomacia", "sem-padrao", "d02", "g3"]
 categories: crise-diplomatica
 ---
 

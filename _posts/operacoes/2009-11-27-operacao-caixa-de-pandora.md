@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20091127_CaixaPandora
 description: 2009-11-27-Brasília, DF-corrupção política-compra de votos
-tags: ['corrupcao', 'corrupcao-politica', 'compra-de-votos', 'sem-padrao']
+tags: ["corrupcao", "corrupcao-politica", "compra-de-votos", "sem-padrao", "d05", "g3"]
 ---
 
 # Operação Caixa De Pandora - Mensalão do DEM no DF. - Corrupção

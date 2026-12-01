@@ -3,7 +3,7 @@ layout: post
 title:  Determina prisão preventiva de Torres e comandante PMDF
 categories: dossie
 description: Ação em 2023/01/13 com violações, envolvidos, fontes e gravidade alta
-tags: ['devido-processo-legal', 'proporcionalidade', 'presuncao-de-inocencia', 'alexandre-de-moraes', 'anderson-torres', 'comandante-pmdf', 'gravidade-alta', 'sem-padrao']
+tags: ["devido-processo-legal", "proporcionalidade", "presuncao-de-inocencia", "alexandre-de-moraes", "anderson-torres", "comandante-pmdf", "gravidade-alta", "sem-padrao", "d08", "g2"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

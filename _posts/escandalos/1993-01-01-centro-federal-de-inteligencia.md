@@ -3,7 +3,7 @@ layout: post
 title:  Centro Federal de Inteligência
 categories: escandalos
 description: Criação para combater corrupção, mas controversa.
-tags: ['governo-itamar-franco', '1993', 'sem-padrao']
+tags: ["governo-itamar-franco", "1993", "sem-padrao", "d09", "g2"]
 date: 1993-01-01
 ---
 

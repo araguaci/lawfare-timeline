@@ -4,7 +4,7 @@ description: "Alexandre Ramagem é liberado sem fiança dois dias após a deten�
 date: 2026-04-15T12:00:00.000Z
 image:
   path: "/assets/solid/unlock.svg"
-tags: [crise-diplomatica, lawfare, impunidade, extradição, alexandre-de-moraes, gravidade-alta, sem-padrao]
+tags: ["crise-diplomatica", "lawfare", "impunidade", "extradição", "alexandre-de-moraes", "gravidade-alta", "sem-padrao", "d02", "g4"]
 categories: crise-diplomatica
 timeline_id: 147
 source_data: lawfare-export-timeline-15abr2026.json

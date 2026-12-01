@@ -4,7 +4,7 @@ title:  Câmara Compra Cadeiras Ergonômicas
 categories: extravagancia
 article_id: 20040101
 description: 2004-01-01-Brasília, DF-legislativo-mobilia
-tags: ['extravagancia', 'cadeiras-luxo', 'moveis', 'sem-padrao']
+tags: ["extravagancia", "cadeiras-luxo", "moveis", "sem-padrao", "d06", "g3"]
 ---
 
 # Câmara Compra Cadeiras Ergonômicas - Cadeiras por R$ 1 milhão. - Gastos Extravagantes

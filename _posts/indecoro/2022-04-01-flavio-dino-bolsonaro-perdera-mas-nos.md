@@ -3,7 +3,7 @@ layout: post
 title: Flávio Dino - Bolsonaro perderá, mas nós precisamos que o bolsonarismo volte para a sua casinha, que o demônio volte para o inferno....
 categories: indecoro
 description: Frase dita por Flávio Dino em Criticando bolsonarismo, em entrevista ao Valor
-tags: ['indecoro', 'polêmica', 'anti-bolsonarismo', 'sem-padrao']
+tags: ["indecoro", "polêmica", "anti-bolsonarismo", "sem-padrao", "d12", "g4"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/fire-flame-curved.svg"

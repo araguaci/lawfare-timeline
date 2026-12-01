@@ -4,7 +4,7 @@ title:  Compra Poltronas Ergonômicas Para Alvorada
 categories: extravagancia
 article_id: 20230201
 description: 2023-02-01-Brasília, DF-executivo-mobilia
-tags: ['extravagancia', 'poltronas-luxo', 'moveis', 'sem-padrao']
+tags: ["extravagancia", "poltronas-luxo", "moveis", "sem-padrao", "d06", "g3"]
 ---
 
 # Compra Poltronas Ergonômicas Para Alvorada - Poltronas de R$ 29 mil. - Gastos Extravagantes

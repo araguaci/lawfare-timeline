@@ -4,7 +4,7 @@ description: "Em 28 de novembro de 2025, a CVM emite Ofício nº 246/2025/CVM/SE
 date: 2025-12-01T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["cvm", "biomm", "biom3", "oficio-246-2025", "insider-trading", "periodo-vedado", "rcvm-44", "neofeed", "pochmann", "banco-master", "sem-padrao"]
+tags: ["cvm", "biomm", "biom3", "oficio-246-2025", "insider-trading", "periodo-vedado", "rcvm-44", "neofeed", "pochmann", "banco-master", "sem-padrao", "d00", "g3"]
 categories: escandalos
 permalink: /posts/2025-12-01-cvm-emite-oficio-n-2462025-sobre-negociacoes-anomalas-de-biom3-neofeed-publica-investigaca/
 id_corpus: "1537"

@@ -5,7 +5,7 @@ categories: justica
 image:
   path: "/assets/solid/balance-scale-left.svg"
 description: Operação de 2023 que investigou um juiz do TRF-1 por decisões que beneficiaram organização criminosa envolvida em tráfico internacional de drogas✧  lavagem de dinheiro e crimes financeiros.Um juiz do TRF-1 (aposentado após a operação)
-tags: ['judiciario', 'regiao-nao-especificada-trf-1', 'sem-padrao']
+tags: ["judiciario", "regiao-nao-especificada-trf-1", "sem-padrao", "d03", "g2"]
 ---
 
 # Operação de 2023 que investigou um juiz do TRF-1 por decisões que beneficiaram organização criminosa envolvida em tráfico internacional de drogas, lavagem de dinheiro e crimes financeiros.

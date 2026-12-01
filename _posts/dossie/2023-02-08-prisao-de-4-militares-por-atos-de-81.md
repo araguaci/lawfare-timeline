@@ -3,7 +3,7 @@ layout: post
 title:  Prisão de 4 militares por atos de 8/1
 categories: dossie
 description: Ação em 2023/02/08 com violações, envolvidos, fontes e gravidade alta
-tags: ['devido-processo-legal', 'proporcionalidade', 'presuncao-de-inocencia', 'alexandre-de-moraes', 'militares', 'gravidade-alta', 'sem-padrao']
+tags: ["devido-processo-legal", "proporcionalidade", "presuncao-de-inocencia", "alexandre-de-moraes", "militares", "gravidade-alta", "sem-padrao", "d08", "g2"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

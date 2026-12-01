@@ -4,7 +4,7 @@ description: "O secretário de Defesa Pete Hegseth visitou a Venezuela e a Colô
 date: 2026-11-18T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "sem-padrao"]
+tags: ["crise-diplomatica", "sem-padrao", "d02", "g3"]
 categories: crise-diplomatica
 permalink: /posts/2026-11-18-hegseth-percorre-venezuela-colombia-e-equador-enquanto-o-brasil-segue-fora-do-escudo-das-a/
 id_corpus: "2068"

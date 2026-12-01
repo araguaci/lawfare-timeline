@@ -3,7 +3,7 @@ layout: post
 title:  Compra e Venda dos Mandatos dos Deputados do PSD
 categories: escandalos
 description: Corrupção em mandatos.
-tags: ['governo-itamar-franco', '1994', 'sem-padrao']
+tags: ["governo-itamar-franco", "1994", "sem-padrao", "d11", "g2"]
 date: 1994-01-01
 ---
 

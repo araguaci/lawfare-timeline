@@ -6,7 +6,7 @@ faicon: fa-user-tie
 image:
   path: "/assets/solid/user-tie.svg"
 description: "Ator Político ou Ministro da Suprema Corte?"
-tags: ['gilmar-mendes', 'residencia-de-rodrigo-pacheco', 'brasilia', 'brasil', 'sem-padrao']
+tags: ["gilmar-mendes", "residencia-de-rodrigo-pacheco", "brasilia", "brasil", "sem-padrao", "d12", "g3"]
 ---
 
 # Almoço com Pacheco, Sarney e ex-presidentes do Senado

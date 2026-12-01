@@ -3,7 +3,7 @@ layout: post
 title: Gilmar Mendes - Um deputado [Eduardo Bolsonaro] fugiu do país para covardemente difundir aleivosias contra o STF, um ato de lesa-pátria...
 categories: indecoro
 description: Frase dita por Gilmar Mendes em defendendo soberania do Judiciário
-tags: ['indecoro', 'polêmica', 'crítica política', 'sem-padrao']
+tags: ["indecoro", "polêmica", "crítica política", "sem-padrao", "d12", "g3"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/gavel.svg"

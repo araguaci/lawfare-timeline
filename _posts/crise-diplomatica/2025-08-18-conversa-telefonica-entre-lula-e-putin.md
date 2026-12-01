@@ -5,7 +5,7 @@ categories: crise-diplomatica
 description: > 
   "O presidente Lula recebeu ligação do presidente russo Vladimir Putin para discutir paz na Ucrânia, relações bilaterais e cooperação no BRICS, reforçando laços diplomáticos apesar de tensões globais."
 faicon: fa-phone
-tags: ['luiz-inacio-lula-da-silva', 'vladimir-putin', 'governo-do-brasil', 'governo-da-russia', 'gravidade-baixa', 'sem-padrao']
+tags: ["luiz-inacio-lula-da-silva", "vladimir-putin", "governo-do-brasil", "governo-da-russia", "gravidade-baixa", "sem-padrao", "d02", "g4"]
 image:
   path: "/assets/solid/phone.svg"
 ---

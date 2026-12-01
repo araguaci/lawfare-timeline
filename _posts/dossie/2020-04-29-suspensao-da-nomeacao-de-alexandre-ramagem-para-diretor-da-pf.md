@@ -3,7 +3,7 @@ layout: post
 title:  Suspensão da nomeação de Alexandre Ramagem para diretor da PF
 categories: dossie
 description: Ação em 2020/04/29 com violações, envolvidos, fontes e gravidade media
-tags: ['separacao-de-poderes', 'proporcionalidade', 'devido-processo-legal', 'seguranca-juridica', 'alexandre-de-moraes', 'alexandre-ramagem', 'gravidade-media', 'sem-padrao']
+tags: ["separacao-de-poderes", "proporcionalidade", "devido-processo-legal", "seguranca-juridica", "alexandre-de-moraes", "alexandre-ramagem", "gravidade-media", "sem-padrao", "d04", "g2"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

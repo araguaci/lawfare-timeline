@@ -3,7 +3,7 @@ layout: post
 title:  Prisão de 5 pessoas por trama de assassinato contra Moraes
 categories: dossie
 description: Ação em 2023/08/09 com violações, envolvidos, fontes e gravidade alta
-tags: ['devido-processo-legal', 'proporcionalidade', 'presuncao-de-inocencia', 'alexandre-de-moraes', 'suspeitos', 'gravidade-alta', 'sem-padrao']
+tags: ["devido-processo-legal", "proporcionalidade", "presuncao-de-inocencia", "alexandre-de-moraes", "suspeitos", "gravidade-alta", "sem-padrao", "d08", "g2"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

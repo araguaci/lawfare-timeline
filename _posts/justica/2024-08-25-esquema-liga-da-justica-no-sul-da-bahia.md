@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "Juízes afastados por esquema de corrupção envolvendo agiotagem, venda de sentenças e grilagem de terras no sul da Bahia."
 faicon: gavel
-tags: ['grilagem-de-terras', 'venda-de-sentencas', 'corrupcao-judicial', 'agiotagem', 'ba', 'afastamento-dos-tres-juizes', 'investigacao-pela-corregedoria-geral-da-justica', 'gravidade-alta', 'judiciario', 'sem-padrao']
+tags: ["grilagem-de-terras", "venda-de-sentencas", "corrupcao-judicial", "agiotagem", "ba", "afastamento-dos-tres-juizes", "investigacao-pela-corregedoria-geral-da-justica", "gravidade-alta", "judiciario", "sem-padrao", "d03", "g2"]
 image:
   path: "/assets/solid/gavel.svg"
 ---

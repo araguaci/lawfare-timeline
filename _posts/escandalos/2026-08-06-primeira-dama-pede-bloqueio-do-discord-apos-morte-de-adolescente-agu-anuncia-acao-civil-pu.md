@@ -4,7 +4,7 @@ description: "Durante sanção do PL 3066/2025 (endurecimento de penas para crim
 date: 2026-08-06T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "sem-padrao"]
+tags: ["escandalos", "sem-padrao", "d01", "g2"]
 categories: escandalos
 permalink: /posts/2026-08-06-primeira-dama-pede-bloqueio-do-discord-apos-morte-de-adolescente-agu-anuncia-acao-civil-pu/
 id_corpus: "1839"

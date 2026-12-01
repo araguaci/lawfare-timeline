@@ -4,7 +4,7 @@ description: "O Ministério das Relações Exteriores negou vistos de entrada a 
 date: 2026-07-24T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "sem-padrao"]
+tags: ["crise-diplomatica", "sem-padrao", "d02", "g3"]
 categories: crise-diplomatica
 permalink: /posts/2026-07-24-itamaraty-nega-vistos-a-dois-funcionarios-do-departamento-de-estado-dos-eua-que-viriam-dis/
 id_corpus: "1841"

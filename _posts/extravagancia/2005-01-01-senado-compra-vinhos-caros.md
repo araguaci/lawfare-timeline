@@ -4,7 +4,7 @@ title:  Senado Compra Vinhos Caros
 categories: extravagancia
 article_id: 20050101
 description: 2005-01-01-Brasília, DF-legislativo-alimentacao
-tags: ['extravagancia', 'vinhos-luxo', 'bebidas', 'sem-padrao']
+tags: ["extravagancia", "vinhos-luxo", "bebidas", "sem-padrao", "d06", "g3"]
 ---
 
 # Senado Compra Vinhos Caros - Vinhos por R$ 500 mil. - Gastos Extravagantes

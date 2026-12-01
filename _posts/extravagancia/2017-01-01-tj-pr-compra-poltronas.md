@@ -4,7 +4,7 @@ title:  Tj Pr Compra Poltronas
 categories: extravagancia
 article_id: 20170101
 description: 2017-01-01-Curitiba, PR-judiciario-mobilia
-tags: ['extravagancia', 'poltronas-luxo', 'moveis', 'sem-padrao']
+tags: ["extravagancia", "poltronas-luxo", "moveis", "sem-padrao", "d06", "g3"]
 ---
 
 # Tj Pr Compra Poltronas - Poltronas e sofás por R$ 4,7 milhões. - Gastos Extravagantes

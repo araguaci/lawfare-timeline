@@ -3,7 +3,7 @@ layout: post
 title:  CPI do Narcotráfico
 categories: escandalos
 description: Tráfico de drogas.
-tags: ['governo-fhc', '2000', 'sem-padrao']
+tags: ["governo-fhc", "2000", "sem-padrao", "d00", "g0"]
 date: 2000-01-01
 ---
 

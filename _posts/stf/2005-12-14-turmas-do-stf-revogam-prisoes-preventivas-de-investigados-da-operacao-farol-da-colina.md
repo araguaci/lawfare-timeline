@@ -4,7 +4,7 @@ description: "Em 14/12/2005, a 2ª Turma do STF, por unanimidade e com relatoria
 date: 2005-12-14T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "banestado", "farol-da-colina", "habeas-corpus", "sem-padrao"]
+tags: ["stf", "banestado", "farol-da-colina", "habeas-corpus", "sem-padrao", "d08", "g2"]
 categories: stf
 permalink: /posts/2005-12-14-turmas-do-stf-revogam-prisoes-preventivas-de-investigados-da-operacao-farol-da-colina/
 id_corpus: "2070"

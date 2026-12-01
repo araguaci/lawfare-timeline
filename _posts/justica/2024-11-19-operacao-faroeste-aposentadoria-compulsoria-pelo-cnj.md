@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "CNJ aplica aposentadoria compulsória a desembargadora do TJ-BA por participação em esquema de venda de sentenças."
 faicon: gavel
-tags: ['aposentadoria-compulsoria', 'venda-de-sentencas', 'grilagem-de-terras', 'corrupcao-judicial', 'integridade-do-judiciario', 'gravidade-alta', 'judiciario', 'sem-padrao']
+tags: ["aposentadoria-compulsoria", "venda-de-sentencas", "grilagem-de-terras", "corrupcao-judicial", "integridade-do-judiciario", "gravidade-alta", "judiciario", "sem-padrao", "d03", "d06", "g2"]
 image:
   path: "/assets/solid/gavel.svg"
 ---

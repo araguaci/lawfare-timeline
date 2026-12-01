@@ -4,7 +4,7 @@ description: "Em 14 e 15/10/2026, Trump anunciou que as forças americanas aumen
 date: 2026-10-14T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "sem-padrao"]
+tags: ["crise-diplomatica", "sem-padrao", "d02", "g3"]
 categories: crise-diplomatica
 permalink: /posts/2026-10-14-trump-anuncia-intensificacao-dos-ataques-a-carteis-na-america-latina-batalhao-de-600-milit/
 id_corpus: "2067"

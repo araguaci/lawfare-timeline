@@ -4,7 +4,7 @@ description: "Das 1.780 operações de compra e venda realizadas pelo conselho d
 date: 2025-01-01T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["biomm", "insider-trading", "periodo-vedado", "rcvm-44", "balanco", "cvm", "2t24", "1t25", "3t25", "informacao-privilegiada", "conselho-de-administracao", "sem-padrao"]
+tags: ["biomm", "insider-trading", "periodo-vedado", "rcvm-44", "balanco", "cvm", "2t24", "1t25", "3t25", "informacao-privilegiada", "conselho-de-administracao", "sem-padrao", "d00", "g3"]
 categories: escandalos
 permalink: /posts/2025-01-01-27-operacoes-do-conselho-da-biomm-em-tres-periodos-vedados-2t24-1t25-e-3t25/
 id_corpus: "1532"

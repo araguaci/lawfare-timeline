@@ -3,7 +3,7 @@ title: "Penduricalhos no Judiciário Brasileiro (2005-2025)"
 description: "Síntese de cerca de 100 casos de penduricalhos em 20 anos (indenizações por férias, bônus, auxílios e licenças compensatórias) que levam juízes, desembargadores, procuradores e promotores acima do teto constitucional, com pico em 2024."
 date: 2025-08-11T12:00:00.000Z
 categories: penduricalhos
-tags: ['penduricalhos', 'supersalarios', 'judiciario', 'teto-constitucional', 'sem-padrao']
+tags: ["penduricalhos", "supersalarios", "judiciario", "teto-constitucional", "sem-padrao", "d06", "g0"]
 id_corpus: "1248"
 ---
 

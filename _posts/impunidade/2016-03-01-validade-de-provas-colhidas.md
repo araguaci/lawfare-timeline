@@ -4,7 +4,7 @@ title:  Validade De Provas Colhidas
 categories: impunidade
 article_id: 20160301
 description: 2016-03-01-Brasil-Crime Organizado-Provas
-tags: ['mecanismos-legais', 'aspectos-gerais', 'sem-padrao']
+tags: ["mecanismos-legais", "aspectos-gerais", "sem-padrao", "d07", "g0"]
 ---
 
 # Validade De Provas Colhidas - Validade de elementos de prova colhidos em crime organizado. - Validade Provas

@@ -4,7 +4,7 @@ description: "Em 20 de fevereiro de 2025, o Secretário de Estado Marco Rubio fo
 date: 2025-02-20T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "sem-padrao"]
+tags: ["crise-diplomatica", "sem-padrao", "d00", "g0"]
 categories: crise-diplomatica
 permalink: /posts/2025-02-20-state-department-designa-8-organizacoes-criminosas-latino-americanas-como-ftosdgt-primeiro/
 id_corpus: "1585"

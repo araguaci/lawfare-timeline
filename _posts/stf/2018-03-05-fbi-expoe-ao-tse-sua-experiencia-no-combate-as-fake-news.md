@@ -3,7 +3,7 @@ layout: post
 title:  FBI expõe ao TSE sua experiência no combate às fake news
 categories: stf
 article_id: id186
-tags: ['stf', 'eleicoes', 'fake-news', 'marco-aurelio', 'tse', 'sem-padrao']
+tags: ["stf", "eleicoes", "fake-news", "marco-aurelio", "tse", "sem-padrao", "d02", "g3"]
 ---
 
 # FBI expõe ao TSE sua experiência no combate às fake news

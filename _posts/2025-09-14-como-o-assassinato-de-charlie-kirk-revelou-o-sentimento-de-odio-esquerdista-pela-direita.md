@@ -2,7 +2,7 @@
 title: Como o assassinato de Charlie Kirk revelou o sentimento de ódio esquerdista pela direita
 description: ""
 date: 2025-09-14T20:50:00.555Z
-tags: [sem-padrao]
+tags: ["sem-padrao", "d00", "g0"]
 categories: estudos
 image:
   path: /assets/img/charlie-kirk-impactos-e-desdobramentos.png

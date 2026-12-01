@@ -3,7 +3,7 @@ layout: post
 title: Ministros do STF (coletivo) - Se vale dedo no olho e pisada de elefante para um lado, então vale para o outro....
 categories: indecoro
 description: Frase dita por Ministros do STF (coletivo) em Discussão sobre retaliação a bancos americanos
-tags: ['indecoro', 'indecoro', 'retaliação', 'sem-padrao']
+tags: ["indecoro", "indecoro", "retaliação", "sem-padrao", "d12", "g3"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/fist-raised.svg"

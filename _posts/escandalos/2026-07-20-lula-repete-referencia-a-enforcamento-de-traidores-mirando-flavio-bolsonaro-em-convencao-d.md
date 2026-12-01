@@ -4,7 +4,7 @@ description: "Na convenção nacional do PDT em Brasília, que oficializou apoio
 date: 2026-07-20T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "sem-padrao"]
+tags: ["escandalos", "sem-padrao", "d12", "g3"]
 categories: escandalos
 permalink: /posts/2026-07-20-lula-repete-referencia-a-enforcamento-de-traidores-mirando-flavio-bolsonaro-em-convencao-d/
 id_corpus: "1638"

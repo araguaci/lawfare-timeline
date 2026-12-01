@@ -5,7 +5,7 @@ title: Telexfree – esquema de pirâmide
 categories: bancos
 description: > 
   Operação Ponzi bilionária sem autorização da CVM, milionárias captações via afiliados.
-tags: ['corrupcao-financeira', 'financeiro', 'ma', 'br-nacional', 'sem-padrao']
+tags: ["corrupcao-financeira", "financeiro", "ma", "br-nacional", "sem-padrao", "d00", "g3"]
 ---
 
 # Telexfree – esquema de pirâmide

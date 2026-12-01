@@ -3,7 +3,7 @@ layout: post
 title: Edson Fachin - A liberdade deve proteger a liberdade, a democracia deve proteger a democracia...
 categories: indecoro
 description: Frase dita por Edson Fachin em defendendo regulação de redes sociais contra desinformação
-tags: ['indecoro', 'polêmica', 'regulação redes', 'sem-padrao']
+tags: ["indecoro", "polêmica", "regulação redes", "sem-padrao", "d12", "g4"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/globe.svg"

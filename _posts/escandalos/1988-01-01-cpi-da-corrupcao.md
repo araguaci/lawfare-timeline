@@ -3,7 +3,7 @@ layout: post
 title:  CPI da Corrupção
 categories: escandalos
 description: Investigação de corrupção generalizada no governo.
-tags: ['governo-sarney', '1988', 'sem-padrao']
+tags: ["governo-sarney", "1988", "sem-padrao", "d00", "g0"]
 date: 1988-01-01
 ---
 

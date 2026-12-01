@@ -3,7 +3,7 @@ layout: post
 title:  Busca contra hacker de invasão ao CNJ
 categories: dossie
 description: Ação em 2023/08/04 com violações, envolvidos, fontes e gravidade media
-tags: ['devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'hacker', 'gravidade-media', 'sem-padrao']
+tags: ["devido-processo-legal", "proporcionalidade", "alexandre-de-moraes", "hacker", "gravidade-media", "sem-padrao", "d08", "g3"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

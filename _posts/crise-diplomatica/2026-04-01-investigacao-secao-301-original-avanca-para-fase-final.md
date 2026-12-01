@@ -11,7 +11,7 @@ tipo_escandalo: diplomatico
 pais: "Brasil"
 valor_envolvido: "N/A"
 prioridade: 1
-tags: ['crise-diplomatica', 'secao301', 'sancoes', 'diplomacia', 'relacoes-internacionais', 'soberania', 'trump', 'jamieson-greer', 'mauro-vieira', 'relevancia-alta', 'sem-padrao']
+tags: ["crise-diplomatica", "secao301", "sancoes", "diplomacia", "relacoes-internacionais", "soberania", "trump", "jamieson-greer", "mauro-vieira", "relevancia-alta", "sem-padrao", "d02", "g2"]
 image:
   path: "/assets/solid/globe.svg"
 ---

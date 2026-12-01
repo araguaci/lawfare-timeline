@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Suposta Ligação do PT com a FARC
 categories: escandalos
 description: Apoio a guerrilha.
-tags: ['governo-lula', '2003', 'sem-padrao']
+tags: ["governo-lula", "2003", "sem-padrao", "d02", "g3"]
 date: 2003-01-01
 ---
 

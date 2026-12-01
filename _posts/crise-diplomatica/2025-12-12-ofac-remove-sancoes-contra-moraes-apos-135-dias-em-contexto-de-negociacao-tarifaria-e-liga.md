@@ -4,7 +4,7 @@ description: "Em 12/12/2025, o OFAC removeu Alexandre de Moraes, Viviane Barci d
 date: 2025-12-12T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "sem-padrao"]
+tags: ["crise-diplomatica", "sem-padrao", "d02", "g0"]
 categories: crise-diplomatica
 permalink: /posts/2025-12-12-ofac-remove-sancoes-contra-moraes-apos-135-dias-em-contexto-de-negociacao-tarifaria-e-liga/
 id_corpus: "1796"

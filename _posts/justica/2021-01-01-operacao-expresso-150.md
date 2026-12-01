@@ -5,7 +5,7 @@ categories: justica
 image:
   path: "/assets/solid/balance-scale-left.svg"
 description: Investigação sobre esquema de venda de liminares no Tribunal de Justiça do Ceará.Quatro desembargadoresJuízesAdvogados
-tags: ['judiciario', 'ceara', 'sem-padrao']
+tags: ["judiciario", "ceara", "sem-padrao", "d03", "g2"]
 ---
 
 # Investigação sobre esquema de venda de liminares no Tribunal de Justiça do Ceará.

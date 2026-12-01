@@ -4,7 +4,7 @@ description: "PF alerta sobre suspensão da emissão de passaportes a partir de 
 date: 2025-11-03T10:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['gastos-publicos', 'passaportes', 'policia-federal', 'gestao-publica', 'orcamento', 'sem-padrao']
+tags: ["gastos-publicos", "passaportes", "policia-federal", "gestao-publica", "orcamento", "sem-padrao", "d00", "g2"]
 categories: extravagancia
 ---
 

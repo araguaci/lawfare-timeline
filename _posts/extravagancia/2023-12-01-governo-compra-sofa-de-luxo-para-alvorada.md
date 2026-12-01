@@ -4,7 +4,7 @@ title:  Governo Compra Sofá De Luxo Para Alvorada
 categories: extravagancia
 article_id: 20231201
 description: 2023-12-01-Brasília, DF-executivo-mobilia
-tags: ['extravagancia', 'sofas-luxo', 'moveis', 'sem-padrao']
+tags: ["extravagancia", "sofas-luxo", "moveis", "sem-padrao", "d06", "g3"]
 ---
 
 # Governo Compra Sofá De Luxo Para Alvorada - Sofá de R$ 65 mil para residência oficial. - Gastos Extravagantes

@@ -5,7 +5,7 @@ description: >
 date: 2025-08-11T00:32:28.544Z
 image:
   path: /assets/img/lawfare5.jpeg
-tags: ['censura', 'usaid', 'cepps', 'tse', 'inq4781', 'financiamento-internacional', 'justica', 'corrupcao', 'perseguicao-politica', 'big-techs', 'sem-padrao']
+tags: ["censura", "usaid", "cepps", "tse", "inq4781", "financiamento-internacional", "justica", "corrupcao", "perseguicao-politica", "big-techs", "sem-padrao", "d08", "g0"]
 categories: estudos
 
 ---

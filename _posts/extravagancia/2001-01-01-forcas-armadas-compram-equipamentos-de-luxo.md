@@ -4,7 +4,7 @@ title:  Forças Armadas Compram Equipamentos De Luxo
 categories: extravagancia
 article_id: 20010101
 description: 2001-01-01-Brasília, DF-militar-equipamentos
-tags: ['extravagancia', 'equipamentos-luxo', 'gastos', 'sem-padrao']
+tags: ["extravagancia", "equipamentos-luxo", "gastos", "sem-padrao", "d06", "g3"]
 ---
 
 # Forças Armadas Compram Equipamentos De Luxo - Equipamentos por R$ 3 milhões. - Gastos Extravagantes

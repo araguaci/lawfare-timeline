@@ -4,7 +4,7 @@ description: "Autoridades norte-americanas abrem processo formal para apurar se 
 date: 2026-04-17T12:00:00.000Z
 image:
   path: "/assets/solid/magnifying-glass.svg"
-tags: [crise-diplomatica, lawfare, operacoes, PF, MLAT, soberania, gravidade-critica, sem-padrao]
+tags: ["crise-diplomatica", "lawfare", "operacoes", "PF", "MLAT", "soberania", "gravidade-critica", "sem-padrao", "d02", "g4"]
 categories: crise-diplomatica
 timeline_id: 148
 source_data: lawfare-export-timeline-15abr2026.json

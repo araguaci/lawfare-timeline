@@ -3,7 +3,7 @@ layout: post
 title:  Diretor da CIA teria alertado governo Bolsonaro a não questionar eleições no Brasil
 categories: stf
 article_id: id187
-tags: ['stf', 'eleicoes', 'cia', 'voto-impresso', 'sem-padrao']
+tags: ["stf", "eleicoes", "cia", "voto-impresso", "sem-padrao", "d02", "g2"]
 ---
 
 # Diretor da CIA teria alertado governo Bolsonaro a não questionar eleições no Brasil

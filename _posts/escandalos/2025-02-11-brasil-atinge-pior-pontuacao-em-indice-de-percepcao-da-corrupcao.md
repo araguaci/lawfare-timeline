@@ -4,7 +4,7 @@ description: "Brasil obteve 34 pontos no IPC 2024, caindo para 107ª posição e
 date: 2025-02-11T10:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['escandalos', 'corrupcao', 'transparencia-internacional', 'ranking', 'governanca', 'sem-padrao']
+tags: ["escandalos", "corrupcao", "transparencia-internacional", "ranking", "governanca", "sem-padrao", "d00", "g0"]
 categories: escandalos
 ---
 

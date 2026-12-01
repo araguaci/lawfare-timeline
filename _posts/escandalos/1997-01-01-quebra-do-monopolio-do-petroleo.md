@@ -3,7 +3,7 @@ layout: post
 title:  Quebra do Monopólio do Petróleo
 categories: escandalos
 description: Criação da ANP com irregularidades.
-tags: ['governo-fhc', '1997', 'sem-padrao']
+tags: ["governo-fhc", "1997", "sem-padrao", "d00", "g3"]
 date: 1997-01-01
 ---
 

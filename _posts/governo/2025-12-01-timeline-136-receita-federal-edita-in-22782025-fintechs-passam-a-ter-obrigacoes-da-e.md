@@ -4,7 +4,7 @@ description: "Em resposta direta aos esquemas expostos pela Operação Carbono O
 date: 2025-12-01T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ['governo', 'ato-normativo', 'regulação-financeira', 'regulacao', 'fintechs', 'e-financeira', 'receita-federal', 'reformas-regulatorias', 'sem-padrao']
+tags: ["governo", "ato-normativo", "regulação-financeira", "regulacao", "fintechs", "e-financeira", "receita-federal", "reformas-regulatorias", "sem-padrao", "d00", "g0"]
 categories: governo
 timeline_id: 136
 source_data: lawfare-timeline-124-145.json

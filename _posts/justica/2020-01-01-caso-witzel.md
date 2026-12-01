@@ -5,7 +5,7 @@ categories: justica
 image:
   path: "/assets/solid/balance-scale-left.svg"
 description: Investigação sobre esquema de corrupção durante a gestão do ex-governador Wilson Witzel✧  com condenações de desembargadores.Wilson WitzelDesembargadores condenados
-tags: ['judiciario', 'rio-de-janeiro', 'sem-padrao']
+tags: ["judiciario", "rio-de-janeiro", "sem-padrao", "d05", "g2"]
 ---
 
 # Investigação sobre esquema de corrupção durante a gestão do ex-governador Wilson Witzel, com condenações de desembargadores.

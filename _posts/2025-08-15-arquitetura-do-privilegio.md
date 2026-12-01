@@ -7,7 +7,7 @@ description: >
   Um painel interativo sobre os supersalários no setor público brasileiro.
 hide_description: true
 categories: estudos
-tags: ['estudos', analise-ai, 'sem-padrao']
+tags: ["estudos", "analise-ai", "sem-padrao", "d06", "g0"]
 ---
 
 - &nbsp;

@@ -4,7 +4,7 @@ title:  Câmara Bh Compra Poltronas
 categories: extravagancia
 article_id: 20170701
 description: 2017-07-01-Belo Horizonte, MG-legislativo-mobilia
-tags: ['extravagancia', 'poltronas-luxo', 'gastos-municipais', 'sem-padrao']
+tags: ["extravagancia", "poltronas-luxo", "gastos-municipais", "sem-padrao", "d06", "g3"]
 ---
 
 # Câmara Bh Compra Poltronas - 50 poltronas por R$ 171 mil. - Gastos Extravagantes

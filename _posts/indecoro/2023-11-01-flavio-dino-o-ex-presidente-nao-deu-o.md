@@ -3,7 +3,7 @@ layout: post
 title: Flávio Dino - O ex-presidente não deu ordens corretas, gerando erros ou crimes nas Forças Armadas....
 categories: indecoro
 description: Frase dita por Flávio Dino em Sobre Bolsonaro, após reunião
-tags: ['indecoro', 'polêmica', 'crítica a Bolsonaro', 'sem-padrao']
+tags: ["indecoro", "polêmica", "crítica a Bolsonaro", "sem-padrao", "d12", "g4"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/user-military.svg"

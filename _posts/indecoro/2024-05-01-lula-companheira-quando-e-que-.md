@@ -3,7 +3,7 @@ layout: post
 title: Lula - Companheira, quando é que vai fechar a porteira, companheira? Não pode mais ter filho....
 categories: indecoro
 description: Frase dita por lula em Minha Casa, Minha Vida (Maceió)
-tags: ['indecoro', 'lula', 'lula', 'sexismo', 'direitos reprodutivos', 'sem-padrao']
+tags: ["indecoro", "lula", "lula", "sexismo", "direitos reprodutivos", "sem-padrao", "d12", "g4"]
 faicon: fas fa-door-closed
 gravidade: media
 cor: orange

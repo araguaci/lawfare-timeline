@@ -3,7 +3,7 @@ layout: post
 title: Lula - Lula agradece à África por tudo que foi produzido durante 350 anos de escravidão...
 categories: indecoro
 description: Frase dita por lula em Celac
-tags: ['indecoro', 'lula', 'lula', 'escravidão', 'gratidão histórica', 'sem-padrao']
+tags: ["indecoro", "lula", "lula", "escravidão", "gratidão histórica", "sem-padrao", "d12", "g4"]
 faicon: fas fa-link
 gravidade: alta
 cor: red

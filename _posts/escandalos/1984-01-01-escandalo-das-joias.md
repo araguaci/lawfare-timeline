@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo das Jóias
 categories: escandalos
 description: Contrabando de joias e pedras preciosas.
-tags: ['governo-joao-figueiredo', '1984', 'sem-padrao']
+tags: ["governo-joao-figueiredo", "1984", "sem-padrao", "d05", "g3"]
 date: 1984-01-01
 ---
 

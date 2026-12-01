@@ -4,7 +4,7 @@ description: "Em 26/01/2026, Moraes arquivou a ação criminal movida por Letíc
 date: 2026-01-26T12:00:00.000Z
 image:
   path: "/assets/solid/shield-virus.svg"
-tags: ["vazatoga", "liberdade-de-imprensa", "sallorenzo", "contraexemplo", "ev-confirmed", "sem-padrao"]
+tags: ["vazatoga", "liberdade-de-imprensa", "sallorenzo", "contraexemplo", "ev-confirmed", "sem-padrao", "d01", "g0"]
 categories: vazatoga
 permalink: /posts/2026-01-26-moraes-arquiva-acao-criminal-de-leticia-sallorenzo-contra-jornalistas-da-vaza-toga-por-fal/
 id_corpus: "1873"

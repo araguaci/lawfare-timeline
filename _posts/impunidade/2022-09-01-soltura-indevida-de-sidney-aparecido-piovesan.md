@@ -4,7 +4,7 @@ title:  Soltura Indevida De Sidney Aparecido Piovesan
 categories: impunidade
 article_id: 20220901
 description: 2022-09-01-São Vicente, SP-Roubo-Trafico de Drogas
-tags: ['explosao-caixas', 'tentativa-homicidio', 'sem-padrao']
+tags: ["explosao-caixas", "tentativa-homicidio", "sem-padrao", "d07", "g3"]
 ---
 
 # Soltura Indevida De Sidney Aparecido Piovesan - Sidney Rodrigo Aparecido Piovesan, com extensa ficha criminal, liberado indevidamente. - Soltura Indevida

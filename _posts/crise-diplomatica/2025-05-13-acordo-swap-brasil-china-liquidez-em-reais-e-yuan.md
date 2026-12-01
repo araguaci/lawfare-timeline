@@ -5,7 +5,7 @@ categories: crise-diplomatica
 description: > 
   "Brasil e China assinam acordo de swap cambial permitindo trocas temporárias entre real e yuan sem uso do dólar. Nova etapa na agenda de desdolarização do BRICS, abre caminho para financiamento interbancário e operações de comércio bilateral."
 faicon: fa-exchange-alt
-tags: ['banco-central-do-brasil', 'banco-popular-da-china', 'brics', 'gravidade-baixa', 'sem-padrao']
+tags: ["banco-central-do-brasil", "banco-popular-da-china", "brics", "gravidade-baixa", "sem-padrao", "d02", "g3"]
 image:
   path: "/assets/solid/exchange-alt.svg"
 ---

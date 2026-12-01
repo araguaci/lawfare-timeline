@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo das Vendas de Madeira da Amazônia
 categories: escandalos
 description: Exploração ilegal.
-tags: ['governo-lula', '2006', 'sem-padrao']
+tags: ["governo-lula", "2006", "sem-padrao", "d05", "g3"]
 date: 2006-01-01
 ---
 

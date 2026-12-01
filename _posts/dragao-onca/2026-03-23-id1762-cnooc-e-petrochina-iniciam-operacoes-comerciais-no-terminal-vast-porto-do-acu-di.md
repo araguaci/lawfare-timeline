@@ -4,7 +4,7 @@ title: "CNOOC e PetroChina iniciam operações comerciais no terminal Vast (Port
 description: "Segundo comunicado da Vast Infraestrutura (ex-Açu Petróleo, mar/2026), duas empresas chinesas iniciaram operação comercial no terminal do Porto do Açu: a CNOOC (China National Offshore Oil Corporation..."
 date: 2026-03-23
 image: /assets/img/dragao-onca-rj.webp
-tags: ["dragao-onca", "2026", "rio-de-janeiro", "sem-padrao"]
+tags: ["dragao-onca", "2026", "rio-de-janeiro", "sem-padrao", "d02", "g4"]
 categories: dragao-onca
 timeline_id: 1762
 status: documentado

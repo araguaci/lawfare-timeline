@@ -3,7 +3,7 @@ layout: post
 title:  Busca contra Carlos Bolsonaro
 categories: dossie
 description: Ação em 2022/12/30 com violações, envolvidos, fontes e gravidade alta
-tags: ['devido-processo-legal', 'proporcionalidade', 'presuncao-de-inocencia', 'alexandre-de-moraes', 'carlos-bolsonaro', 'gravidade-alta', 'sem-padrao']
+tags: ["devido-processo-legal", "proporcionalidade", "presuncao-de-inocencia", "alexandre-de-moraes", "carlos-bolsonaro", "gravidade-alta", "sem-padrao", "d08", "g3"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

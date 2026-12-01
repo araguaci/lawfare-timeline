@@ -12,7 +12,9 @@ tags:
     - corrupcao
     - escandalos
     - inss
-    - sem-padrao
+    - sem-padrao    - d05
+    - g0
+
 ---
 
 - &nbsp;

@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Judiciário
 categories: escandalos
 description: Corrupção no Judiciário.
-tags: ['governo-fhc', '2000', 'sem-padrao']
+tags: ["governo-fhc", "2000", "sem-padrao", "d05", "g3"]
 date: 2000-01-01
 ---
 

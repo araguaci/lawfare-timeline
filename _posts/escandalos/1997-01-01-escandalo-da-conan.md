@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da CONAN
 categories: escandalos
 description: Irregularidades em agência.
-tags: ['governo-fhc', '1997', 'sem-padrao']
+tags: ["governo-fhc", "1997", "sem-padrao", "d05", "g3"]
 date: 1997-01-01
 ---
 

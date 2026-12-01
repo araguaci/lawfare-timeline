@@ -3,7 +3,7 @@ layout: post
 title:  Rosemary Novoa de Noronha e José Weber Holanda
 categories: escandalos
 description: Propinas em agências reguladoras (Operação Porto Seguro).
-tags: ['governo-lula', '2012', 'sem-padrao']
+tags: ["governo-lula", "2012", "sem-padrao", "d05", "g3"]
 date: 2012-01-01
 ---
 

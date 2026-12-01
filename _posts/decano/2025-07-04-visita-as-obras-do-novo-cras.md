@@ -6,7 +6,7 @@ faicon: fa-user-tie
 image:
   path: "/assets/solid/user-tie.svg"
 description: "Ator Político ou Ministro da Suprema Corte?"
-tags: ['gilmar-mendes', 'belo-horizonte', 'brasil', 'sem-padrao']
+tags: ["gilmar-mendes", "belo-horizonte", "brasil", "sem-padrao", "d12", "g4"]
 ---
 
 # Visita às obras do novo Cras

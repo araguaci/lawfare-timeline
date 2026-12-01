@@ -3,7 +3,7 @@ layout: post
 title:  Escândalos no Senado em 2001
 categories: escandalos
 description: Múltiplos casos.
-tags: ['governo-fhc', '2001', 'sem-padrao']
+tags: ["governo-fhc", "2001", "sem-padrao", "d05", "g3"]
 date: 2001-01-01
 ---
 

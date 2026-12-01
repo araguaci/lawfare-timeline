@@ -4,7 +4,7 @@ title: "CCCC (China Communications Construction) assume o controle da Concremat 
 description: "Em 10/jan/2017 os acionistas da Concremat Engenharia, assessorados pela RGS Partners, concluem a venda do controle à China Communications Construction Compan..."
 date: 2017-01-10T12:00:00.000Z
 image: /assets/img/dragao-onca.webp
-tags: ["dragao-onca", "china", "cccc", "lava-jato", "engenharia", "suntzu", "sem-padrao"]
+tags: ["dragao-onca", "china", "cccc", "lava-jato", "engenharia", "suntzu", "sem-padrao", "d02", "g2"]
 categories: dragao-onca
 timeline_id: 2026
 status: documentado

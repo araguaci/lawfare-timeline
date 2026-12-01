@@ -4,7 +4,7 @@ title:  Tst Compra Carros Lexus De Luxo
 categories: extravagancia
 article_id: 20250811
 description: 2025-08-11-Brasília, DF-judiciario-luxo
-tags: ['extravagancia', 'carros-de-luxo', 'gastos-extravagantes', 'sem-padrao']
+tags: ["extravagancia", "carros-de-luxo", "gastos-extravagantes", "sem-padrao", "d06", "g3"]
 ---
 
 # Tst Compra Carros Lexus De Luxo - Tribunal adquire 30 veículos Lexus ES 300H por R$ 10,39 milhões. - Gastos Extravagantes

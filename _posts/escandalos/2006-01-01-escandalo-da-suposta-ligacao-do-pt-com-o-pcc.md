@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Suposta Ligação do PT com o PCC
 categories: escandalos
 description: Alegações não comprovadas.
-tags: ['governo-lula', '2006', 'sem-padrao']
+tags: ["governo-lula", "2006", "sem-padrao", "d07", "g3"]
 date: 2006-01-01
 ---
 

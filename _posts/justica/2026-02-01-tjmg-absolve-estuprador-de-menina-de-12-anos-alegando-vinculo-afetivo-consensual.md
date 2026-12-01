@@ -4,7 +4,7 @@ description: "A 9ª Câmara Criminal do TJMG absolve por 2 votos a 1 homem de 35
 date: 2026-02-01T00:00:00.000Z
 image:
   path: "/assets/solid/balance-scale-left.svg"
-tags: ['justica', 'crianca', 'estupro-de-vulneravel', 'impunidade', 'judiciario', 'gravidade-alta', 'sem-padrao']
+tags: ["justica", "crianca", "estupro-de-vulneravel", "impunidade", "judiciario", "gravidade-alta", "sem-padrao", "d07", "g3"]
 categories: justica
 ---
 

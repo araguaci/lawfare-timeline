@@ -4,7 +4,7 @@ description: "Ex-deputado Alexandre Ramagem, condenado a 16 anos pelo STF por go
 date: 2026-04-16T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "sancoes", "soberania", "relacoes-internacionais", "diplomacia", "investigacao-criminal", "lawfare", "sem-padrao"]
+tags: ["crise-diplomatica", "sancoes", "soberania", "relacoes-internacionais", "diplomacia", "investigacao-criminal", "lawfare", "sem-padrao", "d02", "g3"]
 categories: crise-diplomatica
 permalink: /posts/ramagem-detido-pelo-ice-nos-eua-crise-diplomatica-chega-ao-pico/
 id_corpus: "1525"

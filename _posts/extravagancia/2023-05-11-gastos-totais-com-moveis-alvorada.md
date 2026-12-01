@@ -4,7 +4,7 @@ title:  Gastos Totais Com Móveis Alvorada
 categories: extravagancia
 article_id: 20230511
 description: 2023-05-11-Brasília, DF-executivo-mobilia
-tags: ['extravagancia', 'moveis-luxo', 'reformas', 'sem-padrao']
+tags: ["extravagancia", "moveis-luxo", "reformas", "sem-padrao", "d06", "g3"]
 ---
 
 # Gastos Totais Com Móveis Alvorada - R$ 252 mil em móveis para residência oficial. - Gastos Extravagantes

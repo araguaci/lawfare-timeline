@@ -3,7 +3,7 @@ layout: post
 title: Lula - O que está acontecendo em Gaza… existiu quando Hitler resolveu matar os judeus....
 categories: indecoro
 description: Frase dita por lula em Coletiva na União Africana (Adis Abeba)
-tags: ['indecoro', 'lula', 'lula', 'antissemitismo', 'política internacional', 'sem-padrao']
+tags: ["indecoro", "lula", "lula", "antissemitismo", "política internacional", "sem-padrao", "d02", "d12", "g3"]
 faicon: fas fa-globe
 gravidade: alta
 cor: red

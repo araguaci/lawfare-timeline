@@ -3,7 +3,7 @@ layout: post
 title: Cármen Lúcia - O cupim do autoritarismo, o cupim do populismo......
 categories: indecoro
 description: Frase dita por Cármen Lúcia em criticando políticas ambientais de Bolsonaro, em julgamento no STF
-tags: ['indecoro', 'polêmica', 'crítica ao populismo', 'sem-padrao']
+tags: ["indecoro", "polêmica", "crítica ao populismo", "sem-padrao", "d12", "g3"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/bug.svg"

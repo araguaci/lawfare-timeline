@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo dos Grampos no TSE
 categories: escandalos
 description: Espionagem eleitoral.
-tags: ['governo-lula', '2006', 'sem-padrao']
+tags: ["governo-lula", "2006", "sem-padrao", "d09", "g3"]
 date: 2006-01-01
 ---
 

@@ -5,7 +5,7 @@ categories: crise-diplomatica
 description: > 
   "O governo israelense declarou o presidente Lula persona non grata após ele comparar a guerra em Gaza ao Holocausto, exigindo retratação e gerando uma crise diplomática entre Brasil e Israel."
 faicon: fa-ban
-tags: ['liberdade-de-expressao', 'governo-de-israel', 'luiz-inacio-lula-da-silva', 'governo-do-brasil', 'gravidade-alta', 'sem-padrao']
+tags: ["liberdade-de-expressao", "governo-de-israel", "luiz-inacio-lula-da-silva", "governo-do-brasil", "gravidade-alta", "sem-padrao", "d02", "g4"]
 image:
   path: "/assets/solid/ban.svg"
 ---

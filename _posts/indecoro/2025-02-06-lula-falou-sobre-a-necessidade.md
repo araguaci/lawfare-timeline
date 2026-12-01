@@ -3,7 +3,7 @@ layout: post
 title: Lula - Falou sobre a necessidade de regulamentar a imprensa digital para que não seja utilizada para fazer 'canalhice' e 'espalhar mentira todo santo dia'....
 categories: indecoro
 description: Frase dita por lula em Entrevista às rádios Metrópole e Sociedade da Bahia, Salvador (BA)
-tags: ['indecoro', 'lula', 'lula', 'mídia', 'regulamentação digital', 'liberdade de imprensa', 'sem-padrao']
+tags: ["indecoro", "lula", "lula", "mídia", "regulamentação digital", "liberdade de imprensa", "sem-padrao", "d01", "g3"]
 faicon: fas fa-newspaper
 gravidade: alta
 cor: red

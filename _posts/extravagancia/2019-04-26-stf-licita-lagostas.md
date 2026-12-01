@@ -4,7 +4,7 @@ title:  Stf Licita Lagostas
 categories: extravagancia
 article_id: 20190426
 description: 2019-04-26-Brasília, DF-judiciario-alimentacao
-tags: ['extravagancia', 'refeicoes-luxo', 'licitacao', 'sem-padrao']
+tags: ["extravagancia", "refeicoes-luxo", "licitacao", "sem-padrao", "d06", "g3"]
 ---
 
 # Stf Licita Lagostas - Licitação de R$ 1,1 milhão para lagostas. - Gastos Extravagantes

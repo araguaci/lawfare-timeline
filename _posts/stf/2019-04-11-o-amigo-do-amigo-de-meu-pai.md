@@ -3,7 +3,7 @@ layout: post
 title:  O amigo do amigo de meu pai.
 categories: stf
 article_id: id137
-tags: ['stf', 'odebrecht', 'toffoli', 'lava-jato', 'sem-padrao']
+tags: ["stf", "odebrecht", "toffoli", "lava-jato", "sem-padrao", "d12", "g3"]
 ---
 
 # O amigo do amigo de meu pai.

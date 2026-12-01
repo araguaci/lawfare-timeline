@@ -4,7 +4,7 @@ description: "Durante anos, o Brasil viu o PCC (Primeiro Comando da Capital) pas
 date: 2025-08-12T23:10:28.003Z
 image:
   path: /assets/img/pcc.png
-tags: ['estudos', 'pcc', 'crime-organizado', 'operacoes', 'sem-padrao']
+tags: ["estudos", "pcc", "crime-organizado", "operacoes", "sem-padrao", "d07", "g0"]
 categories: estudos
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  CPI das ONGs
 categories: escandalos
 description: Investigação de ONGs.
-tags: ['governo-lula', '2007', 'sem-padrao']
+tags: ["governo-lula", "2007", "sem-padrao", "d05", "g0"]
 date: 2007-01-01
 ---
 

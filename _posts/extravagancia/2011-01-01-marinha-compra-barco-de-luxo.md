@@ -4,7 +4,7 @@ title:  Marinha Compra Barco De Luxo
 categories: extravagancia
 article_id: 20110101
 description: 2011-01-01-Rio de Janeiro, RJ-militar-luxo
-tags: ['extravagancia', 'barcos-luxo', 'veiculos', 'sem-padrao']
+tags: ["extravagancia", "barcos-luxo", "veiculos", "sem-padrao", "d06", "g3"]
 ---
 
 # Marinha Compra Barco De Luxo - Barco por R$ 5 milhões. - Gastos Extravagantes

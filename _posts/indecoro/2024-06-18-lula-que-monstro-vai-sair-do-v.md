@@ -3,7 +3,7 @@ layout: post
 title: Lula - Que monstro vai sair do ventre dessa menina?...
 categories: indecoro
 description: Frase dita por lula em Entrevista à Rádio CBN, comentando projeto de lei sobre aborto
-tags: ['indecoro', 'lula', 'lula', 'aborto', 'ética', 'gênero', 'sem-padrao']
+tags: ["indecoro", "lula", "lula", "aborto", "ética", "gênero", "sem-padrao", "d12", "g4"]
 faicon: fas fa-female
 gravidade: alta
 cor: red

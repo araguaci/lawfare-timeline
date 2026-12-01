@@ -4,7 +4,7 @@ description: "Em 2016, o delegado Marcelo Ivo atropelou e matou um motociclista 
 date: 2016-10-23T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: [impunidade, operacoes, corporativismo, PF, gravidade-critica, sem-padrao]
+tags: ["impunidade", "operacoes", "corporativismo", "PF", "gravidade-critica", "sem-padrao", "d08", "g2"]
 categories: impunidade
 timeline_id: 151
 source_data: lawfare-export-timeline-15abr2026.json

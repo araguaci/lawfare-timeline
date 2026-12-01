@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "PF investiga ligação entre quadrilha de venda de sentenças na Bahia e ministro do STJ."
 faicon: gavel
-tags: ['venda-de-sentencas', 'corrupcao-stj', 'organizacao-criminosa', 'propina', 'gravidade-alta', 'judiciario', 'sem-padrao']
+tags: ["venda-de-sentencas", "corrupcao-stj", "organizacao-criminosa", "propina", "gravidade-alta", "judiciario", "sem-padrao", "d03", "g2"]
 image:
   path: "/assets/solid/gavel.svg"
 ---

@@ -4,7 +4,7 @@ title:  Forças Armadas Gastam Em Picanha E Filé
 categories: extravagancia
 article_id: 20210501
 description: 2021-05-01-Brasília, DF-militar-alimentacao
-tags: ['extravagancia', 'carnes-luxo', 'alimentos', 'sem-padrao']
+tags: ["extravagancia", "carnes-luxo", "alimentos", "sem-padrao", "d06", "g3"]
 ---
 
 # Forças Armadas Gastam Em Picanha E Filé - R$ 538 mil em carnes de luxo. - Gastos Extravagantes

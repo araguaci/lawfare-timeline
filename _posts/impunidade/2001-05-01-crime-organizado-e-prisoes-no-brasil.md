@@ -4,7 +4,7 @@ title:  Crime Organizado E Prisões No Brasil
 categories: impunidade
 article_id: 20010501
 description: 2001-05-01-Brasil-Crime Organizado-Sistema Prisional
-tags: ['prisoes', 'atuacao-global', 'sem-padrao']
+tags: ["prisoes", "atuacao-global", "sem-padrao", "d07", "g0"]
 ---
 
 # Crime Organizado E Prisões No Brasil - Análise da atuação do crime organizado nas prisões. - Benefícios Prisionais

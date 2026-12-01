@@ -3,7 +3,7 @@ layout: post
 title:  Caso Antônio Celso Cipriani
 categories: escandalos
 description: Alegações de movimentações financeiras ilícitas e influência política, sem provas formais concluídas.
-tags: ['governo-lula', '2005', 'sem-padrao']
+tags: ["governo-lula", "2005", "sem-padrao", "d05", "g3"]
 date: 2005-01-01
 ---
 

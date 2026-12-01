@@ -3,7 +3,7 @@ layout: post
 title:  Caso Toninho do PT
 categories: escandalos
 description: Assassinato de prefeito.
-tags: ['governo-lula', '2001', 'sem-padrao']
+tags: ["governo-lula", "2001", "sem-padrao", "d00", "g3"]
 date: 2001-01-01
 ---
 

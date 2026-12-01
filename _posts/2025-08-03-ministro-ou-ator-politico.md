@@ -5,7 +5,7 @@ description: >
 date: 2025-08-08T22:22:22.222Z
 image:
   path: /assets/img/gilmar-deboche.jpg
-tags: ['indecoro', 'gilmar-mendes', 'sem-padrao']
+tags: ["indecoro", "gilmar-mendes", "sem-padrao", "d00", "g0"]
 categories:
     - decano
     - indecoro

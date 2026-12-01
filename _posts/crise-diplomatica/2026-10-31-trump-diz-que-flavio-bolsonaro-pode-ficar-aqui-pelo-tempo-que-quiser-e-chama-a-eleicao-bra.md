@@ -4,7 +4,7 @@ description: "Em 31/10/2026, em Mar-a-Lago, Donald Trump afirmou que Flávio Bol
 date: 2026-10-31T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "sem-padrao"]
+tags: ["crise-diplomatica", "sem-padrao", "d02", "g3"]
 categories: crise-diplomatica
 permalink: /posts/2026-10-31-trump-diz-que-flavio-bolsonaro-pode-ficar-aqui-pelo-tempo-que-quiser-e-chama-a-eleicao-bra/
 id_corpus: "2043"

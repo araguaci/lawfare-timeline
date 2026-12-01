@@ -3,7 +3,7 @@ layout: post
 title: Alexandre de Moraes - O arquivamento das ações penais seria um ato 'tirânico' em benefício de pessoas que se acham acima da Constituição....
 categories: indecoro
 description: Frase dita por Alexandre de Moraes em Sessão do STF
-tags: ['indecoro', 'polêmica', 'tirania', 'sem-padrao']
+tags: ["indecoro", "polêmica", "tirania", "sem-padrao", "d08", "d12", "g3"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/exclamation-circle.svg"

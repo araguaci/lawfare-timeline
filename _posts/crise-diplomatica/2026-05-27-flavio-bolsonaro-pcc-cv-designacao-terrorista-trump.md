@@ -4,7 +4,7 @@ description: "Durante reunião na Casa Branca, Flávio Bolsonaro solicita a Trum
 date: 2026-05-27T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "flavio-bolsonaro-pcc-cv-designacao-terro", "sem-padrao"]
+tags: ["crise-diplomatica", "flavio-bolsonaro-pcc-cv-designacao-terro", "sem-padrao", "d02", "g3"]
 categories: crise-diplomatica
 permalink: /posts/2026-05-27-flavio-bolsonaro-pcc-cv-designacao-terrorista-trump/
 id_corpus: "1573"

@@ -6,7 +6,7 @@ faicon: fa-user-tie
 image:
   path: "/assets/solid/user-tie.svg"
 description: "Ator Político ou Ministro da Suprema Corte?"
-tags: ['gilmar-mendes', 'Local não especificado', 'sem-padrao']
+tags: ["gilmar-mendes", "Local não especificado", "sem-padrao", "d12", "g4"]
 ---
 
 # Palestra no XXII CONPPREV

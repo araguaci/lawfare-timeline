@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20250729_Korban
 description: 2025-07-29-Não especificado, Não especificado-corrupção-
-tags: ['corrupcao', 'corrupcao', 'sem-padrao']
+tags: ["corrupcao", "corrupcao", "sem-padrao", "d05", "g3"]
 ---
 
 # Operação Korban - Investigação de fraudes ou corrupção recente. - Corrupção

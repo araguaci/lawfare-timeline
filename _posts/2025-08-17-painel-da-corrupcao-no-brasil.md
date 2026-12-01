@@ -5,7 +5,7 @@ date: 2025-08-17T01:15:46.234Z
 image:
   path: /assets/img/painel-da-corrupcao.png
 categories: estudos
-tags: ['estudos', analise-ai, 'sem-padrao']
+tags: ["estudos", "analise-ai", "sem-padrao", "d05", "g0"]
 ---
 
 - [✨ Acessar Ferramenta](https://gemini.google.com/share/74f96fa1676c)

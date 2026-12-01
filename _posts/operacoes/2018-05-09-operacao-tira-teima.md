@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20180509_TiraTeima
 description: 2018-05-09-Brasília, DF-fraude sindical-corrupção
-tags: ['corrupcao', 'fraude-sindical', 'corrupcao', 'sem-padrao']
+tags: ["corrupcao", "fraude-sindical", "corrupcao", "sem-padrao", "d05", "g3"]
 ---
 
 # Operação Tira-Teima - Fraudes em registros sindicais. - Corrupção

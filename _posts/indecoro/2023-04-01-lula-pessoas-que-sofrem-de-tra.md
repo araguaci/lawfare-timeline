@@ -3,7 +3,7 @@ layout: post
 title: Lula - Pessoas que sofrem de transtornos mentais têm 'problemas de desequilíbrio de parafuso' e, também, relacionou essas pessoas à promoção de violência nas escolas....
 categories: indecoro
 description: Frase dita por lula em Não especificado
-tags: ['indecoro', 'lula', 'lula', 'saúde mental', 'capacitismo', 'sem-padrao']
+tags: ["indecoro", "lula", "lula", "saúde mental", "capacitismo", "sem-padrao", "d12", "g4"]
 faicon: fas fa-brain
 gravidade: media
 cor: orange

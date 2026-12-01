@@ -4,7 +4,7 @@ description: "EUA expulsam delegado brasileiro Marcelo Ivo por operar a prisão 
 date: 2026-04-20T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "diplomacia", "soberania", "relacoes-internacionais", "sancoes", "sem-padrao"]
+tags: ["crise-diplomatica", "diplomacia", "soberania", "relacoes-internacionais", "sancoes", "sem-padrao", "d02", "g3"]
 categories: crise-diplomatica
 permalink: /posts/eua-expulsam-delegado-da-pf-brasil-retalia-com-expulsao-de-agente-americano/
 id_corpus: "1526"

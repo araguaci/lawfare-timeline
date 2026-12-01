@@ -3,7 +3,7 @@ layout: post
 title: Lula - O governo de Nicolás Maduro sofre com 'narrativas'....
 categories: indecoro
 description: Frase dita por lula em Discussão sobre Venezuela
-tags: ['indecoro', 'lula', 'lula', 'política internacional', 'Venezuela', 'sem-padrao']
+tags: ["indecoro", "lula", "lula", "política internacional", "Venezuela", "sem-padrao", "d02", "g4"]
 faicon: fas fa-globe-americas
 gravidade: alta
 cor: red

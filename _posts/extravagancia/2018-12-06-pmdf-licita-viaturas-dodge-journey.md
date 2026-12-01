@@ -4,7 +4,7 @@ title:  Pmdf Licita Viaturas Dodge Journey
 categories: extravagancia
 article_id: 20181206
 description: 2018-12-06-Brasília, DF-militar-luxo
-tags: ['extravagancia', 'viaturas-luxo', 'veiculos', 'sem-padrao']
+tags: ["extravagancia", "viaturas-luxo", "veiculos", "sem-padrao", "d06", "g3"]
 ---
 
 # Pmdf Licita Viaturas Dodge Journey - 178 veículos por R$ 23 milhões. - Gastos Extravagantes

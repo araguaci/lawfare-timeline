@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20031209_TransitoLivre
 description: 2003-12-09-Rio de Janeiro, RJ-corrupção policial-tráfico
-tags: ['corrupcao', 'corrupcao-policial', 'trafico', 'sem-padrao']
+tags: ["corrupcao", "corrupcao-policial", "trafico", "sem-padrao", "d07", "g3"]
 ---
 
 # Operação Trânsito Livre - Combate a corrupção na PRF. - Corrupção
