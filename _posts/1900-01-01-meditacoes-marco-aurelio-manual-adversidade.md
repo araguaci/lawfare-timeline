@@ -2,7 +2,7 @@
 title: "“As Meditações” de Marco Aurélio: um manual para a adversidade"
 description: "Quase dois mil anos após terem sido escritas. A ideia de que a sabedoria é encontrada através da exploração está há muito tempo conosco. É uma pedra angular de muitas culturas e a força motriz por trás da investigação científica."
 date: 1900-01-01T22:22:22.880Z 
-tags: [sabedoria, sociedade, sem-padrao]
+tags: [sabedoria, sociedade]
 categories: [sabedoria]
 type: default
 image:

@@ -2,7 +2,7 @@
 title: Consciência
 hide:
   - toc
-tags: [consciente, inconsciente, vontade, sabedoria, huna, sem-padrao]
+tags: [consciente, inconsciente, vontade, sabedoria, huna]
 categories: [sabedoria]
 image:
   path: 'assets/img/consciencia.png'
