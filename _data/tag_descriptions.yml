@@ -42,3 +42,60 @@ p13:
 p14:
   nome: "P14 · Espionagem de Estado contra adversários"
   descricao: "Órgão de inteligência, segurança ou governo usado para grampear, rastrear ou fichar adversários, críticos, jornalistas ou servidores, fora de investigação legítima. Âncoras: escutas da SSP da Bahia, Abin paralela, dossiê da Seopi."
+
+# Dimensions (what is harmed) and gravity (how much), METHODOLOGY.md §7c.
+# Independent of patterns: an entry can be sem-padrao and still be G1.
+d00:
+  nome: "D00 · Outras dimensões e contexto"
+  descricao: "Dano fora de D01–D12 (ambiental, fraude privada, letalidade policial) e entradas de síntese, opinião ou contexto."
+d01:
+  nome: "D01 · Censura e controle da informação"
+  descricao: "Remoção de conteúdo, bloqueio de perfis e sites, ação contra veículo, regra sobre o que pode circular nas redes."
+d02:
+  nome: "D02 · Soberania e interferência externa"
+  descricao: "Ato de governo ou organismo estrangeiro sobre o país, financiamento estrangeiro com efeito interno, controle estrangeiro de infraestrutura ou recurso estratégico, articulação de atores nacionais com governo estrangeiro."
+d03:
+  nome: "D03 · Mercado de decisões judiciais"
+  descricao: "Venda de sentença, liminar ou habeas corpus; fraude na distribuição; compra de vaga em tribunal ou tribunal de contas."
+d04:
+  nome: "D04 · Separação de poderes e governo por liminar"
+  descricao: "Decisão judicial que suspende, substitui ou impõe ato do Executivo ou do Legislativo; Executivo legislando por medida provisória; tutela militar sobre outro Poder."
+d05:
+  nome: "D05 · Desvio e corrupção"
+  descricao: "Desvio de recurso público, propina, fraude em contrato ou em órgão público."
+d06:
+  nome: "D06 · Privilégio e gasto perdulário"
+  descricao: "Gasto de luxo, penduricalho, autoaumento, punição que preserva vencimentos."
+d07:
+  nome: "D07 · Crime organizado e leniência penal"
+  descricao: "Expansão de facção, soltura ou absolvição de acusado de crime grave, decisão que favorece o crime organizado."
+d08:
+  nome: "D08 · Seletividade penal e persecução política"
+  descricao: "Medida penal ou investigativa contra ator político, de qualquer campo; impunidade de agente público; assimetria no tratamento de inocentes."
+d09:
+  nome: "D09 · Vigilância e dados pessoais"
+  descricao: "Quebra de sigilo, monitoramento financeiro ou digital, uso de bases de dados (biometria, prontuários), espionagem que não chega a formar o P14."
+d10:
+  nome: "D10 · Captura do ecossistema de opinião"
+  descricao: "Mobilização paga ou coordenada de influenciadores, artistas e ONGs; perfis falsos; eventos culturais com viés eleitoral."
+d11:
+  nome: "D11 · Mandato e representação"
+  descricao: "Compra de votos ou mandatos, descumprimento de promessa de campanha, manipulação eleitoral, violação do processo legislativo."
+d12:
+  nome: "D12 · Imparcialidade e decoro de autoridades"
+  descricao: "Fala partidária de juiz, encontro reservado de julgador com parte, conflito de interesse, conduta indecorosa."
+g0:
+  nome: "G0 · Sem dano a graduar"
+  descricao: "Síntese, contexto, opinião de terceiros ou ato corretivo (uma regra criada, uma decisão revertida). Não entra na escala de gravidade."
+g1:
+  nome: "G1 · Crítico"
+  descricao: "Soma 7–8 na rubrica de alcance, nível do agente, efeito material e correção (0–2 cada): altera o funcionamento de uma instituição ou atinge o país inteiro, sem correção. Gravidade mede magnitude, não mérito."
+g2:
+  nome: "G2 · Grave"
+  descricao: "Soma 5–6 na rubrica de alcance, nível do agente, efeito material e correção (0–2 cada). Gravidade mede magnitude, não mérito."
+g3:
+  nome: "G3 · Moderado"
+  descricao: "Soma 3–4 na rubrica de alcance, nível do agente, efeito material e correção (0–2 cada). Gravidade mede magnitude, não mérito."
+g4:
+  nome: "G4 · Registro"
+  descricao: "Soma 0–2 na rubrica, ou alcance e efeito material nulos: ato simbólico ou de efeito mínimo, registrado para compor a série."
