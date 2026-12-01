@@ -113,6 +113,8 @@ O CNJ publica dados sobre tempo médio de prisão preventiva por tipo de crime e
 
 A assimetria não é amostragem: é o resultado de estruturas distintas de acesso ao mecanismo de habeas corpus.
 
+**Ponto de dados (colarinho branco, decisão colegiada).** Na Operação Farol da Colina (2004), contra os doleiros do caso Banestado, a 2ª Turma do STF revogou por unanimidade a preventiva de um investigado (HC 85615, relator Gilmar Mendes, 14/12/2005), por não ver fundamentação idônea na garantia da ordem econômica, e a 1ª Turma tornou sem efeito a de outros dois, com depósito dos passaportes (HCs 86758 e 86916, relator Sepúlveda Pertence, 02/05/2006). Ver [ID 2070](/posts/2005-12-14-turmas-do-stf-revogam-prisoes-preventivas-de-investigados-da-operacao-farol-da-colina/). As decisões foram colegiadas e fundamentadas, por isso a entrada não recebe P3: o dado vale pela comparação de tempo e de acesso ao HC entre categorias de réu, não como captura.
+
 ---
 
 ## A seletividade como dado sistêmico
@@ -161,6 +163,7 @@ O habeas corpus seletivo não é uma falha pontual do sistema — é a evidênci
 - [STJ nega indenização a dentista preso injustamente 210 dias — ID 1511](/posts/stj-nega-indenizacao-dentista-preso-injustamente-210-dias/)
 - [O Estado Como Réu — Weaponização Processual](/posts/estado-como-reu-weaponizacao-processual-contra-cidadaos/)
 - [EP 72/DF — Suspensão Monocrática de Lei Federal Válida](/posts/moraes-suspende-lei-dosimetria-monocraticamente-10-execucoes-penais-8j/)
+- [Turmas do STF revogam preventivas da Operação Farol da Colina — ID 2070](/posts/2005-12-14-turmas-do-stf-revogam-prisoes-preventivas-de-investigados-da-operacao-farol-da-colina/)
 
 ### Análises sistêmicas (gosurf.site)
 - [Duplo Padrão Judicial — Dossiê Investigativo](https://gosurf.site/duplo-padrao-judicial)
