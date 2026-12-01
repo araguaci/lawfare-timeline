@@ -81,6 +81,16 @@
       return matchesTag(entry, wanted);
     });
     root.innerHTML = "";
+    const info = (window.TAG_DESCRIPTIONS || {})[wanted];
+    if (info) {
+      const box = el("div", "border-start border-3 ps-3 mb-4");
+      box.appendChild(el("h2", "fs-5 mb-2", info.nome));
+      box.appendChild(el("p", "mb-1", info.descricao));
+      const more = el("a", "small", "Definição completa na metodologia");
+      more.href = "/METHODOLOGY.md";
+      box.appendChild(more);
+      root.appendChild(box);
+    }
     const heading = el("p", "text-muted mb-4");
     heading.textContent = hits.length
       ? hits.length + " postagens com a tag " + wanted

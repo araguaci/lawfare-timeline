@@ -28,6 +28,7 @@ layout: page
   {% endfor %}
 </div>
 <div id="tag-archive"></div>
+<script>window.TAG_DESCRIPTIONS = {{ site.data.tag_descriptions | jsonify }};</script>
 <script src="{{ '/assets/js/tag-archive.js' | relative_url }}"></script>
 
 
