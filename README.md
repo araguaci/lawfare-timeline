@@ -24,10 +24,10 @@ Valores abaixo vêm de `_data/lawfare.json` e `_data/claude.ai-corpus-ids-sync.j
 
 | Track | Último ID | Próximo | Fonte de verdade |
 |---|---:|---:|---|
-| **Main timeline** | **1888** | 1889 | `_data/lawfare.json` → `assuntos[].id` (**1849** assuntos) |
-| **Temático (T-)** | **267** | 268 | `_data/claude.ai-corpus-ids-sync.json` + `_posts/` |
-| **Estudos T em disco** | — | — | ~45+ posts com `id_corpus` temático (registry ≤500) |
-| **Posts `_posts/`** | — | — | ~400+ entradas Jekyll |
+| **Main timeline** | **2070** | 2071 | `_data/lawfare.json` → `assuntos[].id` (**1.934** assuntos) |
+| **Temático (T-)** | **280** | 281 | `_data/claude.ai-corpus-ids-sync.json` + `_posts/` |
+| **Estudos T em disco** | — | — | 138 posts em `_posts/estudos/` (registry ≤500) |
+| **Posts `_posts/`** | — | — | ~2.200 arquivos `.md` |
 | **Série Dragão e a Onça** | **1770** / **T-246** | — | `_posts/dragao-onca/` (151 posts); main pós-série usa **1888+** |
 | **Série Vaza Toga** | **1888** / **T-262** | T-263 | `_posts/vazatoga/` · hub [/vazatoga/](https://lawfare-timeline.vercel.app/vazatoga/) |
 
@@ -35,8 +35,8 @@ Valores abaixo vêm de `_data/lawfare.json` e `_data/claude.ai-corpus-ids-sync.j
 
 | Track | Namespace | Onde vive | Exemplo |
 |---|---|---|---|
-| Main | inteiros 1–1888+ | `lawfare.json`, posts timeline | `id_corpus: "1888"` |
-| Temático | T-100+ (registry 100–267) | `_posts/estudos/`, `_posts/dragao-onca/`, `_posts/vazatoga/`, sync JSON | `id_corpus: "T-267"` |
+| Main | inteiros 1–2070+ | `lawfare.json`, posts timeline | `id_corpus: "1888"` |
+| Temático | T-100+ (registry 100–280) | `_posts/estudos/`, `_posts/dragao-onca/`, `_posts/vazatoga/`, sync JSON | `id_corpus: "T-267"` |
 
 Posts **corpus-bridge** (T-205–T-209) ligam artefatos HTML do [gosurf.site](https://gosurf.site) ao índice Jekyll. Detalhes em [TODO.md](./TODO.md).
 
@@ -57,9 +57,61 @@ Posts **corpus-bridge** (T-205–T-209) ligam artefatos HTML do [gosurf.site](ht
 | **1874–1876** | Publicados | Vaza Toga 5 — varredura 2.119 CPFs; PET 11228 Dino; sigilo Exército |
 | **1877–1882** | Publicados | Vaza Toga 2 — certidões GestBio / Dia da Mulher |
 | **1883–1888** | Publicados | Vaza Toga 3 — fraude exposta (Constantino/Fiuza, Gettr, Zambelli, Palver) |
-| **1889+** | Disponível | Próximo ID main livre (`sync.tracks.main.next_available`) |
+| **1889–2061** | Publicados | Batches set–nov/2026 (penduricalhos, Vorcaro/Master, Dosimetria, INQ 4.781, entre outros) |
+| **2062–2069** | Publicados | Crise diplomática: ações dos EUA na América Latina, Escudo das Américas, CV/PCC, OEA/TIAR (nov/2026) |
+| **2070** | Publicados | HCs do STF na Operação Farol da Colina (colegiados, `sem-padrao`) |
+| **2071+** | Disponível | Próximo ID main livre (`sync.tracks.main.next_available`) |
 
 Gap esperado em `lawfare.json`: **1449–1510** (62 slots) — aviso normal em `validate-ids.ps1`.
+
+### Classificação concluída (30/11/2026)
+
+Todas as **1.934** entradas de `lawfare.json` estão classificadas: **945** com pelo menos um padrão (P01–P14) e **989** marcadas `sem-padrao` (examinadas, sem padrão). Em 2026, 314 de 314. Contagem: `python tools/count_patterns.py --markdown`.
+
+| Padrão | Entradas | Em 2026 |
+|---|---:|---:|
+| P05 · recurso público | 356 | 68 |
+| P03 · captura judicial | 260 | 51 |
+| P10 · infraestrutura compartilhada | 152 | 35 |
+| P11 · loop de extração | 127 | 35 |
+| P02 · inversão / retaliação | 112 | 42 |
+| P06 · silêncio e prescrição | 78 | 25 |
+| P04 · narrativa | 63 | 17 |
+| P09 · captura cultural | 47 | 14 |
+| P01 · anulação processual | 46 | 8 |
+| P04b · both-sidesism | 43 | 21 |
+| P08 · fintechs | 32 | 13 |
+| P07 · captura transgeracional | 18 | 8 |
+| P13 · porta giratória | 16 | 3 |
+| P14 · espionagem de Estado | 9 | 0 |
+| P12 · capacidade analítica | 2 | 2 |
+
+Uma entrada pode ter mais de um padrão; a soma passa de 945.
+
+**O que mudou na rodada de 30/11/2026** (PRs #3–#45):
+
+- **Limpeza do corpus:** saíram 63 stubs de tópico (ids 1340–1402), 19 entradas de dossiê sem evidência, 3 duplicatas (1971, 1225→1067, 1293→1068) e os 12 textos de reflexão (ids 1–12, os posts continuam no site). Cada remoção está registrada em `_data/classificacao-padroes/`.
+- **Novas entradas:** 2062–2069 (crise diplomática, nov/2026) e 2070 (HCs da Farol da Colina); estudos T-278–T-280.
+- **P14 — Espionagem de Estado contra Adversários** promovido (METHODOLOGY v2.6): âncoras SSP-BA 2001–02 (161), Abin paralela (479, 907, 924) e dossiê Seopi/MJ (541, ADPF 722); uso informal do TSE (1262, 1874, 1884, 1886) como quarta instância de legalidade contestada.
+- **Glossário antigo corrigido:** posts antigos usavam P07, P10, P11 e P12 com outro significado (alianças transnacionais, administração fiduciária opaca, captura institucional). Foram reclassificados.
+- **Painéis** `padroes-sistemicos.html` e `padroes-sistemicos-dashboard.html` atualizados para P1–P14 (v3.4).
+- **Dimensões e gravidade** (METHODOLOGY v2.7, §7c): `sem-padrao` não quer dizer menos grave. As 989 entradas sem padrão receberam uma dimensão (D00–D12, o que o evento atinge) e uma gravidade (G0–G4, rubrica alcance × nível × efeito × correção). Contagem e estado da documentação: `python tools/count_dimensions.py`. Artigo: [Sem padrão não é sem gravidade](https://lawfare-timeline.vercel.app/posts/sem-padrao-nao-e-sem-gravidade/).
+
+**Regras de classificação que valem daqui em diante:**
+
+- Entradas gêmeas herdam a classificação da gêmea.
+- P05 só quando recurso, ativo ou financiamento público vai para terceiro.
+- Atos de governo estrangeiro e política externa → `sem-padrao`.
+- Soltura monocrática no STF com vício processual → P01+P03; sem vício → P03. Soltura no STJ por vício → P01.
+- HC colegiado e fundamentado → `sem-padrao`.
+- Compilações e opinião → `sem-padrao`.
+- Despesa paga por parte interessada em favor de autoridade → P10 (regra do Fórum de Lisboa).
+
+**Em aberto:**
+
+- Aplicar dimensões e gravidade às 945 entradas com padrão.
+- Fila de resgate de fontes: 147 entradas G1/G2 sem fonte própria (começar por 898 e 1077, sem URL nenhuma); espelhar no archive.org e testar URLs do corpus contra 404.
+- Candidatos sem código (METHODOLOGY §7b): governo por liminar, venda de decisão judicial, indenização assimétrica por erro judiciário, bloqueio de sites em massa sob sigilo; subpadrões P01-B, P03-B, P05-B e P11-B.
 
 ---
 
@@ -204,6 +256,8 @@ Scripts de operação diária e validação — preferir esta pasta para manuten
 | Script | Uso |
 |---|---|
 | **`sync_corpus_ids.py`** | **Sync principal** — atualiza `claude.ai-corpus-ids-sync.json` e HTML de status |
+| **`count_patterns.py`** | Conta entradas por padrão (P01–P14) e a cobertura da classificação (`--markdown` gera a tabela) |
+| **`count_dimensions.py`** | Cruza dimensão × gravidade das entradas `sem-padrao`, estado da documentação e fila de resgate de fontes |
 | **`validate-ids.ps1`** | Valida `lawfare.json`, sync JSON e `lawfare-unified-corpus.json` |
 | **`rank_ops_sem_estudo.py`** | Gera `_data/relatorio-top30-sem-estudo.md` (lacunas sem dossiê) |
 | **`process_editorial_queue.py`** | Merge editorial lawfare.json 1527–1571 + estudos T |
@@ -264,7 +318,7 @@ Pipeline de geração e merge — uso pontual ou batch. Cópias espelhadas em `d
 
 | Ficheiro | Função | Prioridade |
 |---|---|:---:|
-| **[METHODOLOGY.md](./METHODOLOGY.md)** | Framework P01–P11, schema JSON, protocolo LLM | 🔴 |
+| **[METHODOLOGY.md](./METHODOLOGY.md)** | Framework P01–P14 (v2.7), dimensões e gravidade (§7c), schema JSON, protocolo LLM | 🔴 |
 | **[prompt-sistema-lawfare-ai.md](./prompt-sistema-lawfare-ai.md)** | System prompt — taxonomia evidencial, anti-padrões | 🔴 |
 | **[prompt-ofac-lawfare-corpus.md](./prompt-ofac-lawfare-corpus.md)** | Análise OFAC/SDN — PCC/CV, P08/P10/P11 | 🟡 |
 | **[.cursorrules](./.cursorrules)** | Convenções Jekyll (tags, categorias, front matter) | 🟡 |
@@ -315,26 +369,31 @@ Mapa completo, pipeline editorial e plano de reorganização: **[`_data/README.m
 Definições completas em **`METHODOLOGY.md`**. Operacional:
 
 - **Evento âncora:** facto verificável, databilidade, impacto `critico` / `grave` / `estrutural`.
-- **Padrão P01–P11:** ≥3 eventos independentes, mesmo ator/mecanismo → `registro-analitico`.
+- **Padrão P01–P14:** ≥3 eventos independentes, mesmo ator/mecanismo → `registro-analitico`.
 - **Taxonomia evidencial:** `ev-confirmed` · `ev-contested` · `ev-alleged` · `ev-inference`.
 - **Lacunas:** campo `lacuna_investigativa` obrigatório — o que não se sabe importa.
+- **Classificação:** toda entrada tem ao menos uma tag de padrão (`P01`…`P14`) ou `sem-padrao`. Entradas `sem-padrao` levam também uma dimensão (`D00`…`D12`) e uma gravidade (`G0`…`G4`). Registro de cada rodada em `_data/classificacao-padroes/`.
 
 ### Padrões — referência rápida
 
 | Código | Nome |
 |---|---|
 | P01 | Anulação via defeito processual |
-| P02 | Assimetria / retaliação contra investigadores |
+| P02 | Inversão / retaliação contra investigadores |
 | P03 | Captura judicial emergencial (chokepoint) |
 | P04 | Weaponização midiática |
 | P04b | Both-sidesism funcional |
 | P05 | Recursos públicos como vetor |
 | P06 | Silêncio e prescrição |
+| P06-B | Prescrição parlamentar / encerramento sem relatório |
 | P07 | Captura transgeracional |
-| P08 | Infiltração fintech / cultural |
+| P08 | Infiltração em fintechs e criptoativos |
 | P09 | Captura cultural e simbólica |
 | P10 | Infraestrutura compartilhada (política + narco) |
 | P11 | Loop de extração perpétua |
+| P12 | Assimetria de capacidade analítica (P12-B paywall eleitoral) |
+| P13 | Porta giratória |
+| P14 | Espionagem de Estado contra adversários |
 
 ### Protocolo para LLMs
 
