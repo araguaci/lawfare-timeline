@@ -4,7 +4,7 @@ description: "Em setembro de 2025, o Superior Tribunal de Justiça rejeita em de
 date: 2025-09-01T12:00:00.000Z
 image:
   path: "/assets/solid/handcuffs.svg"
-tags: ["impunidade", "justica", "lawfare", "p03", "p11"]
+tags: ["impunidade", "justica", "lawfare", "sem-padrao"]
 categories: impunidade
 permalink: /timeline/1512/
 id_corpus: "1512"
@@ -54,6 +54,8 @@ STJ nega indenização. Trânsito em julgado set/2025. André condenado a pagar 
 ## Análise
 
 O mecanismo de sucumbência aplicado contra vítima de erro estatal documentado cria desincentivo estrutural: qualquer inocente preso injustamente que acione o Judiciário assume o risco de pagar os honorários do Estado que o prendeu. O custo esperado do acionamento passa a ser negativo mesmo quando a prisão é comprovadamente ilegítima. Isso é P11 aplicado ao indivíduo: o loop onde o custo do erro do sistema é transferido para quem menos tem condições de absorvê-lo. Conexão com retorno-zero.html: o mesmo sistema que custa R$181,5bi/ano cobra do inocente que ousou pedir conta.
+
+*Revisão de 30/11/2026:* pela taxonomia atual (METHODOLOGY.md §7b) o P11 é o loop macroeconômico de extração e o P03 é o STF bloqueando investigação; nenhum dos dois descreve este caso, que passa a `sem-padrao`. O mecanismo (indenização negada ao inocente preso e sucumbência cobrada dele, enquanto magistrados são indenizados) foi registrado como candidato sem código: indenização assimétrica por erro judiciário (ver T-250).
 
 ## Base legal
 
