@@ -166,5 +166,5 @@ O volume — 308 entradas, mais que qualquer outra figura no corpus — por si s
 - Todas as entradas: [/categories/vazatoga/](/categories/vazatoga/), [/categories/stf/](/categories/stf/), [/categories/lawfare/](/categories/lawfare/), [/categories/crise-diplomatica/](/categories/crise-diplomatica/)
 - Dossiê irmão: [Gilmar Mendes — Os Itens Mais Graves do Dossiê](/posts/gilmar-mendes-dossie-itens-mais-graves/)
 - Dossiê irmão: [Dias Toffoli — Os Itens Mais Graves do Dossiê](/posts/dias-toffoli-dossie-itens-mais-graves/)
-- Metodologia canônica: [METHODOLOGY.md](https://github.com/araguaci/lawfare-timeline/blob/main/METHODOLOGY.md)
+- Metodologia canônica: [METHODOLOGY.md](/methodology.html)
 - Guia geral do projeto: [Como Ler o Lawfare Timeline](/posts/como-ler-o-lawfare-timeline-guia-para-o-leitor-brasileiro/)

@@ -68,7 +68,7 @@ Tem uma variação mais sutil, batizada de **P04b (both-sidesism funcional)**: e
 | P10 | Política e crime organizado compartilham a mesma infraestrutura de serviço |
 | P11 | Um ciclo econômico (juros, dívida, austeridade) se realimenta sem que ninguém precise coordenar nada |
 
-Metodologia completa em [METHODOLOGY.md](https://github.com/araguaci/lawfare-timeline/blob/main/METHODOLOGY.md), se você quiser ir fundo.
+Metodologia completa em [METHODOLOGY.md](/methodology.html), se você quiser ir fundo.
 
 ***
 
@@ -242,7 +242,7 @@ Nomear um padrão de manipulação de mídia não dá licença para inventar um 
 
 ## 📚 Fontes e referências
 
-- Metodologia completa: [METHODOLOGY.md](https://github.com/araguaci/lawfare-timeline/blob/main/METHODOLOGY.md)
+- Metodologia completa: [METHODOLOGY.md](/methodology.html)
 - Índice analítico complementar (visão X Articles): [O Sistema que Apaga](/posts/lawfare-timeline/)
 - Painel de todas as categorias: [/categories/](/categories/)
 - Repositório e dados abertos (CC0): [lawfare-timeline.vercel.app](https://lawfare-timeline.vercel.app)

@@ -124,7 +124,7 @@ A CPI do Crime Organizado aprova relatório do senador Alessandro Vieira pedindo
 
 ## 🧩 Padrões sistêmicos aplicáveis
 
-Usando a metodologia canônica do projeto ([METHODOLOGY.md](https://github.com/araguaci/lawfare-timeline/blob/main/METHODOLOGY.md)):
+Usando a metodologia canônica do projeto ([METHODOLOGY.md](/methodology.html)):
 
 - **P01 — Anulação via Defeito Processual**: anulação das provas contra Palocci por "vício ab initio"; devolução da Rejeito à 1ª instância sem condenação.
 - **P03 — Captura Judicial Emergencial**: sigilo absoluto imposto um dia após ser sorteado relator do caso Vorcaro; revogação de prisões da Rejeito contra parecer expresso da PGR.
@@ -145,5 +145,5 @@ O corpus não permite atribuir a Toffoli o mesmo volume de eventos que a Gilmar 
 - Todas as entradas: filtre por "Toffoli" em [/categories/stf/](/categories/stf/), [/categories/lawfare/](/categories/lawfare/) e [/categories/escandalos/](/categories/escandalos/)
 - Dossiê irmão: [Gilmar Mendes — Os Itens Mais Graves do Dossiê](/posts/gilmar-mendes-dossie-itens-mais-graves/)
 - Dossiê irmão: [Alexandre de Moraes — Os Itens Mais Graves do Dossiê](/posts/alexandre-de-moraes-dossie-itens-mais-graves/)
-- Metodologia canônica: [METHODOLOGY.md](https://github.com/araguaci/lawfare-timeline/blob/main/METHODOLOGY.md)
+- Metodologia canônica: [METHODOLOGY.md](/methodology.html)
 - Guia geral do projeto: [Como Ler o Lawfare Timeline](/posts/como-ler-o-lawfare-timeline-guia-para-o-leitor-brasileiro/)
