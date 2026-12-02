@@ -4,7 +4,7 @@ description: "Em 16/08/2021, o corregedor-geral da Justiça Eleitoral, ministro 
 date: 2021-08-16T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p04", "p05", "p10"]
+tags: ["bancos", "p04", "p05", "p10", "d01", "g2"]
 categories: bancos
 permalink: /posts/2021-08-16-corregedor-geral-luis-felipe-salomao-determina-suspensao-de-repasses-a-14-canais-do-youtub/
 id_corpus: "1788"

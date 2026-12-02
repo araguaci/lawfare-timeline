@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20030806_Planador
 description: 2003-08-06-São Paulo, SP-fraude licitações-corrupção
-tags: ['corrupcao', 'fraude-licitacoes', 'corrupcao', 'p05']
+tags: ["corrupcao", "fraude-licitacoes", "corrupcao", "p05", "d05", "g3"]
 ---
 
 # Operação Planador - Fraudes em licitações. - Corrupção

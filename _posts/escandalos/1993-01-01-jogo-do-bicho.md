@@ -3,7 +3,7 @@ layout: post
 title:  Jogo do Bicho
 categories: escandalos
 description: Ligações com crime organizado no RJ.
-tags: ['governo-itamar-franco', '1993', 'sem-padrao']
+tags: ["governo-itamar-franco", "1993", "sem-padrao", "d07", "g3"]
 date: 1993-01-01
 ---
 

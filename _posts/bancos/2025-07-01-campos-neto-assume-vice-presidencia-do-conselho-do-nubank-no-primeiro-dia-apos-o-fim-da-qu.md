@@ -4,7 +4,7 @@ description: "Roberto Campos Neto presidiu o Banco Central de 28/fev/2019 a 31/d
 date: 2025-07-01T12:00:00.000Z
 image:
   path: "/assets/solid/circle-exclamation.svg"
-tags: ["bancos", "p13", "p08", "ev-confirmed"]
+tags: ["bancos", "p13", "p08", "ev-confirmed", "d12", "g3"]
 categories: bancos
 permalink: /posts/2025-07-01-campos-neto-assume-vice-presidencia-do-conselho-do-nubank-no-primeiro-dia-apos-o-fim-da-qu/
 id_corpus: "1862"

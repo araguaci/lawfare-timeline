@@ -4,7 +4,7 @@ title: "CPFL Energia (grupo State Grid) vence leilão de privatização da CEEE-
 description: "Em leilão na B3 (16/jul/2021), a CPFL Energia — controlada pelo grupo estatal chinês State Grid — arremata o controle da Companhia Estadual de Transmissão de Energia Elétrica (CEEE-T/RS) por R$ 2,67 b..."
 date: 2021-07-16
 image: /assets/img/dragao-onca.webp
-tags: ["dragao-onca", "2021", "p10", "rio-grande-do-sul", "state-grid"]
+tags: ["dragao-onca", "2021", "p10", "rio-grande-do-sul", "state-grid", "d02", "g3"]
 categories: dragao-onca
 timeline_id: 1763
 status: confirmado

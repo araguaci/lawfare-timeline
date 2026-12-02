@@ -4,7 +4,7 @@ title:  Soltura De Clovis Ruiz Ribeiro
 categories: impunidade
 article_id: 20200623
 description: 2020-06-23-Brasil-Trafico de Drogas-Quadrilha Internacional
-tags: ['bolivia', 'foragido', 'p01', 'p03']
+tags: ["bolivia", "foragido", "p01", "p03", "d07", "g3"]
 ---
 
 # Soltura De Clovis Ruiz Ribeiro - Traficante Clovis Ruiz Ribeiro, condenado por tráfico, solto por Marco Aurélio. - Liminar Para Soltura

@@ -87,7 +87,7 @@
       box.appendChild(el("h2", "fs-5 mb-2", info.nome));
       box.appendChild(el("p", "mb-1", info.descricao));
       const more = el("a", "small", "Definição completa na metodologia");
-      more.href = "/METHODOLOGY.md";
+      more.href = "/methodology.html";
       box.appendChild(more);
       root.appendChild(box);
     }

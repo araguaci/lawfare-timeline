@@ -4,7 +4,7 @@ description: "Luiz Phillipi Machado de Moraes Mourão, preso em 4 de março de 2
 date: 2026-03-04T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "p02"]
+tags: ["justica", "p02", "d08", "d07", "g3"]
 categories: justica
 permalink: /posts/2026-03-04-luiz-phillipi-mourao-sicario-tenta-suicidio-horas-apos-prisao-sob-custodia-da-pf-em-belo-h/
 id_corpus: "1915"

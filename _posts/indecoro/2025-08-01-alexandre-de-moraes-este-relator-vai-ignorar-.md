@@ -3,7 +3,7 @@ layout: post
 title: Alexandre de Moraes - Este relator vai ignorar as sanções que lhe foram aplicadas....
 categories: indecoro
 description: Frase dita por Alexandre de Moraes em Abertura das sessões plenárias do STF
-tags: ['indecoro', 'indecoro', 'polêmica', 'sem-padrao']
+tags: ["indecoro", "indecoro", "polêmica", "sem-padrao", "d12", "g4"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/ban.svg"

@@ -3,7 +3,7 @@ layout: post
 title: Lula - Pelotas é uma cidade polo, né? Exportadora de viado....
 categories: indecoro
 description: Frase dita por lula em Vídeo (Pelotas/RS)
-tags: ['indecoro', 'lula', 'lula', 'homofobia', 'sem-padrao']
+tags: ["indecoro", "lula", "lula", "homofobia", "sem-padrao", "d12", "g4"]
 faicon: fas fa-city
 gravidade: alta
 cor: red

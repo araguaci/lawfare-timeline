@@ -3,7 +3,7 @@ layout: post
 title:  Instaura inquérito para investigar Bolsonaro por incitação aos atos de 8/1
 categories: dossie
 description: Ação em 2023/01/12 com violações, envolvidos, fontes e gravidade alta
-tags: ['liberdade-de-expressao', 'devido-processo-legal', 'presuncao-de-inocencia', 'alexandre-de-moraes', 'jair-bolsonaro', 'gravidade-alta', 'sem-padrao']
+tags: ["liberdade-de-expressao", "devido-processo-legal", "presuncao-de-inocencia", "alexandre-de-moraes", "jair-bolsonaro", "gravidade-alta", "sem-padrao", "d08", "g3"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

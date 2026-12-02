@@ -4,7 +4,7 @@ description: "A Corregedoria-Geral de Justiça do CNJ, sob o corregedor Mauro Ca
 date: 2026-08-08T12:00:00.000Z
 image:
   path: "/assets/solid/gift.svg"
-tags: ["penduricalhos", "p05", "p11"]
+tags: ["penduricalhos", "p05", "p11", "d06", "g2"]
 categories: penduricalhos
 permalink: /posts/2026-08-08-corregedoria-do-cnj-envia-ao-stf-primeira-leva-de-penduricalhos-retroativos-r-11-bi-a-782-/
 id_corpus: "1842"

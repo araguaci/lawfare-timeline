@@ -3,7 +3,7 @@ layout: post
 title: Alexandre de Moraes - Estamos vendo diversas condutas dolosas e recorrentes de uma verdadeira organização criminosa que, nunca vista antes na história do País, age de maneira covarde e traiçoeira para submeter este Supremo
 categories: indecoro
 description: Frase dita por Alexandre de Moraes em Sessão do STF
-tags: ['indecoro', 'indecoro', 'polêmica', 'organização criminosa', 'sem-padrao']
+tags: ["indecoro", "indecoro", "polêmica", "organização criminosa", "sem-padrao", "d08", "d12", "g3"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/exclamation-triangle.svg"

@@ -4,7 +4,7 @@ title:  Impunidade Na Sociedade Brasileira
 categories: impunidade
 article_id: 20101101
 description: 2010-11-01-Brasil-Homicídio-Roubo
-tags: ['impunidade', 'violencia', 'sem-padrao']
+tags: ["impunidade", "violencia", "sem-padrao", "d07", "g0"]
 ---
 
 # Impunidade Na Sociedade Brasileira - Estudos sobre impunidade para crimes violentos. - Impunidade

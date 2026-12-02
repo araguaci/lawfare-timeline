@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20130915_ConchaBranca
 description: 2013-09-15-Rio de Janeiro, RJ-fraude combustível-evasão fiscal
-tags: ['fraude', 'fraude-combustivel', 'evasao-fiscal', 'sem-padrao']
+tags: ["fraude", "fraude-combustivel", "evasao-fiscal", "sem-padrao", "d05", "g3"]
 ---
 
 # Operação Concha Branca - Fraudes em combustível. - Fraude

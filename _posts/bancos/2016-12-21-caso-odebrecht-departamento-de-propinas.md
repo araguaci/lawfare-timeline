@@ -5,7 +5,7 @@ title: Caso Odebrecht - Departamento de Propinas
 categories: bancos
 description: > 
   Uso de bancos suíços e offshores para pagamento de propinas.
-tags: ['corrupcao-financeira', 'financeiro', 'nacional', 'p10']
+tags: ["corrupcao-financeira", "financeiro", "nacional", "p10", "d05", "d11", "g1"]
 ---
 
 # Caso Odebrecht - Departamento de Propinas

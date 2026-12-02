@@ -3,7 +3,7 @@ layout: post
 title:  Operação Águas Profundas
 categories: escandalos
 description: Caso Petrobras.
-tags: ['governo-lula', '2008', 'p05']
+tags: ["governo-lula", "2008", "p05", "d05", "g2"]
 date: 2008-01-01
 ---
 

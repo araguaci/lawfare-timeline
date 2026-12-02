@@ -4,7 +4,7 @@ title:  Crime Organizado No Brasil
 categories: impunidade
 article_id: 20040501
 description: 2004-05-01-Brasil-Crime Organizado-Facções
-tags: ['berco-criminalidade', 'historiadores', 'sem-padrao']
+tags: ["berco-criminalidade", "historiadores", "sem-padrao", "d07", "g0"]
 ---
 
 # Crime Organizado No Brasil - Criminalidade organizada no Brasil. - Expansão Sem Punição

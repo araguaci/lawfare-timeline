@@ -4,7 +4,7 @@ title:  Judiciário Gasta Com Viagens De Luxo
 categories: extravagancia
 article_id: 20090101
 description: 2009-01-01-Brasília, DF-judiciario-viagens
-tags: ['extravagancia', 'viagens-luxo', 'gastos', 'sem-padrao']
+tags: ["extravagancia", "viagens-luxo", "gastos", "sem-padrao", "d06", "g3"]
 ---
 
 # Judiciário Gasta Com Viagens De Luxo - Viagens por R$ 10 milhões. - Gastos Extravagantes

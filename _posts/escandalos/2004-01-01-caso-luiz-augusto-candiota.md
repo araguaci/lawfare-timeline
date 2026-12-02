@@ -3,7 +3,7 @@ layout: post
 title:  Caso Luiz Augusto Candiota
 categories: escandalos
 description: Movimentações suspeitas.
-tags: ['governo-lula', '2004', 'sem-padrao']
+tags: ["governo-lula", "2004", "sem-padrao", "d05", "g3"]
 date: 2004-01-01
 ---
 

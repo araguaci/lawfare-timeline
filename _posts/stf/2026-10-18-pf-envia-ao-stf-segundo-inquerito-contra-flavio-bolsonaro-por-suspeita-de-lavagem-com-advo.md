@@ -4,7 +4,7 @@ description: "A Polícia Federal remeteu ao STF novo inquérito contra o senador
 date: 2026-10-18T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p10"]
+tags: ["stf", "p10", "d08", "g4"]
 categories: stf
 permalink: /posts/2026-10-18-pf-envia-ao-stf-segundo-inquerito-contra-flavio-bolsonaro-por-suspeita-de-lavagem-com-advo/
 id_corpus: "2032"

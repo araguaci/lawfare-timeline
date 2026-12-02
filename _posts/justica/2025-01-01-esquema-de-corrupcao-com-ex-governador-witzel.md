@@ -5,7 +5,7 @@ categories: justica
 image:
   path: "/assets/solid/balance-scale-left.svg"
 description: Condenação por corrupção no Poder Judiciário durante gestão de Wilson Witzel✧  envolvendo venda de decisões.Desembargadores do TJ-RJ✧  ex-governador Wilson Witzel.
-tags: ['judiciario', 'rj', 'sem-padrao']
+tags: ["judiciario", "rj", "sem-padrao", "d05", "g2"]
 ---
 
 # Condenação por corrupção no Poder Judiciário durante gestão de Wilson Witzel, envolvendo venda de decisões.

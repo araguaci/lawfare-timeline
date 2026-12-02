@@ -4,7 +4,7 @@ description: "Na noite de 30/07/2026, integrantes do Terceiro Comando Puro (TCP)
 date: 2026-07-30T12:00:00.000Z
 image:
   path: "/assets/solid/bullseye.svg"
-tags: ["operacoes", "drones", "terceiro-comando-puro", "guerra-de-faccoes", "sem-padrao"]
+tags: ["operacoes", "drones", "terceiro-comando-puro", "guerra-de-faccoes", "sem-padrao", "d07", "g3"]
 categories: operacoes
 permalink: /posts/2026-07-30-tcp-ataca-reduto-do-comando-vermelho-no-complexo-da-penha-com-drone-granada-explosivo-atin/
 id_corpus: "1802"

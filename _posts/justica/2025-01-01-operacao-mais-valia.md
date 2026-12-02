@@ -5,7 +5,7 @@ categories: justica
 image:
   path: "/assets/solid/balance-scale-left.svg"
 description: STJ condena desembargadores do Rio por esquema com ex-governador Wilson Witzel.DesembargadoresWilson Witzel
-tags: ['judiciario', 'rio-de-janeiro', 'sem-padrao']
+tags: ["judiciario", "rio-de-janeiro", "sem-padrao", "d03", "g2"]
 ---
 
 # STJ condena desembargadores do Rio por esquema com ex-governador Wilson Witzel.

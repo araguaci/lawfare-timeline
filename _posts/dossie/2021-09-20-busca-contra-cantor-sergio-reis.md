@@ -3,7 +3,7 @@ layout: post
 title:  Busca contra cantor Sérgio Reis
 categories: dossie
 description: Ação em 2021/09/20 com violações, envolvidos, fontes e gravidade alta
-tags: ['liberdade-de-expressao', 'domicilio-violado', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'sergio-reis', 'gravidade-alta', 'p03']
+tags: ["liberdade-de-expressao", "domicilio-violado", "devido-processo-legal", "proporcionalidade", "alexandre-de-moraes", "sergio-reis", "gravidade-alta", "p03", "d08", "g3"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

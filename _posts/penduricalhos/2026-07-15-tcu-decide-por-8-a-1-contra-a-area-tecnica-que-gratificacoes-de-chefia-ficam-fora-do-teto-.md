@@ -4,7 +4,7 @@ description: "Em 15/07/2026, a pedido do Sindilegis, o plenário do TCU decidiu 
 date: 2026-07-15T12:00:00.000Z
 image:
   path: "/assets/solid/circle-exclamation.svg"
-tags: ["penduricalhos", "p05", "p11"]
+tags: ["penduricalhos", "p05", "p11", "d06", "g2"]
 categories: penduricalhos
 permalink: /posts/2026-07-15-tcu-decide-por-8-a-1-contra-a-area-tecnica-que-gratificacoes-de-chefia-ficam-fora-do-teto-/
 id_corpus: "2055"

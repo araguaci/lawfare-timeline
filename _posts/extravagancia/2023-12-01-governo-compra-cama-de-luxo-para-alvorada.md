@@ -4,7 +4,7 @@ title:  Governo Compra Cama De Luxo Para Alvorada
 categories: extravagancia
 article_id: 20231201
 description: 2023-12-01-Brasília, DF-executivo-mobilia
-tags: ['extravagancia', 'camas-luxo', 'moveis', 'sem-padrao']
+tags: ["extravagancia", "camas-luxo", "moveis", "sem-padrao", "d06", "g3"]
 ---
 
 # Governo Compra Cama De Luxo Para Alvorada - Cama king size de R$ 42 mil. - Gastos Extravagantes

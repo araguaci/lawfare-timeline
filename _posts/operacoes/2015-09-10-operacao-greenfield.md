@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20150910_Greenfield
 description: 2015-09-10-Brasília, DF-fraude fundos pensão-corrupção
-tags: ['corrupcao', 'fraude-fundos-pensao', 'corrupcao', 'p05']
+tags: ["corrupcao", "fraude-fundos-pensao", "corrupcao", "p05", "d05", "g2"]
 ---
 
 # Operação Greenfield - Fraudes em fundos de pensão estatais. - Corrupção

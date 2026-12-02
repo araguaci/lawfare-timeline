@@ -4,7 +4,7 @@ description: "Em 31/10/2022 — um dia após o segundo turno das eleições — 
 date: 2022-10-31T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "p04", "p10"]
+tags: ["escandalos", "p04", "p10", "d01", "g3"]
 categories: escandalos
 permalink: /posts/2022-10-31-tse-bloqueia-perfil-do-grupo-b-38coronel-koury-um-dia-apos-o-2-turno/
 id_corpus: "1785"

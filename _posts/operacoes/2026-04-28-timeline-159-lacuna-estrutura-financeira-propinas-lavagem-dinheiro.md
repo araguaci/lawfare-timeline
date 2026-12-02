@@ -4,7 +4,7 @@ description: "As propinas recebidas pelos 25 servidores afastados são estimadas
 date: 2026-04-28T12:00:00.000Z
 image:
   path: "/assets/solid/money-bill-transfer.svg"
-tags: ['operacoes', 'mare-liberum', 'lavagem-dinheiro', 'estrutura-financeira', 'fundos', 'lacuna', 'sem-padrao']
+tags: ["operacoes", "mare-liberum", "lavagem-dinheiro", "estrutura-financeira", "fundos", "lacuna", "sem-padrao", "d00", "g0"]
 categories: operacoes
 timeline_id: 159
 source_data: lawfare-mare-liberum-timeline.json

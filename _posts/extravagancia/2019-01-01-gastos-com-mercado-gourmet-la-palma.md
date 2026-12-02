@@ -4,7 +4,7 @@ title:  Gastos Com Mercado Gourmet La Palma
 categories: extravagancia
 article_id: 20190101
 description: 2019-01-01-Brasília, DF-executivo-alimentacao
-tags: ['extravagancia', 'gourmet', 'cartao-corporativo', 'sem-padrao']
+tags: ["extravagancia", "gourmet", "cartao-corporativo", "sem-padrao", "d06", "g3"]
 ---
 
 # Gastos Com Mercado Gourmet La Palma - R$ 680 mil em mercado gourmet durante Bolsonaro. - Gastos Extravagantes

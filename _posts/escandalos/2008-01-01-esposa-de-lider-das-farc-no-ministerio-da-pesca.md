@@ -3,7 +3,7 @@ layout: post
 title:  Esposa de líder das FARC no Ministério da Pesca
 categories: escandalos
 description: Emprego para familiar de guerrilheiro.
-tags: ['governo-lula', '2008', 'sem-padrao']
+tags: ["governo-lula", "2008", "sem-padrao", "d02", "g4"]
 date: 2008-01-01
 ---
 

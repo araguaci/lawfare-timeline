@@ -4,7 +4,7 @@ title: "Povo Waimiri Atroari denuncia contaminação do rio Alalaú por mercúri
 description: "Representantes do povo Waimiri Atroari (Kinja) denunciam sinais de contaminação no rio Alalaú, em Presidente Figueiredo (AM), na fronteira com Roraima: odor fétido, espuma, peixes mortos e casos de cr..."
 date: 2025-09-29
 image: /assets/img/dragao-onca-amazonas.webp
-tags: ["mecanismo_sistemico", "2025", "amazonas", "sem-padrao"]
+tags: ["mecanismo_sistemico", "2025", "amazonas", "sem-padrao", "d02", "g3"]
 categories: dragao-onca
 timeline_id: 1670
 status: confirmado

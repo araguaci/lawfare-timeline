@@ -3,7 +3,7 @@ layout: post
 title:  Operação Confraria
 categories: escandalos
 description: Corrupção no PI.
-tags: ['governo-lula', '2007', 'sem-padrao']
+tags: ["governo-lula", "2007", "sem-padrao", "d05", "g3"]
 date: 2007-01-01
 ---
 

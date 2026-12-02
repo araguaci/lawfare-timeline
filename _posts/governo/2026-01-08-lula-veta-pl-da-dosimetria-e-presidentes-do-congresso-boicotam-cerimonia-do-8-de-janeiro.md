@@ -4,7 +4,7 @@ description: "Lula veta integralmente o PL da Dosimetria durante cerimônia alus
 date: 2026-01-08T00:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['governo-lula', 'congresso', 'lawfare', 'stf', 'gravidade-media', 'proporcionalidade', 'sem-padrao']
+tags: ["governo-lula", "congresso", "lawfare", "stf", "gravidade-media", "proporcionalidade", "sem-padrao", "d08", "g3"]
 categories: governo
 ---
 

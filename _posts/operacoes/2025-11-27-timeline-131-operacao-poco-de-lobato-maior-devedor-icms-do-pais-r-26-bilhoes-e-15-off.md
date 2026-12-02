@@ -4,7 +4,7 @@ description: "Receita Federal e PGFN deflagram a Operação Poço de Lobato cont
 date: 2025-11-27T12:00:00.000Z
 image:
   path: "/assets/solid/shield-halved.svg"
-tags: ['operacoes', 'operacao-policial', 'sonegação-fiscal', 'grupo-refit', 'houston', 'offshores-eua', 'sonegacao', 'poco-de-lobato', 'p10']
+tags: ["operacoes", "operacao-policial", "sonegação-fiscal", "grupo-refit", "houston", "offshores-eua", "sonegacao", "poco-de-lobato", "p10", "d05", "d07", "g2"]
 categories: operacoes
 timeline_id: 131
 source_data: lawfare-timeline-124-145.json

@@ -3,7 +3,7 @@ layout: post
 title:  Lei de Responsabilidade Fiscal
 categories: escandalos
 description: Recuos no cumprimento.
-tags: ['governo-lula', '2003', 'sem-padrao']
+tags: ["governo-lula", "2003", "sem-padrao", "d11", "g2"]
 date: 2003-01-01
 ---
 

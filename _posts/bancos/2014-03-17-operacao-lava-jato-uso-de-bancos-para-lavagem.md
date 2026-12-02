@@ -5,7 +5,7 @@ title: Operação Lava Jato - Uso de bancos para lavagem
 categories: bancos
 description: > 
   Bancos usados para lavagem de dinheiro em propinas da Petrobras, envolvendo contas no exterior.
-tags: ['corrupcao-financeira', 'financeiro', 'nacional', 'p10']
+tags: ["corrupcao-financeira", "financeiro", "nacional", "p10", "d05", "g2"]
 ---
 
 # Operação Lava Jato - Uso de bancos para lavagem

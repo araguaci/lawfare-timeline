@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Desvalorização do Real
 categories: escandalos
 description: Especulação cambial.
-tags: ['governo-fhc', '1999', 'sem-padrao']
+tags: ["governo-fhc", "1999", "sem-padrao", "d05", "g2"]
 date: 1999-01-01
 ---
 

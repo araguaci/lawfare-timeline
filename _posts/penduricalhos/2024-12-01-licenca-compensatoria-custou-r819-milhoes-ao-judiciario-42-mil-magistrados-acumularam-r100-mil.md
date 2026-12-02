@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Brazil-penduricalho-licenca
-tags: ['magistrado', 'brasil', 'p05', 'p11']
+tags: ["magistrado", "brasil", "p05", "p11", "d06", "g2"]
 ---
 
 # Licença-Compensatória Custou R$819 Milhões Ao Judiciário - 4,2 mil magistrados acumularam >R$100 mil - Concessão de Penduricalho

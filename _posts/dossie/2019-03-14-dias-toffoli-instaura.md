@@ -3,7 +3,7 @@ layout: post
 title:  Dias Toffoli instaura, por meio de Portaria nº 69 do Gabinete da Presidência do STF, o Inquérito das Fake News e designa Alexandre de Moraes como seu condutor
 categories: dossie
 description: Ação em 2019/03/14 com violações, envolvidos, fontes e gravidade media
-tags: ['juiz-natural', 'imparcialidade', 'devido-processo-legal', 'separacao-dos-poderes', 'sistema-acusatorio', 'proibicao-de-tribunal-de-excecao', 'dias-toffoli', 'alexandre-de-moraes', 'stf', 'gravidade-media', 'p03', 'p02']
+tags: ["juiz-natural", "imparcialidade", "devido-processo-legal", "separacao-dos-poderes", "sistema-acusatorio", "proibicao-de-tribunal-de-excecao", "dias-toffoli", "alexandre-de-moraes", "stf", "gravidade-media", "p03", "p02", "d04", "d08", "g1"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 ---

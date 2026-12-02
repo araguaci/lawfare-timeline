@@ -4,7 +4,7 @@ title:  Soltura De Valter Lima Nascimento
 categories: impunidade
 article_id: 20230101
 description: 2023-01-01-São Paulo, SP-PCC-Trafico de Drogas
-tags: ['fornecedor-drogas', 'reincidente', 'sem-padrao']
+tags: ["fornecedor-drogas", "reincidente", "sem-padrao", "d07", "g3"]
 ---
 
 # Soltura De Valter Lima Nascimento - Principal fornecedor de drogas para o PCC solto por habeas corpus no STF. - Habeas Corpus

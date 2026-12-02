@@ -4,7 +4,7 @@ description: "Advogado e jornalista Paulo Faria (@drpaulofaria22) publica análi
 date: 2026-04-11T12:00:00.000Z
 image:
   path: "/assets/solid/file-shield.svg"
-tags: ['captura OAB', 'porta giratória', 'monetização de capital simbólico', 'Polvorcaro', 'análise interna advocacia', 'sem-padrao']
+tags: ["captura OAB", "porta giratória", "monetização de capital simbólico", "Polvorcaro", "análise interna advocacia", "sem-padrao", "d00", "g0"]
 categories: dossie
 ---
 

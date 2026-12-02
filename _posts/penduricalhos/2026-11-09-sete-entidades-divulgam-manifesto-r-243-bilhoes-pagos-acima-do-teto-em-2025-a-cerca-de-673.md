@@ -4,7 +4,7 @@ description: "Em 09/11/2026, Instituto República, Fiquem Sabendo, Livres, CLP, 
 date: 2026-11-09T12:00:00.000Z
 image:
   path: "/assets/solid/circle-exclamation.svg"
-tags: ["penduricalhos", "p11", "p05"]
+tags: ["penduricalhos", "p11", "p05", "d06", "g2"]
 categories: penduricalhos
 permalink: /posts/2026-11-09-sete-entidades-divulgam-manifesto-r-243-bilhoes-pagos-acima-do-teto-em-2025-a-cerca-de-673/
 id_corpus: "2058"

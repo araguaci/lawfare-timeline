@@ -4,7 +4,7 @@ description: "A Zurich Airport venceu em 19/05/2023, na B3, a relicitação do A
 date: 2023-05-19T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p05", "p11"]
+tags: ["bancos", "p05", "p11", "d02", "g4"]
 categories: bancos
 permalink: /posts/2023-05-19-zurich-airport-com-o-cantao-de-zurique-como-acionista-de-referencia-3333-1-acao-vence-a-pr/
 id_corpus: "1982"

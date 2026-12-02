@@ -4,7 +4,7 @@ description: "Em 18/06/2024, o banqueiro Daniel Vorcaro (Banco Master) determino
 date: 2024-06-18T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p05", "p10"]
+tags: ["bancos", "p05", "p10", "d12", "g3"]
 categories: bancos
 permalink: /posts/2024-06-18-forum-juridico-de-lisboa-de-gilmar-mendes-gilmarpalooza-e-cenario-de-hospedagem-de-luxo-pa/
 id_corpus: "1972"

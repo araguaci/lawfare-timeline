@@ -4,7 +4,7 @@ description: "Representante da Anatel (Superintendente de Fiscalização substit
 date: 2025-06-01T12:00:00.000Z
 image:
   path: "/assets/solid/weight-scale.svg"
-tags: ["lawfare", "anatel", "ministerio-fazenda", "bloqueio-internet", "controle", "accountability", "apostas", "sem-padrao"]
+tags: ["lawfare", "anatel", "ministerio-fazenda", "bloqueio-internet", "controle", "accountability", "apostas", "sem-padrao", "d01", "g2"]
 categories: lawfare
 permalink: /posts/2025-06-01-anatel-confirma-nao-avalia-nem-monitora-dominios-bloqueados-por-convenio-com-ministerio-da/
 id_corpus: "1593"

@@ -4,7 +4,7 @@ title: "OAB-DF publica análise técnica sobre a Lei Geral do Licenciamento Ambi
 description: "A seccional da OAB no Distrito Federal publica análise técnica sobre a Lei 15.190/2025, com foco predominante em seus impactos e perspectivas para o agronegócio, argumentando que os vetos presidenciai..."
 date: 2025-09-01
 image: /assets/img/dragao-onca-braco-juridico.webp
-tags: ["analise_editorial", "2025", "brasil-federal", "sem-padrao"]
+tags: ["analise_editorial", "2025", "brasil-federal", "sem-padrao", "d00", "g0"]
 categories: dragao-onca
 timeline_id: 1698
 status: documentado

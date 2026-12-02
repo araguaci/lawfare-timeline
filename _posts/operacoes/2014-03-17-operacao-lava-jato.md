@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20140317_LavaJato
 description: 2014-03-17-Curitiba, PR-corrupção-propina
-tags: ['corrupcao', 'corrupcao', 'propina', 'p01', 'p05']
+tags: ["corrupcao", "corrupcao", "propina", "p01", "p05", "d05", "d08", "g1"]
 ---
 
 # Operação Lava Jato - Corrupção na Petrobras e construtoras. - Corrupção

@@ -4,7 +4,7 @@ description: "Reportagens de 29/11/2026 informam que o STF julgará no plenário
 date: 2026-11-29T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03", "p05"]
+tags: ["stf", "p03", "p05", "d08", "g0"]
 categories: stf
 permalink: /posts/2026-11-29-stf-pauta-a-lei-da-dosimetria-lei-154022026-no-plenario-virtual-de-4-a-1512-norma-pode-red/
 id_corpus: "2049"

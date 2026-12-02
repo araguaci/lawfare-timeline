@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "STJ aceita denúncia contra desembargadora do TJ-BA e seus filhos por envolvimento em esquema de venda de sentenças."
 faicon: gavel
-tags: ['venda-de-sentencas', 'corrupcao-judicial', 'grilagem-de-terras', 'organizacao-criminosa', 'lavagem-de-dinheiro', 'ba', 'stj', 'gravidade-alta', 'judiciario', 'sem-padrao']
+tags: ["venda-de-sentencas", "corrupcao-judicial", "grilagem-de-terras", "organizacao-criminosa", "lavagem-de-dinheiro", "ba", "stj", "gravidade-alta", "judiciario", "sem-padrao", "d03", "g2"]
 image:
   path: "/assets/solid/gavel.svg"
 ---

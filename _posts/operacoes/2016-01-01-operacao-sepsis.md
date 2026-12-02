@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20160101_Sepsis
 description: 2016-01-01-Brasília, DF-fraude fundos-corrupção
-tags: ['corrupcao', 'fraude-fundos', 'corrupcao', 'p05']
+tags: ["corrupcao", "fraude-fundos", "corrupcao", "p05", "d05", "g2"]
 ---
 
 # Operação Sépsis - Fraudes em fundos de pensão. - Corrupção

@@ -3,7 +3,7 @@ layout: post
 title:  CPI da Crise Aérea
 categories: escandalos
 description: Investigação da crise aéreo.
-tags: ['governo-lula', '2007', 'sem-padrao']
+tags: ["governo-lula", "2007", "sem-padrao", "d00", "g0"]
 date: 2007-01-01
 ---
 

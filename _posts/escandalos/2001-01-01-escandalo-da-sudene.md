@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Sudene
 categories: escandalos
 description: Fraudes no Nordeste.
-tags: ['governo-fhc', '2001', 'p05']
+tags: ["governo-fhc", "2001", "p05", "d05", "g2"]
 date: 2001-01-01
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title: Lula - não houve golpe de Estado no Brasil no 8 de Janeiro porque o ex-presidente Jair Bolsonaro (PL) foi um ‘covardão’....
 categories: indecoro
 description: Frase dita por lula em Reunião ministerial
-tags: ['indecoro', 'lula', 'lula', 'crítica política', 'golpe', 'sem-padrao']
+tags: ["indecoro", "lula", "lula", "crítica política", "golpe", "sem-padrao", "d12", "g4"]
 faicon: fas fa-gavel
 gravidade: media
 cor: orange

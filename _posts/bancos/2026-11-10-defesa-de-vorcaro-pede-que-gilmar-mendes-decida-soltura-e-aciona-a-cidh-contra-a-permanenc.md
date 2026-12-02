@@ -4,7 +4,7 @@ description: "Em 10/11/2026, a defesa de Daniel Vorcaro, preso preventivamente d
 date: 2026-11-10T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p02", "p06"]
+tags: ["bancos", "p02", "p06", "d05", "g0"]
 categories: bancos
 permalink: /posts/2026-11-10-defesa-de-vorcaro-pede-que-gilmar-mendes-decida-soltura-e-aciona-a-cidh-contra-a-permanenc/
 id_corpus: "2044"

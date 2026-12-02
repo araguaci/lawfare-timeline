@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo de Corrupção dos Ministros no Governo Lula
 categories: escandalos
 description: Múltiplos casos.
-tags: ['governo-lula', '2003-2010', 'sem-padrao']
+tags: ["governo-lula", "2003-2010", "sem-padrao", "d05", "g2"]
 date: 2003-01-01
 ---
 

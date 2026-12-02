@@ -3,7 +3,7 @@ layout: post
 title:  Multa de R$23 milhões a caminhoneiros
 categories: dossie
 description: Ação em 2022/11/07 com violações, envolvidos, fontes e gravidade media
-tags: ['direito-a-propriedade', 'devido-processo-legal', 'proporcionalidade', 'liberdade-de-associacao', 'alexandre-de-moraes', 'caminhoneiros', 'gravidade-media', 'p03', 'p05']
+tags: ["direito-a-propriedade", "devido-processo-legal", "proporcionalidade", "liberdade-de-associacao", "alexandre-de-moraes", "caminhoneiros", "gravidade-media", "p03", "p05", "d08", "g2"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

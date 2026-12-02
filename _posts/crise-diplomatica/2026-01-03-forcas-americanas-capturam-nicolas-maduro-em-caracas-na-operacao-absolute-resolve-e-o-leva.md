@@ -4,7 +4,7 @@ description: "Em 03/01/2026, forças especiais dos EUA, com apoio de mais de 150
 date: 2026-01-03T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "sem-padrao"]
+tags: ["crise-diplomatica", "sem-padrao", "d00", "g0"]
 categories: crise-diplomatica
 permalink: /posts/2026-01-03-forcas-americanas-capturam-nicolas-maduro-em-caracas-na-operacao-absolute-resolve-e-o-leva/
 id_corpus: "2062"

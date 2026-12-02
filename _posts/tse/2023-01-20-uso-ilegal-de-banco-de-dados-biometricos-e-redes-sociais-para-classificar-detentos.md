@@ -3,7 +3,7 @@ layout: post
 title:  Uso ilegal de banco de dados biométricos e redes sociais para classificar detentos
 categories: tse
 description: Equipe do TSE utilizou dados biométricos, redes sociais e sistemas para classificar pessoas como 'positivas' ou 'negativas', baseando detenções em postagens e opiniões políticas sem avaliação jurídica adequada.
-tags: ['tse', 'tse', 'brasil-diversos-locais', 'p03', 'p10']
+tags: ["tse", "tse", "brasil-diversos-locais", "p03", "p10", "d09", "g2"]
 ---
 
 # Uso ilegal de banco de dados biométricos e redes sociais para classificar detentos

@@ -4,7 +4,7 @@ description: "O banqueiro Daniel Vorcaro (Banco Master) organizou festa privada 
 date: 2023-10-31T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p05", "p10"]
+tags: ["bancos", "p05", "p10", "d12", "g4"]
 categories: bancos
 permalink: /posts/2023-10-31-vorcaro-organiza-festa-privada-no-madame-sata-sp-com-120-mulheres-para-20-homens-mensagens/
 id_corpus: "1941"

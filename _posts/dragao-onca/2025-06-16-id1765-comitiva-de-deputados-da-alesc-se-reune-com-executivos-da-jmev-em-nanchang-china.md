@@ -4,7 +4,7 @@ title: "Comitiva de deputados da Alesc se reúne com executivos da JMEV em Nanch
 description: "Comitiva de quatro deputados estaduais da Assembleia Legislativa de Santa Catarina (Fernando Krelling/MDB, Mauro De Nadal/MDB, Fabiano da Luz/PT, Rodrigo Minotto/PDT) se reúne com executivos da JMEV e..."
 date: 2025-06-16
 image: /assets/img/dragao-onca.webp
-tags: ["dragao-onca", "2025", "santa-catarina", "governador-negociador", "sem-padrao"]
+tags: ["dragao-onca", "2025", "santa-catarina", "governador-negociador", "sem-padrao", "d02", "g3"]
 categories: dragao-onca
 timeline_id: 1765
 status: confirmado

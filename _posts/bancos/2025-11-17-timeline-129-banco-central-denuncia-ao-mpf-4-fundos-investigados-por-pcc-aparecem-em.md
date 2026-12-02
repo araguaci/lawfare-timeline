@@ -4,7 +4,7 @@ description: "O Banco Central envia denúncia formal ao Ministério Público Fed
 date: 2025-11-17T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ['bancos', 'ato-institucional', 'denúncia-regulatória', 'banco-master', 'reag', 'pcc', 'fundos-investimento', 'banco-central', 'compliance-zero', 'p08', 'p10']
+tags: ["bancos", "ato-institucional", "denúncia-regulatória", "banco-master", "reag", "pcc", "fundos-investimento", "banco-central", "compliance-zero", "p08", "p10", "d07", "d05", "g2"]
 categories: bancos
 timeline_id: 129
 source_data: lawfare-timeline-124-145.json

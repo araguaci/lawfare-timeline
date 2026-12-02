@@ -4,7 +4,7 @@ title:  O Triunfo Dos Bandidos
 categories: impunidade
 article_id: 20210601
 description: 2021-06-01-Brasil-Corrupção-Lava Jato
-tags: ['impunidade', 'devolucao-dinheiro', 'sem-padrao']
+tags: ["impunidade", "devolucao-dinheiro", "sem-padrao", "d07", "g0"]
 ---
 
 # O Triunfo Dos Bandidos - Com os presos da Lava Jato fora da cadeia e a aprovação na Câmara da Lei da Impunidade, o Brasil recua 20 casas na luta contra a corrupção. - Aprovação Lei Da Impunidade

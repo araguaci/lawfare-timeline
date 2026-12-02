@@ -4,7 +4,7 @@ description: "Allan dos Santos teve dois perfis bloqueados em 11/02/2022 e, post
 date: 2022-11-20T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "p04", "p10"]
+tags: ["escandalos", "p04", "p10", "d01", "g3"]
 categories: escandalos
 permalink: /posts/2022-11-20-allan-dos-santos-tem-perfis-bloqueados-remocao-de-reportagem-da-folha-e-revertida-pelo-pro/
 id_corpus: "1787"

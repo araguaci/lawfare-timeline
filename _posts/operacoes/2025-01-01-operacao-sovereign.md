@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20250101_Sovereign
 description: 2025-01-01-São Paulo, SP-cibercrime-internacional
-tags: ['cibercrime', 'cibercrime', 'internacional', 'sem-padrao']
+tags: ["cibercrime", "cibercrime", "internacional", "sem-padrao", "d00", "g4"]
 ---
 
 # Operação Sovereign - Combate a crimes cibernéticos internacionais. - Cibercrime

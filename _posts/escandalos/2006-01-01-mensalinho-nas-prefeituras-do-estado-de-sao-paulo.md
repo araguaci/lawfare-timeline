@@ -3,7 +3,7 @@ layout: post
 title:  Mensalinho nas Prefeituras do Estado de São Paulo
 categories: escandalos
 description: Esquemas locais.
-tags: ['governo-lula', '2006', 'sem-padrao']
+tags: ["governo-lula", "2006", "sem-padrao", "d05", "g3"]
 date: 2006-01-01
 ---
 

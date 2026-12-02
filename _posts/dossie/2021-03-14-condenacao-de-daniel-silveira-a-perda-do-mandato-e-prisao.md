@@ -3,7 +3,7 @@ layout: post
 title:  Moraes converte em domiciliar a prisão de Daniel Silveira
 categories: dossie
 description: Ação em 2021/03/14 com violações, envolvidos, fontes e gravidade media
-tags: ['prerrogativas-parlamentares', 'liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'daniel-silveira', 'gravidade-media', 'sem-padrao']
+tags: ["prerrogativas-parlamentares", "liberdade-de-expressao", "devido-processo-legal", "proporcionalidade", "alexandre-de-moraes", "daniel-silveira", "gravidade-media", "sem-padrao", "d08", "g3"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

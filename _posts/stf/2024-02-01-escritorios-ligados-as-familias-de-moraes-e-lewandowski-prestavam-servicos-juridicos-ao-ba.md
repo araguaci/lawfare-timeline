@@ -4,7 +4,7 @@ description: "A esposa de Alexandre de Moraes, Viviane Barci de Moraes, confirmo
 date: 2024-02-01T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p05"]
+tags: ["stf", "p02", "p05", "d12", "g2"]
 categories: stf
 permalink: /posts/2024-02-01-escritorios-ligados-as-familias-de-moraes-e-lewandowski-prestavam-servicos-juridicos-ao-ba/
 id_corpus: "1793"

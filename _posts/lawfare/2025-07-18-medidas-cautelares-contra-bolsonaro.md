@@ -5,7 +5,7 @@ categories: lawfare
 description: > 
   "Alexandre de Moraes impõe medidas cautelares a Jair Bolsonaro, classificadas pela oposição como arbitrárias e perseguição política."
 faicon: fa-gavel
-tags: ['lawfare', 'presuncao-de-inocencia', 'devido-processo-legal', 'liberdade-de-expressao', 'jair-bolsonaro', 'alexandre-de-moraes', 'oposicao', 'gravidade-alta', 'medidas-cautelares', 'perseguicao-politica', 'bolsonaro', 'p03']
+tags: ["lawfare", "presuncao-de-inocencia", "devido-processo-legal", "liberdade-de-expressao", "jair-bolsonaro", "alexandre-de-moraes", "oposicao", "gravidade-alta", "medidas-cautelares", "perseguicao-politica", "bolsonaro", "p03", "d08", "g3"]
 image:
   path: "/assets/solid/gavel.svg"
 ---

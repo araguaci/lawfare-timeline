@@ -5,7 +5,7 @@ categories: tse
 description: > 
   "Reunião para combater desinformação e discurso de ódio, envolvendo Instituto Vero financiado por EUA, com potenciais implicações em moderação de conteúdo pós-2022 e pré-2024."
 faicon: fa-gavel
-tags: ['liberdade-de-expressao', 'liberdade-de-imprensa', 'separacao-dos-poderes', 'instituto-vero', 'felipe-neto', 'stf', 'redes-cordiais', 'gravidade-alta', 'reuniao', 'desinformacao', 'judiciario', 'censura', 'p09']
+tags: ["liberdade-de-expressao", "liberdade-de-imprensa", "separacao-dos-poderes", "instituto-vero", "felipe-neto", "stf", "redes-cordiais", "gravidade-alta", "reuniao", "desinformacao", "judiciario", "censura", "p09", "d10", "d12", "g3"]
 image:
   path: "/assets/solid/gavel.svg"
 ---

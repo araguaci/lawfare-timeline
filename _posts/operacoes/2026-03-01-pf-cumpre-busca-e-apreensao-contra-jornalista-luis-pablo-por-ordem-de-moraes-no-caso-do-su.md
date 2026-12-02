@@ -4,7 +4,7 @@ description: "Em março de 2026, a Polícia Federal cumpriu mandado de busca e a
 date: 2026-03-01T12:00:00.000Z
 image:
   path: "/assets/solid/bullseye.svg"
-tags: ["operacoes", "p02", "p04"]
+tags: ["operacoes", "p02", "p04", "d08", "d01", "g3"]
 categories: operacoes
 permalink: /posts/2026-03-01-pf-cumpre-busca-e-apreensao-contra-jornalista-luis-pablo-por-ordem-de-moraes-no-caso-do-su/
 id_corpus: "1791"

@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20180301_Descarte
 description: 2018-03-01-São Paulo, SP-lavagem de dinheiro-fraude fiscal
-tags: ['lavagem-de-dinheiro', 'lavagem-de-dinheiro', 'fraude-fiscal', 'sem-padrao']
+tags: ["lavagem-de-dinheiro", "lavagem-de-dinheiro", "fraude-fiscal", "sem-padrao", "d05", "g3"]
 permalink: /posts/2018-03-01-operacao-descarte/
 ---
 

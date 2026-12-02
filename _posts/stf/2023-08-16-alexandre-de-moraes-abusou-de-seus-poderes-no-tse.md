@@ -3,7 +3,7 @@ layout: post
 title:  Alexandre de Moraes abusou de seus poderes no TSE?
 categories: stf
 article_id: id200
-tags: ['stf', 'abuso-de-autoridade', 'censura', 'desinformacao', 'eleicoes', 'poder-de-policia', 'p03']
+tags: ["stf", "abuso-de-autoridade", "censura", "desinformacao", "eleicoes", "poder-de-policia", "p03", "d04", "g0"]
 ---
 
 # Alexandre de Moraes abusou de seus poderes no TSE?

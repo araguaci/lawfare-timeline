@@ -4,7 +4,7 @@ description: "Reportagem da Folhapress de 14/10/2026 mostrou que, entre a decis√
 date: 2026-10-14T12:00:00.000Z
 image:
   path: "/assets/solid/circle-exclamation.svg"
-tags: ["penduricalhos", "p05", "p11"]
+tags: ["penduricalhos", "p05", "p11", "d06", "g2"]
 categories: penduricalhos
 permalink: /posts/2026-10-14-mps-de-sp-rj-e-mg-dobraram-a-remuneracao-media-de-promotores-entre-a-decisao-do-stf-e-a-re/
 id_corpus: "2057"

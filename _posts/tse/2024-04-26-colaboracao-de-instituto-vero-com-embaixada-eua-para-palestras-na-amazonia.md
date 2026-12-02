@@ -5,7 +5,7 @@ categories: tse
 description: > 
   "Instituto Vero anunciou parceria com Embaixada EUA para oficinas na Amazônia, financiadas externamente, incluindo treinamentos TSE sobre desinformação, no contexto pós-2022."
 faicon: fa-globe-americas
-tags: ['liberdade-de-expressao', 'seguranca-juridica', 'separacao-de-poderes', 'instituto-vero', 'felipe-neto', 'embaixada-eua', 'tse', 'amazonia', 'desinformacao', 'financiamento-internacional', 'p09']
+tags: ["liberdade-de-expressao", "seguranca-juridica", "separacao-de-poderes", "instituto-vero", "felipe-neto", "embaixada-eua", "tse", "amazonia", "desinformacao", "financiamento-internacional", "p09", "d02", "d10", "g4"]
 image:
   path: "/assets/solid/globe-americas.svg"
 ---

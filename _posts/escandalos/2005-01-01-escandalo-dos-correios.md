@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo dos Correios
 categories: escandalos
 description: Propina filmada.
-tags: ['governo-lula', '2005', 'p05']
+tags: ["governo-lula", "2005", "p05", "d05", "g2"]
 date: 2005-01-01
 ---
 

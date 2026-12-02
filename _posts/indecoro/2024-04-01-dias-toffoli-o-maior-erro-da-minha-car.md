@@ -3,7 +3,7 @@ layout: post
 title: Dias Toffoli - O maior erro da minha carreira foi ter homologado o acordo de leniência da Odebrecht....
 categories: indecoro
 description: Frase dita por Dias Toffoli em entrevista à Folha- Admitiu falha em caso de corrupção.
-tags: ['indecoro', 'polêmica', 'autocrítica', 'p04']
+tags: ["indecoro", "polêmica", "autocrítica", "p04", "d12", "g4"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/exclamation.svg"

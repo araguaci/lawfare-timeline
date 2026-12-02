@@ -4,7 +4,7 @@ title:  Câmara Compra Camas
 categories: extravagancia
 article_id: 20170701
 description: 2017-07-01-Brasília, DF-legislativo-mobilia
-tags: ['extravagancia', 'camas-luxo', 'moveis', 'sem-padrao']
+tags: ["extravagancia", "camas-luxo", "moveis", "sem-padrao", "d06", "g3"]
 ---
 
 # Câmara Compra Camas - 48 camas queen e 12 king size por R$ 80 mil. - Gastos Extravagantes

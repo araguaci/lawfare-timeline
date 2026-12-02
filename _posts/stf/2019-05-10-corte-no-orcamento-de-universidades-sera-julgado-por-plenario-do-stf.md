@@ -3,7 +3,7 @@ layout: post
 title:  Corte no orçamento de universidades será julgado por Plenário do STF.
 categories: stf
 article_id: id001
-tags: ['stf', 'celso-de-mello', 'governo-federal', 'pdt', 'sem-padrao']
+tags: ["stf", "celso-de-mello", "governo-federal", "pdt", "sem-padrao", "d04", "g4"]
 ---
 
 # Corte no orçamento de universidades será julgado por Plenário do STF.

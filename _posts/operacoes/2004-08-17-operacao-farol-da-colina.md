@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20040817_FarolColina
 description: 2004-08-17-Brasília, DF-evasão de divisas-lavagem de dinheiro (caso Banestado)
-tags: ['corrupcao', 'lavagem-de-dinheiro', 'corrupcao-politica', 'p10']
+tags: ["corrupcao", "lavagem-de-dinheiro", "corrupcao-politica", "p10", "d05", "g2"]
 ---
 
 # Operação Farol Da Colina - doleiros do caso Banestado

@@ -4,7 +4,7 @@ description: "Iniciado em 22/05/2026 no plenário virtual da 2ª Turma do STF, o
 date: 2026-06-17T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03", "p06"]
+tags: ["stf", "p03", "p06", "d05", "g0"]
 categories: stf
 permalink: /posts/2026-06-17-2-turma-do-stf-mantem-por-3-a-1-prisao-de-henrique-vorcaro-e-felipe-cancado-vorcaro-apos-e/
 id_corpus: "1917"

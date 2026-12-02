@@ -4,7 +4,7 @@ title:  As 53 Facções Criminosas Do Brasil
 categories: impunidade
 article_id: 20240414
 description: 2024-04-14-Brasil-Crime Organizado-Facções
-tags: ['pcc', 'cv', 'sem-padrao']
+tags: ["pcc", "cv", "sem-padrao", "d07", "g0"]
 ---
 
 # As 53 Facções Criminosas Do Brasil - Record TV mapeia 53 facções criminosas atuando no Brasil. - Impunidade E Expansão

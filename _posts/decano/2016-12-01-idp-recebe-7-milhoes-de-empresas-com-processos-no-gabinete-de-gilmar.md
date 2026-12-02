@@ -4,7 +4,7 @@ description: "Entre 2011 e 2016, 23 empresas financiaram o instituto de Gilmar c
 date: 2016-12-01T12:00:00.000Z
 image:
   path: "/assets/solid/money-bill.svg"
-tags: ['gilmar-mendes', stf, corrupcao, 'conflito-de-interesse', idp, decano, gravidade-alta, 'p10']
+tags: ["gilmar-mendes", "stf", "corrupcao", "conflito-de-interesse", "idp", "decano", "gravidade-alta", "p10", "d12", "g2"]
 categories: decano
 timeline_id: 1433
 source_data: lawfare-export-timeline-15abr2026.json

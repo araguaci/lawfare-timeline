@@ -3,7 +3,7 @@ layout: post
 title:  Rachadinhas
 categories: escandalos
 description: Esquema de devolução de salários por assessores da família Bolsonaro.
-tags: ['governo-bolsonaro', '2021', 'p05']
+tags: ["governo-bolsonaro", "2021", "p05", "d05", "g2"]
 date: 2021-01-01
 ---
 

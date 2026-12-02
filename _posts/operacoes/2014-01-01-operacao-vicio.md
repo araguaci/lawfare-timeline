@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20140101_Vicio
 description: 2014-01-01-Porto Alegre, RS-corrupção contratos-fraude
-tags: ['corrupcao', 'corrupcao-contratos', 'fraude', 'p05']
+tags: ["corrupcao", "corrupcao-contratos", "fraude", "p05", "d05", "g3"]
 ---
 
 # Operação Vício - Corrupção em contratos públicos RS. - Corrupção

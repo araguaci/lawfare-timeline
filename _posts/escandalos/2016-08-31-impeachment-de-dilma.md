@@ -3,7 +3,7 @@ layout: post
 title:  Impeachment de Dilma
 categories: escandalos
 description: Processo de impeachment por pedaladas fiscais e irregularidades orçamentárias.
-tags: ['governo-dilma-2011-2016', '2016', 'sem-padrao']
+tags: ["governo-dilma-2011-2016", "2016", "sem-padrao", "d00", "g0"]
 date: 2016-08-31
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Mesbla
 categories: escandalos
 description: Irregularidades em varejo.
-tags: ['governo-fhc', '1999', 'sem-padrao']
+tags: ["governo-fhc", "1999", "sem-padrao", "d00", "g3"]
 date: 1999-01-01
 ---
 

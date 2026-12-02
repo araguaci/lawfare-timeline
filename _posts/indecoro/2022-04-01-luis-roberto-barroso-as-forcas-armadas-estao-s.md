@@ -3,7 +3,7 @@ layout: post
 title: Luís Roberto Barroso - As Forças Armadas estão sendo orientadas para atacar o processo eleitoral...
 categories: indecoro
 description: Frase dita por Luís Roberto Barroso em em seminário na Alemanha
-tags: ['indecoro', 'polêmica', 'crítica militar', 'sem-padrao']
+tags: ["indecoro", "polêmica", "crítica militar", "sem-padrao", "d12", "g3"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/user-military.svg"

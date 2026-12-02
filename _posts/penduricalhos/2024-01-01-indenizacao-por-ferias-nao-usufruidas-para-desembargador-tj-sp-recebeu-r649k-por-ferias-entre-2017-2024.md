@@ -7,7 +7,7 @@ image:
 article_id: 20240101
 description: >
   2024-01-01-São Paulo-penduricalho-ferias
-tags: ['desembargador', 'sao paulo', 'p05', 'p11']
+tags: ["desembargador", "sao paulo", "p05", "p11", "d06", "g3"]
 ---
 
 # Indenização Por Férias Não Usufruídas Para Desembargador Tj-Sp - Recebeu R$649k por férias entre 2017-2024 - Concessão de Penduricalho

@@ -4,7 +4,7 @@ title:  >
   STF: Toffoli nega novo recurso de Dallagnol e mantém cassação pelo TSE.
 categories: stf
 article_id: id142
-tags: ['stf', 'toffoli', 'dallagnol', 'p02']
+tags: ["stf", "toffoli", "dallagnol", "p02", "d08", "d11", "g2"]
 ---
 
 # STF: Toffoli nega novo recurso de Dallagnol e mantém cassação pelo TSE.

@@ -4,7 +4,7 @@ description: "Em 28 de novembro de 2025, a CVM emite o Ofício nº 246/2025/CVM/
 date: 2025-11-28T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["cvm", "oficio-246-2025", "biomm", "biom3", "insider-trading", "periodo-vedado", "rcvm-44", "b3", "mercado-de-capitais", "pochmann", "conselho-de-administracao", "conflito-de-interesses", "sem-padrao"]
+tags: ["cvm", "oficio-246-2025", "biomm", "biom3", "insider-trading", "periodo-vedado", "rcvm-44", "b3", "mercado-de-capitais", "pochmann", "conselho-de-administracao", "conflito-de-interesses", "sem-padrao", "d00", "g0"]
 categories: escandalos
 permalink: /posts/2025-11-28-cvm-emite-oficio-2462025-primeira-acao-regulatoria-diretamente-enderecada-a-biomm-por-oper/
 id_corpus: "1544"

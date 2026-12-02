@@ -3,7 +3,7 @@ layout: post
 title: Dias Toffoli - Houve vício ab initio nos acordos, com tortura psicológica....
 categories: indecoro
 description: Frase dita por Dias Toffoli em anulação atos contra Palocci- Anulou provas da Lava Jato por coação.
-tags: ['indecoro', 'polêmica', 'crítica à Lava Jato', 'p01']
+tags: ["indecoro", "polêmica", "crítica à Lava Jato", "p01", "d12", "d08", "g3"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/exclamation-circle.svg"

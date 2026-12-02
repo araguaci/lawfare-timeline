@@ -3,7 +3,7 @@ layout: post
 title:  STF desbloqueia contas do X e da Starlink após transferência das multas
 categories: dossie
 description: Ação em 2024/09/13 com violações, envolvidos, fontes e gravidade media
-tags: ['direito-a-propriedade', 'devido-processo-legal', 'proporcionalidade', 'legalidade', 'alexandre-de-moraes', 'elon-musk', 'x-corp', 'gravidade-media', 'sem-padrao']
+tags: ["direito-a-propriedade", "devido-processo-legal", "proporcionalidade", "legalidade", "alexandre-de-moraes", "elon-musk", "x-corp", "gravidade-media", "sem-padrao", "d01", "d02", "g2"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

@@ -5,7 +5,7 @@ categories: tse
 description: > 
   "Instituto Vero recebeu R$170 mil da Embaixada EUA para projetos anti-desinformação, enquanto Felipe Neto integrava grupos governamentais, com impactos em eleições."
 faicon: fa-dollar-sign
-tags: ['liberdade-de-expressao', 'imparcialidade', 'seguranca-juridica', 'instituto-vero', 'felipe-neto', 'embaixada-eua', 'usaid', 'desinformacao', 'financiamento-internacional', 'p09']
+tags: ["liberdade-de-expressao", "imparcialidade", "seguranca-juridica", "instituto-vero", "felipe-neto", "embaixada-eua", "usaid", "desinformacao", "financiamento-internacional", "p09", "d02", "d10", "g4"]
 image:
   path: "/assets/solid/dollar-sign.svg"
 

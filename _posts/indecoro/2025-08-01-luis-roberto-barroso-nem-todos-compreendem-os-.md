@@ -3,7 +3,7 @@ layout: post
 title: Luís Roberto Barroso - Nem todos compreendem os riscos que o país correu...
 categories: indecoro
 description: Frase dita por Luís Roberto Barroso em defendendo ações do STF
-tags: ['indecoro', 'polêmica', 'defesa institucional', 'sem-padrao']
+tags: ["indecoro", "polêmica", "defesa institucional", "sem-padrao", "d12", "g3"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/shield-alt.svg"

@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "Luiz Fernando Lima aposentado após conceder prisão domiciliar a Ednaldo Ferreira, líder de organização criminosa."
 faicon: fa-solid fa-user-secret
-tags: ['prisao_domiciliar', 'crime_organizado', 'corrupcao', 'cnj', 'ba', 'gravidade-alta', 'judiciario', 'sem-padrao']
+tags: ["prisao_domiciliar", "crime_organizado", "corrupcao", "cnj", "ba", "gravidade-alta", "judiciario", "sem-padrao", "d03", "d07", "g2"]
 image:
   path: "/assets/solid/user-secret.svg"
 ---

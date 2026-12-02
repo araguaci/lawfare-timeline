@@ -4,7 +4,7 @@ title: "Venda de açaí do Amapá à China pendente de certificação GACC — c
 description: "Reportagem publicada em 25/05/2026 esclarece que a venda de açaí da Amazonbai à China, anunciada em 22/05/2026, ainda não foi concluída: falta a certificação/registro GACC (General Administration of C..."
 date: 2026-05-25
 image: /assets/img/dragao-onca-amapa.webp
-tags: ["dragao-onca", "2026", "amapa", "sem-padrao"]
+tags: ["dragao-onca", "2026", "amapa", "sem-padrao", "d02", "g4"]
 categories: dragao-onca
 timeline_id: 1758
 status: em_andamento

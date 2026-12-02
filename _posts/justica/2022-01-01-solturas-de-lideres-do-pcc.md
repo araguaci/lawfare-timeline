@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "Mais de 30 líderes do PCC foram soltos por decisões judiciais entre 2019 e 2022, muitas do TJ-SP."
 faicon: gavel
-tags: ['soltura-chefes-pcc', 'excesso-prazo', 'progressao-regime', 'crime-organizado', 'tj-sp', 'rogerio-jeremias-de-simone', 'andre-luis-de-oliveira-fernandes', 'magistrados-do-tj-sp-nao-identificados', 'sociedade-paulista', 'vitimas-de-crimes-do-pcc', 'liberacao-de-32-lideres-do-pcc', 'criticas-ao-sistema-judicial', 'alguns-recapturados-ou-mortos', 'gravidade-alta', 'judiciario', 'sem-padrao']
+tags: ["soltura-chefes-pcc", "excesso-prazo", "progressao-regime", "crime-organizado", "tj-sp", "rogerio-jeremias-de-simone", "andre-luis-de-oliveira-fernandes", "magistrados-do-tj-sp-nao-identificados", "sociedade-paulista", "vitimas-de-crimes-do-pcc", "liberacao-de-32-lideres-do-pcc", "criticas-ao-sistema-judicial", "alguns-recapturados-ou-mortos", "gravidade-alta", "judiciario", "sem-padrao", "d07", "g2"]
 image:
   path: "/assets/solid/gavel.svg"
 ---

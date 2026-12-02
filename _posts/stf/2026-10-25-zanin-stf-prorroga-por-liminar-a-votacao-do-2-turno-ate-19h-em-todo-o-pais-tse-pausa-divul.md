@@ -4,7 +4,7 @@ description: "Às 17h01 de 25/10/2026, o ministro Cristiano Zanin, do STF, deter
 date: 2026-10-25T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03"]
+tags: ["stf", "p03", "d11", "d04", "g2"]
 categories: stf
 permalink: /posts/2026-10-25-zanin-stf-prorroga-por-liminar-a-votacao-do-2-turno-ate-19h-em-todo-o-pais-tse-pausa-divul/
 id_corpus: "2033"

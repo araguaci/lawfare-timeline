@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Rondônia-supersalario-penduricalho
-tags: ['conselheiro', 'brasil', 'p05', 'p11']
+tags: ["conselheiro", "brasil", "p05", "p11", "d06", "g3"]
 ---
 
 # Supersalários Nos Tces: Média R$66 Mil - R$113 milhões gastos com conselheiros em 2024 - Concessão de Penduricalho

@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Banpará
 categories: escandalos
 description: Privatização suspeita.
-tags: ['governo-fhc', '2002', 'p05']
+tags: ["governo-fhc", "2002", "p05", "d05", "g2"]
 date: 2002-01-01
 ---
 

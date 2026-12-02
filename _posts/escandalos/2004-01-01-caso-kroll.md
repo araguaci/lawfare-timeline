@@ -3,7 +3,7 @@ layout: post
 title:  Caso Kroll
 categories: escandalos
 description: Espionagem.
-tags: ['governo-lula', '2004', 'sem-padrao']
+tags: ["governo-lula", "2004", "sem-padrao", "d09", "g3"]
 date: 2004-01-01
 ---
 

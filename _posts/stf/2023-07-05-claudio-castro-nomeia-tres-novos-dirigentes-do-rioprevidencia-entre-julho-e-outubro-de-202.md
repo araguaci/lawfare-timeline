@@ -4,7 +4,7 @@ description: "Relatório da PF, tornado público em set/2026, reconstrói cronol
 date: 2023-07-05T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p03", "p05", "p07"]
+tags: ["stf", "p02", "p03", "p05", "p07", "d05", "d12", "g3"]
 categories: stf
 permalink: /posts/2023-07-05-claudio-castro-nomeia-tres-novos-dirigentes-do-rioprevidencia-entre-julho-e-outubro-de-202/
 id_corpus: "1966"

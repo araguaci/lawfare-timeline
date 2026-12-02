@@ -7,7 +7,7 @@ image:
 article_id: 20241203
 description: >
   2024-12-03-Brazil-supersalario-penduricalho
-tags: ['juiz', 'militar', 'p05', 'p11']
+tags: ["juiz", "militar", "p05", "p11", "d06", "g3"]
 ---
 
 # Penduricalho Para Alte Esq Celso Luiz Nazareth - Recebeu R$267.334,61 em penduricalhos - Concessão de Penduricalho

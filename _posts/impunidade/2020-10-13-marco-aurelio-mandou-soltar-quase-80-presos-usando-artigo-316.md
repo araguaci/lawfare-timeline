@@ -4,7 +4,7 @@ title:  Marco Aurélio Mandou Soltar Quase 80 Presos Usando Artigo 316
 categories: impunidade
 article_id: 20201013
 description: 2020-10-13-Brasil-Trafico de Drogas-Organização Criminosa
-tags: ['prisoes-preventivas', 'pacote-anticrime', 'p01', 'p03']
+tags: ["prisoes-preventivas", "pacote-anticrime", "p01", "p03", "d07", "g2"]
 ---
 
 # Marco Aurélio Mandou Soltar Quase 80 Presos Usando Artigo 316 - Decisões apontam falta de revisão das prisões preventivas; regra vale desde janeiro, como trecho do pacote anticrime. - Soltura Por Artigo 316 Cpp

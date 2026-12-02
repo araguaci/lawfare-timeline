@@ -4,7 +4,7 @@ title: "Governador Jorginho Mello visita PowerChina e CRRC em Pequim para discut
 description: "Durante a missão à Ásia, Jorginho Mello visita a sede da PowerChina (21/jun) para tratar de soluções técnicas de construção ferroviária, e no dia seguinte a CRRC (22/jun), maior fabricante mundial de ..."
 date: 2025-06-21
 image: /assets/img/dragao-onca.webp
-tags: ["dragao-onca", "2025", "p10", "santa-catarina", "ferrovias"]
+tags: ["dragao-onca", "2025", "p10", "santa-catarina", "ferrovias", "d02", "g0"]
 categories: dragao-onca
 timeline_id: 1767
 status: confirmado

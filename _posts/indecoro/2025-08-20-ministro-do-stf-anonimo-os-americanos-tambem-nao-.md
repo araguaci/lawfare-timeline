@@ -3,7 +3,7 @@ layout: post
 title: Ministro do STF (anônimo) - Os americanos também não têm empresas no Brasil? Acham que elas estão imunes?...
 categories: indecoro
 description: Frase dita por Ministro do STF (anônimo) em Discussão interna sobre retaliação
-tags: ['indecoro', 'polêmica', 'ameaça', 'sem-padrao']
+tags: ["indecoro", "polêmica", "ameaça", "sem-padrao", "d02", "g4"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/globe-americas.svg"

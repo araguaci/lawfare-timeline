@@ -104,7 +104,7 @@ O padrão não é exclusivo de Brasília. Plano de varredura:
 
 ## 🔗 Registros relacionados
 
-Todos os registros do corpus citados neste capítulo. Classificação: padrão (P) e gravidade (G0–G4) conforme a [METHODOLOGY](/METHODOLOGY.md); registros sem padrão também têm gravidade.
+Todos os registros do corpus citados neste capítulo. Classificação: padrão (P) e gravidade (G0–G4) conforme a [METHODOLOGY](/methodology.html); registros sem padrão também têm gravidade.
 
 ### Núcleo do capítulo: regra, casos e medições (2095–2108)
 

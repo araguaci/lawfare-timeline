@@ -4,7 +4,7 @@ title:  Stf Licita Vinhos Premiados
 categories: extravagancia
 article_id: 20190426
 description: 2019-04-26-Brasília, DF-judiciario-alimentacao
-tags: ['extravagancia', 'bebidas-luxo', 'licitacao', 'sem-padrao']
+tags: ["extravagancia", "bebidas-luxo", "licitacao", "sem-padrao", "d06", "g3"]
 ---
 
 # Stf Licita Vinhos Premiados - Vinhos em licitação de R$ 1,1 milhão. - Gastos Extravagantes

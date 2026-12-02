@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Brasilinvest
 categories: escandalos
 description: Irregularidades em investimentos e empréstimos bancários.
-tags: ['governo-joao-figueiredo', '1982', 'sem-padrao']
+tags: ["governo-joao-figueiredo", "1982", "sem-padrao", "d05", "g3"]
 date: 1982-01-01
 ---
 

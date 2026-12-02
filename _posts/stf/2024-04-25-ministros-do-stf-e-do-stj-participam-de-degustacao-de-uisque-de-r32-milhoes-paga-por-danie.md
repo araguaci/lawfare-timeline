@@ -4,7 +4,7 @@ description: "Em 25/04/2024, durante o 1º Fórum Jurídico Brasil de Ideias (23
 date: 2024-04-25T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p05", "p10"]
+tags: ["stf", "p02", "p05", "p10", "d12", "g3"]
 categories: stf
 permalink: /posts/2024-04-25-ministros-do-stf-e-do-stj-participam-de-degustacao-de-uisque-de-r32-milhoes-paga-por-danie/
 id_corpus: "1792"

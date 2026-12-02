@@ -4,7 +4,7 @@ description: "Mensagens extraídas do celular de Daniel Vorcaro pela Polícia Fe
 date: 2026-09-15T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p02", "p07"]
+tags: ["bancos", "p02", "p07", "d12", "g3"]
 categories: bancos
 permalink: /posts/2026-09-15-pf-revela-mensagens-entre-rodrigo-fux-filho-de-luiz-fux-e-daniel-vorcaro-trocadas-entre-ma/
 id_corpus: "1943"

@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da IBF
 categories: escandalos
 description: Irregularidades em formulários.
-tags: ['governo-itamar-franco', '1993', 'sem-padrao']
+tags: ["governo-itamar-franco", "1993", "sem-padrao", "d05", "g3"]
 date: 1993-01-01
 ---
 

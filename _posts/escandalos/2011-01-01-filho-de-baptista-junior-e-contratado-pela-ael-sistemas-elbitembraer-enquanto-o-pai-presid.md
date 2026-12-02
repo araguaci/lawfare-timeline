@@ -4,7 +4,7 @@ description: "Em 2011-2012, enquanto o então coronel/brigadeiro Carlos de Almei
 date: 2011-01-01T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "p07", "p13", "ev-confirmed"]
+tags: ["escandalos", "p07", "p13", "ev-confirmed", "d12", "g3"]
 categories: escandalos
 permalink: /posts/2011-01-01-filho-de-baptista-junior-e-contratado-pela-ael-sistemas-elbitembraer-enquanto-o-pai-presid/
 id_corpus: "1860"

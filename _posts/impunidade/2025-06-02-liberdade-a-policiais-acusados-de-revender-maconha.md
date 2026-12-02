@@ -4,7 +4,7 @@ title:  Liberdade A Policiais Acusados De Revender Maconha
 categories: impunidade
 article_id: 20250602
 description: 2025-06-02-Resende, RJ-Trafico de Drogas-Comando Vermelho
-tags: ['policiais', 'revenda-de-drogas', 'sem-padrao']
+tags: ["policiais", "revenda-de-drogas", "sem-padrao", "d07", "g3"]
 ---
 
 # Liberdade A Policiais Acusados De Revender Maconha - Justiça concede liberdade a policiais civis e advogado acusados de revender 16 toneladas de maconha para Comando Vermelho. - Liberdade Provisória Via Habeas Corpus

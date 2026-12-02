@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20241210_Overclean
 description: 2024-12-10-Não especificado, Não especificado-lavagem de dinheiro-
-tags: ['lavagem-de-dinheiro', 'lavagem-de-dinheiro', 'sem-padrao']
+tags: ["lavagem-de-dinheiro", "lavagem-de-dinheiro", "sem-padrao", "d05", "g3"]
 ---
 
 # Operação Overclean - Fase 5 de operação contra lavagem. - Lavagem De Dinheiro

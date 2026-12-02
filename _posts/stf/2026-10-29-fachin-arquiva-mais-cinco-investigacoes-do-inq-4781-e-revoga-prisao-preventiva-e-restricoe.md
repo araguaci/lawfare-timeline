@@ -4,7 +4,7 @@ description: "Em 29/10, Fachin arquivou outros cinco procedimentos vinculados ao
 date: 2026-10-29T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p06", "p03"]
+tags: ["stf", "p06", "p03", "d08", "g0"]
 categories: stf
 permalink: /posts/2026-10-29-fachin-arquiva-mais-cinco-investigacoes-do-inq-4781-e-revoga-prisao-preventiva-e-restricoe/
 id_corpus: "2036"

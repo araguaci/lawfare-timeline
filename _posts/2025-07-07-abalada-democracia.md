@@ -4,7 +4,7 @@ description: "Análise da instabilidade democrática no Brasil: uma linha do tem
 date: 2025-07-07T07:07:07.222Z
 image:
   path: /assets/img/abaladademocracia1.png
-tags: ['estudos', projetos, justica, stf, tse, 'sem-padrao']
+tags: ["estudos", "projetos", "justica", "stf", "tse", "sem-padrao", "d00", "g0"]
 categories: estudos
 ---
 

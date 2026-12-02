@@ -4,7 +4,7 @@ description: "Em leilão na B3 em 30/03/2026, a Aena, por meio da subsidiária A
 date: 2026-03-30T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p10", "p11"]
+tags: ["bancos", "p10", "p11", "d02", "g3"]
 categories: bancos
 permalink: /posts/2026-03-30-aena-controlada-pelo-estado-espanhol-51-via-enaire-vence-venda-assistida-de-100-da-concess/
 id_corpus: "1981"

@@ -6,7 +6,7 @@ image:
   path: "/assets/solid/gavel.svg"
 article_id: id168
 description: 2022-06-04-poder360-Censura-Alexandre Moraes
-tags: ['lawfare', 'censura', 'alexandre-de-moraes', 'eleicoes', 'sigilo', 'p05', 'p05-b']
+tags: ["lawfare", "censura", "alexandre-de-moraes", "eleicoes", "sigilo", "p05", "p05-b", "d08", "d09", "g2"]
 ---
 
 # Mulher de Silveira diz que Moraes bloqueou sua conta bancária. Defesa diz que não há processo ou ordem escrita no sistema do STF; Supremo afirma que processo está em sigilo...

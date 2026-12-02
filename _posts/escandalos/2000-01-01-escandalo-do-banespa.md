@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Banespa
 categories: escandalos
 description: Privatização suspeita.
-tags: ['governo-fhc', '2000', 'p05']
+tags: ["governo-fhc", "2000", "p05", "d05", "g2"]
 date: 2000-01-01
 ---
 

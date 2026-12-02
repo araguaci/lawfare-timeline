@@ -4,7 +4,7 @@ description: "A Lei 15.487/2026 autoriza órgãos de investigação a realizar '
 date: 2026-08-07T12:00:00.000Z
 image:
   path: "/assets/solid/weight-scale.svg"
-tags: ["lawfare", "p03", "ev-confirmed"]
+tags: ["lawfare", "p03", "ev-confirmed", "d09", "g2"]
 categories: lawfare
 permalink: /posts/2026-08-07-lei-154872026-autoriza-ronda-virtual-com-acesso-a-dados-cadastrais-sem-autorizacao-judicia/
 id_corpus: "1853"

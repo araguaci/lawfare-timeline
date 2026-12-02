@@ -4,7 +4,7 @@ description: "Em 03/09/2026, Moraes protocolou pedido de investigação contra M
 date: 2026-09-04T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p03"]
+tags: ["stf", "p02", "p03", "d04", "g0"]
 categories: stf
 permalink: /posts/2026-09-04-fachin-retira-do-inq-4781-os-pedidos-cruzados-de-investigacao-entre-moraes-e-mendonca-e-ce/
 id_corpus: "1949"

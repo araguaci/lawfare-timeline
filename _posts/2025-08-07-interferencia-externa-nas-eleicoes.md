@@ -4,7 +4,7 @@ description: "Análise Jurídica da Cooperação entre TSE e USAID no Combate à
 date: 2025-08-11T00:32:28.544Z
 image:
   path: /assets/img/usaid.webp
-tags: ['usaid', 'tse', 'cepps', 'mpf', 'mavs', 'bots', 'influenciadores', 'felipe-neto', 'financiamento-internacional', 'ongs', 'p04', 'p09']
+tags: ["usaid", "tse", "cepps", "mpf", "mavs", "bots", "influenciadores", "felipe-neto", "financiamento-internacional", "ongs", "p04", "p09", "d02", "g0"]
 categories: estudos
 
 ---

@@ -3,7 +3,7 @@ layout: post
 title:  Bloqueio de Telegram no Brasil por desobediência a ordens judiciais
 categories: dossie
 description: Ação em 2022/05/31 com violações, envolvidos, fontes e gravidade media
-tags: ['liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'censura', 'alexandre-de-moraes', 'telegram', 'gravidade-media', 'p03']
+tags: ["liberdade-de-expressao", "devido-processo-legal", "proporcionalidade", "censura", "alexandre-de-moraes", "telegram", "gravidade-media", "p03", "d01", "g2"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

@@ -4,7 +4,7 @@ description: "Na manhã de 09/01/2023, PM e PF deram prazo de uma hora para saí
 date: 2023-01-09T12:00:00.000Z
 image:
   path: "/assets/solid/scale-balanced.svg"
-tags: ["impunidade", "p03", "p03-b"]
+tags: ["impunidade", "p03", "p03-b", "d08", "g2"]
 categories: impunidade
 permalink: /posts/2023-01-09-cerca-de-1200-pessoas-do-acampamento-do-qg-sao-levadas-em-mais-de-40-onibus-ao-ginasio-da-/
 id_corpus: "2022"

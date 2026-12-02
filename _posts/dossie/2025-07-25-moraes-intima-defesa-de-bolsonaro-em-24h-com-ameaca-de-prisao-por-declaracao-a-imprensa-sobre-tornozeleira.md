@@ -3,7 +3,7 @@ layout: post
 title:  Moraes intima defesa de Bolsonaro em 24h com ameaça de prisão por declaração à imprensa sobre tornozeleira
 categories: dossie
 description: Ação em 2025/07/25 com violações, envolvidos, fontes e gravidade media
-tags: ['liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'legalidade', 'imparcialidade', 'censura', 'alexandre-de-moraes', 'jair-bolsonaro', 'equipe-de-defesa', 'gravidade-media', 'p03']
+tags: ["liberdade-de-expressao", "devido-processo-legal", "proporcionalidade", "legalidade", "imparcialidade", "censura", "alexandre-de-moraes", "jair-bolsonaro", "equipe-de-defesa", "gravidade-media", "p03", "d08", "g3"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

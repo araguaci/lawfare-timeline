@@ -7,7 +7,7 @@ image:
 article_id: 20241207
 description: >
   2024-12-07-Maranhão-supersalario-penduricalho
-tags: ['juiz', 'maranhao', 'ma', 'p05', 'p11']
+tags: ["juiz", "maranhao", "ma", "p05", "p11", "d06", "g3"]
 ---
 
 # Supersalário Para Rodrigo Otávio Terças Santos - Recebeu R$111k em um mês, total R$585k em 2024 - Concessão de Penduricalho

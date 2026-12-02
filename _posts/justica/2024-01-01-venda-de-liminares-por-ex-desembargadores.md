@@ -5,7 +5,7 @@ categories: justica
 image:
   path: "/assets/solid/balance-scale-left.svg"
 description: Recurso contra sentença de ex-desembargadores acusados de venda de liminares.Ex-desembargadores do TJ-CE e esposa de um deles.
-tags: ['judiciario', 'ce', 'sem-padrao']
+tags: ["judiciario", "ce", "sem-padrao", "d03", "g2"]
 ---
 
 # Recurso contra sentença de ex-desembargadores acusados de venda de liminares.

@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Banda Podre
 categories: escandalos
 description: Corrupção policial.
-tags: ['governo-fhc', '2001', 'sem-padrao']
+tags: ["governo-fhc", "2001", "sem-padrao", "d07", "g3"]
 date: 2001-01-01
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Caso Joaquim Roriz
 categories: escandalos
 description: Corrupção no DF.
-tags: ['governo-lula', '2007', 'p05']
+tags: ["governo-lula", "2007", "p05", "d05", "g3"]
 date: 2007-01-01
 ---
 

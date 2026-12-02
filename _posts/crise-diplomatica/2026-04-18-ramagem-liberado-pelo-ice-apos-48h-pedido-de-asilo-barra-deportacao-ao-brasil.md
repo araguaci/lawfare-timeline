@@ -4,7 +4,7 @@ description: "Ramagem solto após 48h sob custódia do ICE; pedido de asilo pol�
 date: 2026-04-18T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "lawfare", "soberania", "sancoes", "relacoes-internacionais", "investigacao-criminal", "sem-padrao"]
+tags: ["crise-diplomatica", "lawfare", "soberania", "sancoes", "relacoes-internacionais", "investigacao-criminal", "sem-padrao", "d02", "g4"]
 categories: crise-diplomatica
 permalink: /posts/ramagem-liberado-pelo-ice-apos-48h-pedido-de-asilo-barra-deportacao-ao-brasil/
 id_corpus: "1514"

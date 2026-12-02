@@ -7,7 +7,7 @@ image:
 article_id: 20250428
 description: >
   2025-04-28-São Paulo-penduricalho-supersalario
-tags: ['magistrado', 'sao paulo', 'p05', 'p11']
+tags: ["magistrado", "sao paulo", "p05", "p11", "d06", "g2"]
 ---
 
 # Farra Dos Penduricalhos No Tj-Sp - TJ-SP quadruplicou benesses em três meses - Concessão de Penduricalho

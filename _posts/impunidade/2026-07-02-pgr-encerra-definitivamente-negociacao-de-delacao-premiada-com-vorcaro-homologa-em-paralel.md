@@ -4,7 +4,7 @@ description: "Em 02/07/2026, a PGR, na pessoa de Paulo Gonet, comunicou à defes
 date: 2026-07-02T12:00:00.000Z
 image:
   path: "/assets/solid/scale-balanced.svg"
-tags: ["impunidade", "p05", "p06"]
+tags: ["impunidade", "p05", "p06", "d05", "g0"]
 categories: impunidade
 permalink: /posts/2026-07-02-pgr-encerra-definitivamente-negociacao-de-delacao-premiada-com-vorcaro-homologa-em-paralel/
 id_corpus: "1963"

@@ -3,7 +3,7 @@ layout: post
 title:  Bloqueio das contas bancárias do marido da deputada exilada Carla Zambelli, Antônio Aginaldo de Oliveira, durante investigação contra a parlamentar
 categories: dossie
 description: Ação em 2025/08/04 com violações, envolvidos, fontes e gravidade alta
-tags: ['liberdade-de-expressao', 'presuncao-de-inocencia', 'individualizacao-das-penas', 'proporcionalidade', 'legalidade', 'ampla-defesa', 'razoabilidade', 'alexandre-de-moraes', 'carla-zambelli', 'antonio-aginaldo-de-oliveira', 'gravidade-alta', 'p05', 'p05-b']
+tags: ["liberdade-de-expressao", "presuncao-de-inocencia", "individualizacao-das-penas", "proporcionalidade", "legalidade", "ampla-defesa", "razoabilidade", "alexandre-de-moraes", "carla-zambelli", "antonio-aginaldo-de-oliveira", "gravidade-alta", "p05", "p05-b", "d08", "d09", "g2"]
 gravidade: alta
 faicon: fa-exclamation-triangle
 image:

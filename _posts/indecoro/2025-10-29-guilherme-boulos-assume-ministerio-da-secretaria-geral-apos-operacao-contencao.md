@@ -4,7 +4,7 @@ description: "Boulos toma posse como ministro da Secretaria-Geral um dia após a
 date: 2025-10-29T14:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['governo-lula', 'guilherme-boulos', 'operacao-contencao', 'nomeacoes', 'sem-padrao']
+tags: ["governo-lula", "guilherme-boulos", "operacao-contencao", "nomeacoes", "sem-padrao", "d00", "g0"]
 categories: indecoro
 ---
 

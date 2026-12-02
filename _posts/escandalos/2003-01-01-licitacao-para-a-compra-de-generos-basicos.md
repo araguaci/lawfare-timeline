@@ -3,7 +3,7 @@ layout: post
 title:  Licitação Para a Compra de Gêneros Básicos
 categories: escandalos
 description: Superfaturamento.
-tags: ['governo-lula', '2003', 'p05']
+tags: ["governo-lula", "2003", "p05", "d05", "g3"]
 date: 2003-01-01
 ---
 

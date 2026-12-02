@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "Desembargadora Cassinelza Lopes é aposentada compulsoriamente após investigação da Operação Faroeste por omissão e possível favorecimento em venda de decisões."
 faicon: fa-solid fa-gavel
-tags: ['operacao_faroeste', 'venda-de-sentencas', 'grilagem_de_terras', 'cnj', 'corrupcao', 'cassinelza-da-costa-santos-lopes', 'sergio-humberto-de-quadros-sampaio', 'maria-do-socorro-barreto-santiago', 'sandra-ines', 'proprietarios-legitimos-de-terras', 'estado-da-bahia', 'sociedade-baiana', 'afastamento-e-aposentadoria-de-magistrados', 'prisoes-preventivas', 'investigacoes-federais-em-curso', 'gravidade-alta', 'judiciario', 'sem-padrao']
+tags: ["operacao_faroeste", "venda-de-sentencas", "grilagem_de_terras", "cnj", "corrupcao", "cassinelza-da-costa-santos-lopes", "sergio-humberto-de-quadros-sampaio", "maria-do-socorro-barreto-santiago", "sandra-ines", "proprietarios-legitimos-de-terras", "estado-da-bahia", "sociedade-baiana", "afastamento-e-aposentadoria-de-magistrados", "prisoes-preventivas", "investigacoes-federais-em-curso", "gravidade-alta", "judiciario", "sem-padrao", "d03", "d06", "g2"]
 image:
   path: "/assets/solid/gavel.svg"
 ---

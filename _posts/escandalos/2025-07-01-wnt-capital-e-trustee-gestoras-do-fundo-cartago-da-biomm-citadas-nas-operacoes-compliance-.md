@@ -4,7 +4,7 @@ description: "Em julho de 2025, a WNT Capital deixa a gestão do Fundo Cartago (
 date: 2025-07-01T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["wnt-capital", "trustee", "fundo-cartago", "biomm", "compliance-zero", "carbono-oculto", "evasao-fiscal", "lavagem", "banco-master", "vorcaro", "policia-federal", "p10"]
+tags: ["wnt-capital", "trustee", "fundo-cartago", "biomm", "compliance-zero", "carbono-oculto", "evasao-fiscal", "lavagem", "banco-master", "vorcaro", "policia-federal", "p10", "d05", "d07", "g3"]
 categories: escandalos
 permalink: /posts/2025-07-01-wnt-capital-e-trustee-gestoras-do-fundo-cartago-da-biomm-citadas-nas-operacoes-compliance-/
 id_corpus: "1534"

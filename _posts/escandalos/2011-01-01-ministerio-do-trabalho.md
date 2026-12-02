@@ -3,7 +3,7 @@ layout: post
 title:  Ministério do Trabalho
 categories: escandalos
 description: Propina de ONGs.
-tags: ['governo-lula', '2011', 'p05']
+tags: ["governo-lula", "2011", "p05", "d05", "g3"]
 date: 2011-01-01
 ---
 

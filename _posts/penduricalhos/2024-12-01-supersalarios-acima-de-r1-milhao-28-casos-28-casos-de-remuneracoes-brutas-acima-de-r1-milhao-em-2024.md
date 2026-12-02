@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Brazil-supersalario-penduricalho
-tags: ['magistrado', 'brasil', 'p05', 'p11']
+tags: ["magistrado", "brasil", "p05", "p11", "d06", "g2"]
 ---
 
 # Supersalários Acima De R$1 Milhão (28 Casos) - 28 casos de remunerações brutas acima de R$1 milhão em 2024 - Concessão de Penduricalho

@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo dos Precatórios
 categories: escandalos
 description: Fraudes em pagamentos judiciais.
-tags: ['governo-fhc', '1997', 'p05']
+tags: ["governo-fhc", "1997", "p05", "d05", "g2"]
 date: 1997-01-01
 ---
 

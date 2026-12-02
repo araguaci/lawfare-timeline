@@ -3,7 +3,7 @@ layout: post
 title:  Caso Pinheiro Landim
 categories: escandalos
 description: Acusações de propina.
-tags: ['governo-lula', '2003', 'sem-padrao']
+tags: ["governo-lula", "2003", "sem-padrao", "d03", "g2"]
 date: 2003-01-01
 ---
 

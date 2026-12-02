@@ -4,7 +4,7 @@ description: "O ministro Alexandre de Moraes decretou em outubro de 2021 a pris√
 date: 2021-10-14T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p05"]
+tags: ["stf", "p05", "d08", "g2"]
 categories: stf
 permalink: /posts/2021-10-14-moraes-decreta-prisao-preventiva-e-bloqueio-de-contas-redes-e-remessas-ao-exterior-de-alla/
 id_corpus: "1939"

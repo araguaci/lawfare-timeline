@@ -3,7 +3,7 @@ layout: post
 title:  A matéria da revista fórum afirma que o Ministro Barroso montou o seu próprio ministério das relações exteriores para conseguir semicondutores em 2021.
 categories: stf
 article_id: id181
-tags: ['stf', 'extrapola', 'inconstitucional', 'barroso', 'eleicoes', 'sem-padrao']
+tags: ["stf", "extrapola", "inconstitucional", "barroso", "eleicoes", "sem-padrao", "d12", "d02", "g3"]
 ---
 
 # A matéria da revista fórum afirma que o Ministro Barroso montou o seu próprio ministério das relações exteriores para conseguir semicondutores em 2021.

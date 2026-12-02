@@ -4,7 +4,7 @@ description: "TÜV SÜD Bureau de Inspeção Ltda. atestou estabilidade da B1 em
 date: 2018-09-01T12:00:00.000Z
 image:
   path: "/assets/solid/scale-balanced.svg"
-tags: ["impunidade", "p01", "p05"]
+tags: ["impunidade", "p01", "p05", "d00", "d07", "g1"]
 categories: impunidade
 permalink: /posts/2018-09-01-tuv-sud-emite-laudos-de-estabilidade-fraudados-da-b1-jun-e-set-2018-mp-de-brumadinho-arqui/
 id_corpus: "1920"

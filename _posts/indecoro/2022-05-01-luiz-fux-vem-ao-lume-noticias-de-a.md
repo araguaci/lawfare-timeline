@@ -3,7 +3,7 @@ layout: post
 title: Luiz Fux - Vem ao lume notícias de atos preparatórios de terrorismos contra o STF...
 categories: indecoro
 description: Frase dita por Luiz Fux em defendendo inquérito de fake news e Moraes, alegando sigilo necessário
-tags: ['indecoro', 'polêmica', 'ameaça terrorismo', 'sem-padrao']
+tags: ["indecoro", "polêmica", "ameaça terrorismo", "sem-padrao", "d12", "g4"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/bomb.svg"

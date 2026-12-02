@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20240321_Close
 description: 2024-03-21-Brasília, DF-espionagem-corrupção
-tags: ['seguranca-nacional', 'espionagem', 'corrupcao', 'p14']
+tags: ["seguranca-nacional", "espionagem", "corrupcao", "p14", "d09", "d08", "g2"]
 ---
 
 # Operação Close - Desdobramento da Vigilância Aproximada na Abin. - Segurança Nacional

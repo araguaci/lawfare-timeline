@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20250722_Route156
 description: 2025-07-22-Não especificado, Não especificado-crime organizado-
-tags: ['crime-organizado', 'crime-organizado', 'sem-padrao']
+tags: ["crime-organizado", "crime-organizado", "sem-padrao", "d07", "g3"]
 ---
 
 # Operação Route 156 - Investigação de rotas ilegais. - Crime Organizado

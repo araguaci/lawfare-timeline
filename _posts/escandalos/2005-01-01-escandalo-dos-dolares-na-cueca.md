@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo dos Dólares na Cueca
 categories: escandalos
 description: Propina apreendida.
-tags: ['governo-lula', '2005', 'sem-padrao']
+tags: ["governo-lula", "2005", "sem-padrao", "d05", "g3"]
 date: 2005-01-01
 ---
 

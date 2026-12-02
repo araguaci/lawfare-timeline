@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20240125_VigilanciaAproximada
 description: 2024-01-25-Brasília, DF-espionagem-abuso de poder
-tags: ['seguranca-nacional', 'espionagem', 'abuso-de-poder', 'p14']
+tags: ["seguranca-nacional", "espionagem", "abuso-de-poder", "p14", "d09", "d08", "g2"]
 ---
 
 # Operação Vigilância Aproximada - Espionagem ilegal pela Abin. - Segurança Nacional

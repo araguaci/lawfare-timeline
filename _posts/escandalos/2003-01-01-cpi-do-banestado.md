@@ -3,7 +3,7 @@ layout: post
 title:  CPI do Banestado
 categories: escandalos
 description: Evasão fiscal.
-tags: ['governo-lula', '2003', 'p06', 'p06-b', 'p10']
+tags: ["governo-lula", "2003", "p06", "p06-b", "p10", "d05", "d11", "g2"]
 date: 2003-01-01
 ---
 

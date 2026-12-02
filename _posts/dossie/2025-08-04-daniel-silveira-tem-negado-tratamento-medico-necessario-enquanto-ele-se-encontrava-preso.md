@@ -3,7 +3,7 @@ layout: post
 title:  Daniel Silveira tem negado tratamento médico necessário enquanto ele se encontrava preso, mesmo após apresentar laudos médicos que apontavam “sérios riscos de infecção e elevada gravidade” após cirurgia no joelho direito. Foram protocolados 24 pedidos de urgência ao Supremo Tribunal Federal (STF) para permitir sua transferência a um hospital ou a concessão de prisão domiciliar humanitária para tratamento adequado, conforme recomendações médicas
 categories: dossie
 description: Ação em 2025/08/04 com violações, envolvidos, fontes e gravidade alta
-tags: ['dignidade-da-pessoa-humana', 'direito-a-saude', 'proibicao-de-tratamento-desumano-ou-degradante', 'legalidade', 'principio-do-minimo-existencial', 'alexandre-de-moraes', 'daniel-silveira', 'equipe-medica', 'stf', 'gravidade-alta', 'p03']
+tags: ["dignidade-da-pessoa-humana", "direito-a-saude", "proibicao-de-tratamento-desumano-ou-degradante", "legalidade", "principio-do-minimo-existencial", "alexandre-de-moraes", "daniel-silveira", "equipe-medica", "stf", "gravidade-alta", "p03", "d08", "g2"]
 gravidade: alta
 faicon: fa-exclamation-triangle
 image:

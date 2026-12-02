@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20121105_CavaloTroia
 description: 2012-11-05-São Paulo, SP-fraude cibernética-corrupção
-tags: ['fraude', 'fraude-cibernetica', 'corrupcao', 'sem-padrao']
+tags: ["fraude", "fraude-cibernetica", "corrupcao", "sem-padrao", "d05", "g3"]
 ---
 
 # Operação Cavalo De Troia - Fraudes em sistemas de informática. - Fraude

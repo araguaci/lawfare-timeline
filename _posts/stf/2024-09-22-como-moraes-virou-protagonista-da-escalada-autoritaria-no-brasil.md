@@ -3,7 +3,7 @@ layout: post
 title:  Como Moraes virou protagonista da escalada autoritária no Brasil
 categories: stf
 article_id: id205
-tags: ['stf', 'censura', 'abuso-de-autoridade', 'liberdade-de-expressao', 'eleicoes', 'impeachment', 'sem-padrao']
+tags: ["stf", "censura", "abuso-de-autoridade", "liberdade-de-expressao", "eleicoes", "impeachment", "sem-padrao", "d08", "g0"]
 ---
 
 # Como Moraes virou protagonista da escalada autoritária no Brasil

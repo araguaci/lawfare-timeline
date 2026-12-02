@@ -4,7 +4,7 @@ description: "Segundo levantamento do portal Claudio Dantas no Portal da Transpa
 date: 2026-07-23T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p05"]
+tags: ["bancos", "p05", "d05", "d12", "g3"]
 categories: bancos
 permalink: /posts/2026-07-23-agencia-ligada-a-sidonio-palmeira-leiaute-teria-fechado-r-15-bi-em-contratos-de-publicidad/
 id_corpus: "1773"

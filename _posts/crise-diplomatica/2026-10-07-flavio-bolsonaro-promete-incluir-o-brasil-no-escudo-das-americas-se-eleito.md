@@ -4,7 +4,7 @@ description: "Em conversa com o presidente da Colômbia divulgada em 07/10/2026 
 date: 2026-10-07T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "sem-padrao"]
+tags: ["crise-diplomatica", "sem-padrao", "d02", "g3"]
 categories: crise-diplomatica
 permalink: /posts/2026-10-07-flavio-bolsonaro-promete-incluir-o-brasil-no-escudo-das-americas-se-eleito/
 id_corpus: "2066"

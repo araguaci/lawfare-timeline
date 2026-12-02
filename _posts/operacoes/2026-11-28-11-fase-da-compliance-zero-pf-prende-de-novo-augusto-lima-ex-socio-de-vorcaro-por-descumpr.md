@@ -4,7 +4,7 @@ description: "Em 28/11/2026 (sábado), a PF prendeu em Brasília, em ação desc
 date: 2026-11-28T12:00:00.000Z
 image:
   path: "/assets/solid/bullseye.svg"
-tags: ["operacoes", "p05"]
+tags: ["operacoes", "p05", "d05", "g0"]
 categories: operacoes
 permalink: /posts/2026-11-28-11-fase-da-compliance-zero-pf-prende-de-novo-augusto-lima-ex-socio-de-vorcaro-por-descumpr/
 id_corpus: "2048"

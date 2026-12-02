@@ -4,7 +4,7 @@ title: "Assembleia Legislativa de Minas Gerais requer vistoria de segurança no 
 description: "Requerimento (RQC 19563/2026) na ALMG solicita visita técnica às estruturas do complexo de mineração e beneficiamento de lítio Grota do Cirilo, em Itinga, para verificar condições de segurança do comp..."
 date: 2026-01-01
 image: /assets/img/dragao-onca-minas-gerais.webp
-tags: ["mecanismo_sistemico", "2026", "minas-gerais", "sem-padrao"]
+tags: ["mecanismo_sistemico", "2026", "minas-gerais", "sem-padrao", "d00", "g0"]
 categories: dragao-onca
 timeline_id: 1681
 status: documentado

@@ -3,7 +3,7 @@ layout: post
 title: Gilmar Mendes - Quem posa usando armas, ameaçando as pessoas, não está usando a liberdade de expressão...
 categories: indecoro
 description: Frase dita por Gilmar Mendes em sobre limites à expressão e caso Roberto Jefferson
-tags: ['indecoro', 'polêmica', 'liberdade de expressão', 'sem-padrao']
+tags: ["indecoro", "polêmica", "liberdade de expressão", "sem-padrao", "d12", "g4"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/gun.svg"

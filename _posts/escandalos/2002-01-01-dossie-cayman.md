@@ -3,7 +3,7 @@ layout: post
 title:  Dossiê Cayman
 categories: escandalos
 description: Dossiê falso contra opositores.
-tags: ['governo-fhc', '2002', 'p04']
+tags: ["governo-fhc", "2002", "p04", "d10", "d11", "g3"]
 date: 2002-01-01
 ---
 

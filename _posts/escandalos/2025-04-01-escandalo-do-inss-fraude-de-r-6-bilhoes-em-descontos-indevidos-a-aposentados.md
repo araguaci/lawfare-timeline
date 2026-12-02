@@ -4,7 +4,7 @@ description: "Torna-se público o esquema de fraudes no INSS envolvendo entidade
 date: 2025-04-01T00:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['escandalos', 'inss', 'corrupcao', 'aposentados', 'verba-publica', 'gravidade-alta', 'p05', 'p11']
+tags: ["escandalos", "inss", "corrupcao", "aposentados", "verba-publica", "gravidade-alta", "p05", "p11", "d05", "g2"]
 categories: escandalos
 ---
 

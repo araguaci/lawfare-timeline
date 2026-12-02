@@ -4,7 +4,7 @@ description: "Segundo a reportagem, o Primeiro Tribunal Regional de Munique cond
 date: 2026-05-01T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "p01"]
+tags: ["justica", "p01", "d00", "g0"]
 categories: justica
 permalink: /posts/2026-05-01-tribunal-regional-de-munique-conduz-audiencias-sobre-responsabilidade-civil-da-tuv-sud-por/
 id_corpus: "1925"

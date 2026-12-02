@@ -4,7 +4,7 @@ description: "Levantamento do Poder360 sobre contratos federais com empresas que
 date: 2023-06-20T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "p13", "p05", "p11", "ev-confirmed"]
+tags: ["escandalos", "p13", "p05", "p11", "ev-confirmed", "d12", "d05", "g2"]
 categories: escandalos
 permalink: /posts/2023-06-20-levantamento-quantifica-dimensao-sistemica-do-padrao-67-dos-r308-milhoes-pagos-a-empresas-/
 id_corpus: "1864"

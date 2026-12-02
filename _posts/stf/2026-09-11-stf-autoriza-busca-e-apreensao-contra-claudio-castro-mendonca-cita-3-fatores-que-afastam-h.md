@@ -4,7 +4,7 @@ description: "Em decisão publicada em 11/09/2026, o ministro André Mendonça a
 date: 2026-09-11T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p03", "p05"]
+tags: ["stf", "p02", "p03", "p05", "d05", "g0"]
 categories: stf
 permalink: /posts/2026-09-11-stf-autoriza-busca-e-apreensao-contra-claudio-castro-mendonca-cita-3-fatores-que-afastam-h/
 id_corpus: "1969"

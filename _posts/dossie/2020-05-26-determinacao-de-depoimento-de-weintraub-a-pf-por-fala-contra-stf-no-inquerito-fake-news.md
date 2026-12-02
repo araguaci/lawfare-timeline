@@ -3,7 +3,7 @@ layout: post
 title:  Determinação de depoimento de Weintraub à PF por fala contra STF no inquérito fake news
 categories: dossie
 description: Ação em 2020/05/26 com violações, envolvidos, fontes e gravidade media
-tags: ['liberdade-de-expressao', 'devido-processo-legal', 'separacao-de-poderes', 'imunidade-de-opiniao', 'alexandre-de-moraes', 'abraham-weintraub', 'gravidade-media', 'p03']
+tags: ["liberdade-de-expressao", "devido-processo-legal", "separacao-de-poderes", "imunidade-de-opiniao", "alexandre-de-moraes", "abraham-weintraub", "gravidade-media", "p03", "d08", "g3"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

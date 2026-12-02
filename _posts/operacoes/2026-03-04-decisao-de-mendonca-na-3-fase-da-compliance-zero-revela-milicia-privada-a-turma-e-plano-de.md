@@ -4,7 +4,7 @@ description: "Em decisão de 3 de março de 2026 (autorizando a 3ª fase da Oper
 date: 2026-03-04T12:00:00.000Z
 image:
   path: "/assets/solid/bullseye.svg"
-tags: ["operacoes", "p04", "p05", "p10"]
+tags: ["operacoes", "p04", "p05", "p10", "d07", "d01", "g3"]
 categories: operacoes
 permalink: /posts/2026-03-04-decisao-de-mendonca-na-3-fase-da-compliance-zero-revela-milicia-privada-a-turma-e-plano-de/
 id_corpus: "1914"

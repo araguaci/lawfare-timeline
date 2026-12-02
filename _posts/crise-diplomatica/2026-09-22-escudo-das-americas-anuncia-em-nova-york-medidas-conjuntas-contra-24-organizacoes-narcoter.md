@@ -4,7 +4,7 @@ description: "Em 22/09/2026, na 81ª Assembleia Geral da ONU, os governos do Esc
 date: 2026-09-22T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "sem-padrao"]
+tags: ["crise-diplomatica", "sem-padrao", "d02", "d07", "g3"]
 categories: crise-diplomatica
 permalink: /posts/2026-09-22-escudo-das-americas-anuncia-em-nova-york-medidas-conjuntas-contra-24-organizacoes-narcoter/
 id_corpus: "2065"

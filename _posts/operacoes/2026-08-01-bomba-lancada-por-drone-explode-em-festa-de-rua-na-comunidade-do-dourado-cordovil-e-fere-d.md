@@ -4,7 +4,7 @@ description: "Na tarde de sábado, 01/08/2026, uma granada foi lançada por dron
 date: 2026-08-01T12:00:00.000Z
 image:
   path: "/assets/solid/bullseye.svg"
-tags: ["operacoes", "drones", "guerra-de-faccoes", "criancas-vitimas", "sem-padrao"]
+tags: ["operacoes", "drones", "guerra-de-faccoes", "criancas-vitimas", "sem-padrao", "d07", "g3"]
 categories: operacoes
 permalink: /posts/2026-08-01-bomba-lancada-por-drone-explode-em-festa-de-rua-na-comunidade-do-dourado-cordovil-e-fere-d/
 id_corpus: "1803"

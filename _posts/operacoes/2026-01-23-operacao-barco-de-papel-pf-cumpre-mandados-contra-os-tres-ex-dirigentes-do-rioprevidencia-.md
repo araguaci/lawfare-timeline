@@ -4,7 +4,7 @@ description: "Em 23/01/2026, a Polícia Federal deflagrou a Operação Barco de 
 date: 2026-01-23T12:00:00.000Z
 image:
   path: "/assets/solid/bullseye.svg"
-tags: ["operacoes", "p05"]
+tags: ["operacoes", "p05", "d05", "g0"]
 categories: operacoes
 permalink: /posts/2026-01-23-operacao-barco-de-papel-pf-cumpre-mandados-contra-os-tres-ex-dirigentes-do-rioprevidencia-/
 id_corpus: "1967"

@@ -4,7 +4,7 @@ description: "Em fevereiro de 2024, o Banco Master de Daniel Vorcaro torna-se o 
 date: 2024-02-01T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["banco-master", "vorcaro", "biomm", "fundo-cartago", "wnt-capital", "trustee", "compliance-zero", "carbono-oculto", "capital-financeiro", "saude-publica", "p10"]
+tags: ["banco-master", "vorcaro", "biomm", "fundo-cartago", "wnt-capital", "trustee", "compliance-zero", "carbono-oculto", "capital-financeiro", "saude-publica", "p10", "d05", "g3"]
 categories: escandalos
 permalink: /posts/2024-02-01-banco-master-entra-na-biomm-via-fundo-cartago-mesmo-mes-em-que-gestoras-wnt-e-trustee-sao-/
 id_corpus: "1527"

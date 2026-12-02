@@ -5,7 +5,7 @@ title: Caso Marka-FonteCindam
 categories: bancos
 description: > 
   Manipulação cambial durante a desvalorização do real, com ajuda do Banco Central, causando prejuízo de R$ 1,5 bilhão aos cofres públicos.
-tags: ['corrupcao-financeira', 'financeiro', 'nacional', 'p05']
+tags: ["corrupcao-financeira", "financeiro", "nacional", "p05", "d05", "g2"]
 ---
 
 # Caso Marka-FonteCindam

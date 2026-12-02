@@ -4,7 +4,7 @@ title:  Fenômeno Da Chacina E Crime Organizado
 categories: impunidade
 article_id: 20090501
 description: 2009-05-01-Brasil-Chacinas-Crime Organizado
-tags: ['crimes-interpessoais', 'estatais', 'sem-padrao']
+tags: ["crimes-interpessoais", "estatais", "sem-padrao", "d07", "g0"]
 ---
 
 # Fenômeno Da Chacina E Crime Organizado - Fenômeno da chacina ligado a crime organizado. - Análise Fenômeno

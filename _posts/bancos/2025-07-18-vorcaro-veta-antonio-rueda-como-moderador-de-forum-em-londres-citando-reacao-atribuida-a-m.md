@@ -4,7 +4,7 @@ description: "Relatório da PF revela série de mensagens, entre fevereiro/2025 
 date: 2025-07-18T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p02", "p09"]
+tags: ["bancos", "p02", "p09", "d12", "g4"]
 categories: bancos
 permalink: /posts/2025-07-18-vorcaro-veta-antonio-rueda-como-moderador-de-forum-em-londres-citando-reacao-atribuida-a-m/
 id_corpus: "1953"

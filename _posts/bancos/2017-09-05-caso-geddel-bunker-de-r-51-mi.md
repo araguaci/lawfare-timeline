@@ -5,7 +5,7 @@ title: Caso Geddel - Bunker de R$ 51 mi
 categories: bancos
 description: > 
   Dinheiro encontrado em apartamento ligado a Geddel, proveniente de corrupção via Caixa Econômica.
-tags: ['corrupcao-financeira', 'financeiro', 'bahia', 'sem-padrao']
+tags: ["corrupcao-financeira", "financeiro", "bahia", "sem-padrao", "d05", "g2"]
 ---
 
 # Caso Geddel - Bunker de R$ 51 mi

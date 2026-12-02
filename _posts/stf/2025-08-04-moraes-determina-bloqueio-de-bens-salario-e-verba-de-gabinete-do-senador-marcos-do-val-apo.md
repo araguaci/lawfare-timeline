@@ -4,7 +4,7 @@ description: "O ministro Alexandre de Moraes determinou em 04/08/2025 o bloqueio
 date: 2025-08-04T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p05"]
+tags: ["stf", "p05", "d08", "d11", "g2"]
 categories: stf
 permalink: /posts/2025-08-04-moraes-determina-bloqueio-de-bens-salario-e-verba-de-gabinete-do-senador-marcos-do-val-apo/
 id_corpus: "1940"

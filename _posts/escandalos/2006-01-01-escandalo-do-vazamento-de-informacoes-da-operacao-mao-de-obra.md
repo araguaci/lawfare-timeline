@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Vazamento de Informações da Operação Mão-de-Obra
 categories: escandalos
 description: Vazamentos.
-tags: ['governo-lula', '2006', 'sem-padrao']
+tags: ["governo-lula", "2006", "sem-padrao", "d08", "g3"]
 date: 2006-01-01
 ---
 

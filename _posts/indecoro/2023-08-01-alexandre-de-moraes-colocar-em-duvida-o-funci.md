@@ -3,7 +3,7 @@ layout: post
 title: Alexandre de Moraes - Colocar em dúvida o funcionamento da urna eletrônica é colocar em dúvida a democracia brasileira...
 categories: indecoro
 description: Frase dita por Alexandre de Moraes em Em palestra sobre eleições
-tags: ['indecoro', 'polêmica', 'defesa eleitoral', 'sem-padrao']
+tags: ["indecoro", "polêmica", "defesa eleitoral", "sem-padrao", "d01", "d12", "g3"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/vote-yea.svg"

@@ -4,7 +4,7 @@ description: "Pesquisa do Instituto Sivis (2026), divulgada e analisada pela Gaz
 date: 2026-06-01T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p04", "p04b"]
+tags: ["bancos", "p04", "p04b", "d01", "g0"]
 categories: bancos
 permalink: /posts/2026-06-01-pesquisa-do-instituto-sivis-mede-autocensura-sobre-criticas-ao-stf-617-acreditam-ser-proib/
 id_corpus: "1790"

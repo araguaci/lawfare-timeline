@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20031030_Anaconda
 description: 2003-10-30-São Paulo, SP-corrupção judicial-venda de sentenças
-tags: ['corrupcao', 'corrupcao-judicial', 'venda-de-sentencas', 'sem-padrao']
+tags: ["corrupcao", "corrupcao-judicial", "venda-de-sentencas", "sem-padrao", "d03", "g3"]
 permalink: /posts/2003-10-30-operacao-anaconda/
 ---
 

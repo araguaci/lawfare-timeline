@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20220101_Clickbait
 description: 2022-01-01-Brasília, DF-cibercrime-fake news
-tags: ['cibercrime', 'cibercrime', 'fake-news', 'sem-padrao']
+tags: ["cibercrime", "cibercrime", "fake-news", "sem-padrao", "d00", "g4"]
 ---
 
 # Operação Clickbait - Combate a fake news e desinformação. - Cibercrime

@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Brazil-penduricalho-viagem
-tags: ['juiz', 'brasil', 'p05', 'p11']
+tags: ["juiz", "brasil", "p05", "p11", "d06", "g3"]
 ---
 
 # Uso De Aviões Da Fab Por Juízes E Desembargadores - Viagens nacionais e internacionais com aeronaves militares - Concessão de Penduricalho

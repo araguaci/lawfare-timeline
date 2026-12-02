@@ -7,7 +7,7 @@ image:
 article_id: 20230101
 description: >
   2023-01-01-Rio de Janeiro-auxilio-penduricalho
-tags: ['magistrado', 'rio de janeiro', 'p05', 'p11']
+tags: ["magistrado", "rio de janeiro", "p05", "p11", "d06", "g3"]
 ---
 
 # Auxílio-Creche Para Magistrados Tj-Rj - R$1.5k por dependente, limitado a três - Concessão de Penduricalho

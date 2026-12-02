@@ -5,7 +5,7 @@ title: Escândalo Banco do Brasil - Crédito Rural
 categories: bancos
 description: > 
   Venda casada ilegal no crédito rural, prejuízo de R$ 841 bi ao agronegócio.
-tags: ['corrupcao-financeira', 'financeiro', 'nacional', 'sem-padrao']
+tags: ["corrupcao-financeira", "financeiro", "nacional", "sem-padrao", "d05", "g2"]
 ---
 
 # Escândalo Banco do Brasil - Crédito Rural

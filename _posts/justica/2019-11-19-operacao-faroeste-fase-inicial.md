@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "PF deflagra Operação Faroeste contra esquema de venda de sentenças no TJ-BA envolvendo desembargadores e juízes."
 faicon: gavel
-tags: ['venda-de-sentencas', 'grilagem-de-terras', 'corrupcao-judicial', 'organizacao-criminosa', 'desembargadores-nao-identificados', 'juizes-de-direito', 'advogados', 'produtores-rurais', 'comunidades-rurais', 'erario-publico', 'prisoes-temporarias', 'buscas-e-apreensoes', 'afastamento-de-magistrados', 'gravidade-alta', 'judiciario', 'sem-padrao']
+tags: ["venda-de-sentencas", "grilagem-de-terras", "corrupcao-judicial", "organizacao-criminosa", "desembargadores-nao-identificados", "juizes-de-direito", "advogados", "produtores-rurais", "comunidades-rurais", "erario-publico", "prisoes-temporarias", "buscas-e-apreensoes", "afastamento-de-magistrados", "gravidade-alta", "judiciario", "sem-padrao", "d03", "g2"]
 image:
   path: "/assets/solid/gavel.svg"
 ---

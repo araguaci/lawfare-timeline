@@ -4,7 +4,7 @@ title:  Crime Organizado Cresce No Rio Após Decisão Do Stf Sobre Covid-19
 categories: impunidade
 article_id: 20240410
 description: 2024-04-10-Rio de Janeiro, RJ-Crime Organizado-Comando Vermelho
-tags: ['pandemia', 'favelas', 'sem-padrao']
+tags: ["pandemia", "favelas", "sem-padrao", "d07", "d04", "g1"]
 ---
 
 # Crime Organizado Cresce No Rio Após Decisão Do Stf Sobre Covid-19 - Depois de decisão do STF que restringiu atuação policial em favelas durante pandemia, crime organizado expandiu domínio. - Restrição À Atuação Policial

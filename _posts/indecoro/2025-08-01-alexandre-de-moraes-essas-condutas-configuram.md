@@ -3,7 +3,7 @@ layout: post
 title: Alexandre de Moraes - Essas condutas configuram expressos atos de 'traição do Brasil'....
 categories: indecoro
 description: Frase dita por Alexandre de Moraes em Sessão do STF
-tags: ['indecoro', 'polêmica', 'traição', 'sem-padrao']
+tags: ["indecoro", "polêmica", "traição", "sem-padrao", "d08", "d12", "g3"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/ban.svg"

@@ -4,7 +4,7 @@ description: "Cleriston Pereira da Cunha, 46 anos, empresário de Vicente Pires 
 date: 2023-11-20T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03-a", "p06"]
+tags: ["stf", "p03-a", "p06", "d08", "g2"]
 categories: stf
 permalink: /posts/2023-11-20-cleriston-pereira-da-cunha-clezao-morre-no-complexo-penitenciario-da-papuda-sem-decisao-so/
 id_corpus: "1927"

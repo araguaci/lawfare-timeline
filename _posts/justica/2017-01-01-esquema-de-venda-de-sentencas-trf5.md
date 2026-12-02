@@ -5,7 +5,7 @@ categories: justica
 image:
   path: "/assets/solid/balance-scale-left.svg"
 description: Desembargador aposentado e outros envolvidos condenados por exploração de prestígio✧  falsidade ideológica✧  lavagem de dinheiro✧  associação criminosa entre 2015–2017.Desembargador Francisco Barros Dias (aposentado)outros seis acusados
-tags: ['judiciario', 'rn', 'sem-padrao']
+tags: ["judiciario", "rn", "sem-padrao", "d03", "g2"]
 ---
 
 # Desembargador aposentado e outros envolvidos condenados por exploração de prestígio, falsidade ideológica, lavagem de dinheiro, associação criminosa entre 2015–2017.

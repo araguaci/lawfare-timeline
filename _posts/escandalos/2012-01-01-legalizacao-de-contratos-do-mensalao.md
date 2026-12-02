@@ -3,7 +3,7 @@ layout: post
 title:  Legalização de contratos do mensalão
 categories: escandalos
 description: Nomeação de Ana Arraes no TCU.
-tags: ['governo-lula', '2012', 'sem-padrao']
+tags: ["governo-lula", "2012", "sem-padrao", "d05", "g3"]
 date: 2012-01-01
 ---
 

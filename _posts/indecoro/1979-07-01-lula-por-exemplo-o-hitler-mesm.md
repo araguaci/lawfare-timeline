@@ -3,7 +3,7 @@ layout: post
 title: Lula - Por exemplo, o Hitler, mesmo errado, tinha aquilo de que eu admiro num homem, o fogo de se propor a fazer alguma coisa e tentar fazer....
 categories: indecoro
 description: Frase dita por lula em Entrevista à Playboy
-tags: ['indecoro', 'lula', 'lula', 'antissemitismo', 'admiração histórica', 'sem-padrao']
+tags: ["indecoro", "lula", "lula", "antissemitismo", "admiração histórica", "sem-padrao", "d12", "g4"]
 faicon: fas fa-fire
 gravidade: alta
 cor: red

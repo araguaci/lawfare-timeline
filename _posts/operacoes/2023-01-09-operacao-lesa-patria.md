@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20230109_LesaPatria
 description: 2023-01-09-Brasília, DF-golpismo-vandalismo
-tags: ['seguranca-nacional', 'golpismo', 'vandalismo', 'sem-padrao']
+tags: ["seguranca-nacional", "golpismo", "vandalismo", "sem-padrao", "d08", "g2"]
 ---
 
 # Operação Lesa Pátria - Investigação dos atos de 8 de janeiro. - Segurança Nacional

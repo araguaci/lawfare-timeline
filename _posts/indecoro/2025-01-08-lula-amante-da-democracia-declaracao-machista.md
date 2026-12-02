@@ -4,7 +4,7 @@ description: "No evento comemorativo do 2º aniversário do 8 de Janeiro, Lula f
 date: 2025-01-08T12:00:00.000Z
 image:
   path: "/assets/solid/microphone.svg"
-tags: [indecoro, lula, sexismo, 'liberdade de expressão', gravidade-media, 'sem-padrao']
+tags: ["indecoro", "lula", "sexismo", "liberdade de expressão", "gravidade-media", "sem-padrao", "d12", "g4"]
 categories: indecoro
 timeline_id: FPA-2025-001
 source_data: lawfare-export-timeline-15abr2026.json

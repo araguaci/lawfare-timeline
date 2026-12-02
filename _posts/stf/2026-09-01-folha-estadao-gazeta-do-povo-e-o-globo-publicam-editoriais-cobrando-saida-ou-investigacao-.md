@@ -4,7 +4,7 @@ description: "Entre 01 e 02/09/2026, após André Mendonça retirar o sigilo de 
 date: 2026-09-01T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p04"]
+tags: ["stf", "p02", "p04", "d12", "g0"]
 categories: stf
 permalink: /posts/2026-09-01-folha-estadao-gazeta-do-povo-e-o-globo-publicam-editoriais-cobrando-saida-ou-investigacao-/
 id_corpus: "1947"

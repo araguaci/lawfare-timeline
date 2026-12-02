@@ -4,7 +4,7 @@ description: "New Steel S.A., Centro Tecnológico Soluções Sustentáveis S.A. 
 date: 2022-04-29T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "p05", "p06"]
+tags: ["escandalos", "p05", "p06", "d05", "g3"]
 categories: escandalos
 permalink: /posts/2022-04-29-vale-incorpora-e-extingue-as-tres-entidades-da-new-steel-patrimonio-avaliado-em-r785-milho/
 id_corpus: "1923"

@@ -5,7 +5,7 @@ title: Fraude contábil das Lojas Americanas
 categories: bancos
 description: > 
   Manipulação de balanços omitindo dívidas e superestimando ativos; uso indevido de risco sacado.
-tags: ['corrupcao-financeira', 'financeiro', 'nacional', 'sem-padrao']
+tags: ["corrupcao-financeira", "financeiro", "nacional", "sem-padrao", "d00", "g3"]
 image:
   path: 
 ---

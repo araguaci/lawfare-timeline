@@ -7,7 +7,7 @@ image:
 article_id: 20230103
 description: >
   2023-01-03-Rio de Janeiro-indenizacao-penduricalho
-tags: ['magistrado', 'rio de janeiro', 'p05', 'p11']
+tags: ["magistrado", "rio de janeiro", "p05", "p11", "d06", "g3"]
 ---
 
 # Indenização De Transporte Para Magistrados Tj-Rj - Até R$1.5k mensais - Concessão de Penduricalho

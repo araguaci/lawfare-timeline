@@ -5,7 +5,7 @@ categories: lawfare
 description: > 
   "Eduardo Bolsonaro denuncia prisão do advogado de Filipe Martins, violando prerrogativas de advogados."
 faicon: fa-handcuffs
-tags: ['lawfare', 'ampla-defesa', 'prerrogativas-parlamentares', 'eduardo-bolsonaro', 'stf', 'gravidade-alta', 'filipe-martins', 'advogado', 'prisao', 'sem-padrao']
+tags: ["lawfare", "ampla-defesa", "prerrogativas-parlamentares", "eduardo-bolsonaro", "stf", "gravidade-alta", "filipe-martins", "advogado", "prisao", "sem-padrao", "d08", "g2"]
 image:
   path: "/assets/solid/handcuffs.svg"
 ---

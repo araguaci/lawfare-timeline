@@ -7,7 +7,7 @@ image:
 article_id: 20260508
 description: >
   2026-05-08-Brasília-STF-barra-manobras-penduricalhos-reclassificacoes
-tags: [magistrado, promotor, stf, flavio-dino, manobra, brasil, p11]
+tags: ["magistrado", "promotor", "stf", "flavio-dino", "manobra", "brasil", "p11", "d06", "g0"]
 ---
 
 # STF Barra Manobras De Juízes Para Driblar Limite De Penduricalhos - Reclassificações E Bônus Criados Após 25/03/2026 São Nulos - Decisão Reforçada

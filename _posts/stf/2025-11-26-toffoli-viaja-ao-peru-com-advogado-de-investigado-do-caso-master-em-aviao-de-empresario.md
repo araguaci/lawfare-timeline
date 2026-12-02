@@ -4,7 +4,7 @@ description: "O ministro Dias Toffoli viajou a Lima no mesmo avião particular d
 date: 2025-11-26T00:00:00.000Z
 image:
   path: "/assets/solid/money-bill.svg"
-tags: ['stf', 'dias-toffoli', 'banco-master', 'indecoro', 'conflito-de-interesses', 'gravidade-alta', 'p03', 'p10']
+tags: ["stf", "dias-toffoli", "banco-master", "indecoro", "conflito-de-interesses", "gravidade-alta", "p03", "p10", "d12", "g3"]
 categories: stf
 ---
 

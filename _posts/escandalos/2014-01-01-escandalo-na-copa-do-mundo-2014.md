@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo na Copa do Mundo 2014
 categories: escandalos
 description: Isenções fiscais à FIFA.
-tags: ['governo-dilma', '2014', 'p05']
+tags: ["governo-dilma", "2014", "p05", "d05", "g2"]
 date: 2014-01-01
 ---
 

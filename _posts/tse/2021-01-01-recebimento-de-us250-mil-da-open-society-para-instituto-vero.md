@@ -5,7 +5,7 @@ categories: tse
 description: > 
   "Em 2021, o Instituto Vero recebeu US$250 mil da Open Society Foundations, financiado por George Soros, para projetos relacionados a direitos humanos e combate à desinformação, com implicações em influência política pré-eleições de 2022."
 faicon: fa-handshake
-tags: ['liberdade-de-expressao', 'imparcialidade', 'seguranca-juridica', 'felipe-neto', 'instituto-vero', 'open-society-foundations', 'george-soros', 'financiamento-internacional', 'p09']
+tags: ["liberdade-de-expressao", "imparcialidade", "seguranca-juridica", "felipe-neto", "instituto-vero", "open-society-foundations", "george-soros", "financiamento-internacional", "p09", "d02", "d10", "g4"]
 image:
   path: "/assets/solid/handshake.svg"
 

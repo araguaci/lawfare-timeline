@@ -5,7 +5,7 @@ categories: crise-diplomatica
 description: > 
   "O secretário de Estado dos EUA anunciou a revogação do visto americano do ministro Alexandre de Moraes e de seus aliados no STF, citando censura e violações à liberdade de expressão, escalando a crise diplomática."
 faicon: fa-passport
-tags: ['liberdade-de-expressao', 'devido-processo-legal', 'governo-dos-eua', 'alexandre-de-moraes', 'stf', 'gravidade-alta', 'sem-padrao']
+tags: ["liberdade-de-expressao", "devido-processo-legal", "governo-dos-eua", "alexandre-de-moraes", "stf", "gravidade-alta", "sem-padrao", "d02", "g3"]
 image:
   path: "/assets/solid/passport.svg"
 ---

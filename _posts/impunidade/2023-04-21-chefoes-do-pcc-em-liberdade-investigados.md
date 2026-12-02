@@ -4,7 +4,7 @@ title:  Chefões Do Pcc Em Liberdade Investigados
 categories: impunidade
 article_id: 20230421
 description: 2023-04-21-São Paulo, SP-PCC-Crime Organizado
-tags: ['attentados', 'lavagem-dinheiro', 'sem-padrao']
+tags: ["attentados", "lavagem-dinheiro", "sem-padrao", "d07", "g2"]
 ---
 
 # Chefões Do Pcc Em Liberdade Investigados - Chefões do PCC em liberdade estão envolvidos em planos de atentados a autoridades, lavagem de dinheiro e narcotráfico. - Habeas Corpus E Cumprimento Pena

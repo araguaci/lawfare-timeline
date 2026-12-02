@@ -3,7 +3,7 @@ layout: post
 title:  Prisão de Daniel Silveira por descumprir tornozeleira
 categories: dossie
 description: Ação em 2022/03/24 com violações, envolvidos, fontes e gravidade media
-tags: ['prerrogativas-parlamentares', 'devido-processo-legal', 'proporcionalidade', 'liberdade-de-expressao', 'alexandre-de-moraes', 'daniel-silveira', 'gravidade-media', 'p03']
+tags: ["prerrogativas-parlamentares", "devido-processo-legal", "proporcionalidade", "liberdade-de-expressao", "alexandre-de-moraes", "daniel-silveira", "gravidade-media", "p03", "d08", "g2"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

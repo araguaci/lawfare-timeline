@@ -7,7 +7,7 @@ image:
 article_id: 20260201
 description: >
   2026-02-01-Brasil-suspensao-penduricalhos-STF
-tags: [magistrado, promotor, stf, flavio-dino, suspensao, p11]
+tags: ["magistrado", "promotor", "stf", "flavio-dino", "suspensao", "p11", "d06", "g0"]
 ---
 
 # Flávio Dino Suspende Pagamento De Penduricalhos No Judiciário E MP - Decisão Monocrática Antecipa Julgamento Do Plenário - Decisão Judicial

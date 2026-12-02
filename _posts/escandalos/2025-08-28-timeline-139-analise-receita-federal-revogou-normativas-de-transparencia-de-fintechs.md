@@ -4,7 +4,7 @@ description: "Documentação oficial da Receita Federal revela que em 2024 foram
 date: 2025-08-28T12:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['escandalos', 'falha-institucional', 'regulação', 'regulacao', 'fintechs', 'brecha-regulatoria', 'fake-news', 'p08']
+tags: ["escandalos", "falha-institucional", "regulação", "regulacao", "fintechs", "brecha-regulatoria", "fake-news", "p08", "d07", "d05", "g2"]
 categories: escandalos
 timeline_id: 139
 source_data: lawfare-timeline-124-145.json

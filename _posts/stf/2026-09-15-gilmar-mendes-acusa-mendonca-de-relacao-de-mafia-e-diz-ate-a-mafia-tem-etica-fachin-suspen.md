@@ -4,7 +4,7 @@ description: "Durante a sessão extraordinária de 15/09/2026 (id_1950), Gilmar 
 date: 2026-09-15T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p04b"]
+tags: ["stf", "p02", "p04b", "d12", "g4"]
 categories: stf
 permalink: /posts/2026-09-15-gilmar-mendes-acusa-mendonca-de-relacao-de-mafia-e-diz-ate-a-mafia-tem-etica-fachin-suspen/
 id_corpus: "1954"

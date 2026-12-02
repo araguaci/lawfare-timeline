@@ -19,7 +19,7 @@ A hipótese incômoda que estrutura este dossiê é direta: **a falha sistemáti
 
 O painel interativo *Matriz de Indulgência Sistêmica* ([Padrões × Operações — Dossiê 2026](https://gosurf.site/padroes-sistemicos-dashboard)) mapeou esse território em maio de 2026: **dezessete operações**, volume financeiro agregado na ordem de **R$ 156 bilhões**, taxa de reversão anulatória de **75%** no recorte da Lava Jato. Esses três números são do painel e não foram recalculados pelo corpus. Desde então o catálogo cresceu: são hoje **treze padrões** (P1–P13) e **dois subpadrões** formalizados (P4b e P6-B), com cinco candidatos em observação. Os mais recentes são **P9 (captura cultural)**, **P10 (infraestrutura compartilhada)**, **P11 (loop de extração perpétua)**, **P12 (assimetria de capacidade analítica)** e **P13 (porta giratória)**.
 
-> **Atualizado em 29/11/2026.** Este texto foi revisto contra a referência canônica do [METHODOLOGY.md](https://github.com/araguaci/lawfare-timeline/blob/main/METHODOLOGY.md) (v2.5) e contra as 2.022 entradas do corpus. O que mudou está resumido na [seção final](#atualizacao-2026-11-29).
+> **Atualizado em 29/11/2026.** Este texto foi revisto contra a referência canônica do [METHODOLOGY.md](/methodology.html) (v2.5) e contra as 2.022 entradas do corpus. O que mudou está resumido na [seção final](#atualizacao-2026-11-29).
 
 > *"A pergunta que orienta a matriz não é 'houve crime?', e sim 'que função sistêmica cada decisão, narrativa ou brecha regulatória cumpre no tabuleiro?'"*
 

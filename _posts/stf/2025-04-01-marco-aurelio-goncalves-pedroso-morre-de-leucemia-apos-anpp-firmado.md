@@ -4,7 +4,7 @@ description: "Marco Aurélio Gonçalves Pedroso, de Cuiabá (MT), réu na Ação
 date: 2025-04-01T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p06"]
+tags: ["stf", "p06", "d08", "g3"]
 categories: stf
 permalink: /posts/2025-04-01-marco-aurelio-goncalves-pedroso-morre-de-leucemia-apos-anpp-firmado/
 id_corpus: "1932"

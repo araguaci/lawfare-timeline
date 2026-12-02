@@ -3,7 +3,7 @@ layout: post
 title:  Abuso de Medidas Provisórias no Governo Lula entre 2003 e 2004
 categories: escandalos
 description: Excesso de MPs.
-tags: ['governo-lula', '2003', 'sem-padrao']
+tags: ["governo-lula", "2003", "sem-padrao", "d04", "g2"]
 date: 2003-01-01
 ---
 

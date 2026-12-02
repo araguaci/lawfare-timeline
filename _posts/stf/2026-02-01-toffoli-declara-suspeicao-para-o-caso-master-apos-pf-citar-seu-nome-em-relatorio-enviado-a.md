@@ -4,7 +4,7 @@ description: "Em fevereiro de 2026, o ministro Dias Toffoli declarou suspeição
 date: 2026-02-01T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p03"]
+tags: ["stf", "p02", "p03", "d12", "g0"]
 categories: stf
 permalink: /posts/2026-02-01-toffoli-declara-suspeicao-para-o-caso-master-apos-pf-citar-seu-nome-em-relatorio-enviado-a/
 id_corpus: "1847"

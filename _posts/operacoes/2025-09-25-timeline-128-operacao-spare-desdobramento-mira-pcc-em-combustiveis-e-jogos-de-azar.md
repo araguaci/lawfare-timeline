@@ -4,7 +4,7 @@ description: "MP-SP e Receita Federal deflagram a Operação Spare, desdobrament
 date: 2025-09-25T12:00:00.000Z
 image:
   path: "/assets/solid/shield-halved.svg"
-tags: ['operacoes', 'operacao-policial', 'crime-organizado', 'pcc', 'combustiveis', 'jogos', 'lavagem-dinheiro', 'spare', 'p10']
+tags: ["operacoes", "operacao-policial", "crime-organizado", "pcc", "combustiveis", "jogos", "lavagem-dinheiro", "spare", "p10", "d07", "g3"]
 categories: operacoes
 timeline_id: 128
 source_data: lawfare-timeline-124-145.json

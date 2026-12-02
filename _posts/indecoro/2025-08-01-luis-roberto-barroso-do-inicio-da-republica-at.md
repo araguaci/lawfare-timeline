@@ -3,7 +3,7 @@ layout: post
 title: Luís Roberto Barroso - Do início da República até o final do regime militar, a história do Brasil foi a história de golpes, contragolpes, rupturas e tentativas de rupturas da legalidade institucional...
 categories: indecoro
 description: Frase dita por Luís Roberto Barroso em Sessão do STF
-tags: ['indecoro', 'polêmica', 'história política', 'sem-padrao']
+tags: ["indecoro", "polêmica", "história política", "sem-padrao", "d12", "g3"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/history.svg"

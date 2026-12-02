@@ -3,7 +3,7 @@ layout: post
 title:  Agora no Ministério dos Esportes
 categories: escandalos
 description: Desvios em programas.
-tags: ['governo-lula', '2011', 'p05']
+tags: ["governo-lula", "2011", "p05", "d05", "g3"]
 date: 2011-01-01
 ---
 

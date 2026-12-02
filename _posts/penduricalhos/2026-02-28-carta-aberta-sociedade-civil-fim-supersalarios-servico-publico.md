@@ -7,7 +7,7 @@ image:
 article_id: 20260228
 description: >
   2026-02-28-Brasil-sociedade-civil-supersalarios
-tags: [supersalario, sociedade-civil, transparencia-brasil, teto-constitucional, p05, p11]
+tags: ["supersalario", "sociedade-civil", "transparencia-brasil", "teto-constitucional", "p05", "p11", "d06", "g0"]
 ---
 
 # Carta Aberta Da Sociedade Civil Pelo Fim Dos Supersalários - Coalizão Denuncia R$ 10,7 Bi Pagos Acima Do Teto Em 2025 - Manifestação Institucional

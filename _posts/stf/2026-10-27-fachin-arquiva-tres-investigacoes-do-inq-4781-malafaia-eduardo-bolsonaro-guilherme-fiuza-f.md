@@ -4,7 +4,7 @@ description: "O presidente do STF, Edson Fachin, relator do INQ 4.781 desde sete
 date: 2026-10-27T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p06"]
+tags: ["stf", "p06", "d08", "g0"]
 categories: stf
 permalink: /posts/2026-10-27-fachin-arquiva-tres-investigacoes-do-inq-4781-malafaia-eduardo-bolsonaro-guilherme-fiuza-f/
 id_corpus: "2035"

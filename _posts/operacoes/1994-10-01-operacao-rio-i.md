@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 19941001_RioI
 description: 1994-10-01-Rio de Janeiro, RJ-tráfico de drogas-segurança pública
-tags: ['seguranca-publica', 'trafico-de-drogas', 'seguranca-publica', 'sem-padrao']
+tags: ["seguranca-publica", "trafico-de-drogas", "seguranca-publica", "sem-padrao", "d07", "g3"]
 ---
 
 # Operação Rio I - Intervenção militar e policial em favelas para combater tráfico. - Segurança Pública

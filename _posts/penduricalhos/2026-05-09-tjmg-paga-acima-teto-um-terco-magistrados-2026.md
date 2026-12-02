@@ -7,7 +7,7 @@ image:
 article_id: 20260509
 description: >
   2026-05-09-Minas-Gerais-tjmg-supersalarios-teto
-tags: [magistrado, tjmg, mg, supersalario, teto-constitucional, p05, p11]
+tags: ["magistrado", "tjmg", "mg", "supersalario", "teto-constitucional", "p05", "p11", "d06", "g2"]
 ---
 
 # TJMG Paga Acima Do Teto A Um Terço Dos Magistrados Em 2026 - R$ 1,22 Bi Pagos Acima Do Teto Em 2025 - Dado Estrutural

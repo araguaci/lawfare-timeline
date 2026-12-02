@@ -7,7 +7,7 @@ image:
 article_id: 20240201
 description: >
   2024-02-01-Rondônia-supersalario-penduricalho
-tags: ['desembargador', 'rondonia', 'p05', 'p11']
+tags: ["desembargador", "rondonia", "p05", "p11", "d06", "g2"]
 ---
 
 # Supersalário Acima R$1Mi Para Desembargador Tj-Ro (27 Casos) - 27 casos acima de R$1mi em fevereiro 2024 - Concessão de Penduricalho

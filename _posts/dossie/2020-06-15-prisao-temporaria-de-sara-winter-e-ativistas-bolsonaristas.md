@@ -3,7 +3,7 @@ layout: post
 title:  Prisão temporária de Sara Winter e ativistas bolsonaristas
 categories: dossie
 description: Ação em 2020/06/15 com violações, envolvidos, fontes e gravidade media
-tags: ['devido-processo-legal', 'proporcionalidade', 'liberdade-de-expressao', 'alexandre-de-moraes', 'sara-winter', 'ativistas', 'gravidade-media', 'p03']
+tags: ["devido-processo-legal", "proporcionalidade", "liberdade-de-expressao", "alexandre-de-moraes", "sara-winter", "ativistas", "gravidade-media", "p03", "d08", "g2"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

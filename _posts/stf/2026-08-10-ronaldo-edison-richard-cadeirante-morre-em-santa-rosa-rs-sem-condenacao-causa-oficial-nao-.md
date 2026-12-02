@@ -4,7 +4,7 @@ description: "Ronaldo Edison Richard, 63 anos, cadeirante, aposentado, morreu em
 date: 2026-08-10T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03-a", "p05-b"]
+tags: ["stf", "p03-a", "p05-b", "d08", "g3"]
 categories: stf
 permalink: /posts/2026-08-10-ronaldo-edison-richard-cadeirante-morre-em-santa-rosa-rs-sem-condenacao-causa-oficial-nao-/
 id_corpus: "1936"

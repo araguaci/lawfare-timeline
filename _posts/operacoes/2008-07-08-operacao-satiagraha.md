@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20080708_Satiagraha
 description: 2008-07-08-São Paulo, SP-corrupção financeira-lavagem
-tags: ['corrupcao', 'corrupcao-financeira', 'lavagem', 'p02']
+tags: ["corrupcao", "corrupcao-financeira", "lavagem", "p02", "d08", "g2"]
 ---
 
 # Operação Satiagraha - Corrupção financeira envolvendo Opportunity. - Corrupção

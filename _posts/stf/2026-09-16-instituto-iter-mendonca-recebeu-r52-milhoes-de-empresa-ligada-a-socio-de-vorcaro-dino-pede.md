@@ -4,7 +4,7 @@ description: "O Instituto Iter, fundado pelo ministro André Mendonça, recebeu 
 date: 2026-09-16T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p05", "p09"]
+tags: ["stf", "p02", "p05", "p09", "d12", "g2"]
 categories: stf
 permalink: /posts/2026-09-16-instituto-iter-mendonca-recebeu-r52-milhoes-de-empresa-ligada-a-socio-de-vorcaro-dino-pede/
 id_corpus: "1959"

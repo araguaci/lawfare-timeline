@@ -4,7 +4,7 @@ description: "Reportagem do Correio do Estado de 10/11/2026, com dados do portal
 date: 2026-11-10T12:00:00.000Z
 image:
   path: "/assets/solid/circle-exclamation.svg"
-tags: ["penduricalhos", "p05", "p11"]
+tags: ["penduricalhos", "p05", "p11", "d06", "g2"]
 categories: penduricalhos
 permalink: /posts/2026-11-10-tjms-amplia-supersalarios-em-desafio-ao-stf-cerca-de-210-magistrados-acima-do-teto-local-d/
 id_corpus: "2060"

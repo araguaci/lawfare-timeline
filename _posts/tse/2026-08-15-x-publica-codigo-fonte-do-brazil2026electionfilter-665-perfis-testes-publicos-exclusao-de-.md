@@ -4,7 +4,7 @@ description: "X (plataforma, controlada por xAI) publicou no repositório públi
 date: 2026-08-15T12:00:00.000Z
 image:
   path: "/assets/solid/circle-exclamation.svg"
-tags: ["tse", "p12-b", "ev-confirmed"]
+tags: ["tse", "p12-b", "ev-confirmed", "d01", "d11", "g3"]
 categories: tse
 permalink: /posts/2026-08-15-x-publica-codigo-fonte-do-brazil2026electionfilter-665-perfis-testes-publicos-exclusao-de-/
 id_corpus: "1857"

@@ -5,7 +5,7 @@ description: >
 date: 2023-07-21T22:22:22.222Z
 image:
   path: /assets/img/lawfare1.jpeg
-tags: ['stf', 'cia', 'tse', 'fake-news', 'pgr', 'pcc', 'cpi', 'barroso', 'cf', 'fbi', 'censura', 'eleicoes', 'gilmar-mendes', 'lide', 'sem-padrao']
+tags: ["stf", "cia", "tse", "fake-news", "pgr", "pcc", "cpi", "barroso", "cf", "fbi", "censura", "eleicoes", "gilmar-mendes", "lide", "sem-padrao", "d00", "g0"]
 categories:
     - estudos
     - justica

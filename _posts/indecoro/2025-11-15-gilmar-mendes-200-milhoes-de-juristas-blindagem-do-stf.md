@@ -4,7 +4,7 @@ description: "Em entrevista sobre o Caso Banco Master, Gilmar Mendes desdém da 
 date: 2025-11-15T12:00:00.000Z
 image:
   path: "/assets/solid/user-group.svg"
-tags: [indecoro, 'gilmar-mendes', stf, soberania, decano, gravidade-alta, 'p04']
+tags: ["indecoro", "gilmar-mendes", "stf", "soberania", "decano", "gravidade-alta", "p04", "d12", "g4"]
 categories: indecoro
 timeline_id: FPA-2025-004
 source_data: lawfare-export-timeline-15abr2026.json

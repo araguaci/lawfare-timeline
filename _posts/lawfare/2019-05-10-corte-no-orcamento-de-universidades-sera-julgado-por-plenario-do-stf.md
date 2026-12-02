@@ -6,7 +6,7 @@ image:
   path: "/assets/solid/gavel.svg"
 article_id: id001
 description: 2019-05-10-diariodonordeste-Celso de Mello-Governo Federal
-tags: ['lawfare', 'celso-de-mello', 'governo-federal', 'pdt', 'sem-padrao']
+tags: ["lawfare", "celso-de-mello", "governo-federal", "pdt", "sem-padrao", "d04", "g4"]
 ---
 
 # Corte no orçamento de universidades será julgado por Plenário do STF.

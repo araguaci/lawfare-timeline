@@ -4,7 +4,7 @@ title: "Lula visita a China; criação da COSBAN (Comissão Sino-Brasileira de A
 description: "Primeira visita de Lula à China como presidente resulta na criação da COSBAN, mecanismo institucional permanente de coordenação bilateral que persiste até 2026...."
 date: 2004-05-01
 image: /assets/img/dragao-onca-brasil-federal.webp
-tags: ["incidente_diplomatico", "2004", "brasil-federal", "p10"]
+tags: ["incidente_diplomatico", "2004", "brasil-federal", "p10", "d02", "g0"]
 categories: dragao-onca
 timeline_id: 1642
 status: confirmado

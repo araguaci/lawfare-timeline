@@ -4,7 +4,7 @@ description: "Na sessão de 15/09/2026 — convocada para tratar do relatório d
 date: 2026-09-15T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p04b"]
+tags: ["stf", "p02", "p04b", "d12", "g0"]
 categories: stf
 permalink: /posts/2026-09-15-sessao-do-stf-de-15092026-expoe-simultaneamente-atrito-mendonca-gonet-tentativa-de-moraes-/
 id_corpus: "1946"

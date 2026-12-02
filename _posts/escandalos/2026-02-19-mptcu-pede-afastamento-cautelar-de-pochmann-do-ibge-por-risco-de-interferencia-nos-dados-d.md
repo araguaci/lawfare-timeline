@@ -4,7 +4,7 @@ description: "Em 19 de fevereiro de 2026, o procurador do MPTCU Júlio Marcelo d
 date: 2026-02-19T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["mptcu", "tcu", "pochmann", "ibge", "pib", "afastamento", "rebeca-palis", "ibge-mais", "ano-eleitoral", "autonomia-tecnica", "estatisticas-oficiais", "p13"]
+tags: ["mptcu", "tcu", "pochmann", "ibge", "pib", "afastamento", "rebeca-palis", "ibge-mais", "ano-eleitoral", "autonomia-tecnica", "estatisticas-oficiais", "p13", "d12", "d11", "g3"]
 categories: escandalos
 permalink: /posts/2026-02-19-mptcu-pede-afastamento-cautelar-de-pochmann-do-ibge-por-risco-de-interferencia-nos-dados-d/
 id_corpus: "1538"

@@ -4,7 +4,7 @@ description: "Giovanni Carlos dos Santos, de São José dos Campos (SP), réu do
 date: 2024-01-24T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03-a", "p06"]
+tags: ["stf", "p03-a", "p06", "d08", "g3"]
 categories: stf
 permalink: /posts/2024-01-24-giovanni-carlos-dos-santos-morre-em-acidente-de-trabalho-usando-tornozeleira-eletronica/
 id_corpus: "1928"

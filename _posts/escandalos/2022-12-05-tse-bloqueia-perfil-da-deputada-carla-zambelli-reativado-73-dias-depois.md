@@ -4,7 +4,7 @@ description: "Em 05/12/2022, decisão na petição TSE 0601843-73.2022.6.00.0000
 date: 2022-12-05T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "p04", "p10"]
+tags: ["escandalos", "p04", "p10", "d01", "g3"]
 categories: escandalos
 permalink: /posts/2022-12-05-tse-bloqueia-perfil-da-deputada-carla-zambelli-reativado-73-dias-depois/
 id_corpus: "1783"

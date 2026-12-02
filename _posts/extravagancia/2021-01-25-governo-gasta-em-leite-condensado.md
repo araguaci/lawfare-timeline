@@ -4,7 +4,7 @@ title:  Governo Gasta Em Leite Condensado
 categories: extravagancia
 article_id: 20210125
 description: 2021-01-25-Brasília, DF-executivo-alimentacao
-tags: ['extravagancia', 'alimentos', 'superfaturamento', 'sem-padrao']
+tags: ["extravagancia", "alimentos", "superfaturamento", "sem-padrao", "d06", "g2"]
 ---
 
 # Governo Gasta Em Leite Condensado - R$ 15,6 milhões em leite condensado. - Gastos Extravagantes

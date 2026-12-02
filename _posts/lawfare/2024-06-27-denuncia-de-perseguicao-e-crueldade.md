@@ -5,7 +5,7 @@ categories: lawfare
 description: > 
   "Jornalista Paula Schmitt denuncia a perseguição cruel contra Filipe Martins, preso sem processo ou inquérito, destacando violações à justiça e lógica."
 faicon: fa-exclamation-triangle
-tags: ['lawfare', 'dignidade-da-pessoa-humana', 'devido-processo-legal', 'stf', 'paula-schmitt', 'gravidade-alta', 'filipe-martins', 'perseguicao', 'crueldade', 'sem-padrao']
+tags: ["lawfare", "dignidade-da-pessoa-humana", "devido-processo-legal", "stf", "paula-schmitt", "gravidade-alta", "filipe-martins", "perseguicao", "crueldade", "sem-padrao", "d08", "g2"]
 image:
   path: "/assets/solid/exclamation-triangle.svg"
 ---

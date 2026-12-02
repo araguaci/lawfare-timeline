@@ -4,7 +4,7 @@ description: "Em **20 de agosto de 2025**, o pastor **Silas Malafaia**, conhecid
 date: 2025-08-20T12:49:38.778Z
 image: 
   path: "/assets/solid/gavel.svg"
-tags: ['lawfare', justica, 'silas-malafaia', soberania, 'perseguicao-politica', 'p03', 'p02']
+tags: ["lawfare", "justica", "silas-malafaia", "soberania", "perseguicao-politica", "p03", "p02", "d08", "g3"]
 categories: [lawfare]
 ---
 

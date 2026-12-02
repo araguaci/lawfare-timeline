@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Brazil-penduricalho-viagem internacional
-tags: ['procurador', 'brasil', 'p05', 'p11']
+tags: ["procurador", "brasil", "p05", "p11", "d06", "g3"]
 ---
 
 # Escândalo De Viagens De Procuradores Com Pagamento Público - Viagens ao exterior pagas com recursos públicos, incluindo família - Concessão de Penduricalho

@@ -4,7 +4,7 @@ description: ""
 date: 2025-08-13T23:10:28.003Z
 image:
   path: /assets/img/policia-federal.jpg
-tags: ['estudos', justica, 'sem-padrao']
+tags: ["estudos", "justica", "sem-padrao", "d07", "g0"]
 categories: estudos
 ---
 

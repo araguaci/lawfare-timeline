@@ -4,7 +4,7 @@ description: "Sexta Turma do STJ reverteu por 3 votos a 2, em 07/04/2026, tranca
 date: 2026-06-02T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "p01", "p06"]
+tags: ["justica", "p01", "p06", "d00", "g0"]
 categories: justica
 permalink: /posts/2026-06-02-stj-mantem-por-unanimidade-reabertura-da-acao-penal-contra-fabio-schvartsman-por-brumadinh/
 id_corpus: "1924"

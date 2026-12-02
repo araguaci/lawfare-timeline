@@ -6,7 +6,7 @@ faicon: fa-user-tie
 image:
   path: "/assets/solid/user-tie.svg"
 description: "Ator Político ou Ministro da Suprema Corte?"
-tags: ['gilmar-mendes', 'brasilia', 'brasil', 'p02', 'p04']
+tags: ["gilmar-mendes", "brasilia", "brasil", "p02", "p04", "d12", "g4"]
 ---
 
 # Entrevista a CartaCapital

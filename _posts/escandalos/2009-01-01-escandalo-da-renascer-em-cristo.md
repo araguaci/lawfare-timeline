@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Renascer em Cristo
 categories: escandalos
 description: Fraudes em igreja.
-tags: ['governo-lula', '2009', 'sem-padrao']
+tags: ["governo-lula", "2009", "sem-padrao", "d00", "g3"]
 date: 2009-01-01
 ---
 

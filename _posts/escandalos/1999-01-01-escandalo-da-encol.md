@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Encol
 categories: escandalos
 description: Falência fraudulenta de construtora.
-tags: ['governo-fhc', '1999', 'sem-padrao']
+tags: ["governo-fhc", "1999", "sem-padrao", "d00", "g3"]
 date: 1999-01-01
 ---
 

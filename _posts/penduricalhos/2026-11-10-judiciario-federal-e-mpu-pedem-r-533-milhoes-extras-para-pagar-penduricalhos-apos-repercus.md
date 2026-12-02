@@ -4,7 +4,7 @@ description: "No início de novembro de 2026, a AGU levou ao STF, aos relatores 
 date: 2026-11-10T12:00:00.000Z
 image:
   path: "/assets/solid/circle-exclamation.svg"
-tags: ["penduricalhos", "p05", "p11"]
+tags: ["penduricalhos", "p05", "p11", "d06", "g2"]
 categories: penduricalhos
 permalink: /posts/2026-11-10-judiciario-federal-e-mpu-pedem-r-533-milhoes-extras-para-pagar-penduricalhos-apos-repercus/
 id_corpus: "2059"

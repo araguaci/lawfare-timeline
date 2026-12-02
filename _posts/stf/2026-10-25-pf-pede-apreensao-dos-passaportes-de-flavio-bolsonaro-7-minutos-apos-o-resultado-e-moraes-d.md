@@ -4,7 +4,7 @@ description: "O resultado do 2º turno ficou matematicamente definido no sistema
 date: 2026-10-25T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03", "p04b", "p05"]
+tags: ["stf", "p03", "p04b", "p05", "d08", "d11", "g3"]
 categories: stf
 permalink: /posts/2026-10-25-pf-pede-apreensao-dos-passaportes-de-flavio-bolsonaro-7-minutos-apos-o-resultado-e-moraes-d/
 id_corpus: "2041"

@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Estacom
 categories: escandalos
 description: Fraudes em Tocantins.
-tags: ['governo-itamar-franco', '1994', 'sem-padrao']
+tags: ["governo-itamar-franco", "1994", "sem-padrao", "d05", "g3"]
 date: 1994-01-01
 ---
 

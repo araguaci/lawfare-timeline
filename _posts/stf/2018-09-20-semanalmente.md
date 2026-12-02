@@ -3,7 +3,7 @@ layout: post
 title:  Semanalmente, juízes do Supremo decidem sozinhos sobre aplicação da Constituição.
 categories: stf
 article_id: id180
-tags: ['stf', 'extrapola', 'inconstitucional', 'constituicao', 'p03']
+tags: ["stf", "extrapola", "inconstitucional", "constituicao", "p03", "d04", "g2"]
 ---
 
 # Semanalmente, juízes do Supremo decidem sozinhos sobre aplicação da Constituição.

@@ -3,7 +3,7 @@ layout: post
 title:  Fernando Pimentel
 categories: escandalos
 description: Tráfico de influência em consultoria.
-tags: ['governo-lula', '2012', 'p13']
+tags: ["governo-lula", "2012", "p13", "d12", "g2"]
 date: 2012-01-01
 ---
 

@@ -4,7 +4,7 @@ description: "Em 27/11/2026, o presidente do STF, Edson Fachin, autorizou a libe
 date: 2026-11-27T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p05"]
+tags: ["bancos", "p05", "d05", "g0"]
 categories: bancos
 permalink: /posts/2026-11-27-fachin-libera-r-3164-milhoes-ao-brb-retidos-no-caso-master-e-mantem-bloqueio-de-r-2184-mil/
 id_corpus: "2047"

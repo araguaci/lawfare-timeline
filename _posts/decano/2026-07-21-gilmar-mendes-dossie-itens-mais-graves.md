@@ -126,7 +126,7 @@ Evento anual que reúne a cúpula do Judiciário brasileiro a milhares de quilô
 
 ## 🧩 Padrões sistêmicos aplicáveis
 
-Usando a metodologia canônica do projeto ([METHODOLOGY.md](https://github.com/araguaci/lawfare-timeline/blob/main/METHODOLOGY.md)), os itens acima ativam majoritariamente três padrões, mais um quarto de fundo:
+Usando a metodologia canônica do projeto ([METHODOLOGY.md](/methodology.html)), os itens acima ativam majoritariamente três padrões, mais um quarto de fundo:
 
 - **P01 — Anulação via Defeito Processual**: a família de habeas corpus (Dantas, Barata, Queiroz, Abdelmassih, os 21 presos da Lava Jato-RJ) — o processo não é derrotado pelos fatos, é interrompido antes deles.
 - **P02 — Inversão / Retaliação**: o padrão mais grave do dossiê. Protógenes (2008) e os auditores da Receita (2018→2026) são o mesmo mecanismo, oito e dezoito anos de distância — quem investiga o ministro se torna o investigado.
@@ -164,5 +164,5 @@ Isso não é uma acusação de má-fé pessoal — os próprios dossiês fazem q
 - [Gilmar Mendes — Dashboard de Poder](/gilmar_mendes_poder_dashboard.html) — índices críticos, rede de interesses, mecanismos de blindagem
 - [Gilmar Mendes — Perfil Analítico](/gilmar-mendes-em-fatos.html) — perfil complementar
 - Todas as entradas individuais: [categoria decano](/categories/decano/)
-- Metodologia canônica: [METHODOLOGY.md](https://github.com/araguaci/lawfare-timeline/blob/main/METHODOLOGY.md)
+- Metodologia canônica: [METHODOLOGY.md](/methodology.html)
 - Guia geral do projeto: [Como Ler o Lawfare Timeline](/posts/como-ler-o-lawfare-timeline-guia-para-o-leitor-brasileiro/)

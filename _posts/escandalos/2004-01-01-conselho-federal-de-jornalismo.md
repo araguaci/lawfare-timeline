@@ -3,7 +3,7 @@ layout: post
 title:  Conselho Federal de Jornalismo
 categories: escandalos
 description: Proposta controversa.
-tags: ['governo-lula', '2004', 'sem-padrao']
+tags: ["governo-lula", "2004", "sem-padrao", "d01", "g3"]
 date: 2004-01-01
 ---
 

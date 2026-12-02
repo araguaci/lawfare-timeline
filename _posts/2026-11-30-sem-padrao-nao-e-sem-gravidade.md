@@ -22,7 +22,7 @@ O rótulo foi criado para separar "examinada e sem padrão" de "ainda não exami
 
 Faltava dizer o quê, e quanto.
 
-> **O que este texto acrescenta à metodologia.** A versão 2.7 do [METHODOLOGY.md](https://github.com/araguaci/lawfare-timeline/blob/main/METHODOLOGY.md) (§7c) cria dois eixos independentes dos padrões, a **dimensão** e a **gravidade**, e uma medida do **estado da documentação** de cada entrada. A primeira rodada cobriu as 989 entradas `sem-padrao`. Cada decisão, com a nota de cada critério e o motivo, está em `_data/classificacao-padroes/sem-padrao-dimensoes-2026-11-30.json`.
+> **O que este texto acrescenta à metodologia.** A versão 2.7 do [METHODOLOGY.md](/methodology.html) (§7c) cria dois eixos independentes dos padrões, a **dimensão** e a **gravidade**, e uma medida do **estado da documentação** de cada entrada. A primeira rodada cobriu as 989 entradas `sem-padrao`. Cada decisão, com a nota de cada critério e o motivo, está em `_data/classificacao-padroes/sem-padrao-dimensoes-2026-11-30.json`.
 
 ---
 
@@ -183,4 +183,4 @@ Quando um fato tiver existido mas não houver mais como prová-lo, a entrada diz
 
 *Registro da rodada: `_data/classificacao-padroes/sem-padrao-dimensoes-2026-11-30.json` (dimensão, grau, nota de cada critério e motivo de cada uma das 989 entradas).*  
 *Contagem: `python tools/count_dimensions.py --markdown`; fila de resgate: `--fila N`.*  
-*Referência canônica: [METHODOLOGY.md](https://github.com/araguaci/lawfare-timeline/blob/main/METHODOLOGY.md) v2.7, §7c. CC0 1.0 Universal — Domínio Público.*
+*Referência canônica: [METHODOLOGY.md](/methodology.html) v2.7, §7c. CC0 1.0 Universal — Domínio Público.*

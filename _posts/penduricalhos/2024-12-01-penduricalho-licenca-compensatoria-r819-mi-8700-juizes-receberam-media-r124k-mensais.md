@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Brazil-penduricalho-licenca
-tags: ['juiz', 'brasil', 'p05', 'p11']
+tags: ["juiz", "brasil", "p05", "p11", "d06", "g2"]
 ---
 
 # Penduricalho Licença-Compensatória: R$819 Mi - 8.700 juízes receberam média R$12,4k mensais - Concessão de Penduricalho

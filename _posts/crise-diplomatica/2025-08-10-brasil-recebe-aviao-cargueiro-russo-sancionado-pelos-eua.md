@@ -5,7 +5,7 @@ categories: crise-diplomatica
 description: > 
   "Um avião cargueiro russo Ilyushin IL-76, de empresa sancionada pelos EUA por transportar material militar à Venezuela, pousou em Brasília e permaneceu por três dias, levantando suspeitas e sem registro oficial na ANAC, antes de seguir para Venezuela e Cuba."
 faicon: fa-plane
-tags: ['comercio-internacional', 'governo-do-brasil', 'governo-da-russia', 'governo-dos-eua', 'venezuela', 'gravidade-media', 'sem-padrao']
+tags: ["comercio-internacional", "governo-do-brasil", "governo-da-russia", "governo-dos-eua", "venezuela", "gravidade-media", "sem-padrao", "d02", "g4"]
 image:
   path: "/assets/solid/plane.svg"
 ---

@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20161117_Calicut
 description: 2016-11-17-Rio de Janeiro, RJ-corrupção governamental-obras públicas
-tags: ['corrupcao', 'corrupcao-governamental', 'obras-publicas', 'p05']
+tags: ["corrupcao", "corrupcao-governamental", "obras-publicas", "p05", "d05", "g3"]
 ---
 
 # Operação Calicute - Corrupção no governo RJ, desdobramento Lava Jato. - Corrupção

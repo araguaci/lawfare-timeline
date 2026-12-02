@@ -4,7 +4,7 @@ title:  Licitação Tapetes Nylon Para Palácios
 categories: extravagancia
 article_id: 20231129
 description: 2023-11-29-Brasília, DF-executivo-mobilia
-tags: ['extravagancia', 'tapetes-luxo', 'decoracao', 'sem-padrao']
+tags: ["extravagancia", "tapetes-luxo", "decoracao", "sem-padrao", "d06", "g3"]
 ---
 
 # Licitação Tapetes Nylon Para Palácios - 13 tapetes por R$ 374 mil. - Gastos Extravagantes

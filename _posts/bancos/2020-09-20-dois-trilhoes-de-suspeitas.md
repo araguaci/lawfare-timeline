@@ -5,7 +5,7 @@ title: Dois Trilhões de Suspeitas
 categories: bancos
 description: > 
   Bancos globais como HSBC, JPMorgan moveram US$ 2 tri suspeitos, incluindo fluxos no Brasil.
-tags: ['corrupcao-financeira', 'financeiro', 'nacional', 'p10']
+tags: ["corrupcao-financeira", "financeiro", "nacional", "p10", "d05", "d07", "g2"]
 ---
 
 # Dois Trilhões de Suspeitas

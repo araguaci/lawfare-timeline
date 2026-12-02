@@ -4,7 +4,7 @@ description: "O ministro Alexandre de Moraes (STF) determinou, em quatro process
 date: 2026-08-05T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03"]
+tags: ["stf", "p03", "d09", "d01", "g2"]
 categories: stf
 permalink: /posts/2026-08-05-moraes-intima-telegram-a-fornecer-dados-cadastrais-de-canais-e-grupos-sob-pena-de-multa-di/
 id_corpus: "1840"

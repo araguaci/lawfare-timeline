@@ -3,7 +3,7 @@ layout: post
 title:  Prisão de Oswaldo Eustáquio no inquérito dos atos antidemocráticos
 categories: dossie
 description: Ação em 2020/10/20 com violações, envolvidos, fontes e gravidade media
-tags: ['devido-processo-legal', 'proporcionalidade', 'liberdade-de-expressao', 'alexandre-de-moraes', 'oswaldo-eustaquio', 'gravidade-media', 'p03', 'p02']
+tags: ["devido-processo-legal", "proporcionalidade", "liberdade-de-expressao", "alexandre-de-moraes", "oswaldo-eustaquio", "gravidade-media", "p03", "p02", "d08", "g2"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

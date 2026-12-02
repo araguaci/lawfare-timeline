@@ -6,7 +6,7 @@ image:
   path: "/assets/solid/gavel.svg"
 article_id: id144
 description: 2023-06-22-band-PCC-juízes
-tags: ['lawfare', 'pcc', 'juizes', 'promotores', 'p07']
+tags: ["lawfare", "pcc", "juizes", "promotores", "p07", "d07", "g3"]
 ---
 
 # PCC investe na formação de candidatos de concursos para juízes e promotores.

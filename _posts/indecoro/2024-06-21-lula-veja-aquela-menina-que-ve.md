@@ -3,7 +3,7 @@ layout: post
 title: Lula - Veja aquela menina que vem aqui com três crianças. Aquela moça tem 25 anos de idade, ela tem três filhos. Falei para ela- 'Minha filha, a primeira coisa que você tem que fazer é parar de ter filho, porque você já te
 categories: indecoro
 description: Frase dita por lula em Cerimônia de entrega de novas moradias do Minha Casa, Minha Vida, Fortaleza (CE)
-tags: ['indecoro', 'lula', 'lula', 'direitos reprodutivos', 'machismo', 'sem-padrao']
+tags: ["indecoro", "lula", "lula", "direitos reprodutivos", "machismo", "sem-padrao", "d12", "g4"]
 faicon: fas fa-baby
 gravidade: media
 cor: orange

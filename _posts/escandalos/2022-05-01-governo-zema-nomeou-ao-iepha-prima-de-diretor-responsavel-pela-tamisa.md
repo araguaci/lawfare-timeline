@@ -4,7 +4,7 @@ description: "Em maio de 2022, Zema empossou Marília Palhares Machado na presid
 date: 2022-05-01T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["iepha", "tamisa", "zema", "licenciamento", "conflito-interesse", "serra-do-curral", "minas-gerais", "sem-padrao"]
+tags: ["iepha", "tamisa", "zema", "licenciamento", "conflito-interesse", "serra-do-curral", "minas-gerais", "sem-padrao", "d12", "g4"]
 categories: escandalos
 permalink: /posts/2022-05-01-governo-zema-nomeou-ao-iepha-prima-de-diretor-responsavel-pela-tamisa/
 id_corpus: "1547"

@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do BC
 categories: escandalos
 description: Irregularidades no Banco Central.
-tags: ['governo-fernando-collor', '1990', 'p05']
+tags: ["governo-fernando-collor", "1990", "p05", "d05", "g2"]
 date: 1990-01-01
 ---
 

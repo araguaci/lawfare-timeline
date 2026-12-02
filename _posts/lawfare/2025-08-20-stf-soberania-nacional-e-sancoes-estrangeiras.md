@@ -4,7 +4,7 @@ description: "Resumo das decisões do STF sobre ordens estrangeiras: cumprimento
 date: 2025-08-20T11:47:48.407Z
 image:
   path: /assets/img/stfxsancoes.png
-tags: ['lawfare', justica, bancos, soberania, sancoes, 'sem-padrao']
+tags: ["lawfare", "justica", "bancos", "soberania", "sancoes", "sem-padrao", "d00", "g0"]
 categories: [lawfare]
 mermaid: true
 ---

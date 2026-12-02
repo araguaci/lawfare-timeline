@@ -3,7 +3,7 @@ layout: post
 title:  Caso Lunus
 categories: escandalos
 description: Caso Roseana Sarney com dinheiro em empresa.
-tags: ['governo-fhc', '2002', 'sem-padrao']
+tags: ["governo-fhc", "2002", "sem-padrao", "d05", "g3"]
 date: 2002-01-01
 ---
 

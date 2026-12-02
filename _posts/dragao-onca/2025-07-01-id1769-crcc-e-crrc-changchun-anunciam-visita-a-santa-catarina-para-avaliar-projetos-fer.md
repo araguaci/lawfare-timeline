@@ -4,7 +4,7 @@ title: "CRCC e CRRC Changchun anunciam visita a Santa Catarina para avaliar proj
 description: "Como desdobramento da missão à China, executivos da CRCC (China Railway Construction Corporation) e CRRC Changchun confirmam viagem a Santa Catarina em julho/2025 para avaliar in loco os projetos de f..."
 date: 2025-07-01
 image: /assets/img/dragao-onca.webp
-tags: ["dragao-onca", "2025", "p10", "santa-catarina", "ferrovias"]
+tags: ["dragao-onca", "2025", "p10", "santa-catarina", "ferrovias", "d02", "g0"]
 categories: dragao-onca
 timeline_id: 1769
 status: confirmado

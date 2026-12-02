@@ -4,7 +4,7 @@ description: "Em publicação pública, Eduardo Tagliaferro relatou que um veíc
 date: 2025-08-28T12:00:00.000Z
 image:
   path: "/assets/solid/shield-virus.svg"
-tags: ["vazatoga", "midia-tradicional", "p04b", "ev-alleged"]
+tags: ["vazatoga", "midia-tradicional", "p04b", "ev-alleged", "d01", "g0"]
 categories: vazatoga
 permalink: /posts/2025-08-28-tagliaferro-relata-publicamente-que-veiculo-internacional-postergou-por-meses-a-publicacao/
 id_corpus: "1888"

@@ -4,7 +4,7 @@ description: "Fábio Faria foi Ministro das Comunicações de 11/jun/2020 a 21/d
 date: 2023-03-01T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "p13", "p05", "ev-confirmed"]
+tags: ["escandalos", "p13", "p05", "ev-confirmed", "d12", "g2"]
 categories: escandalos
 permalink: /posts/2023-03-01-fabio-faria-assume-relacoes-institucionais-do-btg-com-quarentena-dispensada-pela-comissao-/
 id_corpus: "1863"

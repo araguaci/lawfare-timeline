@@ -4,7 +4,7 @@ description: "Kleber Freitas, 44 anos, técnico em radiologia de Borrazópolis (
 date: 2024-05-10T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03-a", "p06"]
+tags: ["stf", "p03-a", "p06", "d08", "g2"]
 categories: stf
 permalink: /posts/2024-05-10-kleber-freitas-encontrado-morto-em-casa-apos-pedido-de-flexibilizacao-de-cautelar-nao-resp/
 id_corpus: "1930"

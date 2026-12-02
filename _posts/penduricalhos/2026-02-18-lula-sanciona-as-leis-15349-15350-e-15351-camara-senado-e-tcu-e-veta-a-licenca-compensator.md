@@ -4,7 +4,7 @@ description: "Lula sancionou parcialmente as leis de reajuste dos servidores da 
 date: 2026-02-18T12:00:00.000Z
 image:
   path: "/assets/solid/circle-exclamation.svg"
-tags: ["penduricalhos", "p11"]
+tags: ["penduricalhos", "p11", "d06", "g0"]
 categories: penduricalhos
 permalink: /posts/2026-02-18-lula-sanciona-as-leis-15349-15350-e-15351-camara-senado-e-tcu-e-veta-a-licenca-compensator/
 id_corpus: "2052"

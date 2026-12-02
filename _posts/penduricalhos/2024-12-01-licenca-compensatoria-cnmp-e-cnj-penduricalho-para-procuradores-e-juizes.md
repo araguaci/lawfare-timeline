@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Brazil-penduricalho-licenca
-tags: ['procurador', 'juiz', 'p05', 'p11']
+tags: ["procurador", "juiz", "p05", "p11", "d06", "g2"]
 ---
 
 # Licença-Compensatória Cnmp E Cnj - Penduricalho para procuradores e juízes - Concessão de Penduricalho

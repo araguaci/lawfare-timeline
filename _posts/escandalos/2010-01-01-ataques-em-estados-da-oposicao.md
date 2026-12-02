@@ -3,7 +3,7 @@ layout: post
 title:  Ataques em estados da oposição
 categories: escandalos
 description: Ataques seletivos em SP, MG, SC.
-tags: ['governo-lula', '2010', 'sem-padrao']
+tags: ["governo-lula", "2010", "sem-padrao", "d07", "g3"]
 date: 2010-01-01
 ---
 

@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "Crime organizado falsifica alvará para tentar soltar ladrão condenado por roubo de ouro em aeroporto de SP."
 faicon: gavel
-tags: ['alvara-falso', 'tentativa-soltura', 'roubo-ouro-guarulhos', 'pcc', 'fraude-judicial', 'marcelo-ferraz-da-silva-capim', 'advogada-nao-identificada', 'crime-organizado-pcc', 'sistema-penitenciario', 'sociedade-paulista', 'registro-de-boletim-de-ocorrencia', 'inquerito-policial-aberto', 'notificacao-ao-judiciario', 'gravidade-alta', 'judiciario', 'sem-padrao']
+tags: ["alvara-falso", "tentativa-soltura", "roubo-ouro-guarulhos", "pcc", "fraude-judicial", "marcelo-ferraz-da-silva-capim", "advogada-nao-identificada", "crime-organizado-pcc", "sistema-penitenciario", "sociedade-paulista", "registro-de-boletim-de-ocorrencia", "inquerito-policial-aberto", "notificacao-ao-judiciario", "gravidade-alta", "judiciario", "sem-padrao", "d07", "g3"]
 image:
   path: "/assets/solid/gavel.svg"
 ---

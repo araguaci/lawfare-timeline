@@ -4,7 +4,7 @@ title:  Governo Fhc Gasta Em Festas De Luxo
 categories: extravagancia
 article_id: 20000101
 description: 2000-01-01-Brasília, DF-executivo-eventos
-tags: ['extravagancia', 'festas-luxo', 'gastos', 'sem-padrao']
+tags: ["extravagancia", "festas-luxo", "gastos", "sem-padrao", "d06", "g3"]
 ---
 
 # Governo Fhc Gasta Em Festas De Luxo - Festas por R$ 1 milhão. - Gastos Extravagantes

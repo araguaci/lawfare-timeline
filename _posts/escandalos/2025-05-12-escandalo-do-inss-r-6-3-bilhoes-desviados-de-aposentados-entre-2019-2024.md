@@ -4,7 +4,7 @@ description: "Esquema bilionário desvia R$ 6,3 bi de 5,4 milhões de aposentado
 date: 2025-05-12T10:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['escandalos', 'corrupcao', 'inss', 'aposentados', 'governo-lula', 'carlos-lupi', 'p05', 'p11']
+tags: ["escandalos", "corrupcao", "inss", "aposentados", "governo-lula", "carlos-lupi", "p05", "p11", "d05", "g2"]
 categories: escandalos
 ---
 

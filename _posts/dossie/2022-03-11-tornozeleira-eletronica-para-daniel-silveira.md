@@ -3,7 +3,7 @@ layout: post
 title:  Tornozeleira eletrônica para Daniel Silveira
 categories: dossie
 description: Ação em 2022/03/11 com violações, envolvidos, fontes e gravidade alta
-tags: ['prerrogativas-parlamentares', 'devido-processo-legal', 'proporcionalidade', 'dignidade-da-pessoa-humana', 'alexandre-de-moraes', 'daniel-silveira', 'gravidade-alta', 'p03']
+tags: ["prerrogativas-parlamentares", "devido-processo-legal", "proporcionalidade", "dignidade-da-pessoa-humana", "alexandre-de-moraes", "daniel-silveira", "gravidade-alta", "p03", "d08", "g3"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

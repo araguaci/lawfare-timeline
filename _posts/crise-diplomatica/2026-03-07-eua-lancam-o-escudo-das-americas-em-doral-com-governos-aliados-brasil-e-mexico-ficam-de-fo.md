@@ -4,7 +4,7 @@ description: "O Escudo das Américas (Americas Counter Cartel Coalition) nasceu 
 date: 2026-03-07T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "sem-padrao"]
+tags: ["crise-diplomatica", "sem-padrao", "d02", "g3"]
 categories: crise-diplomatica
 permalink: /posts/2026-03-07-eua-lancam-o-escudo-das-americas-em-doral-com-governos-aliados-brasil-e-mexico-ficam-de-fo/
 id_corpus: "2063"

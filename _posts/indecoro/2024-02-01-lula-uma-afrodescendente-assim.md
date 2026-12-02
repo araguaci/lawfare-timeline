@@ -3,7 +3,7 @@ layout: post
 title: Lula - Uma afrodescendente assim gosta de um batuque, de um tambor....
 categories: indecoro
 description: Frase dita por lula em Volkswagen, São Bernardo do Campo (SP)
-tags: ['indecoro', 'lula', 'lula', 'racismo', 'estereótipo étnico', 'sem-padrao']
+tags: ["indecoro", "lula", "lula", "racismo", "estereótipo étnico", "sem-padrao", "d12", "g4"]
 faicon: fas fa-drum
 gravidade: alta
 cor: red

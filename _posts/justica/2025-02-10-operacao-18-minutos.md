@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "PF indicia desembargadores, juízes, ex-deputado e prefeito por esquema de corrupção no TJ-MA envolvendo venda de sentenças e liberação fraudulenta de alvarás."
 faicon: gavel
-tags: ['venda-de-sentencas', 'corrupcao-judicial', 'lavagem-de-dinheiro', 'organizacao-criminosa', 'desvio-de-recursos', 'ma', 'gravidade-alta', 'judiciario', 'p05']
+tags: ["venda-de-sentencas", "corrupcao-judicial", "lavagem-de-dinheiro", "organizacao-criminosa", "desvio-de-recursos", "ma", "gravidade-alta", "judiciario", "p05", "d03", "g2"]
 image:
   path: "/assets/solid/gavel.svg"
 ---

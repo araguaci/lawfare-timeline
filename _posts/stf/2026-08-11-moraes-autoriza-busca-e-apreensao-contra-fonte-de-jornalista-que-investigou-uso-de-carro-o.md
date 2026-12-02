@@ -4,7 +4,7 @@ description: "O ministro Alexandre de Moraes (STF) autorizou, a pedido da Políc
 date: 2026-08-11T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p03", "ev-confirmed"]
+tags: ["stf", "p02", "p03", "ev-confirmed", "d01", "d08", "g2"]
 categories: stf
 permalink: /posts/2026-08-11-moraes-autoriza-busca-e-apreensao-contra-fonte-de-jornalista-que-investigou-uso-de-carro-o/
 id_corpus: "1856"

@@ -3,7 +3,7 @@ layout: post
 title: "Julgamento do Marco Civil da Internet no STF: Entenda em 8 Pontos"
 categories: stf
 article_id: id204
-tags: ['stf', 'censura', 'liberdade-de-expressao', 'eleicoes', 'abuso-de-autoridade', 'regulacao-das-redes-sociais', 'sem-padrao']
+tags: ["stf", "censura", "liberdade-de-expressao", "eleicoes", "abuso-de-autoridade", "regulacao-das-redes-sociais", "sem-padrao", "d01", "d04", "g0"]
 ---
 
 # Julgamento do Marco Civil da Internet no STF: Entenda em 8 Pontos

@@ -5,7 +5,7 @@ title: Caso BTG Pactual
 categories: bancos
 description: > 
   André Esteves preso na Lava Jato por obstrução de justiça e corrupção.
-tags: ['corrupcao-financeira', 'financeiro', 'nacional', 'sem-padrao']
+tags: ["corrupcao-financeira", "financeiro", "nacional", "sem-padrao", "d05", "g3"]
 ---
 
 # Caso BTG Pactual

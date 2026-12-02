@@ -3,7 +3,7 @@ layout: post
 title:  Busca e apreensão em suspeitos de hostilizar Moraes ‘extrapolam’ a lei, dizem constitucionalistas.
 categories: stf
 article_id: id173
-tags: ['stf', 'alexandre-de-moraes', 'rosa-weber', 'extrapola', 'abuso-de-autoridade', 'constituicao', 'p03']
+tags: ["stf", "alexandre-de-moraes", "rosa-weber", "extrapola", "abuso-de-autoridade", "constituicao", "p03", "d08", "g3"]
 ---
 
 # Busca e apreensão em suspeitos de hostilizar Moraes ‘extrapolam’ a lei, dizem constitucionalistas.

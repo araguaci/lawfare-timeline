@@ -5,7 +5,7 @@ categories: lawfare
 description: > 
   "Filipe Martins é preso preventivamente pela PF na Operação Tempus Veritatis por suposto envolvimento em minuta de golpe. Passaporte apreendido, proibição de viagens, baseado em alegada viagem aos EUA como risco de fuga."
 faicon: fa-search
-tags: ['lawfare', 'domicilio-violado', 'liberdade-de-locomocao', 'juiz-natural', 'policia-federal', 'alexandre-de-moraes', 'jair-bolsonaro', 'gravidade-alta', 'filipe-martins', 'prisao', 'busca', 'passaporte', 'p03']
+tags: ["lawfare", "domicilio-violado", "liberdade-de-locomocao", "juiz-natural", "policia-federal", "alexandre-de-moraes", "jair-bolsonaro", "gravidade-alta", "filipe-martins", "prisao", "busca", "passaporte", "p03", "d08", "g3"]
 image:
   path: "/assets/solid/search.svg"
 ---

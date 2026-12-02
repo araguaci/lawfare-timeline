@@ -4,7 +4,7 @@ description: "Entre 24/07 e 03/08/2026, a Polícia Federal solicitou ao STF trê
 date: 2026-08-04T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "sem-padrao"]
+tags: ["bancos", "sem-padrao", "d08", "g2"]
 categories: bancos
 permalink: /posts/2026-08-04-pf-solicita-tres-inqueritos-contra-fabio-luis-lula-da-silva-lulinha-sorteio-eletronico-dis/
 id_corpus: "1833"

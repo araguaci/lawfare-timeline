@@ -6,7 +6,7 @@ image:
   path: "/assets/solid/gavel.svg"
 article_id: id163
 description: 2021-08-16-jovempan-Censura-TSE
-tags: ['lawfare', 'censura', 'tse', 'eleicoes', 'sem-padrao']
+tags: ["lawfare", "censura", "tse", "eleicoes", "sem-padrao", "d00", "g0"]
 ---
 
 # ‘Vivemos em uma espécie de Estado de exceção’, critica Van Hattem sobre STF e TSE.

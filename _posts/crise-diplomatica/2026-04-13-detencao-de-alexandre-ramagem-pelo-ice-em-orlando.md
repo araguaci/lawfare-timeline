@@ -4,7 +4,7 @@ description: "Ex-deputado e ex-diretor da ABIN Alexandre Ramagem é detido em Or
 date: 2026-04-13T12:00:00.000Z
 image:
   path: "/assets/solid/lock.svg"
-tags: [crise-diplomatica, lawfare, operacoes, alexandre-de-moraes, extradição, PF, gravidade-alta, sem-padrao]
+tags: ["crise-diplomatica", "lawfare", "operacoes", "alexandre-de-moraes", "extradição", "PF", "gravidade-alta", "sem-padrao", "d02", "g3"]
 categories: crise-diplomatica
 timeline_id: 146
 source_data: lawfare-export-timeline-15abr2026.json

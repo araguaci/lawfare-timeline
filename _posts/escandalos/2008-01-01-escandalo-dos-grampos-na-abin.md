@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo dos Grampos na Abin
 categories: escandalos
 description: Espionagem.
-tags: ['governo-lula', '2008', 'sem-padrao']
+tags: ["governo-lula", "2008", "sem-padrao", "d09", "g3"]
 date: 2008-01-01
 ---
 

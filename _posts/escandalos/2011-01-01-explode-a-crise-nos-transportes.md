@@ -3,7 +3,7 @@ layout: post
 title:  Explode a crise nos Transportes
 categories: escandalos
 description: Propinas e superfaturamento.
-tags: ['governo-lula', '2011', 'p05']
+tags: ["governo-lula", "2011", "p05", "d05", "g2"]
 date: 2011-01-01
 ---
 

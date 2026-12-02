@@ -4,7 +4,7 @@ description: "Segundo reportagem de Malu Gaspar (O Globo), replicada por CNN Bra
 date: 2025-11-17T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p06"]
+tags: ["stf", "p02", "p06", "d12", "g3"]
 categories: stf
 permalink: /posts/2025-11-17-dados-periciados-pela-pf-indicam-troca-de-mensagens-entre-vorcaro-e-moraes-no-dia-da-prisa/
 id_corpus: "1846"

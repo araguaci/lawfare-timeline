@@ -4,7 +4,7 @@ description: "Pré-candidato à presidência pede publicamente intervenção ame
 date: 2026-03-30T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "soberania", "relacoes-internacionais", "indecoro", "diplomacia", "trump", "sem-padrao"]
+tags: ["crise-diplomatica", "soberania", "relacoes-internacionais", "indecoro", "diplomacia", "trump", "sem-padrao", "d02", "g3"]
 categories: crise-diplomatica
 permalink: /posts/flavio-bolsonaro-na-cpac-pede-pressao-diplomatica-dos-eua-sobre-eleicoes-brasileiras-de-20/
 id_corpus: "1516"

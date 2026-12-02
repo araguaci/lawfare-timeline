@@ -5,7 +5,7 @@ title: Operação Zelotes
 categories: bancos
 description: > 
   Fraudes no CARF envolvendo bancos como Bradesco e Santander para redução de multas fiscais.
-tags: ['corrupcao-financeira', 'financeiro', 'nacional', 'p05']
+tags: ["corrupcao-financeira", "financeiro", "nacional", "p05", "d05", "d03", "g2"]
 ---
 
 # Operação Zelotes

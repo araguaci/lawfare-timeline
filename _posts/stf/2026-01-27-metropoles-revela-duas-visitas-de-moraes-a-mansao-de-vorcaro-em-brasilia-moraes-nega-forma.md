@@ -4,7 +4,7 @@ description: "Coluna de Andreza Matais (Metrópoles) relata, com base em quatro 
 date: 2026-01-27T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p05"]
+tags: ["stf", "p02", "p05", "d12", "g3"]
 categories: stf
 permalink: /posts/2026-01-27-metropoles-revela-duas-visitas-de-moraes-a-mansao-de-vorcaro-em-brasilia-moraes-nega-forma/
 id_corpus: "1844"

@@ -5,7 +5,7 @@ categories: lawfare
 description: > 
   "PF informa a Moraes que não conseguiu extrair dados do celular de Filipe Martins após TIM entregar geolocalização provando que ele estava no Brasil, não nos EUA, durante o período alegado."
 faicon: fa-mobile
-tags: ['lawfare', 'devido-processo-legal', 'direito-a-privacidade', 'policia-federal', 'tim', 'gravidade-media', 'filipe-martins', 'dados', 'geolocalizacao', 'celular', 'p03']
+tags: ["lawfare", "devido-processo-legal", "direito-a-privacidade", "policia-federal", "tim", "gravidade-media", "filipe-martins", "dados", "geolocalizacao", "celular", "p03", "d08", "g3"]
 image:
   path: "/assets/solid/mobile.svg"
 ---

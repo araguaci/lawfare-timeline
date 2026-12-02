@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo dos Bancos
 categories: escandalos
 description: Fraudes bancárias.
-tags: ['governo-fhc', '1999', 'sem-padrao']
+tags: ["governo-fhc", "1999", "sem-padrao", "d05", "g2"]
 date: 1999-01-01
 ---
 

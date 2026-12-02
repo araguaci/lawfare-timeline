@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo das Polonetas
 categories: escandalos
 description: Corrupção em contratos de importação de equipamentos.
-tags: ['governo-joao-figueiredo', '1983', 'p05']
+tags: ["governo-joao-figueiredo", "1983", "p05", "d05", "g1"]
 date: 1983-01-01
 ---
 

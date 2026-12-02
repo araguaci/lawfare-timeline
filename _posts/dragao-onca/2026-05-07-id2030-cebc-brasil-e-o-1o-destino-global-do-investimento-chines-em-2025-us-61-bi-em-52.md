@@ -4,7 +4,7 @@ title: "CEBC: Brasil é o 1º destino global do investimento chinês em 2025 —
 description: "Relatório 'Investimentos Chineses no Brasil 2025: mineração, mobilidade elétrica e renováveis' do Conselho Empresarial Brasil-China (autor: Tulio Cariello), ..."
 date: 2026-05-07T12:00:00.000Z
 image: /assets/img/dragao-onca.webp
-tags: ["dragao-onca", "china", "cebc", "mineracao", "minerais-criticos", "suntzu", "p10"]
+tags: ["dragao-onca", "china", "cebc", "mineracao", "minerais-criticos", "suntzu", "p10", "d02", "g0"]
 categories: dragao-onca
 timeline_id: 2030
 status: documentado

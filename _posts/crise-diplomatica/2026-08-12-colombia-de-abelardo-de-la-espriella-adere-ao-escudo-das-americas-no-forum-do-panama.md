@@ -4,7 +4,7 @@ description: "No fórum do Escudo das Américas no Panamá (11 e 12/08/2026), Pe
 date: 2026-08-12T12:00:00.000Z
 image:
   path: "/assets/solid/globe.svg"
-tags: ["crise-diplomatica", "sem-padrao"]
+tags: ["crise-diplomatica", "sem-padrao", "d02", "g3"]
 categories: crise-diplomatica
 permalink: /posts/2026-08-12-colombia-de-abelardo-de-la-espriella-adere-ao-escudo-das-americas-no-forum-do-panama/
 id_corpus: "2064"

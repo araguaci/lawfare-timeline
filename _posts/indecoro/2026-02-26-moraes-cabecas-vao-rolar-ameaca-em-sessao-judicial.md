@@ -4,7 +4,7 @@ description: "Durante sessão judicial do STF no julgamento do caso Marielle Fra
 date: 2026-02-26T12:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: [indecoro, 'alexandre-de-moraes', stf, autoritarismo, lawfare, gravidade-alta, 'p02']
+tags: ["indecoro", "alexandre-de-moraes", "stf", "autoritarismo", "lawfare", "gravidade-alta", "p02", "d12", "g4"]
 categories: indecoro
 timeline_id: FPA-2026-001
 source_data: lawfare-export-timeline-15abr2026.json

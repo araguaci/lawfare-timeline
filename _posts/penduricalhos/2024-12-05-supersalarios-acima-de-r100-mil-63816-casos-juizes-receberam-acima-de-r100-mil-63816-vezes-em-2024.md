@@ -7,7 +7,7 @@ image:
 article_id: 20241205
 description: >
   2024-12-05-Brazil-supersalario-penduricalho
-tags: ['magistrado', 'brasil', 'p05', 'p11']
+tags: ["magistrado", "brasil", "p05", "p11", "d06", "g2"]
 ---
 
 # Supersalários Acima De R$100 Mil (63.816 Casos) - Juízes receberam acima de R$100 mil 63.816 vezes em 2024 - Concessão de Penduricalho

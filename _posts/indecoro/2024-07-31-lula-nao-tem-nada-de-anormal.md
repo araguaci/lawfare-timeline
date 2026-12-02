@@ -3,7 +3,7 @@ layout: post
 title: Lula - não tem nada de anormal...
 categories: indecoro
 description: Frase dita por lula em Entrevista à TV Centro América, sobre eleições na Venezuela
-tags: ['indecoro', 'lula', 'lula', 'política internacional', 'Venezuela', 'sem-padrao']
+tags: ["indecoro", "lula", "lula", "política internacional", "Venezuela", "sem-padrao", "d12", "g4"]
 faicon: fas fa-globe-americas
 gravidade: alta
 cor: red

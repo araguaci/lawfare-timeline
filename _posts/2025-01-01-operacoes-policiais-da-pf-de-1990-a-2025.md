@@ -4,7 +4,7 @@ description: "Análise compila 50 operações policiais de maior repercussão na
 date: 2025-01-01T23:10:28.003Z
 image:
   path: /assets/img/operacoes.png
-tags: ['estudos', 'justica', 'corrupcao', 'pf', 'sem-padrao']
+tags: ["estudos", "justica", "corrupcao", "pf", "sem-padrao", "d00", "g0"]
 categories: estudos
 ---
 

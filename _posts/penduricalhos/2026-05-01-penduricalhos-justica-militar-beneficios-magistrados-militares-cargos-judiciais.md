@@ -7,7 +7,7 @@ image:
 article_id: 20260501
 description: >
   2026-05-01-Brasil-penduricalhos-justica-militar-stm
-tags: [magistrado, justica-militar, stm, penduricalho, militar, p05, p11]
+tags: ["magistrado", "justica-militar", "stm", "penduricalho", "militar", "p05", "p11", "d06", "g3"]
 ---
 
 # Penduricalhos Na Justiça Militar - Benefícios Extras Para Militares Em Cargos Judiciais - Análise Institucional

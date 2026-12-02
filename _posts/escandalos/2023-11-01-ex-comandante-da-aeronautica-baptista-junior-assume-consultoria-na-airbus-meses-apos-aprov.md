@@ -4,7 +4,7 @@ description: "Tenente-brigadeiro Carlos de Almeida Baptista Júnior, Comandante 
 date: 2023-11-01T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "p13", "ev-confirmed"]
+tags: ["escandalos", "p13", "ev-confirmed", "d12", "g3"]
 categories: escandalos
 permalink: /posts/2023-11-01-ex-comandante-da-aeronautica-baptista-junior-assume-consultoria-na-airbus-meses-apos-aprov/
 id_corpus: "1859"

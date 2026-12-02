@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Brazil-supersalario-penduricalho
-tags: ['magistrado', 'brasil', 'p05', 'p11']
+tags: ["magistrado", "brasil", "p05", "p11", "d06", "g3"]
 ---
 
 # Supersalários Nos Trfs - Relatório Transparência Brasil sobre penduricalhos nos TRFs - Concessão de Penduricalho

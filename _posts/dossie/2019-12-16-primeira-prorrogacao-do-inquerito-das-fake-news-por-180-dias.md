@@ -3,7 +3,7 @@ layout: post
 title:  Primeira prorrogação do inquérito das fake news por 180 dias
 categories: dossie
 description: Ação em 2019/12/16 com violações, envolvidos, fontes e gravidade media
-tags: ['seguranca-juridica', 'devido-processo-legal', 'proporcionalidade', 'razoavel-duracao-do-processo', 'alexandre-de-moraes', 'gravidade-media', 'p03', 'p06']
+tags: ["seguranca-juridica", "devido-processo-legal", "proporcionalidade", "razoavel-duracao-do-processo", "alexandre-de-moraes", "gravidade-media", "p03", "p06", "d04", "d08", "g2"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

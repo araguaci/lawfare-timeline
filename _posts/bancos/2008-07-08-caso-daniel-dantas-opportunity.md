@@ -5,7 +5,7 @@ title: Caso Daniel Dantas - Opportunity
 categories: bancos
 description: > 
   Fraudes e corrupção envolvendo o Banco Opportunity em disputas societárias e subornos.
-tags: ['corrupcao-financeira', 'financeiro', 'nacional', 'sem-padrao']
+tags: ["corrupcao-financeira", "financeiro", "nacional", "sem-padrao", "d05", "g2"]
 ---
 
 # Caso Daniel Dantas - Opportunity

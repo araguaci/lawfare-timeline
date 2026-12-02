@@ -4,7 +4,7 @@ description: "O Estadão revelou, em 17/09/2026, que Daniel Vorcaro contratou Ch
 date: 2026-09-17T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p02", "p07"]
+tags: ["bancos", "p02", "p07", "d12", "g3"]
 categories: bancos
 permalink: /posts/2026-09-17-vorcaro-contratou-ex-cunhado-de-gilmar-mendes-que-atuou-por-reuniao-do-master-com-o-minist/
 id_corpus: "1952"

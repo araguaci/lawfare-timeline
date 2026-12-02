@@ -3,7 +3,7 @@ layout: post
 title:  Ministro da Integração Nacional (2007–2010)
 categories: escandalos
 description: Já durante o governo Lula, havia acusações de uso político da Codevasf e liberação de verbas com fins eleitorais.
-tags: ['governo-lula', '2007', 'p05']
+tags: ["governo-lula", "2007", "p05", "d05", "g2"]
 date: 2007-01-01
 ---
 

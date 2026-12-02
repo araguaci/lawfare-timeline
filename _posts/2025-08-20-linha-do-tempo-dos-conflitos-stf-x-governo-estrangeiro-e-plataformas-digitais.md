@@ -4,7 +4,7 @@ description: "Crise entre STF e EUA em 2025: bloqueio da Rumble, ações judicia
 date: 2025-08-20T12:12:11.613Z
 image: 
   path: /assets/img/stf-soberania.png
-tags: [justica, bancos, soberania, sancoes, sem-padrao]
+tags: ["justica", "bancos", "soberania", "sancoes", "sem-padrao", "d00", "g0"]
 categories: [estudos]
 mermaid: true
 ---

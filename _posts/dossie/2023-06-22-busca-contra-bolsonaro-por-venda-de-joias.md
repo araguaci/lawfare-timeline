@@ -3,7 +3,7 @@ layout: post
 title:  Busca contra Bolsonaro por venda de joias
 categories: dossie
 description: Ação em 2023/06/22 com violações, envolvidos, fontes e gravidade alta
-tags: ['domicilio-violado', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'jair-bolsonaro', 'gravidade-alta', 'sem-padrao']
+tags: ["domicilio-violado", "devido-processo-legal", "proporcionalidade", "alexandre-de-moraes", "jair-bolsonaro", "gravidade-alta", "sem-padrao", "d08", "g3"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

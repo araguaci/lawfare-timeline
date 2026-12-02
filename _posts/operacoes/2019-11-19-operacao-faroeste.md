@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20191119_Faroeste
 description: 2019-11-19-Salvador, BA-corrupção judicial-grilagem terras
-tags: ['corrupcao', 'corrupcao-judicial', 'grilagem-terras', 'sem-padrao']
+tags: ["corrupcao", "corrupcao-judicial", "grilagem-terras", "sem-padrao", "d03", "g2"]
 ---
 
 # Operação Faroeste - Corrupção no TJ-BA, venda de sentenças. - Corrupção

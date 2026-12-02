@@ -5,7 +5,7 @@ categories: tse
 description: > 
   "Instituto Vero organizou evento com ONGs financiadas por Soros e Ford, focado em desinformação ambiental, com ligações a influências estrangeiras em políticas brasileiras."
 faicon: fa-tree
-tags: ['liberdade-de-expressao', 'liberdade-de-imprensa', 'instituto-vero', 'felipe-neto', 'open-society-foundations', 'ford-foundation', 'desinformacao', 'financiamento-internacional', 'evento-ambiental', 'sem-padrao']
+tags: ["liberdade-de-expressao", "liberdade-de-imprensa", "instituto-vero", "felipe-neto", "open-society-foundations", "ford-foundation", "desinformacao", "financiamento-internacional", "evento-ambiental", "sem-padrao", "d10", "d02", "g3"]
 image:
   path: "/assets/solid/tree.svg"
 

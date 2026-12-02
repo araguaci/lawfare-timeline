@@ -3,7 +3,7 @@ layout: post
 title:  Quebra de sigilo de Abin em investigação paralela
 categories: dossie
 description: Ação em 2023/12/15 com violações, envolvidos, fontes e gravidade alta
-tags: ['direito-a-privacidade', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'abin', 'gravidade-alta', 'sigilo', 'sem-padrao']
+tags: ["direito-a-privacidade", "devido-processo-legal", "proporcionalidade", "alexandre-de-moraes", "abin", "gravidade-alta", "sigilo", "sem-padrao", "d08", "d09", "g3"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

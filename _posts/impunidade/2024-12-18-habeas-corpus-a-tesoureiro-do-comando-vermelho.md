@@ -4,7 +4,7 @@ title:  Habeas Corpus A Tesoureiro Do Comando Vermelho
 categories: impunidade
 article_id: 20241218
 description: 2024-12-18-Brasil-Trafico de Drogas-Comando Vermelho
-tags: ['tesoureiro', 'lider-faccao', 'sem-padrao']
+tags: ["tesoureiro", "lider-faccao", "sem-padrao", "d07", "g2"]
 ---
 
 # Habeas Corpus A Tesoureiro Do Comando Vermelho - STJ concede habeas corpus a tesoureiro do Comando Vermelho. - Habeas Corpus Concedido

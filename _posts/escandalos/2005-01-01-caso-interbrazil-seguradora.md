@@ -3,7 +3,7 @@ layout: post
 title:  Caso Interbrazil Seguradora
 categories: escandalos
 description: Contratos bilionários com estatais e apurações sobre doações políticas não contabilizadas e emissão de apólices falsas.
-tags: ['governo-lula', '2005', 'p05']
+tags: ["governo-lula", "2005", "p05", "d05", "g3"]
 date: 2005-01-01
 ---
 
