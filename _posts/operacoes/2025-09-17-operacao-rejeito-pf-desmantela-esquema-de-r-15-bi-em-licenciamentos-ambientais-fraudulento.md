@@ -4,7 +4,7 @@ description: "Em 17 de setembro de 2025, a Polícia Federal deflagrou a Operaç�
 date: 2025-09-17T12:00:00.000Z
 image:
   path: "/assets/solid/bullseye.svg"
-tags: ["operacao-rejeito", "feam", "anm", "mineracao", "serra-do-curral", "licenciamento-fraudulento", "zema", "toffoli", "stf-sigilo", "vorcaro-kallas", "minas-gerais", "p02"]
+tags: ["operacao-rejeito", "feam", "anm", "mineracao", "serra-do-curral", "licenciamento-fraudulento", "zema", "toffoli", "stf-sigilo", "vorcaro-kallas", "minas-gerais", "p02", "d05", "d00", "g2"]
 categories: operacoes
 permalink: /posts/2025-09-17-operacao-rejeito-pf-desmantela-esquema-de-r-15-bi-em-licenciamentos-ambientais-fraudulento/
 id_corpus: "1549"

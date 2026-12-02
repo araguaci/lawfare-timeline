@@ -3,7 +3,7 @@ layout: post
 title:  PGR promove o arquivamento do Inquérito nos autos; Moraes ignora a jurisprudência do STF e rejeita o arquivamento
 categories: dossie
 description: Ação em 2019/04/16 com violações, envolvidos, fontes e gravidade media
-tags: ['juiz-natural', 'imparcialidade', 'devido-processo-legal', 'separacao-dos-poderes', 'sistema-acusatorio', 'proibicao-de-juiz-de-excecao', 'alexandre-de-moraes', 'pgr', 'gravidade-media', 'p03']
+tags: ["juiz-natural", "imparcialidade", "devido-processo-legal", "separacao-dos-poderes", "sistema-acusatorio", "proibicao-de-juiz-de-excecao", "alexandre-de-moraes", "pgr", "gravidade-media", "p03", "d04", "d08", "g2"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

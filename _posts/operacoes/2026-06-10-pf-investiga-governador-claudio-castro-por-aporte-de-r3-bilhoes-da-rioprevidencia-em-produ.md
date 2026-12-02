@@ -4,7 +4,7 @@ description: "Nova fase da Operação Compliance Zero tem o então governador do
 date: 2026-06-10T12:00:00.000Z
 image:
   path: "/assets/solid/bullseye.svg"
-tags: ["operacoes", "p05", "p07"]
+tags: ["operacoes", "p05", "p07", "d05", "g2"]
 categories: operacoes
 permalink: /posts/2026-06-10-pf-investiga-governador-claudio-castro-por-aporte-de-r3-bilhoes-da-rioprevidencia-em-produ/
 id_corpus: "1957"

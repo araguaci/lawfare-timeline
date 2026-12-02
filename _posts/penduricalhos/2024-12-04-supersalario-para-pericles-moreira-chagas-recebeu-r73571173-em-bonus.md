@@ -7,7 +7,7 @@ image:
 article_id: 20241204
 description: >
   2024-12-04-Rondônia-supersalario-bonus
-tags: ['desembargador', 'brasil', 'p05', 'p11']
+tags: ["desembargador", "brasil", "p05", "p11", "d06", "g3"]
 ---
 
 # Supersalário Para Péricles Moreira Chagas - Recebeu R$735.711,73 em bônus - Concessão de Penduricalho

@@ -4,7 +4,7 @@ description: "Em leilão na B3 em 18/12/2024, a Cedro Participações S.A., mine
 date: 2024-12-18T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p05"]
+tags: ["bancos", "p05", "d05", "g3"]
 categories: bancos
 permalink: /posts/2024-12-18-itg02-porto-de-itaguai-cedro-participacoes-de-capital-privado-nacional-e-proponente-unica-/
 id_corpus: "1985"

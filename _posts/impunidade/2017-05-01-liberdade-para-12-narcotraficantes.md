@@ -4,7 +4,7 @@ title:  Liberdade Para 12 Narcotraficantes
 categories: impunidade
 article_id: 20170501
 description: 2017-05-01-Brasil-Trafico Internacional-Organização Criminosa
-tags: ['lavagem-dinheiro', 'operacao-cardume', 'p03']
+tags: ["lavagem-dinheiro", "operacao-cardume", "p03", "d07", "g2"]
 ---
 
 # Liberdade Para 12 Narcotraficantes - Marco Aurélio Mello concede liberdade para 12 narcotraficantes internacionais. - Liminar Para Liberdade Aguardando Apelação

@@ -4,7 +4,7 @@ description: "Alexandre de Moraes ordena prisão e aciona o oficialato de Miami 
 date: 2024-01-03T12:00:00.000Z
 image:
   path: "/assets/solid/eye.svg"
-tags: [lawfare, alexandre-de-moraes, soberania, censura, 'liberdade de expressão', gravidade-critica, 'p03']
+tags: ["lawfare", "alexandre-de-moraes", "soberania", "censura", "liberdade de expressão", "gravidade-critica", "p03", "d09", "d02", "g3"]
 categories: lawfare
 timeline_id: 152
 source_data: lawfare-export-timeline-15abr2026.json

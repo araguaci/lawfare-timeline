@@ -3,7 +3,7 @@ layout: post
 title:  PCC investe na formação de candidatos de concursos para juízes e promotores.
 categories: stf
 article_id: id144
-tags: ['stf', 'pcc', 'juizes', 'promotores', 'p07']
+tags: ["stf", "pcc", "juizes", "promotores", "p07", "d07", "g3"]
 ---
 
 # PCC investe na formação de candidatos de concursos para juízes e promotores.

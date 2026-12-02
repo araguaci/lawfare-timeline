@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Brazil-supersalario-penduricalho
-tags: ['legislador', 'brasil', 'p06', 'p11']
+tags: ["legislador", "brasil", "p06", "p11", "d06", "d11", "g2"]
 ---
 
 # Pl Dos Supersalários - Estudo Transparência Brasil sobre impacto - Concessão de Penduricalho

@@ -4,7 +4,7 @@ description: "Acórdão do Tribunal de Contas do Estado do Rio de Janeiro (TCE-R
 date: 2026-05-28T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p05", "p06"]
+tags: ["stf", "p05", "p06", "d05", "g2"]
 categories: stf
 permalink: /posts/2026-05-28-tce-rj-confirma-que-rioprevidencia-manteve-r26-bilhoes-expostos-ao-master-mesmo-apos-alert/
 id_corpus: "1964"

@@ -4,7 +4,7 @@ description: "Reportagem do UOL (reproduzida por Folhapress) recuperou, de banco
 date: 2026-11-06T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "p02"]
+tags: ["justica", "p02", "d12", "g3"]
 categories: justica
 permalink: /posts/2026-11-06-uol-recupera-316-interacoes-entre-celular-de-vorcaro-e-contato-atribuido-a-moraes-nos-dois/
 id_corpus: "2037"

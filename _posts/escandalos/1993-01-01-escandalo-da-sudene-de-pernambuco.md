@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Sudene de Pernambuco
 categories: escandalos
 description: Desvios na Superintendência do Desenvolvimento do Nordeste.
-tags: ['governo-itamar-franco', '1993', 'p05']
+tags: ["governo-itamar-franco", "1993", "p05", "d05", "g2"]
 date: 1993-01-01
 ---
 

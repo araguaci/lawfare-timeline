@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Maranhão-supersalario-penduricalho
-tags: ['procurador', 'maranhao', 'ma', 'p05', 'p11']
+tags: ["procurador", "maranhao", "ma", "p05", "p11", "d06", "g3"]
 ---
 
 # Supersalários No Mp-Ma - Até R$190 mil mensais - Concessão de Penduricalho

@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Transbrasil
 categories: escandalos
 description: Favorecimentos à companhia aérea.
-tags: ['governo-fhc', '2001', 'p05']
+tags: ["governo-fhc", "2001", "p05", "d05", "g3"]
 date: 2001-01-01
 ---
 

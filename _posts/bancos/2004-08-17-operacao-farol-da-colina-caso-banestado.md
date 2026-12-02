@@ -5,7 +5,7 @@ title: Operação Farol da Colina (caso Banestado)
 categories: bancos
 description: > 
   Mega vencimento de divisas e evasão de dólares via contas offshore ligadas ao Banestado.
-tags: ['corrupcao-financeira', 'financeiro', 'pr', 'sp', 'rj', 'am', 'nacional', 'p10']
+tags: ["corrupcao-financeira", "financeiro", "pr", "sp", "rj", "am", "nacional", "p10", "d05", "g2"]
 ---
 
 # Operação Farol da Colina (caso Banestado)

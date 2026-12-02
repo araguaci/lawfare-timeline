@@ -4,7 +4,7 @@ description: "A Operação Poço de Lobato identificou exportadora em Houston (T
 date: 2025-08-28T12:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['escandalos', 'lacuna-investigativa', 'dimensão-internacional', 'eua', 'houston', 'mlat', 'offshores', 'cooperacao-internacional', 'p06']
+tags: ["escandalos", "lacuna-investigativa", "dimensão-internacional", "eua", "houston", "mlat", "offshores", "cooperacao-internacional", "p06", "d07", "d02", "g0"]
 categories: escandalos
 timeline_id: 143
 source_data: lawfare-timeline-124-145.json

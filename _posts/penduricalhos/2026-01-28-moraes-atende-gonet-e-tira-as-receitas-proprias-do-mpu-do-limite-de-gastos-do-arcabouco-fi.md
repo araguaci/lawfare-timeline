@@ -4,7 +4,7 @@ description: "Em liminar divulgada em 28/01/2026, o ministro Alexandre de Moraes
 date: 2026-01-28T12:00:00.000Z
 image:
   path: "/assets/solid/circle-exclamation.svg"
-tags: ["penduricalhos", "p05", "p11"]
+tags: ["penduricalhos", "p05", "p11", "d06", "d04", "g2"]
 categories: penduricalhos
 permalink: /posts/2026-01-28-moraes-atende-gonet-e-tira-as-receitas-proprias-do-mpu-do-limite-de-gastos-do-arcabouco-fi/
 id_corpus: "2050"

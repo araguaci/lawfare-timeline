@@ -4,7 +4,7 @@ description: "Em proposta de delação premiada rejeitada pela Polícia Federal 
 date: 2026-09-16T12:00:00.000Z
 image:
   path: "/assets/solid/scale-balanced.svg"
-tags: ["impunidade", "p05"]
+tags: ["impunidade", "p05", "d05", "g3"]
 categories: impunidade
 permalink: /posts/2026-09-16-delacao-rejeitada-de-vorcaro-acusa-acm-neto-e-antonio-rueda-de-receberem-10-de-comissao-so/
 id_corpus: "1960"

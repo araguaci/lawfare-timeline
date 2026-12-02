@@ -4,7 +4,7 @@ description: "Laudo da Polícia Federal (concluído em 2021) qualificou como 'at
 date: 2019-01-25T12:00:00.000Z
 image:
   path: "/assets/solid/bullseye.svg"
-tags: ["operacoes", "p01", "p05"]
+tags: ["operacoes", "p01", "p05", "d00", "g0"]
 categories: operacoes
 permalink: /posts/2019-01-25-pericia-da-pf-aponta-perfuracao-feita-pela-propria-vale-como-gatilho-direto-do-rompimento-/
 id_corpus: "1921"

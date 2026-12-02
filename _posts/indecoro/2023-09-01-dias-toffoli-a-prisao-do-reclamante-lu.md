@@ -3,7 +3,7 @@ layout: post
 title: Dias Toffoli - A prisão do reclamante [Lula] configurou um dos maiores erros jurídicos da história do país....
 categories: indecoro
 description: Frase dita por Dias Toffoli em decisão sobre Lava Jato- Criticou a operação como escândalo judicial.
-tags: ['indecoro', 'polêmica', 'crítica à Lava Jato', 'p01', 'p02']
+tags: ["indecoro", "polêmica", "crítica à Lava Jato", "p01", "p02", "d12", "d08", "g2"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/gavel.svg"

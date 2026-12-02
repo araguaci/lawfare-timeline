@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Administração de Ottomar Pinto
 categories: escandalos
 description: Fraudes em Roraima.
-tags: ['governo-itamar-franco', '1993', 'p05']
+tags: ["governo-itamar-franco", "1993", "p05", "d05", "g2"]
 date: 1993-01-01
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Programa Nacional de Desestatização
 categories: escandalos
 description: Fraudes em privatizações.
-tags: ['governo-fernando-collor', '1991', 'p05']
+tags: ["governo-fernando-collor", "1991", "p05", "d05", "g2"]
 date: 1991-01-01
 ---
 

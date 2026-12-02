@@ -4,7 +4,7 @@ title:  Soltura De Odemir Francisco Dos Santos
 categories: impunidade
 article_id: 20190801
 description: 2019-08-01-Brasil-PCC-Lavagem Dinheiro
-tags: ['cupula-pcc', 'segundo-escalao', 'p03']
+tags: ["cupula-pcc", "segundo-escalao", "p03", "d07", "g3"]
 ---
 
 # Soltura De Odemir Francisco Dos Santos - Ministro do STF determina liberdade de integrante da cúpula do PCC. - Habeas Corpus Liminar

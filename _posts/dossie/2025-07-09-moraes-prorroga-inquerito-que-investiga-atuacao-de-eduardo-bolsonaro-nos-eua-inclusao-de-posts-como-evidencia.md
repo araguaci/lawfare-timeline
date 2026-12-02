@@ -3,7 +3,7 @@ layout: post
 title:  Moraes prorroga inquérito que investiga atuação de Eduardo Bolsonaro nos EUA; inclusão de posts como evidência
 categories: dossie
 description: Ação em 2025/07/09 com violações, envolvidos, fontes e gravidade media
-tags: ['duracao-razoavel-do-processo', 'devido-processo-legal', 'proporcionalidade', 'liberdade-de-expressao', 'alexandre-de-moraes', 'eduardo-bolsonaro', 'gravidade-media', 'p03', 'p06']
+tags: ["duracao-razoavel-do-processo", "devido-processo-legal", "proporcionalidade", "liberdade-de-expressao", "alexandre-de-moraes", "eduardo-bolsonaro", "gravidade-media", "p03", "p06", "d08", "d02", "g3"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

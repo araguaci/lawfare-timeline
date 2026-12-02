@@ -3,7 +3,7 @@ layout: post
 title:  Inclusão de Silas Malafaia no inquérito sobre obstrução da ação do golpe, junto com Jair Bolsonaro, Eduardo Bolsonaro e Paulo Figueiredo, por supostas ações contra o STF e TSE nos EUA
 categories: dossie
 description: Ação em 2025/08/14 com violações, envolvidos, fontes e gravidade alta
-tags: ['liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'separacao-de-poderes', 'presuncao-de-inocencia', 'liberdade-religiosa', 'alexandre-de-moraes', 'silas-malafaia', 'jair-bolsonaro', 'eduardo-bolsonaro', 'paulo-figueiredo', 'stf', 'tse', 'gravidade-alta', 'p03', 'p02']
+tags: ["liberdade-de-expressao", "devido-processo-legal", "proporcionalidade", "separacao-de-poderes", "presuncao-de-inocencia", "liberdade-religiosa", "alexandre-de-moraes", "silas-malafaia", "jair-bolsonaro", "eduardo-bolsonaro", "paulo-figueiredo", "stf", "tse", "gravidade-alta", "p03", "p02", "d08", "g3"]
 gravidade: alta
 faicon: fa-exclamation-triangle
 image:

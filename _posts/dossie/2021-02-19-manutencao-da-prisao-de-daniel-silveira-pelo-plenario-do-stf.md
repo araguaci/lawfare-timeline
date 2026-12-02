@@ -3,7 +3,7 @@ layout: post
 title:  Manutenção da prisão de Daniel Silveira pelo plenário do STF
 categories: dossie
 description: Ação em 2021/02/19 com violações, envolvidos, fontes e gravidade media
-tags: ['prerrogativas-parlamentares', 'separacao-de-poderes', 'devido-processo-legal', 'liberdade-de-expressao', 'alexandre-de-moraes', 'daniel-silveira', 'plenario-do-stf', 'gravidade-media', 'p03']
+tags: ["prerrogativas-parlamentares", "separacao-de-poderes", "devido-processo-legal", "liberdade-de-expressao", "alexandre-de-moraes", "daniel-silveira", "plenario-do-stf", "gravidade-media", "p03", "d08", "g2"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

@@ -4,7 +4,7 @@ description: "A Polícia Federal encontrou, no celular de Daniel Vorcaro, diálo
 date: 2026-06-17T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p02", "p05"]
+tags: ["bancos", "p02", "p05", "d05", "d12", "g2"]
 categories: bancos
 permalink: /posts/2026-06-17-pf-encontra-mensagens-indicando-que-hugo-motta-intermediou-emprestimo-de-r22-milhoes-do-ma/
 id_corpus: "1956"

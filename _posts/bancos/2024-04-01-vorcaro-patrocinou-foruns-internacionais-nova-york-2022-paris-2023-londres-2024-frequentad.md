@@ -4,7 +4,7 @@ description: "Entre 2022 e 2024, o Banco Master financiou ou patrocinou uma sér
 date: 2024-04-01T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p02", "p09"]
+tags: ["bancos", "p02", "p09", "d12", "g3"]
 categories: bancos
 permalink: /posts/2024-04-01-vorcaro-patrocinou-foruns-internacionais-nova-york-2022-paris-2023-londres-2024-frequentad/
 id_corpus: "1958"

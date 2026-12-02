@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "Esquema para obter sentença judicial permitindo retomada de contrato suspenso da empresa BRINK MOBIL, envolvendo o procurador-geral do estado."
 faicon: gavel
-tags: ['fraude-sentenca', 'influencia-judicial', 'propina', 'contrato-publico', 'organizacao-criminosa', 'gilberto-carneiro-da-gama-procurador-geral', 'valdemar-abila-dono-brink-mobil', 'felipe-ex-genro-de-valdemar', 'ivan-burity', 'livania-farias', 'advogado-da-brink-mobil', 'erario-publico', 'sociedade-paraibana', 'investigacao-integrada-a-operacao-calvario', 'denuncias-pelo-mp-pb', 'nomeacao-do-advogado-a-cargo-publico-como-recompensa', 'gravidade-alta', 'judiciario', 'p05']
+tags: ["fraude-sentenca", "influencia-judicial", "propina", "contrato-publico", "organizacao-criminosa", "gilberto-carneiro-da-gama-procurador-geral", "valdemar-abila-dono-brink-mobil", "felipe-ex-genro-de-valdemar", "ivan-burity", "livania-farias", "advogado-da-brink-mobil", "erario-publico", "sociedade-paraibana", "investigacao-integrada-a-operacao-calvario", "denuncias-pelo-mp-pb", "nomeacao-do-advogado-a-cargo-publico-como-recompensa", "gravidade-alta", "judiciario", "p05", "d03", "g3"]
 image:
   path: "/assets/solid/gavel.svg"
 ---

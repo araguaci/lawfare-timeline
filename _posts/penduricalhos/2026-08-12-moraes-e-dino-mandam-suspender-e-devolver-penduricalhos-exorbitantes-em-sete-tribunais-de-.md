@@ -4,7 +4,7 @@ description: "Em 12/08/2026, os ministros Alexandre de Moraes e Flávio Dino det
 date: 2026-08-12T12:00:00.000Z
 image:
   path: "/assets/solid/circle-exclamation.svg"
-tags: ["penduricalhos", "p11"]
+tags: ["penduricalhos", "p11", "d06", "g0"]
 categories: penduricalhos
 permalink: /posts/2026-08-12-moraes-e-dino-mandam-suspender-e-devolver-penduricalhos-exorbitantes-em-sete-tribunais-de-/
 id_corpus: "2056"

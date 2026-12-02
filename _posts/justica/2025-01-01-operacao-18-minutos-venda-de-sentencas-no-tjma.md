@@ -5,7 +5,7 @@ categories: justica
 image:
   path: "/assets/solid/balance-scale-left.svg"
 description: Indiciamento de desembargadores e juízes por corrupção✧  lavagem e organização criminosa por liberação fraudulenta de alvarás judiciais.Desembargadores Nelma Sarney✧  Antônio Guerreiro Júnior✧  Luiz Gonzaga Almeidajuízes Alice de Sousa Rocha✧  Cristiano Simas de Sousaadvogados e servidores
-tags: ['judiciario', 'ma', 'venda-de-sentencas', 'p05']
+tags: ["judiciario", "ma", "venda-de-sentencas", "p05", "d03", "g2"]
 ---
 
 # Indiciamento de desembargadores e juízes por corrupção, lavagem e organização criminosa por liberação fraudulenta de alvarás judiciais.

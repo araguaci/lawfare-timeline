@@ -4,7 +4,7 @@ description: "Vale S.A., Green Metals Soluções Ambientais S.A. e Flapa Minera�
 date: 2017-07-20T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "p05", "p10"]
+tags: ["escandalos", "p05", "p10", "d00", "d05", "g4"]
 categories: escandalos
 permalink: /posts/2017-07-20-vale-assina-acordo-de-confidencialidade-com-green-metals-e-flapa-sobre-rejeitos-de-jangada/
 id_corpus: "1918"

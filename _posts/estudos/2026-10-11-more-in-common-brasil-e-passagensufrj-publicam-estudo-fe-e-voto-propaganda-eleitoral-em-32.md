@@ -5,7 +5,7 @@ date: 2026-10-11T12:00:00.000Z
 image:
   path: "/assets/img/estudos/fe-e-voto-propaganda-eleitoral-cultos-frontmatter-hero.webp"
   alt: "Fé e voto: propaganda eleitoral em 3,2% (237 de 7.456) das missas e cultos transmitidos antes do 1º turno de 2026 — 8,3% na Assembleia de Deus, 1,4% nas batistas, 0,7% nas missas"
-tags: ["estudos", "p04"]
+tags: ["estudos", "p04", "d11", "g0"]
 categories: estudos
 permalink: /posts/2026-10-11-more-in-common-brasil-e-passagensufrj-publicam-estudo-fe-e-voto-propaganda-eleitoral-em-32/
 id_corpus: "2024"

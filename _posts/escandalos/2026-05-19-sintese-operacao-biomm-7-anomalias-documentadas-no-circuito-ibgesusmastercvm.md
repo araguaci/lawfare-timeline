@@ -4,7 +4,7 @@ description: "Síntese documental das 7 anomalias confirmadas por fontes primár
 date: 2026-05-19T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["biomm", "ibge", "pochmann", "banco-master", "vorcaro", "insider-trading", "conflito-de-interesses", "sus", "cvm", "mptcu", "sintese", "captura-institucional", "p13", "p10"]
+tags: ["biomm", "ibge", "pochmann", "banco-master", "vorcaro", "insider-trading", "conflito-de-interesses", "sus", "cvm", "mptcu", "sintese", "captura-institucional", "p13", "p10", "d05", "g0"]
 categories: escandalos
 permalink: /posts/sintese-operacao-biomm-7-anomalias-documentadas-no-circuito-ibgesusmastercvm/
 id_corpus: "1540"

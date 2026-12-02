@@ -4,7 +4,7 @@ description: "O Globo revela contrato do escritório Barci de Moraes com o Banco
 date: 2025-12-09T00:00:00.000Z
 image:
   path: "/assets/solid/money-bill.svg"
-tags: ["stf", "p13", "p13-c", "alexandre-de-moraes", "banco-master", "conflito-de-interesses", "corrupcao", "gravidade-alta", "p10"]
+tags: ["stf", "p13", "p13-c", "alexandre-de-moraes", "banco-master", "conflito-de-interesses", "corrupcao", "gravidade-alta", "p10", "d12", "d03", "g2"]
 categories: stf
 ---
 

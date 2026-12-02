@@ -3,7 +3,7 @@ layout: post
 title:  Esquema PP
 categories: escandalos
 description: Corrupção via Paulo César Farias.
-tags: ['governo-fernando-collor', '1992', 'p05']
+tags: ["governo-fernando-collor", "1992", "p05", "d05", "g3"]
 date: 1992-01-01
 ---
 

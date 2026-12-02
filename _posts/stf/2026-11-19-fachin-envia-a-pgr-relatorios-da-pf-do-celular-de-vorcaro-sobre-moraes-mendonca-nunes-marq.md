@@ -4,7 +4,7 @@ description: "Em 18/11/2026 a direção da PF entregou à Presidência do STF de
 date: 2026-11-19T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p04b"]
+tags: ["stf", "p02", "p04b", "d12", "d04", "g2"]
 categories: stf
 permalink: /posts/2026-11-19-fachin-envia-a-pgr-relatorios-da-pf-do-celular-de-vorcaro-sobre-moraes-mendonca-nunes-marq/
 id_corpus: "2045"

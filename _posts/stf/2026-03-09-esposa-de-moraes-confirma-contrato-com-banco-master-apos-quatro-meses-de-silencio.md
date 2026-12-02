@@ -4,7 +4,7 @@ description: "Após quatro meses desde a revelação, o escritório Barci de Mor
 date: 2026-03-09T00:00:00.000Z
 image:
   path: "/assets/solid/money-bill.svg"
-tags: ['stf', 'alexandre-de-moraes', 'banco-master', 'conflito-de-interesses', 'gravidade-alta', 'p10']
+tags: ["stf", "alexandre-de-moraes", "banco-master", "conflito-de-interesses", "gravidade-alta", "p10", "d12", "g3"]
 categories: stf
 ---
 

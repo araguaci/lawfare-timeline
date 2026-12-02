@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Sudam
 categories: escandalos
 description: Desvios na Superintendência da Amazônia.
-tags: ['governo-fhc', '2001', 'p05']
+tags: ["governo-fhc", "2001", "p05", "d05", "g2"]
 date: 2001-01-01
 ---
 

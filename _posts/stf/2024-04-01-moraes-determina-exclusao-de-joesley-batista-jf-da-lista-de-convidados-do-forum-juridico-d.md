@@ -4,7 +4,7 @@ description: "Ao definir a lista de convidados para a plateia do Fórum Jurídic
 date: 2024-04-01T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p10"]
+tags: ["stf", "p02", "p10", "d12", "g4"]
 categories: stf
 permalink: /posts/2024-04-01-moraes-determina-exclusao-de-joesley-batista-jf-da-lista-de-convidados-do-forum-juridico-d/
 id_corpus: "1794"

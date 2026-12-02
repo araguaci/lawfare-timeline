@@ -4,7 +4,7 @@ description: "Auditoria interna da Cedae (Companhia Estadual de Águas e Esgotos
 date: 2023-11-01T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p05", "p07"]
+tags: ["stf", "p05", "p07", "d05", "g2"]
 categories: stf
 permalink: /posts/2023-11-01-auditoria-interna-da-cedae-aponta-articulacao-governamental-para-aportes-conjuntos-com-o-r/
 id_corpus: "1968"

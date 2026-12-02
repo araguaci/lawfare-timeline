@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Ministério do Trabalho
 categories: escandalos
 description: Irregularidades em contratos.
-tags: ['governo-lula', '2004', 'p05']
+tags: ["governo-lula", "2004", "p05", "d05", "g2"]
 date: 2004-01-01
 ---
 

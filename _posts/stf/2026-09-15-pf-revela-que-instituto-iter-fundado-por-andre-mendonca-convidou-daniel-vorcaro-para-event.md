@@ -4,7 +4,7 @@ description: "Mensagens extraídas do celular de Vorcaro mostram convites do Ins
 date: 2026-09-15T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p03"]
+tags: ["stf", "p02", "p03", "d12", "g3"]
 categories: stf
 permalink: /posts/2026-09-15-pf-revela-que-instituto-iter-fundado-por-andre-mendonca-convidou-daniel-vorcaro-para-event/
 id_corpus: "1944"

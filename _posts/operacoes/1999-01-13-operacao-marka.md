@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 19990113_Marka
 description: 1999-01-13-São Paulo, SP-fraude financeira-evasão de divisas
-tags: ['fraude-financeira', 'fraude-financeira', 'evasao-de-divisas', 'p05']
+tags: ["fraude-financeira", "fraude-financeira", "evasao-de-divisas", "p05", "d05", "g2"]
 ---
 
 # Operação Marka - Investigação de fraudes cambiais durante desvalorização do real. - Fraude Financeira

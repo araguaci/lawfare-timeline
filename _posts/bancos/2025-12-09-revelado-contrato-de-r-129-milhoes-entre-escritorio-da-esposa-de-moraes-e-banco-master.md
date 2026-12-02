@@ -4,7 +4,7 @@ description: "Coluna de Malu Gaspar (O Globo) revela contrato firmado em 2024 en
 date: 2025-12-09T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p02", "p07"]
+tags: ["bancos", "p02", "p07", "d12", "d03", "g2"]
 categories: bancos
 permalink: /posts/2025-12-09-revelado-contrato-de-r-129-milhoes-entre-escritorio-da-esposa-de-moraes-e-banco-master/
 id_corpus: "1843"

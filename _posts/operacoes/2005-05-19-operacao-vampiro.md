@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20050519_Vampiro
 description: 2005-05-19-Brasília, DF-fraude em saúde-corrupção
-tags: ['corrupcao', 'fraude-em-saude', 'corrupcao', 'p05']
+tags: ["corrupcao", "fraude-em-saude", "corrupcao", "p05", "d05", "g2"]
 ---
 
 # Operação Vampiro - Fraudes em licitações para compra de hemoderivados no Ministério da Saúde. - Corrupção

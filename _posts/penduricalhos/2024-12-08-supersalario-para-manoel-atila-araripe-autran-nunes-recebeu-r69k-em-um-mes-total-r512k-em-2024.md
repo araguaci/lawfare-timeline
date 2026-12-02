@@ -7,7 +7,7 @@ image:
 article_id: 20241208
 description: >
   2024-12-08-Amazonas-supersalario-penduricalho
-tags: ['juiz', 'amazonas', 'p05', 'p11']
+tags: ["juiz", "amazonas", "p05", "p11", "d06", "g3"]
 ---
 
 # Supersalário Para Manoel Átila Araripe Autran Nunes - Recebeu R$69k em um mês, total R$512k em 2024 - Concessão de Penduricalho

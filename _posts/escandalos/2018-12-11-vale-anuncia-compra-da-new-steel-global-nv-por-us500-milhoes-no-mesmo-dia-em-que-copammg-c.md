@@ -4,7 +4,7 @@ description: "No mesmo dia, o COPAM/MG concedeu a Licença Ambiental Concomitant
 date: 2018-12-11T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "p05", "p10"]
+tags: ["escandalos", "p05", "p10", "d00", "d05", "g3"]
 categories: escandalos
 permalink: /posts/2018-12-11-vale-anuncia-compra-da-new-steel-global-nv-por-us500-milhoes-no-mesmo-dia-em-que-copammg-c/
 id_corpus: "1919"

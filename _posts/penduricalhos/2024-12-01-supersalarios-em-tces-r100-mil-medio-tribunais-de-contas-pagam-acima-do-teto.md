@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Brazil-supersalario-penduricalho
-tags: ['conselheiro', 'brasil', 'p05', 'p11']
+tags: ["conselheiro", "brasil", "p05", "p11", "d06", "g3"]
 ---
 
 # Supersalários Em Tces: R$100 Mil Médio - Tribunais de Contas pagam acima do teto - Concessão de Penduricalho

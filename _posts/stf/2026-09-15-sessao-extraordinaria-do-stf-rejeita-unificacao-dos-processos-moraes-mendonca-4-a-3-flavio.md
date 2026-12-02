@@ -4,7 +4,7 @@ description: "Em sessão extraordinária de 15/09/2026, o Plenário do STF votou
 date: 2026-09-15T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p03", "p06"]
+tags: ["stf", "p02", "p03", "p06", "d04", "d12", "g2"]
 categories: stf
 permalink: /posts/2026-09-15-sessao-extraordinaria-do-stf-rejeita-unificacao-dos-processos-moraes-mendonca-4-a-3-flavio/
 id_corpus: "1950"

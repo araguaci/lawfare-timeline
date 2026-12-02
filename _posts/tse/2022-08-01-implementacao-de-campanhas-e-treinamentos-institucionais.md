@@ -3,7 +3,7 @@ layout: post
 title:  Implementação de campanhas e treinamentos institucionais
 categories: tse
 description: Durante o processo eleitoral de 2022, TSE executa programas permanentes contra desinformação em parceria com USAID e CEPPS, envolvendo treinamentos internos, produção de manuais e colaboração com ONGs e plataformas digitais.
-tags: ['tse', 'nacional-brasil', 'usaid', 'cepps', 'financiamento-internacional', 'p04', 'p09']
+tags: ["tse", "nacional-brasil", "usaid", "cepps", "financiamento-internacional", "p04", "p09", "d10", "d01", "g3"]
 
 ---
 

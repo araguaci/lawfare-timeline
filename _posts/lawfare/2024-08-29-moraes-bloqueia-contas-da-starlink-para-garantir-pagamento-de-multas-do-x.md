@@ -4,7 +4,7 @@ description: "Ministro determina bloqueio de contas da Starlink, empresa de inte
 date: 2024-08-29T16:00:00.000Z
 image:
   path: "/assets/solid/balance-scale.svg"
-tags: ['lawfare', 'stf', 'alexandre-de-moraes', 'starlink', 'X', 'elon-musk', 'multas', 'p03', 'p05-b']
+tags: ["lawfare", "stf", "alexandre-de-moraes", "starlink", "X", "elon-musk", "multas", "p03", "p05-b", "d01", "d08", "g2"]
 categories: lawfare
 ---
 

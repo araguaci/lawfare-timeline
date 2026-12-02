@@ -4,7 +4,7 @@ description: "No 4º Ciclo da Oferta Permanente de Partilha da ANP, realizado em
 date: 2026-10-07T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p11"]
+tags: ["bancos", "p11", "d02", "g3"]
 categories: bancos
 permalink: /posts/2026-10-07-4-ciclo-da-oferta-permanente-de-partilha-7-blocos-do-pre-sal-arrematados-todos-com-oferta-/
 id_corpus: "1984"

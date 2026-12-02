@@ -4,7 +4,7 @@ description: "Em 23/09/2022, a juíza Ludmila Lins Grilo — aposentada compulso
 date: 2022-09-23T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p04", "p10"]
+tags: ["stf", "p02", "p04", "p10", "d01", "g3"]
 categories: stf
 permalink: /posts/2022-09-23-juiza-aposentada-compulsoriamente-ludmila-lins-grilo-tem-perfil-bloqueado-por-critica-a-mo/
 id_corpus: "1786"

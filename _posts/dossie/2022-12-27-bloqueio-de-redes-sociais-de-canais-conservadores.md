@@ -3,7 +3,7 @@ layout: post
 title:  Bloqueio de redes sociais de canais conservadores
 categories: dossie
 description: Ação em 2022/12/27 com violações, envolvidos, fontes e gravidade media
-tags: ['liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'censura', 'alexandre-de-moraes', 'canais-conservadores', 'gravidade-media', 'p03']
+tags: ["liberdade-de-expressao", "devido-processo-legal", "proporcionalidade", "censura", "alexandre-de-moraes", "canais-conservadores", "gravidade-media", "p03", "d01", "g2"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

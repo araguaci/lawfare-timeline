@@ -3,7 +3,7 @@ layout: post
 title:  Busca contra empresários bolsonaristas por supostas mensagens contra STF
 categories: dossie
 description: Ação em 2022/08/10 com violações, envolvidos, fontes e gravidade alta
-tags: ['liberdade-de-expressao', 'domicilio-violado', 'devido-processo-legal', 'proporcionalidade', 'direito-a-privacidade', 'alexandre-de-moraes', 'empresarios-bolsonaristas', 'gravidade-alta', 'p03']
+tags: ["liberdade-de-expressao", "domicilio-violado", "devido-processo-legal", "proporcionalidade", "direito-a-privacidade", "alexandre-de-moraes", "empresarios-bolsonaristas", "gravidade-alta", "p03", "d08", "g2"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

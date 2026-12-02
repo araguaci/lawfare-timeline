@@ -5,7 +5,7 @@ date: 2026-10-25T12:00:00.000Z
 image:
   path: "/assets/img/estudos/flavio-bolsonaro-contestar-e-recuar-frontmatter-hero.webp"
   alt: "Contestar e recuar em menos de 24 horas: em 25/10/2026 a campanha de Flávio Bolsonaro pede prorrogação em 17 municípios, à noite ele anuncia pedido de anulação por causa da prorrogação, e em 26/10 desiste"
-tags: ["estudos", "p04"]
+tags: ["estudos", "p04", "d11", "g3"]
 categories: estudos
 permalink: /posts/2026-10-25-flavio-bolsonaro-declara-nao-reconhecer-resultado-e-anuncia-pedido-de-anulacao-desiste-no-/
 id_corpus: "2034"

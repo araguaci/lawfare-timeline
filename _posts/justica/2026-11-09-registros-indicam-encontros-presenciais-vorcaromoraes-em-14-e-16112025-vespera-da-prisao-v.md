@@ -4,7 +4,7 @@ description: "Nova reportagem do UOL, repercutida por Times Brasil, BP Money e C
 date: 2026-11-09T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "p02"]
+tags: ["justica", "p02", "d12", "g3"]
 categories: justica
 permalink: /posts/2026-11-09-registros-indicam-encontros-presenciais-vorcaromoraes-em-14-e-16112025-vespera-da-prisao-v/
 id_corpus: "2038"

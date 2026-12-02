@@ -4,7 +4,7 @@ description: "Reportagens de BM&C (24/11) e Folhapress/ICL (27/11) mostraram que
 date: 2026-11-25T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "p02", "p05"]
+tags: ["justica", "p02", "p05", "d12", "d08", "g2"]
 categories: justica
 permalink: /posts/2026-11-25-relatorios-da-pf-sobre-ministros-omitem-47-das-52-mensagens-vorcaromoraes-e-o-contrato-do-/
 id_corpus: "2046"

@@ -4,7 +4,7 @@ description: "Em 18/10/2022, o corregedor-geral Benedito Gonçalves determinou a
 date: 2022-10-18T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p04", "p04b", "p05", "p10"]
+tags: ["bancos", "p04", "p04b", "p05", "p10", "d01", "d11", "g2"]
 categories: bancos
 permalink: /posts/2022-10-18-corregedor-benedito-goncalves-desmonetiza-4-canais-a-pedido-da-campanha-de-lula-tse-vota-4/
 id_corpus: "1789"

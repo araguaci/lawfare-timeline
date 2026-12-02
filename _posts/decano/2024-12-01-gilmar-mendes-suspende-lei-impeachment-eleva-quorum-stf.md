@@ -4,7 +4,7 @@ description: "Gilmar Mendes suspendeu partes da Lei de Impeachment de 1950, elev
 date: 2024-12-01T12:00:00.000Z
 image:
   path: "/assets/solid/shield.svg"
-tags: ['gilmar-mendes', stf, impunidade, decano, soberania, 'decisao-judicial', gravidade-alta, 'p03', 'p03-b']
+tags: ["gilmar-mendes", "stf", "impunidade", "decano", "soberania", "decisao-judicial", "gravidade-alta", "p03", "p03-b", "d04", "d12", "g1"]
 categories: decano
 timeline_id: 1436
 source_data: lawfare-export-timeline-15abr2026.json

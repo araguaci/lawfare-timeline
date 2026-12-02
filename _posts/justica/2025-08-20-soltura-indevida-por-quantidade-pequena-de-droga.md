@@ -5,7 +5,7 @@ categories: justica
 description: > 
   "Juiz libera homem preso com 200 kg de cocaína considerando quantidade pequena e aplicando tráfico privilegiado."
 faicon: gavel
-tags: ['soltura-indevida', 'trafico-privilegiado', 'juiz-salmaso', 'trafico-de-drogas', 'marcelo-nalesso-salmaso', 'homem-preso-nao-identificado', 'sociedade-paulista', 'sistema-de-seguranca-publica', 'liberdade-provisoria-concedida', 'apelo-do-mp-sp', 'polemica-publica-sobre-decisao-judicial', 'gravidade-alta', 'judiciario', 'p01', 'p01-b']
+tags: ["soltura-indevida", "trafico-privilegiado", "juiz-salmaso", "trafico-de-drogas", "marcelo-nalesso-salmaso", "homem-preso-nao-identificado", "sociedade-paulista", "sistema-de-seguranca-publica", "liberdade-provisoria-concedida", "apelo-do-mp-sp", "polemica-publica-sobre-decisao-judicial", "gravidade-alta", "judiciario", "p01", "p01-b", "d07", "g3"]
 image:
   path: "/assets/solid/gavel.svg"
 ---

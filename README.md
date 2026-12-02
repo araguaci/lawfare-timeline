@@ -91,41 +91,43 @@ Todas as **1.979** entradas de `lawfare.json` estão classificadas: **973** com 
 
 Uma entrada pode ter mais de um padrão; a soma passa de 973.
 
-### Dimensões e gravidade (30/11/2026; atualizado em 01/12/2026)
+### Dimensões e gravidade (30/11/2026; concluído em 01/12/2026)
 
-**Aplicadas a 1.034 das 1.979 entradas:** as 1.006 `sem-padrao` e 28 entradas com padrão dos lotes de 01/12/2026. As outras 945 entradas com padrão ainda não têm dimensão nem gravidade. Por grau: **13 G1 · 230 G2 · 398 G3 · 233 G4 · 160 G0**. Contagem: `python tools/count_dimensions.py --markdown`.
+**Aplicadas às 1.979 entradas** — as 1.006 `sem-padrao` (rodada de 30/11) e as 973 com padrão (rodada de 01/12, log em `_data/classificacao-padroes/dimensoes-gravidade-com-padrao-2026-12-01.json`). Por grau: **40 G1 · 643 G2 · 708 G3 · 300 G4 · 288 G0**. Contagem: `python tools/count_dimensions.py --markdown`.
 
 | Dimensão | G1 | G2 | G3 | G4 | G0 | Total |
 |---|---:|---:|---:|---:|---:|---:|
-| D01 · censura e controle da informação | 3 | 7 | 17 | 15 | 12 | 54 |
-| D02 · soberania e interferência externa | 1 | 32 | 82 | 43 | 10 | 168 |
-| D03 · mercado de decisões judiciais | 3 | 52 | 4 | 0 | 0 | 59 |
-| D04 · separação de poderes e governo por liminar | 3 | 51 | 3 | 45 | 5 | 107 |
-| D05 · desvio e corrupção | 0 | 24 | 77 | 1 | 7 | 109 |
-| D06 · privilégio e gasto perdulário | 0 | 6 | 50 | 0 | 4 | 60 |
-| D07 · crime organizado e leniência penal | 1 | 22 | 29 | 0 | 29 | 81 |
-| D08 · seletividade penal e persecução política | 1 | 24 | 64 | 6 | 8 | 103 |
-| D09 · vigilância e dados pessoais | 0 | 7 | 11 | 0 | 1 | 19 |
-| D10 · captura do ecossistema de opinião | 0 | 0 | 14 | 4 | 0 | 18 |
-| D11 · mandato e representação | 1 | 6 | 4 | 0 | 2 | 13 |
-| D12 · imparcialidade e decoro de autoridades | 3 | 12 | 58 | 122 | 4 | 199 |
-| D00 · outras dimensões e contexto | 0 | 7 | 25 | 4 | 80 | 116 |
+| D05 · desvio e corrupção | 9 | 185 | 156 | 3 | 31 | 384 |
+| D12 · imparcialidade e decoro de autoridades | 4 | 45 | 103 | 157 | 15 | 324 |
+| D08 · seletividade penal e persecução política | 12 | 127 | 133 | 15 | 15 | 302 |
+| D02 · soberania e interferência externa | 1 | 37 | 112 | 54 | 43 | 247 |
+| D04 · separação de poderes e governo por liminar | 13 | 105 | 4 | 45 | 14 | 181 |
+| D06 · privilégio e gasto perdulário | 0 | 58 | 96 | 0 | 12 | 166 |
+| D07 · crime organizado e leniência penal | 3 | 48 | 69 | 1 | 39 | 160 |
+| D01 · censura e controle da informação | 10 | 48 | 42 | 18 | 19 | 137 |
+| D03 · mercado de decisões judiciais | 3 | 68 | 7 | 0 | 2 | 80 |
+| D11 · mandato e representação | 3 | 45 | 19 | 0 | 12 | 79 |
+| D09 · vigilância e dados pessoais | 1 | 36 | 20 | 0 | 2 | 59 |
+| D10 · captura do ecossistema de opinião | 0 | 6 | 23 | 19 | 3 | 51 |
+| D00 · outras dimensões e contexto | 1 | 15 | 38 | 6 | 87 | 147 |
 
-Uma entrada pode ter duas dimensões; a soma passa de 1.034.
+Uma entrada pode ter duas dimensões; a soma passa de 1.979.
+
+**Como as entradas com padrão foram graduadas:** mesma rubrica (alcance, nível do agente, efeito material, correção; 0–2 cada), a partir de título, data, categoria e padrões. Gêmeas receberam a mesma nota. Entradas com registro escasso no corpus ficaram com a nota média (G3) e o motivo diz isso. Sínteses, análises, opinião, contexto (a maior parte da série Dragão e a Onça) e atos corretivos ficaram em G0. Os 40 G1 incluem o INQ 4.781 (abertura e validação), o bloqueio nacional do X, Petrolão, Odebrecht, Banco Master, as prisões em massa do 8 de janeiro, a varredura de 2.119 CPFs, a ADPF 165 e a suspensão da lei do impeachment.
 
 **Estado da documentação** das entradas graduadas ("fonte fraca" = só URL de compilação, citada por 4+ entradas de anos diferentes):
 
 | Gravidade | Fonte própria | Fonte fraca | Sem fonte | Total |
 |---|---:|---:|---:|---:|
-| G1 | 9 | 2 | 2 | 13 |
-| G2 | 87 | 106 | 37 | 230 |
-| G3 | 120 | 244 | 34 | 398 |
-| G4 | 62 | 101 | 70 | 233 |
-| G0 | 82 | 52 | 26 | 160 |
+| G1 | 22 | 14 | 4 | 40 |
+| G2 | 236 | 337 | 70 | 643 |
+| G3 | 267 | 389 | 52 | 708 |
+| G4 | 101 | 112 | 87 | 300 |
+| G0 | 195 | 61 | 32 | 288 |
 
-A **fila de resgate** (G1/G2 sem fonte própria) tem **147 entradas**: `python tools/count_dimensions.py --fila 147`.
+A **fila de resgate** (G1/G2 sem fonte própria) tem **425 entradas**: `python tools/count_dimensions.py --fila 425`.
 
-**No site (01/12/2026):** as tags D/G também estão no front matter dos posts (989 posts atualizados a partir de `lawfare.json`). As páginas `/tags/d01/` … `/tags/d12/` e `/tags/g0/` … `/tags/g4/` mostram a definição da tag e todas as entradas com ela; o mesmo vale para `/tags/p01/` … `/tags/p14/`. As definições ficam em `_data/tag_descriptions.yml`.
+**No site (01/12/2026):** as tags D/G também estão no front matter dos posts, copiadas de `lawfare.json`. As páginas `/tags/d01/` … `/tags/d12/` e `/tags/g0/` … `/tags/g4/` mostram a definição da tag e todas as entradas com ela; o mesmo vale para `/tags/p01/` … `/tags/p14/`. As definições ficam em `_data/tag_descriptions.yml`.
 
 **O que mudou na rodada de 30/11/2026** (PRs #3–#45):
 
@@ -148,8 +150,7 @@ A **fila de resgate** (G1/G2 sem fonte própria) tem **147 entradas**: `python t
 
 **Em aberto:**
 
-- Aplicar dimensões e gravidade às 945 entradas com padrão.
-- Fila de resgate de fontes: 147 entradas G1/G2 sem fonte própria (começar por 898 e 1077, sem URL nenhuma); espelhar no archive.org e testar URLs do corpus contra 404.
+- Fila de resgate de fontes: 425 entradas G1/G2 sem fonte própria (começar por 898 e 1077, sem URL nenhuma); espelhar no archive.org e testar URLs do corpus contra 404.
 - Candidatos sem código (METHODOLOGY §7b): governo por liminar, venda de decisão judicial, indenização assimétrica por erro judiciário, bloqueio de sites em massa sob sigilo; subpadrões P01-B, P03-B, P05-B e P11-B.
 
 ---
@@ -411,7 +412,7 @@ Definições completas em **`METHODOLOGY.md`**. Operacional:
 - **Padrão P01–P14:** ≥3 eventos independentes, mesmo ator/mecanismo → `registro-analitico`.
 - **Taxonomia evidencial:** `ev-confirmed` · `ev-contested` · `ev-alleged` · `ev-inference`.
 - **Lacunas:** campo `lacuna_investigativa` obrigatório — o que não se sabe importa.
-- **Classificação:** toda entrada tem ao menos uma tag de padrão (`P01`…`P14`) ou `sem-padrao`. Entradas `sem-padrao` levam também uma dimensão (`D00`…`D12`) e uma gravidade (`G0`…`G4`). Registro de cada rodada em `_data/classificacao-padroes/`.
+- **Classificação:** toda entrada tem ao menos uma tag de padrão (`P01`…`P14`) ou `sem-padrao`. Toda entrada, com ou sem padrão, leva também uma ou duas dimensões (`D00`…`D12`) e uma gravidade (`G0`…`G4`). Registro de cada rodada em `_data/classificacao-padroes/`.
 
 ### Padrões — referência rápida
 

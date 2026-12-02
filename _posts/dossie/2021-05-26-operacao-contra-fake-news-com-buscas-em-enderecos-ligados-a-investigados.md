@@ -3,7 +3,7 @@ layout: post
 title:  Operação contra fake news com buscas em endereços ligados a investigados
 categories: dossie
 description: Ação em 2021/05/26 com violações, envolvidos, fontes e gravidade alta
-tags: ['liberdade-de-expressao', 'domicilio-violado', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'investigados', 'gravidade-alta', 'p03']
+tags: ["liberdade-de-expressao", "domicilio-violado", "devido-processo-legal", "proporcionalidade", "alexandre-de-moraes", "investigados", "gravidade-alta", "p03", "d08", "g2"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

@@ -3,7 +3,7 @@ layout: post
 title:  Caso Celso Daniel
 categories: escandalos
 description: Assassinato ligado a corrupção.
-tags: ['governo-lula', '2002', 'p05']
+tags: ["governo-lula", "2002", "p05", "d05", "d07", "g2"]
 date: 2002-01-01
 ---
 

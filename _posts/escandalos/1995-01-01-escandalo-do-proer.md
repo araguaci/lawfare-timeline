@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Proer
 categories: escandalos
 description: Programa bancário.
-tags: ['governo-lula', '1990s', 'p05']
+tags: ["governo-lula", "1990s", "p05", "d05", "g2"]
 date: 1995-01-01
 ---
 

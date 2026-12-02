@@ -4,7 +4,7 @@ description: "Em março de 2011, o brigadeiro Gilberto Antônio Saboya Burnier r
 date: 2011-03-01T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "p13", "p07", "ev-confirmed"]
+tags: ["escandalos", "p13", "p07", "ev-confirmed", "d12", "g3"]
 categories: escandalos
 permalink: /posts/2011-03-01-brigadeiro-da-ativa-recebe-assento-em-conselho-consultivo-da-ael-sistemas-mesma-ata-nomeia/
 id_corpus: "1861"

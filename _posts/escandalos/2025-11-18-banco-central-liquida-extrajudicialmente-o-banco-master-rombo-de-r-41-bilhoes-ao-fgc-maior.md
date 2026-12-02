@@ -4,7 +4,7 @@ description: "Em 17 de novembro de 2025, a Polícia Federal prende Daniel Vorcar
 date: 2025-11-18T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["banco-master", "vorcaro", "liquidacao-extrajudicial", "banco-central", "fgc", "rombo", "policia-federal", "biomm", "fundo-cartago", "cdb", "p05"]
+tags: ["banco-master", "vorcaro", "liquidacao-extrajudicial", "banco-central", "fgc", "rombo", "policia-federal", "biomm", "fundo-cartago", "cdb", "p05", "d05", "g2"]
 categories: escandalos
 permalink: /posts/2025-11-18-banco-central-liquida-extrajudicialmente-o-banco-master-rombo-de-r-41-bilhoes-ao-fgc-maior/
 id_corpus: "1536"

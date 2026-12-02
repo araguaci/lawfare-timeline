@@ -4,7 +4,7 @@ description: "O art. 226-A, inserido no ECA pela Lei 15.487/2026, aumenta a pena
 date: 2026-08-07T12:00:00.000Z
 image:
   path: "/assets/solid/weight-scale.svg"
-tags: ["lawfare", "p04b", "ev-confirmed"]
+tags: ["lawfare", "p04b", "ev-confirmed", "d01", "d09", "g2"]
 categories: lawfare
 permalink: /posts/2026-08-07-art-226-a-da-lei-154872026-torna-uso-de-vpn-e-mascaramento-de-ip-fator-agravante-em-crimes/
 id_corpus: "1852"

@@ -4,7 +4,7 @@ description: "Durante a cerimônia de sanção da Lei 15.487/2026 no Palácio do
 date: 2026-08-06T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "p04", "ev-confirmed"]
+tags: ["escandalos", "p04", "ev-confirmed", "d01", "g4"]
 categories: escandalos
 permalink: /posts/2026-08-06-primeira-dama-janja-da-silva-pede-publicamente-a-derrubada-do-discord-durante-cerimonia-de/
 id_corpus: "1854"

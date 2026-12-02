@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo das Joias Sauditas
 categories: escandalos
 description: Recebimento e tentativa de venda ilegal de joias pela família Bolsonaro.
-tags: ['governo-bolsonaro', '2022', 'p05']
+tags: ["governo-bolsonaro", "2022", "p05", "d05", "d06", "g2"]
 date: 2022-12-30
 ---
 

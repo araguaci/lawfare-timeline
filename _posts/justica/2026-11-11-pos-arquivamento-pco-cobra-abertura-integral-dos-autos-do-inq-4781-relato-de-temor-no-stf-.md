@@ -4,7 +4,7 @@ description: "Em 11/11/2026, o Diário Causa Operária (órgão do PCO) publicou
 date: 2026-11-11T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "p03", "p04b"]
+tags: ["justica", "p03", "p04b", "d04", "g0"]
 categories: justica
 permalink: /posts/2026-11-11-pos-arquivamento-pco-cobra-abertura-integral-dos-autos-do-inq-4781-relato-de-temor-no-stf-/
 id_corpus: "2040"

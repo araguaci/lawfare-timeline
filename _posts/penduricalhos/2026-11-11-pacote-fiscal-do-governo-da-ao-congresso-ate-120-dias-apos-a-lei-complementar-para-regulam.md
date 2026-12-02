@@ -4,7 +4,7 @@ description: "Em 11/11/2026, o senador Jaques Wagner (PT-BA) protocolou projeto 
 date: 2026-11-11T12:00:00.000Z
 image:
   path: "/assets/solid/circle-exclamation.svg"
-tags: ["penduricalhos", "p11", "p06"]
+tags: ["penduricalhos", "p11", "p06", "d06", "g2"]
 categories: penduricalhos
 permalink: /posts/2026-11-11-pacote-fiscal-do-governo-da-ao-congresso-ate-120-dias-apos-a-lei-complementar-para-regulam/
 id_corpus: "2061"

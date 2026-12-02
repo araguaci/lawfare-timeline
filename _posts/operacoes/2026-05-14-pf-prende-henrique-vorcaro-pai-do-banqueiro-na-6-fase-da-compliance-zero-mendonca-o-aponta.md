@@ -4,7 +4,7 @@ description: "Em 14/05/2026, a PF deflagrou a 6ª fase da Operação Compliance 
 date: 2026-05-14T12:00:00.000Z
 image:
   path: "/assets/solid/bullseye.svg"
-tags: ["operacoes", "p05", "p07"]
+tags: ["operacoes", "p05", "p07", "d05", "g0"]
 categories: operacoes
 permalink: /posts/2026-05-14-pf-prende-henrique-vorcaro-pai-do-banqueiro-na-6-fase-da-compliance-zero-mendonca-o-aponta/
 id_corpus: "1916"

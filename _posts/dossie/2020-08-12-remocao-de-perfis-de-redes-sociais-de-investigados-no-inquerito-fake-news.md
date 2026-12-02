@@ -3,7 +3,7 @@ layout: post
 title:  Remoção de perfis de redes sociais de investigados no inquérito fake news
 categories: dossie
 description: Ação em 2020/08/12 com violações, envolvidos, fontes e gravidade media
-tags: ['liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'censura', 'alexandre-de-moraes', 'investigados', 'gravidade-media', 'p03']
+tags: ["liberdade-de-expressao", "devido-processo-legal", "proporcionalidade", "censura", "alexandre-de-moraes", "investigados", "gravidade-media", "p03", "d01", "g2"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

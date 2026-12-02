@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da LBA
 categories: escandalos
 description: Desvios na Legião Brasileira de Assistência.
-tags: ['governo-fernando-collor', '1992', 'p05']
+tags: ["governo-fernando-collor", "1992", "p05", "d05", "g2"]
 date: 1992-01-01
 ---
 

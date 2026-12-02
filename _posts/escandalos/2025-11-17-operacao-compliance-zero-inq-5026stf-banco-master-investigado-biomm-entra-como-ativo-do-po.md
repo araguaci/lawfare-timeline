@@ -4,7 +4,7 @@ description: "Em 17 de novembro de 2025, a Polícia Federal deflagra a Operaçã
 date: 2025-11-17T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["compliance-zero", "banco-master", "vorcaro", "stf", "inq-5026", "toffoli", "biomm", "fundo-cartago", "liquidacao-extrajudicial", "fraude-financeira", "gestao-fraudulenta", "organizacao-criminosa", "p05", "p10"]
+tags: ["compliance-zero", "banco-master", "vorcaro", "stf", "inq-5026", "toffoli", "biomm", "fundo-cartago", "liquidacao-extrajudicial", "fraude-financeira", "gestao-fraudulenta", "organizacao-criminosa", "p05", "p10", "d05", "g2"]
 categories: escandalos
 permalink: /posts/2025-11-17-operacao-compliance-zero-inq-5026stf-banco-master-investigado-biomm-entra-como-ativo-do-po/
 id_corpus: "1541"

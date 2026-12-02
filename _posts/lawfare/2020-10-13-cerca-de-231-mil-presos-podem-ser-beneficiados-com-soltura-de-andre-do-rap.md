@@ -6,7 +6,7 @@ image:
   path: "/assets/solid/gavel.svg"
 article_id: id154
 description: 2020-10-13-metropoles-Marco Aurélio-
-tags: ['lawfare', 'marco-aurelio', 'p01', 'p03']
+tags: ["lawfare", "marco-aurelio", "p01", "p03", "d07", "g2"]
 ---
 
 # Cerca de 231 mil presos podem ser beneficiados com soltura de André do Rap.

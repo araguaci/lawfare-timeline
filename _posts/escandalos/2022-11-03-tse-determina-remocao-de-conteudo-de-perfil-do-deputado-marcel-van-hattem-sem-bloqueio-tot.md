@@ -4,7 +4,7 @@ description: "Em 03/11/2022, decisão na petição TSE 0601811-68.2022.6.00.0000
 date: 2022-11-03T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "p04", "p10"]
+tags: ["escandalos", "p04", "p10", "d01", "g3"]
 categories: escandalos
 permalink: /posts/2022-11-03-tse-determina-remocao-de-conteudo-de-perfil-do-deputado-marcel-van-hattem-sem-bloqueio-tot/
 id_corpus: "1784"

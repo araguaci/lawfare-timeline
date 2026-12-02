@@ -3,7 +3,7 @@ layout: post
 title:  Caso Marka/FonteCindam
 categories: escandalos
 description: Prejuízos cambiais.
-tags: ['governo-lula', '1999', 'p05']
+tags: ["governo-lula", "1999", "p05", "d05", "g2"]
 date: 1999-01-01
 ---
 

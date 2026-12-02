@@ -3,7 +3,7 @@ layout: post
 title:  Irregularidades do Fome Zero
 categories: escandalos
 description: Desvios em programa social.
-tags: ['governo-lula', '2003', 'p05']
+tags: ["governo-lula", "2003", "p05", "d05", "g2"]
 date: 2003-01-01
 ---
 

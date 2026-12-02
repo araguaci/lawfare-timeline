@@ -3,7 +3,7 @@ layout: post
 title:  Operação Dominó
 categories: escandalos
 description: Fraudes em RO.
-tags: ['governo-lula', '2006', 'p05']
+tags: ["governo-lula", "2006", "p05", "d05", "g2"]
 date: 2006-01-01
 ---
 

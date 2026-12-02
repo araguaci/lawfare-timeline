@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Abafamento das CPIs no Governo do FHC
 categories: escandalos
 description: Bloqueio de investigações.
-tags: ['governo-fhc', '2002', 'p06']
+tags: ["governo-fhc", "2002", "p06", "d04", "d11", "g2"]
 date: 2002-01-01
 ---
 

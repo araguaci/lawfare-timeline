@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Proprinoduto
 categories: escandalos
 description: Desvios em obras no RJ.
-tags: ['governo-lula', '2002', 'p05']
+tags: ["governo-lula", "2002", "p05", "d05", "g2"]
 date: 2002-01-01
 ---
 

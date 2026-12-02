@@ -3,7 +3,7 @@ layout: post
 title:  Prisão de Roberto Jefferson por críticas ao STF
 categories: dossie
 description: Ação em 2021/08/13 com violações, envolvidos, fontes e gravidade media
-tags: ['liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'roberto-jefferson', 'gravidade-media', 'p03']
+tags: ["liberdade-de-expressao", "devido-processo-legal", "proporcionalidade", "alexandre-de-moraes", "roberto-jefferson", "gravidade-media", "p03", "d08", "g2"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

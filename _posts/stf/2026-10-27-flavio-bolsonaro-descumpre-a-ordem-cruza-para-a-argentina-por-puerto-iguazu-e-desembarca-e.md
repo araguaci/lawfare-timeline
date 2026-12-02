@@ -4,7 +4,7 @@ description: "O prazo de entrega dos passaportes venceu às 11h de 27/10/2026 se
 date: 2026-10-27T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03", "p04b"]
+tags: ["stf", "p03", "p04b", "d08", "g3"]
 categories: stf
 permalink: /posts/2026-10-27-flavio-bolsonaro-descumpre-a-ordem-cruza-para-a-argentina-por-puerto-iguazu-e-desembarca-e/
 id_corpus: "2042"

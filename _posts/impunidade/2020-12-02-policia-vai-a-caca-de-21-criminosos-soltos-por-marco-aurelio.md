@@ -4,7 +4,7 @@ title:  Polícia Vai A Caça De 21 Criminosos Soltos Por Marco Aurélio
 categories: impunidade
 article_id: 20201202
 description: 2020-12-02-Brasil-Crime Organizado-PCC
-tags: ['caca-criminosos', 'prisoes-preventivas', 'p01', 'p03']
+tags: ["caca-criminosos", "prisoes-preventivas", "p01", "p03", "d07", "g2"]
 ---
 
 # Polícia Vai A Caça De 21 Criminosos Soltos Por Marco Aurélio - Casos semelhantes ao de André do Rap, chefe do PCC. - Liminares Para Soltura

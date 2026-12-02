@@ -4,7 +4,7 @@ description: "Segundo relatório da Polícia Federal sobre o caso Master, revela
 date: 2023-11-01T12:00:00.000Z
 image:
   path: "/assets/solid/scale-balanced.svg"
-tags: ["impunidade", "p04", "p10"]
+tags: ["impunidade", "p04", "p10", "d01", "g4"]
 categories: impunidade
 permalink: /posts/2023-11-01-vorcaro-ordena-a-operador-derrubar-publicacao-da-influenciadora-ana-ribeiro-anatrackid-sob/
 id_corpus: "1942"

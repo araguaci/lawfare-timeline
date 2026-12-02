@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Brazil-penduricalho-supersalario
-tags: ['magistrado', 'brasil', 'p05', 'p11']
+tags: ["magistrado", "brasil", "p05", "p11", "d06", "g2"]
 ---
 
 # Penduricalhos No Judiciário: R$12 Bi Em Um Ano - Indenizações e penduricalhos para juízes - Concessão de Penduricalho

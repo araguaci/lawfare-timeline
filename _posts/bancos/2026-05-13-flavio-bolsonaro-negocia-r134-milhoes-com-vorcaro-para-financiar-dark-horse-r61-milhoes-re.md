@@ -4,7 +4,7 @@ description: "Áudios e mensagens revelados em 13/05/2026 mostram o senador e pr
 date: 2026-05-13T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p05", "p09"]
+tags: ["bancos", "p05", "p09", "d05", "d11", "g2"]
 categories: bancos
 permalink: /posts/2026-05-13-flavio-bolsonaro-negocia-r134-milhoes-com-vorcaro-para-financiar-dark-horse-r61-milhoes-re/
 id_corpus: "1961"

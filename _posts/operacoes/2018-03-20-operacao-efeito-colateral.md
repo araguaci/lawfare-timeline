@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20180320_EfeitoColateral
 description: 2018-03-20-São Paulo, SP-fraude saúde-corrupção
-tags: ['fraude', 'fraude-saude', 'corrupcao', 'p05']
+tags: ["fraude", "fraude-saude", "corrupcao", "p05", "d05", "g3"]
 ---
 
 # Operação Efeito Colateral - Fraudes em saúde suplementar. - Fraude

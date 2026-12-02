@@ -4,7 +4,7 @@ description: ""
 date: 2025-06-10T16:50:50.952Z
 image:
   path: /assets/img/arquitetura-do-privilegio.png
-tags: ['estudos', analise-ai, 'p02']
+tags: ["estudos", "analise-ai", "p02", "d09", "d06", "g3"]
 categories: estudos
 ---
 

@@ -4,7 +4,7 @@ description: "Análise transversal posiciona a Mare Liberum com o perfil de risc
 date: 2026-04-28T12:00:00.000Z
 image:
   path: "/assets/solid/chart-simple.svg"
-tags: ['operacoes', 'mare-liberum', 'análise', 'p05']
+tags: ["operacoes", "mare-liberum", "análise", "p05", "d05", "g0"]
 categories: operacoes
 timeline_id: 155
 source_data: lawfare-mare-liberum-timeline.json

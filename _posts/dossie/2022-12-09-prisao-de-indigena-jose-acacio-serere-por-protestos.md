@@ -3,7 +3,7 @@ layout: post
 title:  Prisão de indígena José Acácio Serere por protestos
 categories: dossie
 description: Ação em 2022/12/09 com violações, envolvidos, fontes e gravidade alta
-tags: ['liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'direitos-indigenas', 'alexandre-de-moraes', 'jose-acacio-serere', 'gravidade-alta', 'p03']
+tags: ["liberdade-de-expressao", "devido-processo-legal", "proporcionalidade", "direitos-indigenas", "alexandre-de-moraes", "jose-acacio-serere", "gravidade-alta", "p03", "d08", "g2"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

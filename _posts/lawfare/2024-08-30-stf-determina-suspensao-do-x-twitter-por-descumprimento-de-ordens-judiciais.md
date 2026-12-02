@@ -4,7 +4,7 @@ description: "Moraes determina bloqueio total do X no Brasil e impõe multa de R
 date: 2024-08-30T15:00:00.000Z
 image:
   path: "/assets/solid/ban.svg"
-tags: ['lawfare', 'stf', 'alexandre-de-moraes', 'big-techs', 'plataformas', 'liberdade de expressão', 'X', 'twitter', 'p03']
+tags: ["lawfare", "stf", "alexandre-de-moraes", "big-techs", "plataformas", "liberdade de expressão", "X", "twitter", "p03", "d01", "g1"]
 categories: lawfare
 ---
 

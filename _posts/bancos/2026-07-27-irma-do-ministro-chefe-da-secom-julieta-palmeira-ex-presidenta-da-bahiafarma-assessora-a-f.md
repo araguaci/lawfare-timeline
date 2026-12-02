@@ -4,7 +4,7 @@ description: "Julieta Maria Cardoso Palmeira, médica, irmã do ministro-chefe d
 date: 2026-07-27T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p05"]
+tags: ["bancos", "p05", "d12", "g3"]
 categories: bancos
 permalink: /posts/2026-07-27-irma-do-ministro-chefe-da-secom-julieta-palmeira-ex-presidenta-da-bahiafarma-assessora-a-f/
 id_corpus: "1772"

@@ -3,7 +3,7 @@ layout: post
 title:  Voto pela rejeição da ADPF 572, defendendo continuidade do inquérito das fake news
 categories: dossie
 description: Ação em 2020/06/17 com violações, envolvidos, fontes e gravidade media
-tags: ['imparcialidade', 'devido-processo-legal', 'principio-acusatorio', 'separacao-dos-poderes', 'alexandre-de-moraes', 'gravidade-media', 'p03']
+tags: ["imparcialidade", "devido-processo-legal", "principio-acusatorio", "separacao-dos-poderes", "alexandre-de-moraes", "gravidade-media", "p03", "d04", "g2"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

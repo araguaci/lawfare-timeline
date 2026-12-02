@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do BNDES
 categories: escandalos
 description: Verbas para estatais privatizadas.
-tags: ['governo-fhc', '1998', 'p05']
+tags: ["governo-fhc", "1998", "p05", "d05", "g2"]
 date: 1998-01-01
 ---
 

@@ -4,7 +4,7 @@ description: "Em 19/11/2025, um dia após a liquidação extrajudicial do Master
 date: 2025-11-19T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p05"]
+tags: ["stf", "p05", "d05", "g2"]
 categories: stf
 permalink: /posts/2025-11-19-ministerio-da-previdencia-confirma-18-rpps-estaduaismunicipais-com-r186-19-bilhao-expostos/
 id_corpus: "1962"

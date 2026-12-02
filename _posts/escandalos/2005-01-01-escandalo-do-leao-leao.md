@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Leão & Leão
 categories: escandalos
 description: Máfia do lixo.
-tags: ['governo-lula', '2005', 'p05']
+tags: ["governo-lula", "2005", "p05", "d05", "g3"]
 date: 2005-01-01
 ---
 

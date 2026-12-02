@@ -4,7 +4,7 @@ description: "Novo esquema de desvio de emendas, estimado em R$ 4,2 bilhões, é
 date: 2025-01-01T00:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['escandalos', 'corrupcao', 'verba-publica', 'orcamento-secreto', 'gravidade-alta', 'stf', 'p05']
+tags: ["escandalos", "corrupcao", "verba-publica", "orcamento-secreto", "gravidade-alta", "stf", "p05", "d05", "d11", "g0"]
 categories: escandalos
 ---
 

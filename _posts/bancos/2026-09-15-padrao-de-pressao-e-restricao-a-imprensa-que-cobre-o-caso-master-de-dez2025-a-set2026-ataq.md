@@ -4,7 +4,7 @@ description: "Três episódios documentados ao longo do caso Master envolvem pre
 date: 2026-09-15T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p04", "p06"]
+tags: ["bancos", "p04", "p06", "d01", "g0"]
 categories: bancos
 permalink: /posts/2026-09-15-padrao-de-pressao-e-restricao-a-imprensa-que-cobre-o-caso-master-de-dez2025-a-set2026-ataq/
 id_corpus: "1951"

@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Secom
 categories: escandalos
 description: Irregularidades em publicidade.
-tags: ['governo-lula', '2005', 'p05']
+tags: ["governo-lula", "2005", "p05", "d05", "d10", "g2"]
 date: 2005-01-01
 ---
 

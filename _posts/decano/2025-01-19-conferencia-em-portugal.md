@@ -6,7 +6,7 @@ faicon: fa-user-tie
 image:
   path: "/assets/solid/user-tie.svg"
 description: "Ator Político ou Ministro da Suprema Corte?"
-tags: ['gilmar-mendes', 'Portugal', 'p03']
+tags: ["gilmar-mendes", "Portugal", "p03", "d12", "g4"]
 ---
 
 # Conferência em Portugal

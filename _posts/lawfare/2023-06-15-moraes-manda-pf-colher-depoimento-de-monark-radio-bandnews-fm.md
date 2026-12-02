@@ -6,7 +6,7 @@ image:
   path: "/assets/solid/gavel.svg"
 article_id: id145
 description: 2023-06-15-band-Alexandre Moraes-Mandou
-tags: ['lawfare', 'alexandre-de-moraes', 'mandou', 'censura', 'p03']
+tags: ["lawfare", "alexandre-de-moraes", "mandou", "censura", "p03", "d08", "d01", "g3"]
 ---
 
 # Moraes manda PF colher depoimento de Monark | Rádio BandNews FM.

@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo dos Vampiros
 categories: escandalos
 description: Fraudes em saúde.
-tags: ['governo-lula', '2004', 'p05']
+tags: ["governo-lula", "2004", "p05", "d05", "g2"]
 date: 2004-01-01
 ---
 

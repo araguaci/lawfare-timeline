@@ -6,7 +6,7 @@ image:
   path: "/assets/solid/gavel.svg"
 article_id: id173
 description: 2023-07-19-estadao-Alexandre Moraes-Rosa Weber
-tags: ['lawfare', 'alexandre-de-moraes', 'rosa-weber', 'extrapola', 'p03']
+tags: ["lawfare", "alexandre-de-moraes", "rosa-weber", "extrapola", "p03", "d08", "g3"]
 ---
 
 # Busca e apreensão em suspeitos de hostilizar Moraes ‘extrapolam’ a lei, dizem constitucionalistas.

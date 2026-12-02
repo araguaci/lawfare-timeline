@@ -4,7 +4,7 @@ description: "No Leilão de Transmissão nº 2/2023 da ANEEL, realizado na B3 em
 date: 2023-12-15T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p10", "p11"]
+tags: ["bancos", "p10", "p11", "d02", "g3"]
 categories: bancos
 permalink: /posts/2023-12-15-state-grid-estatal-chinesa-sob-a-sasac-vence-o-lote-1-do-leilao-de-transmissao-22023-bipol/
 id_corpus: "1983"

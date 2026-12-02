@@ -3,7 +3,7 @@ layout: post
 title:  Caso Restaurante Gulliver
 categories: escandalos
 description: Tentativa de assassinato por denúncias na Sudene.
-tags: ['governo-itamar-franco', '1993', 'p02']
+tags: ["governo-itamar-franco", "1993", "p02", "d08", "g3"]
 date: 1993-01-01
 ---
 

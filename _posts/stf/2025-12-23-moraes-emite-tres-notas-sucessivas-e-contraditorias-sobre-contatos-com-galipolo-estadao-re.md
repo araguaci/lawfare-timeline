@@ -4,7 +4,7 @@ description: "Em 22/12/2025, a colunista Malu Gaspar (O Globo) revelou que o min
 date: 2025-12-23T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02"]
+tags: ["stf", "p02", "d12", "g3"]
 categories: stf
 permalink: /posts/2025-12-23-moraes-emite-tres-notas-sucessivas-e-contraditorias-sobre-contatos-com-galipolo-estadao-re/
 id_corpus: "1845"

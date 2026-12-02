@@ -3,7 +3,7 @@ layout: post
 title:  Antes da posse - Pedro Novais
 categories: escandalos
 description: Uso de verba para motel.
-tags: ['governo-lula', '2010', 'p05', 'p11']
+tags: ["governo-lula", "2010", "p05", "p11", "d06", "g3"]
 date: 2010-01-01
 ---
 

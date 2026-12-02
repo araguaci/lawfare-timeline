@@ -3,7 +3,7 @@ layout: post
 title:  Prorrogação do inquérito dos atos antidemocráticos por mais 90 dias
 categories: dossie
 description: Ação em 2020/12/10 com violações, envolvidos, fontes e gravidade media
-tags: ['duracao-razoavel-do-processo', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'gravidade-media', 'p03', 'p06']
+tags: ["duracao-razoavel-do-processo", "devido-processo-legal", "proporcionalidade", "alexandre-de-moraes", "gravidade-media", "p03", "p06", "d04", "d08", "g2"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

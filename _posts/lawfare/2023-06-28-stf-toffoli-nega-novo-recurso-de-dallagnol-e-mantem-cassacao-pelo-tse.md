@@ -6,7 +6,7 @@ image:
   path: "/assets/solid/gavel.svg"
 article_id: id142
 description: 2023-06-28-metropoles-Toffoli-Dallagnol
-tags: ['lawfare', 'toffoli', 'dallagnol', 'p02']
+tags: ["lawfare", "toffoli", "dallagnol", "p02", "d08", "d11", "g2"]
 ---
 
 # STF: Toffoli nega novo recurso de Dallagnol e mantém cassação pelo TSE.

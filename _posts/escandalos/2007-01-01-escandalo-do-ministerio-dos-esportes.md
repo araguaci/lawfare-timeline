@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Ministério dos Esportes
 categories: escandalos
 description: Uso de estrutura para festa pessoal.
-tags: ['governo-lula', '2007', 'p05', 'p11']
+tags: ["governo-lula", "2007", "p05", "p11", "d05", "g2"]
 date: 2007-01-01
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do BCCI
 categories: escandalos
 description: Lavagem de dinheiro via banco internacional.
-tags: ['governo-fernando-collor', '1991', 'p10']
+tags: ["governo-fernando-collor", "1991", "p10", "d05", "g3"]
 date: 1991-01-01
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Operação Zelotes
 categories: escandalos
 description: Fraudes no CARF, envolvendo filho de Lula.
-tags: ['governo-dilma', '2016', 'p05']
+tags: ["governo-dilma", "2016", "p05", "d05", "d03", "g2"]
 date: 2016-01-01
 ---
 

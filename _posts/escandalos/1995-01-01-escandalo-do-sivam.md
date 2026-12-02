@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Sivam
 categories: escandalos
 description: Fraudes em sistema de vigilância da Amazônia.
-tags: ['governo-fhc', '1995', 'p05']
+tags: ["governo-fhc", "1995", "p05", "d05", "d02", "g2"]
 date: 1995-01-01
 ---
 

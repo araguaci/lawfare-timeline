@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Orçamento da União
 categories: escandalos
 description: Desvios no orçamento federal (Anões do Orçamento).
-tags: ['governo-itamar-franco', '1993', 'p05']
+tags: ["governo-itamar-franco", "1993", "p05", "d05", "d11", "g2"]
 date: 1993-01-01
 ---
 

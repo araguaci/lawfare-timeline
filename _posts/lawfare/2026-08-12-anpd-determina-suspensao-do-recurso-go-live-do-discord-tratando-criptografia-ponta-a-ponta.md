@@ -4,7 +4,7 @@ description: "A Superintendência de Fiscalização da ANPD determinou a suspens
 date: 2026-08-12T12:00:00.000Z
 image:
   path: "/assets/solid/weight-scale.svg"
-tags: ["lawfare", "p03", "ev-confirmed"]
+tags: ["lawfare", "p03", "ev-confirmed", "d01", "d09", "g2"]
 categories: lawfare
 permalink: /posts/2026-08-12-anpd-determina-suspensao-do-recurso-go-live-do-discord-tratando-criptografia-ponta-a-ponta/
 id_corpus: "1850"

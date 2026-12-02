@@ -3,7 +3,7 @@ layout: post
 title:  Prisão em flagrante de Daniel Silveira por vídeo crítico ao STF
 categories: dossie
 description: Ação em 2021/02/16 com violações, envolvidos, fontes e gravidade media
-tags: ['prerrogativas-parlamentares', 'liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'legalidade', 'imunidade-parlamentar', 'alexandre-de-moraes', 'daniel-silveira', 'gravidade-media', 'p03']
+tags: ["prerrogativas-parlamentares", "liberdade-de-expressao", "devido-processo-legal", "proporcionalidade", "legalidade", "imunidade-parlamentar", "alexandre-de-moraes", "daniel-silveira", "gravidade-media", "p03", "d08", "g2"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

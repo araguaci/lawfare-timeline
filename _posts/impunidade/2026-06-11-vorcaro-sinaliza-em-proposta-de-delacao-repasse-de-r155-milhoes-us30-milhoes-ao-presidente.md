@@ -4,7 +4,7 @@ description: "Segundo reportagem da revista Veja de 11/06/2026, a proposta de de
 date: 2026-06-11T12:00:00.000Z
 image:
   path: "/assets/solid/scale-balanced.svg"
-tags: ["impunidade", "p02", "p05"]
+tags: ["impunidade", "p02", "p05", "d05", "g3"]
 categories: impunidade
 permalink: /posts/2026-06-11-vorcaro-sinaliza-em-proposta-de-delacao-repasse-de-r155-milhoes-us30-milhoes-ao-presidente/
 id_corpus: "1955"

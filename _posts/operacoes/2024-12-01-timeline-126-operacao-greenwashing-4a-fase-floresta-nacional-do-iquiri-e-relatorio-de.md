@@ -4,7 +4,7 @@ description: "A PF deflagra a 4ª fase da Operação Greenwashing na área da Fl
 date: 2024-12-01T12:00:00.000Z
 image:
   path: "/assets/solid/shield-halved.svg"
-tags: ['operacoes', 'operacao-policial', 'crime-ambiental', 'greenwashing', 'ipaam', 'corrupcao-ambiental', 'servidores-publicos', 'p05', 'p10']
+tags: ["operacoes", "operacao-policial", "crime-ambiental", "greenwashing", "ipaam", "corrupcao-ambiental", "servidores-publicos", "p05", "p10", "d00", "d05", "g2"]
 categories: operacoes
 timeline_id: 126
 source_data: lawfare-timeline-124-145.json

@@ -4,7 +4,7 @@ description: "Portaria assinada pelo presidente do TCU, Vital do Rêgo, e pelo v
 date: 2026-06-11T12:00:00.000Z
 image:
   path: "/assets/solid/circle-exclamation.svg"
-tags: ["penduricalhos", "p05", "p11"]
+tags: ["penduricalhos", "p05", "p11", "d06", "g2"]
 categories: penduricalhos
 permalink: /posts/2026-06-11-tcu-cria-por-portaria-a-gaac-gratificacao-de-6-a-15-classificada-como-indenizatoria-para-f/
 id_corpus: "2054"

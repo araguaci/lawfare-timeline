@@ -4,7 +4,7 @@ description: "Análise comparativa dos mecanismos de lavagem documentados na Ope
 date: 2025-08-28T12:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['escandalos', 'análise-editorial', 'padrão-transversal', 'analise-transversal', 'panama-papers', 'lava-jato', 'offshores-eua', 'instrumentos-lavagem', 'evolucao-criminosa', 'p10']
+tags: ["escandalos", "análise-editorial", "padrão-transversal", "analise-transversal", "panama-papers", "lava-jato", "offshores-eua", "instrumentos-lavagem", "evolucao-criminosa", "p10", "d07", "g0"]
 categories: escandalos
 timeline_id: 140
 source_data: lawfare-timeline-124-145.json

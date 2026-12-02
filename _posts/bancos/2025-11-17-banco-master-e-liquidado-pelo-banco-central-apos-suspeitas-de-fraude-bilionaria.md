@@ -4,7 +4,7 @@ description: "O Banco Central decreta liquidação extrajudicial do Banco Master
 date: 2025-11-17T00:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['bancos', 'banco-master', 'corrupcao', 'banco-central', 'fraude', 'gravidade-alta', 'p05']
+tags: ["bancos", "banco-master", "corrupcao", "banco-central", "fraude", "gravidade-alta", "p05", "d05", "g2"]
 categories: bancos
 ---
 

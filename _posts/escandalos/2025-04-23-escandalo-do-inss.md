@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do INSS
 categories: escandalos
 description: Fraudes em benefícios previdenciários, com desvios de bilhões de reais para associações e sindicatos suspeitos.
-tags: ['governo-lula', '2025', 'p05', 'p11']
+tags: ["governo-lula", "2025", "p05", "p11", "d05", "g2"]
 date: 2025-04-23
 ---
 

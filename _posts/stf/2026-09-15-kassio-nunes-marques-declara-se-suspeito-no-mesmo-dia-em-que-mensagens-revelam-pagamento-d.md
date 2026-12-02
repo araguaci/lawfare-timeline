@@ -4,7 +4,7 @@ description: "Mensagens extraídas do celular de Daniel Vorcaro, trocadas com o 
 date: 2026-09-15T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p05"]
+tags: ["stf", "p02", "p05", "d12", "d03", "g2"]
 categories: stf
 permalink: /posts/2026-09-15-kassio-nunes-marques-declara-se-suspeito-no-mesmo-dia-em-que-mensagens-revelam-pagamento-d/
 id_corpus: "1945"

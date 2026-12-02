@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Brazil-supersalario-penduricalho
-tags: ['magistrado', 'brasil', 'p05', 'p11']
+tags: ["magistrado", "brasil", "p05", "p11", "d06", "g2"]
 ---
 
 # Supersalários Entre R$500 Mil E R$1 Milhão (127 Casos) - 127 juízes receberam entre R$500 mil e R$1 milhão bruto em 2024 - Concessão de Penduricalho

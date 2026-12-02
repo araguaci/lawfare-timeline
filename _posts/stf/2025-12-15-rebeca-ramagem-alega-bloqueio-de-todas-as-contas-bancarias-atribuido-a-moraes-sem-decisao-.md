@@ -4,7 +4,7 @@ description: "Rebeca Ramagem, esposa do deputado Alexandre Ramagem (PL-RJ, conde
 date: 2025-12-15T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p05", "p05-b"]
+tags: ["stf", "p05", "p05-b", "d08", "d09", "g3"]
 categories: stf
 permalink: /posts/2025-12-15-rebeca-ramagem-alega-bloqueio-de-todas-as-contas-bancarias-atribuido-a-moraes-sem-decisao-/
 id_corpus: "1938"

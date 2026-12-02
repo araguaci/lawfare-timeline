@@ -4,7 +4,7 @@ description: "Conversas reveladas pela CPMI indicam que Daniel Vorcaro custeou e
 date: 2024-01-01T00:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['extravagancia', 'banco-master', 'stf', 'indecoro', 'conflito-de-interesses', 'gravidade-alta', 'p10']
+tags: ["extravagancia", "banco-master", "stf", "indecoro", "conflito-de-interesses", "gravidade-alta", "p10", "d12", "g3"]
 categories: extravagancia
 ---
 

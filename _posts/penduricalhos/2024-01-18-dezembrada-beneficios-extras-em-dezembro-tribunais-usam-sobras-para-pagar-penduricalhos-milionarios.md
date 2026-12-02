@@ -7,7 +7,7 @@ image:
 article_id: 20240118
 description: >
   2024-01-18-Brazil-penduricalho-bonus
-tags: ['magistrado', 'brasil', 'p05', 'p11']
+tags: ["magistrado", "brasil", "p05", "p11", "d06", "g2"]
 ---
 
 # Dezembrada: Benefícios Extras Em Dezembro - Tribunais usam sobras para pagar penduricalhos milionários - Concessão de Penduricalho

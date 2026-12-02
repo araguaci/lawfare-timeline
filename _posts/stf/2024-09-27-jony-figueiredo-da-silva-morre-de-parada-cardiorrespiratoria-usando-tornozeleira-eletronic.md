@@ -4,7 +4,7 @@ description: "Jony Figueiredo da Silva, 44 anos, morador de Planaltina (DF), mor
 date: 2024-09-27T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03-a"]
+tags: ["stf", "p03-a", "d08", "g3"]
 categories: stf
 permalink: /posts/2024-09-27-jony-figueiredo-da-silva-morre-de-parada-cardiorrespiratoria-usando-tornozeleira-eletronic/
 id_corpus: "1931"

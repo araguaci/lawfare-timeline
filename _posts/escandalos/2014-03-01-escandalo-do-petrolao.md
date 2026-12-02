@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do Petrolão
 categories: escandalos
 description: Esquema de corrupção na Petrobras com desvios bilhões via propinas de empreiteiras.
-tags: ['governo-dilma', '2014', 'p05']
+tags: ["governo-dilma", "2014", "p05", "d05", "g1"]
 date: 2014-03-01
 ---
 

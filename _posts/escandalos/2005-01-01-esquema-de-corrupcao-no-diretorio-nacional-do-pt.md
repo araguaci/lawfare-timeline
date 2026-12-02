@@ -3,7 +3,7 @@ layout: post
 title:  Esquema de Corrupção no Diretório Nacional do PT
 categories: escandalos
 description: Parte do mensalão.
-tags: ['governo-lula', '2005', 'p05']
+tags: ["governo-lula", "2005", "p05", "d11", "d05", "g2"]
 date: 2005-01-01
 ---
 

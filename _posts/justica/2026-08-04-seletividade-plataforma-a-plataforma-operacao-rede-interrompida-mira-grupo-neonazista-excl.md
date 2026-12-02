@@ -4,7 +4,7 @@ description: "Em 04/08/2026, o Ministério da Justiça e Segurança Pública div
 date: 2026-08-04T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "p04b", "ev-contested"]
+tags: ["justica", "p04b", "ev-contested", "d08", "d01", "g3"]
 categories: justica
 permalink: /posts/2026-08-04-seletividade-plataforma-a-plataforma-operacao-rede-interrompida-mira-grupo-neonazista-excl/
 id_corpus: "1855"

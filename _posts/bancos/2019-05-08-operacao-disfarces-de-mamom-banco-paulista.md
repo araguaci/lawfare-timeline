@@ -5,7 +5,7 @@ title: Operação Disfarces de Mamom (Banco Paulista)
 categories: bancos
 description: > 
   Lavagem de aproximadamente R$ 48 milhões via contratos falsos entre Odebrecht e empresa financeira.
-tags: ['corrupcao-financeira', 'financeiro', 'sp-nacional', 'p10']
+tags: ["corrupcao-financeira", "financeiro", "sp-nacional", "p10", "d05", "d07", "g2"]
 ---
 
 # Operação Disfarces de Mamom (Banco Paulista)

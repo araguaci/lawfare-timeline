@@ -4,7 +4,7 @@ description: "Em entrevista ao IterCast (podcast do Instituto Iter, fundado pelo
 date: 2026-08-14T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03", "ev-confirmed"]
+tags: ["stf", "p03", "ev-confirmed", "d04", "g0"]
 categories: stf
 permalink: /posts/2026-08-14-mendonca-defende-fim-da-competencia-penal-originaria-do-stf-em-primeira-entrevista-como-mi/
 id_corpus: "1858"

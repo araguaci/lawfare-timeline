@@ -4,7 +4,7 @@ description: "Em 29/08/2023, a Polícia Federal confirmou que as gravações do 
 date: 2023-08-29T12:00:00.000Z
 image:
   path: "/assets/solid/hammer.svg"
-tags: ["justica", "p02", "p06"]
+tags: ["justica", "p02", "p06", "d08", "d09", "g2"]
 categories: justica
 permalink: /posts/2023-08-29-pf-confirma-a-cpmi-que-imagens-das-cameras-do-palacio-da-justica-de-81-foram-apagadas-mini/
 id_corpus: "2023"

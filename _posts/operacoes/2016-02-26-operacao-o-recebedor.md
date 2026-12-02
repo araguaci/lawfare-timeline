@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20160226_ORecebedor
 description: 2016-02-26-Rio de Janeiro, RJ-corrupção-propina
-tags: ['corrupcao', 'corrupcao', 'propina', 'p05']
+tags: ["corrupcao", "corrupcao", "propina", "p05", "d05", "g3"]
 ---
 
 # Operação O Recebedor - Desdobramento Lava Jato no RJ. - Corrupção

@@ -4,7 +4,7 @@ description: "Por meio do Acórdão 1.260/2025-TCU-Plenário (TC 007.309/2024-4)
 date: 2025-06-04T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p10", "p11", "p06"]
+tags: ["bancos", "p10", "p11", "p06", "d05", "d02", "g3"]
 categories: bancos
 permalink: /posts/2025-06-04-tcu-aprova-solucao-consensual-do-galeao-acordao-12602025-saida-da-infraero-fim-da-obrigaca/
 id_corpus: "1980"

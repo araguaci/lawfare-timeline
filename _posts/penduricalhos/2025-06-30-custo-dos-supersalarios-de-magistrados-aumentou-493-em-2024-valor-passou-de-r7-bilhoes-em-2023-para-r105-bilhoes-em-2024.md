@@ -7,7 +7,7 @@ image:
 article_id: 20250630
 description: >
   2025-06-30-Brazil-supersalario-penduricalho
-tags: ['magistrado', 'brasil', 'p05', 'p11']
+tags: ["magistrado", "brasil", "p05", "p11", "d06", "g2"]
 ---
 
 # Custo Dos Supersalários De Magistrados Aumentou 49,3% Em 2024 - Valor passou de R$7 bilhões em 2023 para R$10,5 bilhões em 2024 - Concessão de Penduricalho

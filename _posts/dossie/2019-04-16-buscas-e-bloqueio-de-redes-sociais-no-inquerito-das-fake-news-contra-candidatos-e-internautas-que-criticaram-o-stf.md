@@ -3,7 +3,7 @@ layout: post
 title:  Buscas e bloqueio de redes sociais no Inquérito das Fake News contra candidatos e internautas que criticaram o STF
 categories: dossie
 description: Ação em 2019/04/16 com violações, envolvidos, fontes e gravidade alta
-tags: ['liberdade-de-expressao', 'domicilio-violado', 'devido-processo-legal', 'separacao-de-poderes', 'alexandre-de-moraes', 'candidatos-e-internautas', 'gravidade-alta', 'p03']
+tags: ["liberdade-de-expressao", "domicilio-violado", "devido-processo-legal", "separacao-de-poderes", "alexandre-de-moraes", "candidatos-e-internautas", "gravidade-alta", "p03", "d01", "d08", "g2"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

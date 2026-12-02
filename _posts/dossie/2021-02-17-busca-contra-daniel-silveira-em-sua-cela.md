@@ -3,7 +3,7 @@ layout: post
 title:  Busca contra Daniel Silveira em sua cela
 categories: dossie
 description: Ação em 2021/02/17 com violações, envolvidos, fontes e gravidade alta
-tags: ['prerrogativas-parlamentares', 'domicilio-violado', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'daniel-silveira', 'gravidade-alta', 'p03']
+tags: ["prerrogativas-parlamentares", "domicilio-violado", "devido-processo-legal", "proporcionalidade", "alexandre-de-moraes", "daniel-silveira", "gravidade-alta", "p03", "d08", "g3"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
 image:

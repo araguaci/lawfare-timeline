@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Brazil-supersalario-penduricalho
-tags: ['procurador', 'brasil', 'p05', 'p11']
+tags: ["procurador", "brasil", "p05", "p11", "d06", "g3"]
 ---
 
 # Penduricalhos No Mp: R$376 Mil - Remunerações alavancadas por extras - Concessão de Penduricalho

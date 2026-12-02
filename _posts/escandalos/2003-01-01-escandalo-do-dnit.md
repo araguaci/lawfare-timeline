@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo do DNIT
 categories: escandalos
 description: Corrupção em obras.
-tags: ['governo-lula', '2003', 'p05']
+tags: ["governo-lula", "2003", "p05", "d05", "g2"]
 date: 2003-01-01
 ---
 

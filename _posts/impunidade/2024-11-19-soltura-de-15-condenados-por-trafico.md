@@ -4,7 +4,7 @@ title:  Soltura De 15 Condenados Por Tráfico
 categories: impunidade
 article_id: 20241119
 description: 2024-11-19-Campinas, SP-Trafico de Drogas-Quadrilha
-tags: ['operacao-sumidouro', 'campinas', 'p03']
+tags: ["operacao-sumidouro", "campinas", "p03", "d07", "g2"]
 ---
 
 # Soltura De 15 Condenados Por Tráfico - STF manda soltar 15 integrantes de quadrilha que opera tráfico de drogas em galerias de Campinas. - Soltura Via Habeas Corpus

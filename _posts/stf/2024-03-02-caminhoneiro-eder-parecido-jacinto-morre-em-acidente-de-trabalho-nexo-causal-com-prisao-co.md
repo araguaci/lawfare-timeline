@@ -4,7 +4,7 @@ description: "Eder Parecido Jacinto, 58 anos, caminhoneiro de Redenção (PA), r
 date: 2024-03-02T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03-a"]
+tags: ["stf", "p03-a", "d08", "g3"]
 categories: stf
 permalink: /posts/2024-03-02-caminhoneiro-eder-parecido-jacinto-morre-em-acidente-de-trabalho-nexo-causal-com-prisao-co/
 id_corpus: "1929"

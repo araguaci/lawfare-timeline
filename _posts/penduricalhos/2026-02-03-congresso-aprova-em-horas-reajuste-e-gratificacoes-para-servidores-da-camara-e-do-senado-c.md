@@ -4,7 +4,7 @@ description: "Em 03/02/2026 o Congresso aprovou dois projetos que reajustam (cer
 date: 2026-02-03T12:00:00.000Z
 image:
   path: "/assets/solid/circle-exclamation.svg"
-tags: ["penduricalhos", "p05", "p11"]
+tags: ["penduricalhos", "p05", "p11", "d06", "g2"]
 categories: penduricalhos
 permalink: /posts/2026-02-03-congresso-aprova-em-horas-reajuste-e-gratificacoes-para-servidores-da-camara-e-do-senado-c/
 id_corpus: "2051"

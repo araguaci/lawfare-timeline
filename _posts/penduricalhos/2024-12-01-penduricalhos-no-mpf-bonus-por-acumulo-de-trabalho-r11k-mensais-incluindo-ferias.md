@@ -7,7 +7,7 @@ image:
 article_id: 20241201
 description: >
   2024-12-01-Brazil-penduricalho-bonus
-tags: ['procurador', 'brasil', 'p05', 'p11']
+tags: ["procurador", "brasil", "p05", "p11", "d06", "g3"]
 ---
 
 # Penduricalhos No Mpf: Bônus Por Acúmulo De Trabalho - R$11k mensais, incluindo férias - Concessão de Penduricalho

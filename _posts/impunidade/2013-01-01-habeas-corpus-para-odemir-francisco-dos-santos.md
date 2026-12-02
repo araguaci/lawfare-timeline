@@ -4,7 +4,7 @@ title:  Habeas Corpus Para Odemir Francisco Dos Santos
 categories: impunidade
 article_id: 20130101
 description: 2013-01-01-Brasil-PCC-Lavagem Dinheiro
-tags: ['cupula-pcc', 'branco', 'p03']
+tags: ["cupula-pcc", "branco", "p03", "d07", "g3"]
 ---
 
 # Habeas Corpus Para Odemir Francisco Dos Santos - Habeas corpus para integrante do PCC que lavava dinheiro. - Habeas Corpus

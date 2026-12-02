@@ -4,7 +4,7 @@ description: "Em 23/11/2022, decisão na petição TSE 0601963-19.2022.6.00.0000
 date: 2022-11-23T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "p04", "p04b", "p10"]
+tags: ["escandalos", "p04", "p04b", "p10", "d01", "g3"]
 categories: escandalos
 permalink: /posts/2022-11-23-tse-bloqueia-perfil-de-flavio-gordon-por-peticao-de-desinformacao-eleitoral-reativado-68-d/
 id_corpus: "1782"

@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20150519_Acronimo
 description: 2015-05-19-Belo Horizonte, MG-corrupção eleitoral-fraude
-tags: ['corrupcao', 'corrupcao-eleitoral', 'fraude', 'p05']
+tags: ["corrupcao", "corrupcao-eleitoral", "fraude", "p05", "d05", "d11", "g2"]
 ---
 
 # Operação Acrônimo - Fraudes em campanhas e contratos. - Corrupção

@@ -3,7 +3,7 @@ layout: post
 title:  Operação Zelotes
 categories: escandalos
 description: Fraudes no CARF para anular débitos fiscais via propina.
-tags: ['governo-dilma-2011-2016', '2015', 'p05']
+tags: ["governo-dilma-2011-2016", "2015", "p05", "d05", "d03", "g2"]
 date: 2015-01-01
 ---
 

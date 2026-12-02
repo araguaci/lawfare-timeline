@@ -4,7 +4,7 @@ description: "O ministro Alexandre de Moraes determinou em 24/08/2022 o bloqueio
 date: 2022-08-24T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p05", "p05-b"]
+tags: ["stf", "p05", "p05-b", "d08", "d09", "g2"]
 categories: stf
 permalink: /posts/2022-08-24-moraes-bloqueia-contas-bancarias-e-redes-sociais-de-paola-da-silva-daniel-esposa-e-advogad/
 id_corpus: "1937"

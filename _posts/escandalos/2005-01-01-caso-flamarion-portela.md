@@ -3,7 +3,7 @@ layout: post
 title:  Caso Flamarion Portela
 categories: escandalos
 description: Corrupção em RR.
-tags: ['governo-lula', '2005', 'p05']
+tags: ["governo-lula", "2005", "p05", "d05", "g3"]
 date: 2005-01-01
 ---
 

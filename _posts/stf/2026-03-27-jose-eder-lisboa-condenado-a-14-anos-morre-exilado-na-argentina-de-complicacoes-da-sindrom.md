@@ -4,7 +4,7 @@ description: "José Éder Lisboa, 64 anos, adestrador de animais de São Carlos 
 date: 2026-03-27T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p06"]
+tags: ["stf", "p06", "d08", "g3"]
 categories: stf
 permalink: /posts/2026-03-27-jose-eder-lisboa-condenado-a-14-anos-morre-exilado-na-argentina-de-complicacoes-da-sindrom/
 id_corpus: "1935"

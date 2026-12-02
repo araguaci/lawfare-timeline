@@ -3,7 +3,7 @@ layout: post
 title:  Uso dos Assessores em Campanha Eleitoral de 2004
 categories: escandalos
 description: Abuso de estrutura.
-tags: ['governo-lula', '2004', 'p05']
+tags: ["governo-lula", "2004", "p05", "d11", "g3"]
 date: 2004-01-01
 ---
 

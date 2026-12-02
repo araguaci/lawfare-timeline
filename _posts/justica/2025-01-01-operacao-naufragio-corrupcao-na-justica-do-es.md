@@ -5,7 +5,7 @@ categories: justica
 image:
   path: "/assets/solid/balance-scale-left.svg"
 description: Esquema de corrupção e venda de sentenças deflagrado em 2008✧  com condenações finais em 2025.Juízes✧  advogados✧  desembargadores do TJ-ES.
-tags: ['judiciario', 'es', 'venda-de-sentencas', 'p06']
+tags: ["judiciario", "es", "venda-de-sentencas", "p06", "d03", "g2"]
 ---
 
 # Esquema de corrupção e venda de sentenças deflagrado em 2008, com condenações finais em 2025.

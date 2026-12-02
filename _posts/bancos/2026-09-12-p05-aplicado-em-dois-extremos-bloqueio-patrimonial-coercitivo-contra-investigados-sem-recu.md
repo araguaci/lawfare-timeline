@@ -4,7 +4,7 @@ description: "Comparação estrutural entre duas manifestações do mesmo padrã
 date: 2026-09-12T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p05", "p05-b", "p10"]
+tags: ["bancos", "p05", "p05-b", "p10", "d05", "g0"]
 categories: bancos
 permalink: /posts/2026-09-12-p05-aplicado-em-dois-extremos-bloqueio-patrimonial-coercitivo-contra-investigados-sem-recu/
 id_corpus: "1973"

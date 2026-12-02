@@ -4,7 +4,7 @@ title:  Soltura De Cláudio Roberto Ferreira
 categories: impunidade
 article_id: 20080501
 description: 2008-05-01-Guarulhos, SP-Roubo Qualificado-Homicídio
-tags: ['guarulhos', 'pcc', 'p03']
+tags: ["guarulhos", "pcc", "p03", "d07", "g3"]
 ---
 
 # Soltura De Cláudio Roberto Ferreira - Condenado por roubo com mortes solto. - Habeas Corpus

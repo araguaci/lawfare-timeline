@@ -7,7 +7,7 @@ image:
 article_id: 20260325
 description: >
   2026-03-25-Brasília-STF-limite-penduricalhos-35-porcento
-tags: [magistrado, promotor, stf, extincao-auxilios, teto-constitucional, p11]
+tags: ["magistrado", "promotor", "stf", "extincao-auxilios", "teto-constitucional", "p11", "d06", "g0"]
 ---
 
 # STF Limita Penduricalhos A 35% Do Teto E Extingue 15 Auxílios - Economia De R$ 7,3 Bilhões/Ano - Decisão Plenária Unânime

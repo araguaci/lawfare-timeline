@@ -4,7 +4,7 @@ description: "Em 09/11/2026, o presidente do STF, Edson Fachin, determinou o arq
 date: 2026-11-09T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03", "p06"]
+tags: ["stf", "p03", "p06", "d04", "g0"]
 categories: stf
 permalink: /posts/2026-11-09-fachin-arquiva-o-inq-4781-apos-2797-dias-ordena-levantamento-de-sigilo-e-preserva-acoes-pe/
 id_corpus: "2039"

@@ -4,7 +4,7 @@ description: "Em abril de 2024, Márcio Pochmann — presidente do IBGE desde ag
 date: 2024-04-01T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["pochmann", "ibge", "biomm", "conflito-de-interesses", "lei-12813-2013", "conselho-de-administracao", "dados-economicos", "captura-institucional", "estatisticas-oficiais", "p13"]
+tags: ["pochmann", "ibge", "biomm", "conflito-de-interesses", "lei-12813-2013", "conselho-de-administracao", "dados-economicos", "captura-institucional", "estatisticas-oficiais", "p13", "d12", "g3"]
 categories: escandalos
 permalink: /posts/2024-04-01-marcio-pochmann-assume-cargo-remunerado-no-conselho-de-administracao-da-biomm-enquanto-pre/
 id_corpus: "1528"

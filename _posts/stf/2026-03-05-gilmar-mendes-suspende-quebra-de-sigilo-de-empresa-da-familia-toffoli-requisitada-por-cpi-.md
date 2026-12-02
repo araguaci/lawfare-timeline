@@ -4,7 +4,7 @@ description: "O ministro Gilmar Mendes suspendeu liminarmente decisão que autor
 date: 2026-03-05T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p03", "p07", "sigilo"]
+tags: ["stf", "p02", "p03", "p07", "sigilo", "d04", "d12", "g2"]
 categories: stf
 permalink: /posts/2026-03-05-gilmar-mendes-suspende-quebra-de-sigilo-de-empresa-da-familia-toffoli-requisitada-por-cpi-/
 id_corpus: "1848"

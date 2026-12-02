@@ -6,7 +6,7 @@ faicon: fa-user-tie
 image:
   path: "/assets/solid/user-tie.svg"
 description: "Ator Político ou Ministro da Suprema Corte?"
-tags: ['gilmar-mendes', 'palacio-do-jaburu', 'brasilia', 'brasil', 'p03']
+tags: ["gilmar-mendes", "palacio-do-jaburu", "brasilia", "brasil", "p03", "d12", "g4"]
 ---
 
 # Jantar com Temer

@@ -4,7 +4,7 @@ description: "Na mesma sessão de 15/09/2026 (id_1950, id_1954), o ministro Flá
 date: 2026-09-15T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p03"]
+tags: ["stf", "p02", "p03", "d12", "g0"]
 categories: stf
 permalink: /posts/2026-09-15-dino-propoe-na-sessao-de-1509-identificacao-formal-de-todos-os-magistrados-com-indicios-de/
 id_corpus: "1965"

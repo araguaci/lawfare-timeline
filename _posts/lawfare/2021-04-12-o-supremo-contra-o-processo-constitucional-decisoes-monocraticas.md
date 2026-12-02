@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/gavel.svg"
 article_id: id179
 description: 2021-04-12-gazetadopovo-Alexandre Moraes-Extrapola
-tags: ['lawfare', 'alexandre-de-moraes', 'extrapola', 'inconstitucional', 'p03']
+tags: ["lawfare", "alexandre-de-moraes", "extrapola", "inconstitucional", "p03", "d00", "g3"]
 ---
 
 # O Supremo contra o processo constitucional: decisões monocráticas, transação da constitucionalidade e o silêncio do Plenário.

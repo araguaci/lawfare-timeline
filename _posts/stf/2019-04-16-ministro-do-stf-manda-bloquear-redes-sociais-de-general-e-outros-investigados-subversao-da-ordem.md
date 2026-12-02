@@ -4,7 +4,7 @@ title:  >
   Ministro do STF manda bloquear redes sociais de general e outros investigados: 'Subversão da ordem'. Determinação de Alexandre de Moraes leva em conta 'graves ofensas' ao Supremo.
 categories: stf
 article_id: id177
-tags: ['stf', 'alexandre-de-moraes', 'extrapola', 'abuso-de-autoridade', 'eleicoes', 'bloqueio', 'p03']
+tags: ["stf", "alexandre-de-moraes", "extrapola", "abuso-de-autoridade", "eleicoes", "bloqueio", "p03", "d00", "g3"]
 ---
 
 # Ministro do STF manda bloquear redes sociais de general e outros investigados: 'Subversão da ordem'. Determinação de Alexandre de Moraes leva em conta 'graves ofensas' ao Supremo.

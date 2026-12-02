@@ -4,7 +4,7 @@ description: "Antônio Marques da Silva, de Barra do Garças (MT), réu no proce
 date: 2023-10-29T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03-a", "p06"]
+tags: ["stf", "p03-a", "p06", "d08", "g3"]
 categories: stf
 permalink: /posts/2023-10-29-reu-do-8-de-janeiro-antonio-marques-da-silva-morre-em-prisao-domiciliar-por-traumatismo-cr/
 id_corpus: "1926"

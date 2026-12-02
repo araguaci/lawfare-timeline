@@ -4,7 +4,7 @@ description: "Até 08/09/2026, presidentes de 17 das 27 seccionais estaduais da 
 date: 2026-09-08T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p02", "p04"]
+tags: ["stf", "p02", "p04", "d12", "g0"]
 categories: stf
 permalink: /posts/2026-09-08-17-de-27-seccionais-da-oab-pedem-investigacao-de-moraes-conselho-federal-da-oab-delibera-e/
 id_corpus: "1948"

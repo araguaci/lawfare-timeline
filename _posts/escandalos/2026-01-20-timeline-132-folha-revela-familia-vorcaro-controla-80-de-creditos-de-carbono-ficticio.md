@@ -4,7 +4,7 @@ description: "A Folha de S.Paulo publica documentos demonstrando que a Alliance 
 date: 2026-01-20T12:00:00.000Z
 image:
   path: "/assets/solid/exclamation-triangle.svg"
-tags: ['escandalos', 'revelação-investigativa', 'fraude-financeira', 'vorcaro', 'alliance-participacoes', 'carbono-ficticio', 'apui', 'amazonia', 'incra', 'golden-green', 'global-carbon', 'p05', 'p10']
+tags: ["escandalos", "revelação-investigativa", "fraude-financeira", "vorcaro", "alliance-participacoes", "carbono-ficticio", "apui", "amazonia", "incra", "golden-green", "global-carbon", "p05", "p10", "d00", "d05", "g3"]
 categories: escandalos
 timeline_id: 132
 source_data: lawfare-timeline-124-145.json

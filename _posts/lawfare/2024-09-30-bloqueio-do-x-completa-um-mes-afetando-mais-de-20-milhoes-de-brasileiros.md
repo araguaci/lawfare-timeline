@@ -4,7 +4,7 @@ description: "Um mês após bloqueio, X permanece fora do ar no Brasil impactand
 date: 2024-09-30T12:00:00.000Z
 image:
   path: "/assets/solid/ban.svg"
-tags: ['lawfare', 'stf', 'X', 'twitter', 'plataformas', 'big-techs', 'liberdade de expressão', 'p03']
+tags: ["lawfare", "stf", "X", "twitter", "plataformas", "big-techs", "liberdade de expressão", "p03", "d01", "g1"]
 categories: lawfare
 ---
 

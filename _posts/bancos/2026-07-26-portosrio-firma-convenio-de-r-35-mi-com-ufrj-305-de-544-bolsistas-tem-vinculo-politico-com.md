@@ -4,7 +4,7 @@ description: "A PortosRio (estatal federal vinculada ao governo federal) firmou,
 date: 2026-07-26T12:00:00.000Z
 image:
   path: "/assets/solid/landmark.svg"
-tags: ["bancos", "p05"]
+tags: ["bancos", "p05", "d05", "d11", "g2"]
 categories: bancos
 permalink: /posts/2026-07-26-portosrio-firma-convenio-de-r-35-mi-com-ufrj-305-de-544-bolsistas-tem-vinculo-politico-com/
 id_corpus: "1771"

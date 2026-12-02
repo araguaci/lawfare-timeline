@@ -3,7 +3,7 @@ layout: post
 title:  Escândalo da Eletronuclear
 categories: escandalos
 description: Desvios em Angra 3, ligado à Lava Jato.
-tags: ['governo-dilma', '2015', 'p05']
+tags: ["governo-dilma", "2015", "p05", "d05", "g3"]
 date: 2015-01-01
 ---
 

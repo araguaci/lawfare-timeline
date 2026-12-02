@@ -4,7 +4,7 @@ description: "José Fernando Honorato de Azevedo, 66 anos, papiloscopista da PF 
 date: 2025-11-19T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03-a", "p05"]
+tags: ["stf", "p03-a", "p05", "d08", "g3"]
 categories: stf
 permalink: /posts/2025-11-19-policial-federal-aposentado-jose-fernando-honorato-de-azevedo-morre-48-horas-apos-bens-ser/
 id_corpus: "1933"

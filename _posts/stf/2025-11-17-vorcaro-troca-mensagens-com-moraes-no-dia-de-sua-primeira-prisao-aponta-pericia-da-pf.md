@@ -4,7 +4,7 @@ description: "Perícia da PF revela que Daniel Vorcaro trocou mensagens com o mi
 date: 2025-11-17T22:00:00.000Z
 image:
   path: "/assets/solid/money-bill.svg"
-tags: ['stf', 'alexandre-de-moraes', 'banco-master', 'lawfare', 'devido-processo-legal', 'gravidade-alta', 'p03', 'p10']
+tags: ["stf", "alexandre-de-moraes", "banco-master", "lawfare", "devido-processo-legal", "gravidade-alta", "p03", "p10", "d12", "g3"]
 categories: stf
 ---
 

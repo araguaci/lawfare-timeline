@@ -4,7 +4,7 @@ description: "Cláudio Fernando Gonçalves, 59 anos, trabalhador rural de Pancas
 date: 2026-02-10T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03-a"]
+tags: ["stf", "p03-a", "d08", "g3"]
 categories: stf
 permalink: /posts/2026-02-10-claudio-fernando-goncalves-trabalhador-rural-condenado-a-13-anos-e-6-meses-morre-apos-acid/
 id_corpus: "1934"

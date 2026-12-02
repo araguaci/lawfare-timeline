@@ -4,7 +4,7 @@ description: "Na noite de 08/01/2023, o comandante do Exército, gen. Júlio Cé
 date: 2023-01-08T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03", "p04b"]
+tags: ["stf", "p03", "p04b", "d04", "g2"]
 categories: stf
 permalink: /posts/2023-01-08-comando-do-exercito-barra-pm-em-frente-ao-qg-na-noite-de-81-e-operacao-de-retirada-e-adiad/
 id_corpus: "2021"

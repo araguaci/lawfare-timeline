@@ -7,7 +7,7 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20150327_Zelotes
 description: 2015-03-27-Brasília, DF-fraude fiscal-corrupção
-tags: ['corrupcao', 'fraude-fiscal', 'corrupcao', 'p05']
+tags: ["corrupcao", "fraude-fiscal", "corrupcao", "p05", "d05", "d03", "g2"]
 ---
 
 # Operação Zelotes - Fraudes no CARF para redução de multas fiscais. - Corrupção

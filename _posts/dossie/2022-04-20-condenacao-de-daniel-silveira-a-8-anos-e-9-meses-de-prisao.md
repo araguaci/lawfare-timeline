@@ -3,7 +3,7 @@ layout: post
 title:  Condenação de Daniel Silveira a 8 anos e 9 meses de prisão
 categories: dossie
 description: Ação em 2022/04/20 com violações, envolvidos, fontes e gravidade media
-tags: ['prerrogativas-parlamentares', 'liberdade-de-expressao', 'devido-processo-legal', 'proporcionalidade', 'alexandre-de-moraes', 'daniel-silveira', 'gravidade-media', 'p03']
+tags: ["prerrogativas-parlamentares", "liberdade-de-expressao", "devido-processo-legal", "proporcionalidade", "alexandre-de-moraes", "daniel-silveira", "gravidade-media", "p03", "d08", "g2"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
 image:

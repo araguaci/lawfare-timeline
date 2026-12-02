@@ -4,7 +4,7 @@ title: "State Grid inicia a construção da maior concessão de transmissão da 
 description: "A State Grid inicia as obras do maior projeto de concessão de transmissão já realizado no Brasil em volume de investimento, estimado em cerca de R$ 23 bilhõe..."
 date: 2026-07-14T12:00:00.000Z
 image: /assets/img/dragao-onca.webp
-tags: ["dragao-onca", "china", "state-grid", "transmissao", "uhv", "suntzu", "p10"]
+tags: ["dragao-onca", "china", "state-grid", "transmissao", "uhv", "suntzu", "p10", "d02", "g3"]
 categories: dragao-onca
 timeline_id: 2031
 status: documentado

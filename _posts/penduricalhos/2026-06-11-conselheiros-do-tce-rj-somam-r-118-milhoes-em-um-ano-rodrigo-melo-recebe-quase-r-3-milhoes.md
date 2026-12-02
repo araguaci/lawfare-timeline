@@ -4,7 +4,7 @@ description: "Reportagem da TV Globo e do Tempo Real, reproduzida pelo Diário d
 date: 2026-06-11T12:00:00.000Z
 image:
   path: "/assets/solid/circle-exclamation.svg"
-tags: ["penduricalhos", "p05", "p11"]
+tags: ["penduricalhos", "p05", "p11", "d06", "g2"]
 categories: penduricalhos
 permalink: /posts/2026-06-11-conselheiros-do-tce-rj-somam-r-118-milhoes-em-um-ano-rodrigo-melo-recebe-quase-r-3-milhoes/
 id_corpus: "2053"

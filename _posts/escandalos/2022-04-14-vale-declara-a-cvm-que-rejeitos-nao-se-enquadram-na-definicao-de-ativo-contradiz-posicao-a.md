@@ -4,7 +4,7 @@ description: "Pressionada pela CVM, a Vale assinou declaração formal de que os
 date: 2022-04-14T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "p01", "p04b", "p05"]
+tags: ["escandalos", "p01", "p04b", "p05", "d05", "g3"]
 categories: escandalos
 permalink: /posts/2022-04-14-vale-declara-a-cvm-que-rejeitos-nao-se-enquadram-na-definicao-de-ativo-contradiz-posicao-a/
 id_corpus: "1922"
