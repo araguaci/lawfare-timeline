@@ -3,7 +3,9 @@
   "rodada": "resgate-fontes",
   "data": "2026-12-01",
   "metodo": "tools/resgate_fontes.py + revisão: fontes quebradas trocadas pela cópia do Wayback; artigo da Wikipedia acrescentado quando o resumo trata do caso (títulos indicados e conferidos, ou busca automática com trava de relevância); descrição curta substituída pelo resumo da própria fonte conferida.",
-  "g1_busca_dirigida": "As 9 entradas G1 que a rodada automática não resolveu receberam fonte por busca dirigida (2026-12-01). Avisos: 930 é tese contestada pelo próprio STF (G1 a revisar); 898 e 1077 tratam da mesma Operação Sisamnes (possível duplicata); 1920 descreve conclusão da perícia da PF e da denúncia, sem decisão definitiva."
+  "g1_busca_dirigida": "As 9 entradas G1 que a rodada automática não resolveu receberam fonte por busca dirigida (2026-12-01). Avisos: 930 é tese contestada pelo próprio STF (G1 a revisar); 898 e 1077 tratam da mesma Operação Sisamnes (possível duplicata); 1920 descreve conclusão da perícia da PF e da denúncia, sem decisão definitiva.",
+  "rodada_2": "Rodada 2 (fila G2, 2026-12-02): títulos da Wikipedia indicados e conferidos um a um; descrições a partir da manchete e do resumo da própria fonte quando a fonte responde e o texto compartilha termos com o título.",
+  "efeito_compilacao": "Um artigo específico citado por 4+ entradas de anos diferentes passa a contar como compilação (tools/count_dimensions.py). Por isso o artigo da Lava Jato não foi acrescentado à 348: tornaria compilação a fonte da 349 (G1). Entradas de um mesmo caso que citam o mesmo artigo (Banestado: 90, 118, 153, 168; Zelotes) também caem na fila por essa regra."
  },
  "entradas": {
   "14": {
@@ -1319,6 +1321,488 @@
    "fontes_adicionadas": [
     "https://www.folhavitoria.com.br/politica/brumadinho-nao-poderia-ter-recebido-aval-afirma-pf/",
     "https://agenciabrasil.ebc.com.br/geral/noticia/2019-05/geologo-assinou-estabilidade-da-barragem-de-brumadinho-sem-capacitacao"
+   ],
+   "descricao_anterior": null,
+   "descricao_nova": null
+  },
+  "96": {
+   "acoes": [
+    "wikipedia:CPI dos Títulos Públicos"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/CPI_dos_T%C3%ADtulos_P%C3%BAblicos"
+   ],
+   "descricao_anterior": "Fraudes em pagamentos judiciais.",
+   "descricao_nova": "A CPI dos Títulos Públicos, também conhecida como CPI dos Precatórios foi uma comissão parlamentar do Senado que investigou durante noventa dias, no final de 1996 e início de 1997, irregularidades relacionadas à autorização, emissão e negociação de títulos públicos, estaduais e municipais, nos exercícios de 1995 e 1996, dos governos de Alagoas, Pernambuco e Santa Catarina e de prefeituras como São"
+  },
+  "103": {
+   "acoes": [
+    "wikipedia:Escândalo do Banco Marka"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_Banco_Marka"
+   ],
+   "descricao_anterior": "Prejuízos cambiais.",
+   "descricao_nova": "O Escândalo do Banco Marka ocorreu durante a desvalorização cambial no início do segundo governo de Fernando Henrique Cardoso, no qual onde levou a falência."
+  },
+  "104": {
+   "acoes": [
+    "wikipedia:Escândalo do Banco Marka"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_Banco_Marka"
+   ],
+   "descricao_anterior": "Especulação cambial.",
+   "descricao_nova": "O Escândalo do Banco Marka ocorreu durante a desvalorização cambial no início do segundo governo de Fernando Henrique Cardoso, no qual onde levou a falência."
+  },
+  "111": {
+   "acoes": [
+    "wikipedia:Escândalo do Banco Marka"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_Banco_Marka"
+   ],
+   "descricao_anterior": "1999-01-01-São Paulo, SP-fraude financeira-evasão de divisas",
+   "descricao_nova": "O Escândalo do Banco Marka ocorreu durante a desvalorização cambial no início do segundo governo de Fernando Henrique Cardoso, no qual onde levou a falência."
+  },
+  "112": {
+   "acoes": [
+    "fonte wikipedia"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_Banco_Marka"
+   ],
+   "descricao_anterior": null,
+   "descricao_nova": null
+  },
+  "188": {
+   "acoes": [
+    "wikipedia:Máfia dos Vampiros"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/M%C3%A1fia_dos_Vampiros"
+   ],
+   "descricao_anterior": "Fraudes em saúde.",
+   "descricao_nova": "Em 2004 a Polícia Federal (PF) descobriu uma organização criminosa criada em 1998 cujo esquema, apelidado Máfia dos Vampiros, de três empresas que faziam acordos para garantir a divisão do mercado de hemoderivados e envolvia empresários, grupos de pressão, funcionários do Ministério da Saúde e deputados. Tinham desfalcado o Ministério da Saúde em cerca de dois bilhões de reais através dum esquema"
+  },
+  "206": {
+   "acoes": [
+    "wikipedia:Lista de Furnas"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/Lista_de_Furnas"
+   ],
+   "descricao_anterior": "Propinas.",
+   "descricao_nova": "A Lista de Furnas é o nome atribuído a um esquema de corrupção e lavagem de dinheiro ocorrido nos anos 2000 e que envolve a empresa estatal Furnas Centrais Elétricas, com sede na cidade do Rio de Janeiro, para abastecer a campanha de políticos em sua maioria do Partido da Social Democracia Brasileira e Partido da Frente Liberal nas eleições de 2002."
+  },
+  "230": {
+   "acoes": [
+    "wikipedia:Apagão aéreo no Brasil em 2006"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/Apag%C3%A3o_a%C3%A9reo_no_Brasil_em_2006"
+   ],
+   "descricao_anterior": "Caos em aeroportos.",
+   "descricao_nova": "A crise no setor aéreo brasileiro ou \"apagão aéreo\", como divulgado pela imprensa, é uma série de colapsos no transporte aéreo que foram deflagrados após o acidente do voo Gol 1907 em 29 de setembro de 2006."
+  },
+  "262": {
+   "acoes": [
+    "wikipedia:Apagão aéreo no Brasil em 2006"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/Apag%C3%A3o_a%C3%A9reo_no_Brasil_em_2006"
+   ],
+   "descricao_anterior": "Caos em aeroportos.",
+   "descricao_nova": "A crise no setor aéreo brasileiro ou \"apagão aéreo\", como divulgado pela imprensa, é uma série de colapsos no transporte aéreo que foram deflagrados após o acidente do voo Gol 1907 em 29 de setembro de 2006."
+  },
+  "323": {
+   "acoes": [
+    "wikipedia:Operação Voucher"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Voucher"
+   ],
+   "descricao_anterior": "Desvios no Turismo.",
+   "descricao_nova": "Operação Voucher foi uma operação da Polícia Federal Brasileira realizada em 9 de agosto de 2011 contra o desvio de recursos públicos destinados ao Ministério do Turismo por meio de emendas parlamentares ao Orçamento da União."
+  },
+  "351": {
+   "acoes": [
+    "fonte wikipedia"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/Delc%C3%ADdio_do_Amaral"
+   ],
+   "descricao_anterior": null,
+   "descricao_nova": null
+  },
+  "355": {
+   "acoes": [
+    "fonte wikipedia"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Expresso_150"
+   ],
+   "descricao_anterior": null,
+   "descricao_nova": null
+  },
+  "409": {
+   "acoes": [
+    "fonte wikipedia"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Tesouro_Perdido"
+   ],
+   "descricao_anterior": null,
+   "descricao_nova": null
+  },
+  "432": {
+   "acoes": [
+    "fonte wikipedia"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Faroeste"
+   ],
+   "descricao_anterior": null,
+   "descricao_nova": null
+  },
+  "458": {
+   "acoes": [
+    "manchete+resumo:https://veja.abril.com.br/politica/barroso-suspende-mp-de-bolsonaro-sobre-demarcacao-de-terras-indigenas/"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2019-06-24-veja-Barroso-Governo Federal",
+   "descricao_nova": "Barroso suspende MP de Bolsonaro sobre demarcação de terras indígenas. Liminar foi concedida em ações movidas por Rede, PT e PDT; presidente havia revertido decisão do Congresso de devolver prerrogativa à pasta da Justiça."
+  },
+  "459": {
+   "acoes": [
+    "manchete+resumo:https://veja.abril.com.br/politica/barroso-suspende-mp-de-bolsonaro-sobre-demarcacao-de-terras-indigenas/"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "",
+   "descricao_nova": "Barroso suspende MP de Bolsonaro sobre demarcação de terras indígenas. Liminar foi concedida em ações movidas por Rede, PT e PDT; presidente havia revertido decisão do Congresso de devolver prerrogativa à pasta da Justiça."
+  },
+  "461": {
+   "acoes": [
+    "manchete+resumo:https://www.podergoias.com.br/materia/989/dias-toffoli-proibe-bolsonaro-de-bloquear-verbas-de-goias-e-da-prazo-de-5-dias-para-caiado-apresentar-solucao"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2019-07-30-podergoias-Toffoli-Governo Federal",
+   "descricao_nova": "Dias Toffoli proíbe Bolsonaro de bloquear verbas de Goiás e dá prazo de 5 dias para Caiado apresentar solução. Ministro do STF diz que Caiado fundamenta sua argumentação, essencialmente, na expectativa de adesão ao Regime de Recuperação Fiscal."
+  },
+  "478": {
+   "acoes": [
+    "manchete+resumo:https://estradas.com.br/stf-suspende-mp-de-bolsonaro-sobre-o-fim-do-seguro-dpvat/"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2019-12-20-estradas-Governo Federal-DPVAT",
+   "descricao_nova": "STF suspende MP de Bolsonaro sobre o fim do Seguro DPVAT. Decisão foi em decorrência de uma Ação Direta de Inconstitucionalidade apresentada pelo partido Rede Sustentabilidade O bom senso prevaleceu. O Supremo."
+  },
+  "480": {
+   "acoes": [
+    "fonte wikipedia"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/Wilson_Witzel"
+   ],
+   "descricao_anterior": null,
+   "descricao_nova": null
+  },
+  "508": {
+   "acoes": [
+    "manchete+resumo:https://www.cut.org.br/noticias/stf-decide-que-covid-19-e-doenca-ocupacional-e-bolsonaro-sofre-mais-uma-derrota-61b8"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2020-05-04-cut-Governo Federal-CV19",
+   "descricao_nova": "STF decide que Covid-19 é doença ocupacional e Bolsonaro sofre mais uma derrota. Ministros do Supremo Tribunal Federal concordaram que novo coronavírus coloca em risco trabalhadores da saúde e de outros serviços essenciais."
+  },
+  "520": {
+   "acoes": [
+    "manchete+resumo:https://www1.folha.uol.com.br/poder/2020/05/pf-cumpre-mandados-de-busca-e-apreensao-em-inquerito-do-supremo-contra-fake-news.shtml"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "Ação em 2020/05/27 com violações, envolvidos, fontes e gravidade media",
+   "descricao_nova": "Roberto Jefferson, Luciano Hang e ativistas bolsonaristas são alvos de operação contra fake news. Ordens foram expedidas pelo ministro Alexandre de Moraes e estão sendo executadas no DF, além de RJ, SP, MT, PR e SC."
+  },
+  "522": {
+   "acoes": [
+    "manchete+resumo:https://www1.folha.uol.com.br/poder/2020/06/ministro-do-stf-manda-prender-winter-e-mais-cinco-em-inquerito-sobre-atos-antidemocraticos.shtml"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "Ação em 2020/06/15 com violações, envolvidos, fontes e gravidade media",
+   "descricao_nova": "Ministro do STF manda prender Winter e mais cinco em inquérito sobre atos antidemocráticos. Decisão é do ministro Alexandre de Moraes no âmbito do inquérito que investiga protestos pró-golpe."
+  },
+  "526": {
+   "acoes": [
+    "manchete+resumo:https://www1.folha.uol.com.br/poder/2020/08/entenda-censura-a-perfis-de-bolsonaristas-em-controverso-inquerito-das-fake-news-no-supremo.shtml"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "Ação em 2020/07/01 com violações, envolvidos, fontes e gravidade media",
+   "descricao_nova": "Entenda censura a perfis de bolsonaristas em controverso inquérito das fake news no Supremo. Decisão do ministro Alexandre de Moraes atinge políticos, blogueiros e empresários aliados do presidente Bolsonaro."
+  },
+  "536": {
+   "acoes": [
+    "manchete+resumo:https://www1.folha.uol.com.br/poder/2020/08/entenda-censura-a-perfis-de-bolsonaristas-em-controverso-inquerito-das-fake-news-no-supremo.shtml"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "Ação em 2020/07/30 com violações, envolvidos, fontes e gravidade media",
+   "descricao_nova": "Entenda censura a perfis de bolsonaristas em controverso inquérito das fake news no Supremo. Decisão do ministro Alexandre de Moraes atinge políticos, blogueiros e empresários aliados do presidente Bolsonaro."
+  },
+  "538": {
+   "acoes": [
+    "manchete+resumo:https://brasil.elpais.com/brasil/2020-08-01/pressionado-por-stf-facebook-bloqueia-globalmente-contas-de-apoiadores-de-bolsonaro.html?ssm=TW_CC"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2020-08-01-elpais-Alexandre Moraes-Censura",
+   "descricao_nova": "Pressionado por STF, Facebook bloqueia globalmente contas de apoiadores de Bolsonaro. Bloqueio acontece um dia depois que Alexandre de Moraes, do Supremo, multou a empresa por descumprir ordem de suspender perfis bolsonaristas."
+  },
+  "544": {
+   "acoes": [
+    "manchete+resumo:https://www1.folha.uol.com.br/poder/2020/08/entenda-censura-a-perfis-de-bolsonaristas-em-controverso-inquerito-das-fake-news-no-supremo.shtml"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "Ação em 2020/08/12 com violações, envolvidos, fontes e gravidade media",
+   "descricao_nova": "Entenda censura a perfis de bolsonaristas em controverso inquérito das fake news no Supremo. Decisão do ministro Alexandre de Moraes atinge políticos, blogueiros e empresários aliados do presidente Bolsonaro."
+  },
+  "552": {
+   "acoes": [
+    "manchete+resumo:https://agenciabrasil.ebc.com.br/justica/noticia/2020-09/stf-declara-inconstitucional-impressao-do-voto-pela-urna-eletronica"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2020-09-15-agenciabrasil-Governo Federal-Declarou",
+   "descricao_nova": "STF declara inconstitucional a impressão do voto pela urna eletrônica. A impressão do comprovante de votação já se estava suspensa por força de liminar concedida também pelo plenário do Supremo, em junho de 2018."
+  },
+  "556": {
+   "acoes": [
+    "manchete+resumo:https://www.metropoles.com/brasil/justica/cerca-de-231-mil-presos-podem-ser-beneficiados-com-soltura-de-andre-do-rap"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2020-10-13-metropoles-Marco Aurélio-",
+   "descricao_nova": "Cerca de 231 mil presos podem ser beneficiados com soltura de André do Rap. Segundo o CNJ, 30% dos presidiários no país se encontram nessa situação, ou seja, estão presos preventivamente."
+  },
+  "557": {
+   "acoes": [
+    "manchete+resumo:https://g1.globo.com/politica/noticia/2020/10/13/marco-aurelio-mandou-soltar-quase-80-presos-usando-o-mesmo-criterio-do-caso-andre-do-rap.ghtml"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2020-10-13-Brasil-Trafico de Drogas-Organização Criminosa",
+   "descricao_nova": "Marco Aurélio mandou soltar quase 80 presos usando mesmo critério do caso André do Rap. Decisões apontam falta de revisão das prisões preventivas; regra vale desde janeiro, como trecho do pacote anticrime. Fux suspendeu decisão sobre André do Rap, que agora está foragido."
+  },
+  "562": {
+   "acoes": [
+    "manchete+resumo:https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2020/10/26/stf-derruba-lei-que-autorizava-distribuicao-da-pilula-do-cancer.htm"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2020-10-27-uol-Governo Federal-Derrubou",
+   "descricao_nova": "Pílula do câncer: STF derruba lei que permitia uso de fosfoetanolamina. A Lei 13.269/2016 liberava o uso para pacientes diagnosticados com neoplasia maligna, mesmo sem que a medicação fosse registrada pela Anvisa."
+  },
+  "567": {
+   "acoes": [
+    "manchete+resumo:https://politica.estadao.com.br/blogs/fausto-macedo/barroso-estende-prazo-para-que-governo-bolsonaro-apresente-novo-plano-de-contencao-da-covid-19-em-terras-indigenas/"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2020-11-21-estadao-Governo Federal-Barroso",
+   "descricao_nova": "Barroso estende prazo para que governo Bolsonaro apresente novo plano de contenção da Covid-19 em terras indígenas."
+  },
+  "577": {
+   "acoes": [
+    "manchete+resumo:https://www.bbc.com/portuguese/brasil-55358241"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2020-12-17-bbc-Governo Federal-Lewandowski",
+   "descricao_nova": "STF decide que União, Estados e municípios podem obrigar vacinação contra covid-19. Ministros também decidiram que pais são obrigados a vacinar os filhos."
+  },
+  "582": {
+   "acoes": [
+    "fonte wikipedia"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Expresso_150"
+   ],
+   "descricao_anterior": null,
+   "descricao_nova": null
+  },
+  "583": {
+   "acoes": [
+    "fonte wikipedia"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Faroeste"
+   ],
+   "descricao_anterior": null,
+   "descricao_nova": null
+  },
+  "585": {
+   "acoes": [
+    "wikipedia:Caso Queiroz"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/Caso_Queiroz"
+   ],
+   "descricao_anterior": "Esquema de devolução de salários por assessores da família Bolsonaro.",
+   "descricao_nova": "Caso Queiroz ou Caso Fabrício Queiroz é o nome atribuído a uma crise política deflagrada a partir de 6 de dezembro de 2018, data em que o Conselho de Controle de Atividades Financeiras (Coaf) divulgou relatório apontando movimentações atípicas no valor de 1 236 838,00 de reais entre janeiro de 2016 e janeiro de 2017 em uma conta bancária de titularidade de Fabrício Queiroz, policial militar e ex-a"
+  },
+  "610": {
+   "acoes": [
+    "manchete+resumo:https://revistaoeste.com/brasil/stf-mantem-autonomia-de-estados-para-adocao-de-lockdown/"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2021-03-05-revistaoeste-Governo Federal-Autonomia",
+   "descricao_nova": "STF mantém autonomia de Estados para adoção de 'lockdown'. Supremo também votou a favor da medida que proibiu o governo federal de requisitar insumos do governo de SP."
+  },
+  "617": {
+   "acoes": [
+    "manchete+resumo:https://www1.folha.uol.com.br/poder/2021/04/barroso-do-stf-manda-presidente-do-senado-instalar-cpi-da-pandemia.shtml"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2021-04-08-folha-Governo Federal-Barroso",
+   "descricao_nova": "Barroso, do STF, manda Senado instalar CPI da Covid, em revés para Bolsonaro. Presidente fala em."
+  },
+  "636": {
+   "acoes": [
+    "manchete+resumo:https://www1.folha.uol.com.br/poder/2020/05/pf-cumpre-mandados-de-busca-e-apreensao-em-inquerito-do-supremo-contra-fake-news.shtml"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "Ação em 2021/05/26 com violações, envolvidos, fontes e gravidade alta",
+   "descricao_nova": "Roberto Jefferson, Luciano Hang e ativistas bolsonaristas são alvos de operação contra fake news. Ordens foram expedidas pelo ministro Alexandre de Moraes e estão sendo executadas no DF, além de RJ, SP, MT, PR e SC."
+  },
+  "651": {
+   "acoes": [
+    "manchete+resumo:https://www1.folha.uol.com.br/poder/2021/07/moraes-arquiva-inquerito-dos-atos-antidemocraticos-no-stf-e-abre-outra-investigacao-sobre-ataques-a-democracia-na-internet.shtml"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2021-07-01-folha-Governo Federal-Alexandre Moraes",
+   "descricao_nova": "Moraes dribla PGR, arquiva inquérito dos atos antidemocráticos e abre nova investigação no STF sobre ataques à democracia. Ministro mantém apuração contra bolsonaristas, apesar de pedido de encerramento da Procuradoria."
+  },
+  "667": {
+   "acoes": [
+    "manchete+resumo:https://www.aosfatos.org/noticias/como-14-canais-punidos-pelo-tse-amplificaram-narrativas-pro-voto-impresso-no-youtube/"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2021-08-18-aosfatos-Censura-Eleições",
+   "descricao_nova": "Como 14 canais punidos pelo TSE amplificaram narrativas pró-voto impresso no YouTube. Tribunal bloqueia monetização de youtubers que somam 1,4 bilhão de visualizações."
+  },
+  "710": {
+   "acoes": [
+    "manchete+resumo:https://www.gazetadopovo.com.br/vida-e-cidadania/caso-wellington-macedo-preso-ordem-alexandre-de-moraes/"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2022-05-14-gazetadopovo-Alexandre Moraes-Extrapola",
+   "descricao_nova": "Preso por ordem do STF em 2021, jornalista ainda não sabe por qual crime é investigado."
+  },
+  "758": {
+   "acoes": [
+    "manchete+resumo:https://www1.folha.uol.com.br/poder/2023/05/decisoes-de-moraes-devassaram-dia-a-dia-do-gabinete-de-bolsonaro-com-quebras-de-sigilo.shtml"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "Ação em 2022/12/14 com violações, envolvidos, fontes e gravidade alta",
+   "descricao_nova": "Moraes devassou gabinete de Bolsonaro com quebra de sigilo. Trocas de mensagens tratam desde dados corriqueiros até suposta demissão de Paulo Guedes."
+  },
+  "775": {
+   "acoes": [
+    "fonte wikipedia"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Faroeste"
+   ],
+   "descricao_anterior": null,
+   "descricao_nova": null
+  },
+  "795": {
+   "acoes": [
+    "manchete+resumo:https://agenciabrasil.ebc.com.br/politica/noticia/2023-01/ong-aponta-desmanche-do-combate-corrupcao-no-governo-bolsonaro"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "Relatórios apontando enfraquecimento de mecanismos anticorrupção herdados.",
+   "descricao_nova": "ONG aponta desmanche do combate à corrupção no governo Bolsonaro. Segundo a ONG Transparência Internacional, durante os quatro anos do governo de Jair Bolsonaro, o Brasil enfrentou “degeneração sem precedentes de seu regime democrático”."
+  },
+  "944": {
+   "acoes": [
+    "manchete+resumo:https://www.conjur.com.br/2024-set-06/stf-mantem-decisao-de-toffoli-que-anulou-atos-da-lava-jato-contra-marcelo-odebrecht/"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2024-05-21-Curitiba, PR-Corrupção-Lava Jato",
+   "descricao_nova": "Supremo mantém anulação de atos contra Marcelo Odebrecht. Maioria votou por manter decisão dada pelo ministro Dias Toffoli que anulou todos os atos da 'lava jato' contra Marcelo Odebrecht."
+  },
+  "953": {
+   "acoes": [
+    "manchete+resumo:https://www1.folha.uol.com.br/poder/2024/06/suspensao-de-perfis-por-moraes-vira-caixa-preta-com-sigilo-e-exclusao-de-pf-e-pgr.shtml"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "",
+   "descricao_nova": "Suspensão de perfis das redes por Moraes vira caixa-preta. Com ordens mantidas em segredo, somente o ministro sabe total de contas derrubadas em seus inquéritos."
+  },
+  "1017": {
+   "acoes": [
+    "manchete+resumo:https://www.estadao.com.br/politica/ministros-do-stj-concedem-18-mil-habeas-corpus-em-2024-metade-envolve-crime-de-trafico-de-drogas/"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2024-12-01-STJ-Trafico de Drogas-Habeas Corpus",
+   "descricao_nova": "Ministros do STJ concedem 18 mil habeas corpus em 2024; metade envolve crime de tráfico de drogas. Números indicam a falta de alinhamento dos tribunais inferiores com o posicionamento consolidado da Corte, gerando insegurança jurídica; Tribunal de Justiça de São Paulo registra maior descumprimento de precedentes do STJ; procuradas, Cortes não se manifestaram."
+  },
+  "1023": {
+   "acoes": [
+    "manchete+resumo:https://cbn.globo.com/economia/noticia/2024/04/26/custo-com-penduricalhos-e-extras-de-servidores-chega-a-mais-de-r-30-bilhoes-nos-ultimos-oito-anos.ghtml"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2024-12-01-Brazil-penduricalho-supersalario",
+   "descricao_nova": "Mais de R$ 30 bi foram gastos nos últimos oito anos com benefícios a servidores públicos. Valor poderia ter sido poupado se houvesse aprovação da lei que limita os supersalários no serviço público. Mais de 20 mil servidores públicos, de todas as esferas, recebem acima do teto."
+  },
+  "1024": {
+   "acoes": [
+    "manchete+resumo:https://www.gazetadopovo.com.br/vozes/lucio-vaz/justica-torra-r-136-bilhoes-com-salarios-e-penduricalhos-em-sete-anos/"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2024-12-01-Brazil-penduricalho-supersalario",
+   "descricao_nova": "Justiça torra R$ 136 bilhões com salários e penduricalhos. Lúcio Vaz expõe a gastança do Poder Judiciário brasileiro; a farra dos retroativos, por exemplo, aumentou em 2024."
+  },
+  "1025": {
+   "acoes": [
+    "manchete+resumo:https://www.fenajufe.org.br/noticias-da-fenajufe/em-um-ano-judiciario-gastou-r-12-bi-em-penduricalhos-para-juizes-e-desembargadores-afirma-jornal/"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2024-12-01-Brazil-penduricalho-supersalario",
+   "descricao_nova": "Em um ano, Judiciário gastou R$ 12 bi em penduricalhos para juízes e desembargadores, afirma jornal. A Fenajufe, com seus 25 sindicatos filiados, tem denunciado de forma consistente os privilégios e penduricalhos autoconcedidos pelos magistrados."
+  },
+  "1039": {
+   "acoes": [
+    "manchete+resumo:https://www.infomoney.com.br/politica/governo-disponibiliza-avioes-da-fab-para-ministros-do-stf-sob-sigilo-diz-jornal/"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2024-12-01-Brazil-penduricalho-viagem internacional",
+   "descricao_nova": "Governo disponibiliza aviões da FAB para ministros do STF sob sigilo, diz jornal. Segurança após o 8 de Janeiro é a justificativa, mas uso frequente e sigilo reacendem debate sobre privilégios e transparência no Judiciário."
+  },
+  "1057": {
+   "acoes": [
+    "manchete+resumo:https://www.poder360.com.br/poder-governo/stf-omite-dados-sobre-uso-de-avioes-da-fab-por-ministros/"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2024-12-05-Brazil-penduricalho-viagem",
+   "descricao_nova": "STF omite dados sobre uso de aviões da FAB por ministros. Supremo ignora os prazos de pedidos feitos por meio da LAI; governo Lula empresta aeronaves para os magistrados desde 2023.."
+  },
+  "1063": {
+   "acoes": [
+    "manchete+resumo:https://g1.globo.com/mt/mato-grosso/noticia/2024/12/17/justica-concede-habeas-corpus-a-tesoureiro-de-faccao-preso-em-mt-por-extorsao-de-comerciantes-mas-prisao-se-mantem-por-outra-operacao.ghtml"
+   ],
+   "fontes_adicionadas": [],
+   "descricao_anterior": "2024-12-18-Brasil-Trafico de Drogas-Comando Vermelho",
+   "descricao_nova": "Justiça concede habeas corpus a tesoureiro de facção preso em MT por extorsão de comerciantes, mas prisão se mantém por outra operação. Paulo Witer foi alvo de duas operações contra organizações criminosas no estado e está preso desde 2018."
+  },
+  "1066": {
+   "acoes": [
+    "fonte wikipedia"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/Impeachment_de_Wilson_Witzel"
+   ],
+   "descricao_anterior": null,
+   "descricao_nova": null
+  },
+  "1486": {
+   "acoes": [
+    "fonte wikipedia"
+   ],
+   "fontes_adicionadas": [
+    "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Carbono_Oculto"
    ],
    "descricao_anterior": null,
    "descricao_nova": null
