@@ -119,13 +119,13 @@ Uma entrada pode ter duas dimensões; a soma passa de 1.979.
 
 | Gravidade | Fonte própria | Fonte fraca | Sem fonte | Total |
 |---|---:|---:|---:|---:|
-| G1 | 22 | 14 | 4 | 40 |
-| G2 | 236 | 337 | 70 | 643 |
+| G1 | 40 | 0 | 0 | 40 |
+| G2 | 333 | 251 | 59 | 643 |
 | G3 | 267 | 389 | 52 | 708 |
 | G4 | 101 | 112 | 87 | 300 |
 | G0 | 195 | 61 | 32 | 288 |
 
-A **fila de resgate** (G1/G2 sem fonte própria) tem **425 entradas**: `python tools/count_dimensions.py --fila 425`.
+A **fila de resgate** (G1/G2 sem fonte própria) tem **310 entradas**, todas G2 (era 425; resgate de 01/12/2026 em `_data/classificacao-padroes/resgate-fontes-2026-12-01.json`, com `tools/resgate_fontes.py`): `python tools/count_dimensions.py --fila 310`.
 
 **No site (01/12/2026):** as tags D/G também estão no front matter dos posts, copiadas de `lawfare.json`. As páginas `/tags/d01/` … `/tags/d12/` e `/tags/g0/` … `/tags/g4/` mostram a definição da tag e todas as entradas com ela; o mesmo vale para `/tags/p01/` … `/tags/p14/`. As definições ficam em `_data/tag_descriptions.yml`.
 
@@ -150,7 +150,7 @@ A **fila de resgate** (G1/G2 sem fonte própria) tem **425 entradas**: `python t
 
 **Em aberto:**
 
-- Fila de resgate de fontes: 425 entradas G1/G2 sem fonte própria (começar por 898 e 1077, sem URL nenhuma); espelhar no archive.org e testar URLs do corpus contra 404.
+- Fila de resgate de fontes: 310 entradas G2 sem fonte própria (os 40 G1 já resolvidos) (começar por 898 e 1077, sem URL nenhuma); espelhar no archive.org e testar URLs do corpus contra 404.
 - Candidatos sem código (METHODOLOGY §7b): governo por liminar, venda de decisão judicial, indenização assimétrica por erro judiciário, bloqueio de sites em massa sob sigilo; subpadrões P01-B, P03-B, P05-B e P11-B.
 
 ---
