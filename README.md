@@ -115,17 +115,17 @@ Uma entrada pode ter duas dimensões; a soma passa de 1.979.
 
 **Como as entradas com padrão foram graduadas:** mesma rubrica (alcance, nível do agente, efeito material, correção; 0–2 cada), a partir de título, data, categoria e padrões. Gêmeas receberam a mesma nota. Entradas com registro escasso no corpus ficaram com a nota média (G3) e o motivo diz isso. Sínteses, análises, opinião, contexto (a maior parte da série Dragão e a Onça) e atos corretivos ficaram em G0. Os 40 G1 incluem o INQ 4.781 (abertura e validação), o bloqueio nacional do X, Petrolão, Odebrecht, Banco Master, as prisões em massa do 8 de janeiro, a varredura de 2.119 CPFs, a ADPF 165 e a suspensão da lei do impeachment.
 
-**Estado da documentação** das entradas graduadas ("fonte fraca" = só URL de compilação, citada por 4+ entradas de anos diferentes):
+**Estado da documentação** das entradas graduadas ("fonte fraca" = só URL de compilação, citada por 4+ entradas de anos diferentes; artigo da Wikipedia sobre o próprio caso não conta como compilação, METHODOLOGY v2.9):
 
 | Gravidade | Fonte própria | Fonte fraca | Sem fonte | Total |
 |---|---:|---:|---:|---:|
 | G1 | 40 | 0 | 0 | 40 |
-| G2 | 383 | 212 | 48 | 643 |
-| G3 | 267 | 389 | 52 | 708 |
+| G2 | 395 | 200 | 48 | 643 |
+| G3 | 269 | 387 | 52 | 708 |
 | G4 | 101 | 112 | 87 | 300 |
 | G0 | 195 | 61 | 32 | 288 |
 
-A **fila de resgate** (G1/G2 sem fonte própria) tem **260 entradas**, todas G2 (era 425; resgate de 01/12/2026 em `_data/classificacao-padroes/resgate-fontes-2026-12-01.json`, com `tools/resgate_fontes.py`): `python tools/count_dimensions.py --fila 260`.
+A **fila de resgate** (G1/G2 sem fonte própria) tem **248 entradas**, todas G2 (era 425; resgate de 01/12/2026 em `_data/classificacao-padroes/resgate-fontes-2026-12-01.json`, com `tools/resgate_fontes.py`): `python tools/count_dimensions.py --fila 248`.
 
 **No site (01/12/2026):** as tags D/G também estão no front matter dos posts, copiadas de `lawfare.json`. As páginas `/tags/d01/` … `/tags/d12/` e `/tags/g0/` … `/tags/g4/` mostram a definição da tag e todas as entradas com ela; o mesmo vale para `/tags/p01/` … `/tags/p14/`. As definições ficam em `_data/tag_descriptions.yml`.
 
@@ -150,7 +150,7 @@ A **fila de resgate** (G1/G2 sem fonte própria) tem **260 entradas**, todas G2 
 
 **Em aberto:**
 
-- Fila de resgate de fontes: 260 entradas G2 sem fonte própria (os 40 G1 já resolvidos) (começar por 898 e 1077, sem URL nenhuma); espelhar no archive.org e testar URLs do corpus contra 404.
+- Fila de resgate de fontes: 248 entradas G2 sem fonte própria (os 40 G1 já resolvidos) (começar por 898 e 1077, sem URL nenhuma); espelhar no archive.org e testar URLs do corpus contra 404.
 - Candidatos sem código (METHODOLOGY §7b): governo por liminar, venda de decisão judicial, indenização assimétrica por erro judiciário, bloqueio de sites em massa sob sigilo; subpadrões P01-B, P03-B, P05-B e P11-B.
 
 ---
@@ -358,7 +358,7 @@ Pipeline de geração e merge — uso pontual ou batch. Cópias espelhadas em `d
 
 | Ficheiro | Função | Prioridade |
 |---|---|:---:|
-| **[METHODOLOGY.md](./METHODOLOGY.md)** | Framework P01–P14 (v2.8), dimensões e gravidade (§7c), schema JSON, protocolo LLM | 🔴 |
+| **[METHODOLOGY.md](./METHODOLOGY.md)** | Framework P01–P14 (v2.9), dimensões e gravidade (§7c), schema JSON, protocolo LLM | 🔴 |
 | **[prompt-sistema-lawfare-ai.md](./prompt-sistema-lawfare-ai.md)** | System prompt — taxonomia evidencial, anti-padrões | 🔴 |
 | **[prompt-ofac-lawfare-corpus.md](./prompt-ofac-lawfare-corpus.md)** | Análise OFAC/SDN — PCC/CV, P08/P10/P11 | 🟡 |
 | **[.cursorrules](./.cursorrules)** | Convenções Jekyll (tags, categorias, front matter) | 🟡 |

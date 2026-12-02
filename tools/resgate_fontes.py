@@ -128,12 +128,7 @@ def main() -> int:
     cd = load_cd()
     data = json.loads((ROOT / "_data" / "lawfare.json").read_text(encoding="utf-8"))
     entries = next(v for v in data.values() if isinstance(v, list))
-    url_years = collections.defaultdict(list)
-    for e in entries:
-        y = str(e.get("data_evento") or e.get("data_iso") or "")[:4]
-        for u in {str(u).strip() for u in e.get("fontes") or [] if str(u).strip().startswith("http")}:
-            url_years[u].append(y)
-    comp = {u for u, ys in url_years.items() if len(ys) >= cd.SHARED and len(set(ys)) > 1}
+    comp = cd.compilations(entries)
 
     queue = [e for e in entries
              if any(t in ("G1", "G2") for t in e.get("tags", [])) and cd.doc_state(e, comp) != "propria"]

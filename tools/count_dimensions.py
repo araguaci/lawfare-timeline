@@ -10,7 +10,10 @@ most serious facts with the weakest evidence can be rescued first:
              80+ characters that is not a file slug. A compilation is a URL cited by 4 or
              more entries dated in different years (a list of scandals, a timeline); a URL
              shared by several entries of the same year is the source of one series and
-             counts as own;
+             counts as own. Exception: an encyclopedia article (wikipedia.org/wiki/...) whose
+             name matches the titles of at least 75% of the entries citing it is the article
+             of that one case (e.g. Escândalo do Banestado cited by its 1996-2003 entries),
+             not a list, and counts as own;
 - fraca:     has an http source but fails one of those two tests (only list or
              compilation sources, or a slug/short description);
 - ausente:   no http source.
@@ -21,6 +24,8 @@ import argparse
 import collections
 import json
 import re
+import unicodedata
+import urllib.parse
 
 DIMS = {
     "D00": "outras dimensões e contexto", "D01": "censura e controle da informação",
@@ -34,6 +39,36 @@ DIMS = {
 GRADES = ["G1", "G2", "G3", "G4", "G0"]
 SLUG = re.compile(r"^\d{4}-\d\d-\d\d-")
 SHARED = 4  # a URL cited by this many entries, across different years, is a compilation
+SAME_CASE = 0.75  # share of citing entries whose title must match an encyclopedia article's name
+STOP = set("""escandalo escandalos caso casos operacao operacoes governo list lista scandals scandal
+brasil brazil federal nacional publico publica corrupcao esquema administracao ministerio
+programa sistema para sobre entre durante""".split())
+
+
+def _words(text):
+    text = unicodedata.normalize("NFD", urllib.parse.unquote(str(text or "")).lower())
+    text = "".join(c for c in text if unicodedata.category(c) != "Mn")
+    return {w for w in re.findall(r"[a-z0-9]{4,}", text) if w not in STOP}
+
+
+def compilations(entries):
+    """URLs that work as lists rather than as the source of one case (see module docstring)."""
+    refs = collections.defaultdict(list)
+    for e in entries:
+        year = str(e.get("data_evento") or e.get("data_iso") or "")[:4]
+        for u in {str(u).strip() for u in e.get("fontes") or []}:
+            if u.startswith("http"):
+                refs[u].append((year, e.get("titulo", "")))
+    out = set()
+    for u, rs in refs.items():
+        if len(rs) < SHARED or len({y for y, _ in rs}) < 2:
+            continue
+        if "wikipedia.org/wiki/" in u:
+            name = _words(u.split("/wiki/", 1)[1])
+            if name and sum(1 for _, t in rs if name & _words(t)) / len(rs) >= SAME_CASE:
+                continue  # the article of one case, cited by its several entries
+        out.add(u)
+    return out
 
 
 def doc_state(e, compilations):
@@ -54,13 +89,7 @@ def main():
     args = ap.parse_args()
 
     entries = json.load(open("_data/lawfare.json", encoding="utf-8"))["assuntos"]
-    url_years = collections.defaultdict(list)
-    for e in entries:
-        year = str(e.get("data_evento") or e.get("data_iso") or "")[:4]
-        for u in {str(u).strip() for u in e.get("fontes") or []}:
-            if u.startswith("http"):
-                url_years[u].append(year)
-    compilations = {u for u, ys in url_years.items() if len(ys) >= SHARED and len(set(ys)) > 1}
+    comps = compilations(entries)
 
     matrix = collections.defaultdict(collections.Counter)
     grades, docs = collections.Counter(), collections.Counter()
@@ -76,7 +105,7 @@ def main():
         grades[grade] += 1
         for d in dims:  # an entry with two dimensions counts in both rows
             matrix[d][grade] += 1
-        state = doc_state(e, compilations)
+        state = doc_state(e, comps)
         docs[(grade, state)] += 1
         if grade in ("G1", "G2") and state != "propria":
             queue.append((grade, state != "ausente", e["id"], dims[0], e.get("titulo", "")))

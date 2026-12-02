@@ -1,8 +1,8 @@
 # METHODOLOGY.md
 ## Lawfare Timeline — Framework Analítico
 
-**Versão:** 2.8  
-**Última atualização:** 2026-12-01  
+**Versão:** 2.9  
+**Última atualização:** 2026-12-02  
 **Repositório:** lawfare-timeline.vercel.app  
 **Próximo ID disponível (main track):** 2114  
 **Próximo ID disponível (temático T):** T-282  
@@ -335,7 +335,7 @@ A nota soma quatro critérios, de 0 a 2 cada:
 
 ### Estado da documentação
 
-O terceiro eixo é medido, não atribuído: `python tools/count_dimensions.py` classifica cada entrada graduada em **fonte própria** (ao menos uma URL que não seja compilação e descrição autossuficiente de 80 caracteres ou mais), **fonte fraca** (só fontes de compilação, ou descrição curta ou em formato de *slug*) ou **sem fonte**. Compilação é uma URL citada por quatro ou mais entradas de anos diferentes, como uma lista de escândalos; uma URL compartilhada pelas entradas de um mesmo episódio é fonte da série.
+O terceiro eixo é medido, não atribuído: `python tools/count_dimensions.py` classifica cada entrada graduada em **fonte própria** (ao menos uma URL que não seja compilação e descrição autossuficiente de 80 caracteres ou mais), **fonte fraca** (só fontes de compilação, ou descrição curta ou em formato de *slug*) ou **sem fonte**. Compilação é uma URL citada por quatro ou mais entradas de anos diferentes, como uma lista de escândalos; uma URL compartilhada pelas entradas de um mesmo episódio é fonte da série. Exceção (v2.9): um artigo de enciclopédia (Wikipedia) cujo nome coincide com o título de pelo menos 75% das entradas que o citam é o artigo de um caso só — por exemplo, o do Banestado citado pelas entradas de 1996 a 2003 — e conta como fonte própria. A exceção não vale para notícias: uma reportagem sobre um fato citada por fatos de outros anos continua sendo compilação.
 
 **Fila de resgate:** entradas G1 e G2 sem fonte própria. São os fatos mais graves com a prova mais frágil, os primeiros a buscar em fonte primária e a arquivar (Wayback Machine, archive.today) antes que a URL vire 404. `python tools/count_dimensions.py --fila N` lista os N primeiros.
 
@@ -359,6 +359,7 @@ O terceiro eixo é medido, não atribuído: `python tools/count_dimensions.py` c
 | 2.6 | 2026-11-30 | P14 (Espionagem de Estado contra Adversários) promovido de candidato sem código, com três âncoras confirmadas (Bahia 2001–02, Abin paralela, dossiê do MJ/ADPF 722) e o uso informal do TSE como quarta instância de legalidade contestada; corpus 100% classificado; candidato "indenização assimétrica por erro judiciário" listado |
 | 2.7 | 2026-11-30 | Seção 7c: dimensões (D00–D12) e gravidade (G0–G4, rubrica alcance × nível × efeito × correção) como eixos independentes dos padrões; estado da documentação e fila de resgate de fontes medidos por `tools/count_dimensions.py`; primeira rodada nas 989 entradas `sem-padrao` |
 | 2.8 | 2026-12-01 | Subpadrões P06-C (punição pelo processo), P13-B (nomeação de confiança pessoal para órgão de controle) e P13-C (canal de acesso familiar) formalizados; 26 entradas marcadas; main 2113, temático T-281 |
+| 2.9 | 2026-12-02 | Regra de compilação do §7c: artigo de enciclopédia sobre um caso só, citado pelas várias entradas desse caso, deixa de contar como compilação (`compilations()` em `tools/count_dimensions.py`, usada também por `tools/resgate_fontes.py`); fila de resgate 260 → 248 |
 
 ---
 
