@@ -4,7 +4,7 @@ title: "Neusoft Medical anuncia em Porto Belo (SC) sua primeira fábrica no Bras
 description: "A chinesa Neusoft Medical Systems (Shenyang, subsidiária da Neusoft Corporation) anuncia sua primeira unidade produtiva no Brasil, em Porto Belo, no Litoral Norte de Santa Catarina, com investimento d..."
 date: 2026-06-01
 image: /assets/img/dragao-onca-santa-catarina.webp
-tags: ["dragao-onca", "2026", "P05", "santa-catarina", "d02", "g3"]
+tags: ["dragao-onca", "2026", "p05", "santa-catarina", "d02", "g3"]
 categories: dragao-onca
 timeline_id: 2150
 status: documentado
