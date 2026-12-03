@@ -41,7 +41,7 @@ Duas fabricantes chinesas de imagem médica de alta complexidade instaladas em S
 
 ## ❓ Lacunas Investigativas
 
-Incentivos fiscais estaduais (Pró-Emprego/TTD) concedidos; relação com compras do SUS (equipamentos de alto custo cuja demanda é majoritariamente pública). VERIFICAR se a Neusoft já consta em 1764–1770 antes do merge.
+Incentivos fiscais estaduais (Pró-Emprego/TTD) concedidos; relação com compras do SUS (equipamentos de alto custo cuja demanda é majoritariamente pública). A Neusoft (Porto Belo) tem entrada própria: id_2150.
 
 ## 🔍 Análise
 
@@ -63,6 +63,7 @@ ev-inference: quando o comprador final é o sistema público de saúde, a fábri
 
 Entradas conectadas nesta série:
 
+- [Neusoft Medical anuncia em Porto Belo (SC) sua primeira fábrica no Brasil, com R$ 250 milhões para ressonância magnética](/posts/id2150-neusoft-medical-anuncia-em-porto-belo-sc-sua-primeira-fabrica-no-brasil-com-r-25/)
 - [JMEV (China) e E-Motors (MG) anunciam parceria para fábrica SKD de carro elétrico em Jaguaré (ES) — precedente antes da disputa catarinense](/posts/id1764-jmev-china-e-e-motors-mg-anunciam-parceria-para-fabrica-skd-de-carro-eletrico-em/)
 - [Um ano depois: nem SC nem o Espírito Santo consolidaram a fábrica prometida da JMEV — produção segue por importação direta](/posts/id1770-um-ano-depois-nem-sc-nem-o-espirito-santo-consolidaram-a-fabrica-prometida-da-jm/)
 
