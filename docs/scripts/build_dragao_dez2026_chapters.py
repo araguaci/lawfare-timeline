@@ -31,6 +31,8 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "odragaoeaonca"
 BATCH = ROOT / "_data" / "processados" / "lawfare-batch-dragao-onca-atualizacao-dez2026-2116-2149.json"
 THEM = ROOT / "_data" / "processados" / "lawfare-thematic-T282-T284-dragao-onca.json"
+# Later single entries of the same chapters (merged with scripts/merge_dragao_main_batch.py)
+EXTRA_BATCHES = [ROOT / "_data" / "processados" / "lawfare-batch-dragao-onca-neusoft-2150.json"]
 LAWFARE = ROOT / "_data" / "lawfare.json"
 LT = "https://lawfare-timeline.vercel.app"
 OD = "https://odragaoeaonca.vercel.app"
@@ -114,7 +116,7 @@ CHAPTERS = [
             ("pl2780", "PL 2.780 → Lei 15.506 × Serra Verde", [2118, 2116, 2117, 2119]),
             ("marica", "Rio de Janeiro — royalties de Maricá numa fábrica com a Sinomach", [2129, 2130]),
             ("cccc", "A CCCC em três capítulos — túnel, ponte e ferrovia", [2131, 2132, 2127, 2128]),
-            ("sc", "Santa Catarina — polo chinês de imagem médica", [2141]),
+            ("sc", "Santa Catarina — polo chinês de imagem médica", [2150, 2141]),
         ],
         "numbers": [
             ("2118", "US$ 750 mi", "capitalização do governo dos EUA na SPV que comprará a Fase 1 da Serra Verde"),
@@ -210,11 +212,17 @@ def tl_nav_card(ch: dict, current: bool = False) -> str:
             f'<div class="series-card-desc">{e(ch["tl_desc"])}</div></a>\n')
 
 
+def strip_chapter_cards(block: str) -> str:
+    """The RJ template may already carry the cards of these chapters (nav insert); drop them before re-adding."""
+    slugs = "|".join(re.escape(c["slug"]) for c in CHAPTERS)
+    return re.sub(r'[ \t]*<a class="series-card[^"]*" href="[^"]*(?:' + slugs + r')\.html">.*?</a>\n', "", block)
+
+
 def dossie_nav(current_slug: str) -> str:
     """Navegação da série copiada do capítulo RJ (sem is-current) + os 3 novos."""
     src = (SITE / "dragao-onca-rj.html").read_text(encoding="utf-8")
     m = re.search(r'(  <section class="series-nav" id="serie">.*?</section>)', src, re.S)
-    block = m.group(1).replace("series-card is-current", "series-card")
+    block = strip_chapter_cards(m.group(1).replace("series-card is-current", "series-card"))
     new = "".join(nav_card(c, f"/dragao-onca-{c['slug']}.html", c["slug"] == current_slug) for c in CHAPTERS)
     return block.replace('  </div>\n  <a class="series-hub"', new + '  </div>\n  <a class="series-hub"', 1)
 
@@ -222,7 +230,7 @@ def dossie_nav(current_slug: str) -> str:
 def timeline_nav(current_slug: str) -> str:
     src = (SITE / "timeline" / "timeline-rj.html").read_text(encoding="utf-8")
     m = re.search(r'(<section class="series-nav" id="serie">.*?</section>)', src, re.S)
-    block = m.group(1).replace("series-card is-current", "series-card")
+    block = strip_chapter_cards(m.group(1).replace("series-card is-current", "series-card"))
     new = "".join(tl_nav_card(c, c["slug"] == current_slug) for c in CHAPTERS)
     return block.replace('  </div>\n  <a class="series-hub"', new + '  </div>\n  <a class="series-hub"', 1)
 
@@ -545,6 +553,8 @@ def main() -> int:
 
     POSTS.update(load_posts())
     B = {x["id"]: x for x in json.loads(BATCH.read_text(encoding="utf-8"))["entries"]}
+    for extra in EXTRA_BATCHES:
+        B.update({x["id"]: x for x in json.loads(extra.read_text(encoding="utf-8"))["entries"]})
     T = {x["id"]: x for x in json.loads(THEM.read_text(encoding="utf-8"))["entries"]}
 
     def write(p: Path, text: str, crlf: bool) -> None:

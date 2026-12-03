@@ -24,7 +24,7 @@ status: analise_editorial
 
 ## 📋 Resumo
 
-Síntese de atualização. (1) PL 2.780: Senado aprova em 02/09 (2116), Serra Verde fecha em 03/09 (2117) com capitalização de US$ 750 mi do Departamento de Guerra dos EUA (2118), lei sancionada em 16/09 sem vetos (2119) — fecha ids 1712, 1715, 1745. (2) RJ: Maricá aplica royalties do petróleo em fábrica com a estatal Sinomach e o MST (2129–2130). (3) SP/BA/PA: a CCCC aparece como concessionária (ponte), parceira da Vale (ferrovia) e acionista da vencedora (túnel, 2131–2132). (4) SC: polo chinês de imagem médica (2141). (5) Patches: id_1760 (valor Vast), id_1757 (escopo açaí), id_1758 (GACC).
+Síntese de atualização. (1) PL 2.780: Senado aprova em 02/09 (2116), Serra Verde fecha em 03/09 (2117) com capitalização de US$ 750 mi do Departamento de Guerra dos EUA (2118), lei sancionada em 16/09 sem vetos (2119) — fecha ids 1712, 1715, 1745. (2) RJ: Maricá aplica royalties do petróleo em fábrica com a estatal Sinomach e o MST (2129–2130). (3) SP/BA/PA: a CCCC aparece como concessionária (ponte), parceira da Vale (ferrovia) e acionista da vencedora (túnel, 2131–2132). (4) SC: polo chinês de imagem médica (2141, 2150). (5) Patches: id_1760 (valor Vast), id_1757 (escopo açaí), id_1758 (GACC).
 
 ## 📊 Padrões Analíticos
 
@@ -58,6 +58,7 @@ Entradas conectadas nesta série:
 - [Mota-Engil, com 32,4% da chinesa CCCC, vence leilão do túnel imerso Santos–Guarujá, maior obra do Novo PAC (R$ 6,8 bi)](/posts/id2131-mota-engil-com-324-da-chinesa-cccc-vence-leilao-do-tunel-imerso-santosguaruja-ma/)
 - [Governo de SP assina contrato da PPP do túnel Santos–Guarujá; obras previstas para janeiro de 2027 e operação em 2031](/posts/id2132-governo-de-sp-assina-contrato-da-ppp-do-tunel-santosguaruja-obras-previstas-para/)
 - [United Imaging Healthcare anuncia em Joinville sua primeira fábrica na América Latina, com R$ 535 milhões](/posts/id2141-united-imaging-healthcare-anuncia-em-joinville-sua-primeira-fabrica-na-america-l/)
+- [Neusoft Medical anuncia em Porto Belo (SC) sua primeira fábrica no Brasil, com R$ 250 milhões para ressonância magnética](/posts/id2150-neusoft-medical-anuncia-em-porto-belo-sc-sua-primeira-fabrica-no-brasil-com-r-25/)
 - [PL 2.780/2024 aguarda votação de urgência no Senado; especialista já defende suspensão de licenciamento de terras raras em Minas Gerais](/posts/id1712-pl-27802024-aguarda-votacao-de-urgencia-no-senado-especialista-ja-defende-suspen/)
 - [USA Rare Earth anuncia aquisição da Serra Verde (Goiás) por US$ 2,8 bilhões, invertendo destino da produção que ia para a China](/posts/id1715-usa-rare-earth-anuncia-aquisicao-da-serra-verde-goias-por-us-28-bilhoes-inverten/)
 - ["Manifesto de Entendimento" entre Goiás e o governo dos EUA sobre terras raras](/posts/id1745-manifesto-de-entendimento-entre-goias-e-o-governo-dos-eua-sobre-terras-raras/)
