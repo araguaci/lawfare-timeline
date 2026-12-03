@@ -136,7 +136,8 @@ def load_main_from_lawfare() -> list[dict]:
 
 def load_thematic_from_posts(existing_main_ids: set[int]) -> list[dict]:
     thematic: list[dict] = []
-    for path in sorted(POSTS_DIR.glob("2026-07-24-t*.md")):
+    # Thematic posts: YYYY-MM-DD-tNNN-*.md (any date, e.g. 2026-07-24-t228, 2026-11-11-t276, 2026-12-03-t284)
+    for path in sorted(p for p in POSTS_DIR.glob("*.md") if re.match(r"\d{4}-\d{2}-\d{2}-t\d+-", p.name)):
         item = post_to_assunto(path, track="thematic")
         if not item or "id" not in item:
             continue

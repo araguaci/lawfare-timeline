@@ -11,20 +11,20 @@
     "tracks": {
       "main": {
         "description": "Track principal — eventos institucionais, decisões judiciais, episódios políticos",
-        "id_range": "1–2115 (confirmed)",
+        "id_range": "1–2149 (confirmed)",
         "id_format": "integer",
-        "last_confirmed": 2115,
-        "last_jekyll_published": 2115,
+        "last_confirmed": 2149,
+        "last_jekyll_published": 2149,
         "last_session_produced": 1762,
-        "notes": "lawfare.json confirmado até 2115. Próximo ID livre: 2116."
+        "notes": "lawfare.json confirmado até 2149. Próximo ID livre: 2150."
       },
       "thematic": {
         "description": "Sub-corpus temático — análise estrutural de operações e padrões",
-        "id_range": "100–281",
+        "id_range": "100–284",
         "id_format": "integer",
-        "last_confirmed": 281,
-        "last_session_produced": 281,
-        "notes": "T-281 confirmado. Próximo thematic livre: T-282."
+        "last_confirmed": 284,
+        "last_session_produced": 284,
+        "notes": "T-284 confirmado (T-276 = Sun Tzu). Próximo thematic livre: T-285."
       }
     }
   },
@@ -669,15 +669,23 @@
           ],
           "status": "confirmed",
           "notes": "Merge todo 2026-12-01: main IDs 2114-2115."
+        },
+        {
+          "range": [
+            2116,
+            2149
+          ],
+          "status": "confirmed",
+          "notes": "2026-12-03: Dragão e a Onça — atualização dez/2026 (ex-provisórios 2025-2058 do claude.ai)."
         }
       ],
-      "last_id": 2115,
-      "last_jekyll_published": 2115,
-      "last_produced": 1770,
-      "next_available": 2116,
+      "last_id": 2149,
+      "last_jekyll_published": 2149,
+      "last_produced": 2149,
+      "next_available": 2150,
       "merge_queue": [],
-      "last_confirmed": 2115,
-      "last_session_produced": 1770
+      "last_confirmed": 2149,
+      "last_session_produced": 2149
     },
     "thematic": {
       "description": "Sub-corpus temático — análise estrutural e padrões sistêmicos",
@@ -2033,13 +2041,34 @@
           "topic": "T-281 (thematic-T281-tribunal-de-familia.json)",
           "artifact": "2026-12-01-t-281-tribunal-de-familia-escritorios-de-parentes-nos-tribunais-superiores.md",
           "notes": "Estudo Jekyll _posts/estudos/2026-12-01-t-281-tribunal-de-familia-escritorios-de-parentes-nos-tribunais-superiores.md (post escrito à mão; síntese de 2095–2108 e cluster Master)"
+        },
+        {
+          "id": 282,
+          "status": "confirmed",
+          "topic": "T-282 Dragão e a Onça — Capítulo Nordeste Atlântico (CE, RN, PB, MA)",
+          "artifact": "2026-12-03-t282-dragao-onca-nordeste-atlantico.md",
+          "notes": "_posts/dragao-onca · main 2116-2149 · ex-T-277 provisório (T-276 = Sun Tzu)"
+        },
+        {
+          "id": 283,
+          "status": "confirmed",
+          "topic": "T-283 Dragão e a Onça — Capítulo Amazônia Legal (State Grid, bioceânica, COFCO, Taboca)",
+          "artifact": "2026-12-03-t283-dragao-onca-amazonia-legal.md",
+          "notes": "_posts/dragao-onca · main 2116-2149 · ex-T-278 provisório (T-276 = Sun Tzu)"
+        },
+        {
+          "id": 284,
+          "status": "confirmed",
+          "topic": "T-284 Dragão e a Onça — Fechamento de arcos dez/2026 (PL 2.780 → Lei 15.506 × Serra Verde)",
+          "artifact": "2026-12-03-t284-dragao-onca-fechamento-de-arcos.md",
+          "notes": "_posts/dragao-onca · main 2116-2149 · ex-T-279 provisório (T-276 = Sun Tzu)"
         }
       ],
-      "last_id": 281,
-      "next_available": 282,
+      "last_id": 284,
+      "next_available": 285,
       "pending": [],
       "pending_notes": {},
-      "last_confirmed": 281,
+      "last_confirmed": 284,
       "mislabeled_on_disk": [
         {
           "id": 1512,
@@ -2101,9 +2130,9 @@
     }
   },
   "sync_status": {
-    "main_track_last_sync": "2026-12-01",
-    "thematic_track_last_sync": "2026-12-01",
-    "dragao_onca_series_sync": "2026-11-11",
+    "main_track_last_sync": "2026-12-03",
+    "thematic_track_last_sync": "2026-12-03",
+    "dragao_onca_series_sync": "2026-12-03",
     "ids_confirmed_total": {
       "main_track": "2115 (Jekyll + lawfare.json)",
       "thematic_track": 281
@@ -3412,9 +3441,33 @@
         "t_studies_on_disk": 139
       },
       "status": "completed"
+    },
+    {
+      "date": "2026-12-03",
+      "session": "Dragão e a Onça — atualização dez/2026 (claude.ai → repo, renumerado)",
+      "produced": [
+        "Main track 2116-2149",
+        "Thematic T-282, T-283, T-284"
+      ],
+      "summary": {
+        "lawfare_max_id": 2149,
+        "next_main_id": 2150,
+        "thematic_last": 284,
+        "next_thematic": 285
+      },
+      "renumeracao": "main 2025-2058 -> 2116-2149; T-277..T-279 -> T-282..T-284 (provisórios já ocupados)",
+      "status": "completed",
+      "files": [
+        "_data/processados/lawfare-batch-dragao-onca-atualizacao-dez2026-2116-2149.json",
+        "_data/processados/lawfare-thematic-T282-T284-dragao-onca.json",
+        "_data/processados/patch-dragao-onca-dez2026-existentes.json",
+        "_data/dragao_onca_thematic_order.yml",
+        "odragaoeaonca/index.html",
+        "odragaoeaonca/design-system.html"
+      ]
     }
   ],
-  "last_main_id": 2115,
-  "next_available": 2116,
-  "updated": "2026-12-01"
+  "last_main_id": 2149,
+  "next_available": 2150,
+  "updated": "2026-12-03"
 }

@@ -1,0 +1,116 @@
+{
+  "_meta": {
+    "serie": "O Dragão e a Onça",
+    "batch": "atualizacao-dez2026",
+    "generated": "2026-12-03",
+    "schema": "prompt-sistema-lawfare-ai.md §9 (+ campos série: track, series, uf, jekyll_category)",
+    "main_range": [
+      2025,
+      2058
+    ],
+    "thematic_range": [
+      "T-276",
+      "T-278"
+    ],
+    "next_main": 2059,
+    "next_thematic": 279,
+    "license": "CC0 1.0",
+    "sync_note": "Atualizar claude.ai-corpus-ids-sync.json: tracks.main.last_id=2058, next_available=2059; tracks.thematic.last_id=278, next_available=279; dragao_onca_series_sync=2026-12-03.",
+    "nao_verificado": [
+      "Fábrica de drones chinesa na Paraíba (item do mapa) — nenhuma fonte encontrada",
+      "Neusoft Porto Belo — conferir duplicidade com 1764–1770 antes do merge",
+      "Ferrovia do Pará — sem evento novo localizado após id_1656 (mai/2026)"
+    ],
+    "destino": "_data/ (patch direto, não _data/todo/)"
+  },
+  "patches": [
+    {
+      "target_id": 1760,
+      "op": "update",
+      "fields": {
+        "valor_envolvido": "US$ 448 milhões (preço inicial, sujeito a ajustes) — teto de até US$ 714 milhões com pagamentos condicionados a marcos operacionais (licenças para elevar capacidade a 1,8 mi barris/dia até 2027)",
+        "evidence_status": "ev-contested",
+        "lacuna_investigativa": "Data de fechamento efetivo não confirmada em fonte primária brasileira: registros da CMPort na bolsa de Hong Kong indicam conclusão e consolidação da Vast como subsidiária indireta; Lloyd's List noticiou adiamento; Prumo negou conclusão em jun/2025. Aprovação do CADE não localizada."
+      },
+      "sources_add": [
+        {
+          "title": "China Grows in South America by Buying Brazil's Only Private VLCC Terminal",
+          "url": "https://maritime-executive.com/article/china-grows-in-south-america-by-buying-brazil-s-only-private-vlcc-terminal",
+          "outlet": "The Maritime Executive",
+          "date": "2025-03"
+        },
+        {
+          "title": "China Merchants Port Holdings Expands with Brazilian Acquisition",
+          "url": "https://www.tipranks.com/news/company-announcements/china-merchants-port-holdings-expands-with-brazilian-acquisition",
+          "outlet": "TipRanks (HKEX filing)",
+          "date": "2025"
+        },
+        {
+          "title": "China Merchants Ports delays Vast terminal deal",
+          "url": "https://www.lloydslist.com/LL1155721/China-Merchants-Ports-delays-Vast-terminal-deal",
+          "outlet": "Lloyd's List",
+          "date": "2025"
+        }
+      ],
+      "nota": "Resolve divergência US$ 714 mi vs. US$ 448 mi: ambos corretos — 448 é o preço base, 714 o teto com earn-out."
+    },
+    {
+      "target_id": 1757,
+      "op": "update",
+      "fields": {
+        "descricao_correcao": "O contrato cobre apenas a produção da Amazonbai (~3 mil t/ano, 15 mil t em 5 anos), não toda a safra do Amapá, como chegou a ser divulgado.",
+        "lacuna_investigativa": "Preço por tonelada não divulgado; habilitação GACC da cooperativa ainda pendente (ver id_2031)."
+      },
+      "sources_add": [
+        {
+          "title": "Açaí amazônico conquista mercado chinês com contrato de venda até 2031",
+          "url": "https://dol.com.br/noticias/brasil/959050/acai-amazonico-conquista-mercado-chines-com-contrato-de-venda-ate-2031?d=1",
+          "outlet": "DOL",
+          "date": "2026-05"
+        }
+      ]
+    },
+    {
+      "target_id": 1758,
+      "op": "update",
+      "fields": {
+        "result": "GACC abriu o modelo de certificado sanitário para polpas congeladas em 28/07/2026 (id_2031); habilitação individual da Amazonbai sem confirmação até dez/2026."
+      },
+      "connections_add": [
+        "id_2031"
+      ]
+    },
+    {
+      "target_id": 1712,
+      "op": "update",
+      "fields": {
+        "status": "confirmado",
+        "result": "Superado: Senado aprovou em 02/09/2026 (id_2025); Lei 15.506/2026 sancionada sem vetos em 16/09/2026 (id_2028)."
+      },
+      "connections_add": [
+        "id_2025",
+        "id_2028"
+      ]
+    },
+    {
+      "target_id": 1745,
+      "op": "update",
+      "fields": {
+        "lacuna_investigativa": "Parcialmente resolvida: SPV de offtake capitalizada com US$ 750 mi do Departamento de Guerra dos EUA (id_2027). Texto integral do 'Manifesto de Entendimento' segue não localizado."
+      },
+      "connections_add": [
+        "id_2026",
+        "id_2027"
+      ]
+    },
+    {
+      "target_id": 1674,
+      "op": "update",
+      "fields": {},
+      "connections_add": [
+        "id_2029",
+        "id_2030"
+      ]
+    }
+  ]
+}

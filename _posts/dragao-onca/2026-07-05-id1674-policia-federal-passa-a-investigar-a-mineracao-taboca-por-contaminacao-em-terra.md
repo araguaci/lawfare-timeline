@@ -52,6 +52,8 @@ Entradas conectadas nesta série:
 
 - [Entrada 1672](/posts/id1672-taboca-firma-termo-de-cooperacao-no-012026-com-r123-milhoes-a-acwa-dois-dias-apo/)
 - [Entrada 1673](/posts/id1673-waimiri-atroari-enviam-novo-oficio-ao-mpf-am-com-suspeitas-adicionais-de-contami/)
+- [Ibama envia ofício ao MPF-AM apontando 'indícios de ilícito ambiental' na área da Mineração Taboca, vizinha à TI Waimiri Atroari](/posts/id2120-ibama-envia-oficio-ao-mpf-am-apontando-indicios-de-ilicito-ambiental-na-area-da/)
+- [MPF-AM recomenda que Taboca não amplie atividades e requisita inquérito à PF e vistoria ao Ibama, citando nexo causal](/posts/id2121-mpf-am-recomenda-que-taboca-nao-amplie-atividades-e-requisita-inquerito-a-pf-e-v/)
 
 ---
 

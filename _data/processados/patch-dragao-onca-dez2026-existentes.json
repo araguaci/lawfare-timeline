@@ -1,0 +1,161 @@
+{
+  "_meta": {
+    "serie": "O Dragão e a Onça",
+    "batch": "atualizacao-dez2026",
+    "generated": "2026-12-03",
+    "schema": "prompt-sistema-lawfare-ai.md §9 (+ campos série: track, series, uf, jekyll_category)",
+    "main_range": [
+      2116,
+      2149
+    ],
+    "thematic_range": [
+      "T-282",
+      "T-284"
+    ],
+    "next_main": 2150,
+    "next_thematic": 285,
+    "license": "CC0 1.0",
+    "sync_note": "Renumerado em 2026-12-03 no repo: main 2025-2058 -> 2116-2149 e T-277..T-279 -> T-282..T-284 (os IDs provisórios já estavam ocupados; T-276 = Sun Tzu). Sync: main last_id=2149, next=2150; thematic last_id=284, next=285.",
+    "nao_verificado": [
+      "Fábrica de drones chinesa na Paraíba (item do mapa) — nenhuma fonte encontrada",
+      "Neusoft Porto Belo — conferir duplicidade com 1764–1770 antes do merge",
+      "Ferrovia do Pará — sem evento novo localizado após id_1656 (mai/2026)"
+    ],
+    "destino": "_data/ (patch direto, não _data/todo/)",
+    "renumeracao": {
+      "main": {
+        "2025": 2116,
+        "2026": 2117,
+        "2027": 2118,
+        "2028": 2119,
+        "2029": 2120,
+        "2030": 2121,
+        "2031": 2122,
+        "2032": 2123,
+        "2033": 2124,
+        "2034": 2125,
+        "2035": 2126,
+        "2036": 2127,
+        "2037": 2128,
+        "2038": 2129,
+        "2039": 2130,
+        "2040": 2131,
+        "2041": 2132,
+        "2042": 2133,
+        "2043": 2134,
+        "2044": 2135,
+        "2045": 2136,
+        "2046": 2137,
+        "2047": 2138,
+        "2048": 2139,
+        "2049": 2140,
+        "2050": 2141,
+        "2051": 2142,
+        "2052": 2143,
+        "2053": 2144,
+        "2054": 2145,
+        "2055": 2146,
+        "2056": 2147,
+        "2057": 2148,
+        "2058": 2149
+      },
+      "thematic": {
+        "T-277": "T-282",
+        "T-278": "T-283",
+        "T-279": "T-284"
+      },
+      "data": "2026-12-03"
+    },
+    "ressalvas_mantidas": "2026-12-03: a pedido do mantenedor, 1757 (lacuna) e 1758 (result) mantêm a ressalva anterior junto com o texto novo."
+  },
+  "patches": [
+    {
+      "target_id": 1760,
+      "op": "update",
+      "fields": {
+        "valor_envolvido": "US$ 448 milhões (preço inicial, sujeito a ajustes) — teto de até US$ 714 milhões com pagamentos condicionados a marcos operacionais (licenças para elevar capacidade a 1,8 mi barris/dia até 2027)",
+        "evidence_status": "ev-contested",
+        "lacuna_investigativa": "Data de fechamento efetivo não confirmada em fonte primária brasileira: registros da CMPort na bolsa de Hong Kong indicam conclusão e consolidação da Vast como subsidiária indireta; Lloyd's List noticiou adiamento; Prumo negou conclusão em jun/2025. Aprovação do CADE não localizada."
+      },
+      "sources_add": [
+        {
+          "title": "China Grows in South America by Buying Brazil's Only Private VLCC Terminal",
+          "url": "https://maritime-executive.com/article/china-grows-in-south-america-by-buying-brazil-s-only-private-vlcc-terminal",
+          "outlet": "The Maritime Executive",
+          "date": "2025-03"
+        },
+        {
+          "title": "China Merchants Port Holdings Expands with Brazilian Acquisition",
+          "url": "https://www.tipranks.com/news/company-announcements/china-merchants-port-holdings-expands-with-brazilian-acquisition",
+          "outlet": "TipRanks (HKEX filing)",
+          "date": "2025"
+        },
+        {
+          "title": "China Merchants Ports delays Vast terminal deal",
+          "url": "https://www.lloydslist.com/LL1155721/China-Merchants-Ports-delays-Vast-terminal-deal",
+          "outlet": "Lloyd's List",
+          "date": "2025"
+        }
+      ],
+      "nota": "Resolve divergência US$ 714 mi vs. US$ 448 mi: ambos corretos — 448 é o preço base, 714 o teto com earn-out."
+    },
+    {
+      "target_id": 1757,
+      "op": "update",
+      "fields": {
+        "descricao_correcao": "O contrato cobre apenas a produção da Amazonbai (~3 mil t/ano, 15 mil t em 5 anos), não toda a safra do Amapá, como chegou a ser divulgado.",
+        "lacuna_investigativa": "Preço por tonelada não divulgado; habilitação GACC da cooperativa ainda pendente (ver id_2122). Não há apuração jornalística independente dos termos financeiros — todas as fontes derivam de comunicado oficial (MIDR/Agência Gov) ou replicam esse comunicado."
+      },
+      "sources_add": [
+        {
+          "title": "Açaí amazônico conquista mercado chinês com contrato de venda até 2031",
+          "url": "https://dol.com.br/noticias/brasil/959050/acai-amazonico-conquista-mercado-chines-com-contrato-de-venda-ate-2031?d=1",
+          "outlet": "DOL",
+          "date": "2026-05"
+        }
+      ]
+    },
+    {
+      "target_id": 1758,
+      "op": "update",
+      "fields": {
+        "result": "Contrato anunciado publicamente antes da conclusão regulatória efetiva. GACC abriu o modelo de certificado sanitário para polpas congeladas em 28/07/2026 (id_2122); habilitação individual da Amazonbai sem confirmação até dez/2026."
+      },
+      "connections_add": [
+        "id_2122"
+      ]
+    },
+    {
+      "target_id": 1712,
+      "op": "update",
+      "fields": {
+        "status": "confirmado",
+        "result": "Superado: Senado aprovou em 02/09/2026 (id_2116); Lei 15.506/2026 sancionada sem vetos em 16/09/2026 (id_2119)."
+      },
+      "connections_add": [
+        "id_2116",
+        "id_2119"
+      ]
+    },
+    {
+      "target_id": 1745,
+      "op": "update",
+      "fields": {
+        "lacuna_investigativa": "Parcialmente resolvida: SPV de offtake capitalizada com US$ 750 mi do Departamento de Guerra dos EUA (id_2118). Texto integral do 'Manifesto de Entendimento' segue não localizado."
+      },
+      "connections_add": [
+        "id_2117",
+        "id_2118"
+      ]
+    },
+    {
+      "target_id": 1674,
+      "op": "update",
+      "fields": {},
+      "connections_add": [
+        "id_2120",
+        "id_2121"
+      ]
+    }
+  ]
+}

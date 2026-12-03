@@ -24,6 +24,10 @@ A China Merchants Port Holdings (CMPORT), braço portuário do grupo estatal chi
 
 Acordo assinado, aguardando aprovação regulatória. Repercussão na imprensa especializada inclui alerta explícito de risco à soberania nacional sobre controle estrangeiro-estatal de infraestrutura crítica de exportação de petróleo.
 
+**Valor (atualização dez/2026):** US$ 448 milhões (preço inicial, sujeito a ajustes) — teto de até US$ 714 milhões com pagamentos condicionados a marcos operacionais (licenças para elevar capacidade a 1,8 mi barris/dia até 2027). Resolve divergência US$ 714 mi vs. US$ 448 mi: ambos corretos — 448 é o preço base, 714 o teto com earn-out.
+
+**Status da evidência (dez/2026):** ev-contested — conclusão da transação contestada entre fontes.
+
 ## 👥 Atores Envolvidos
 
 - China Merchants Port Holdings (CMPORT) (Compradora — subsidiária do grupo estatal chinês China Merchants Group) [China Merchants Group (CMG)]
@@ -46,7 +50,7 @@ Acordo assinado, aguardando aprovação regulatória. Repercussão na imprensa e
 Se aprovada, será a segunda aquisição relevante de infraestrutura portuária brasileira pela CMPort (após TCP Paranaguá, 2018) — consolidando padrão de aquisição sistemática de ativos portuários estratégicos por capital estatal chinês no Brasil.
 ## ❓ Lacunas Investigativas
 
-Status final de aprovação regulatória (CADE e órgãos setoriais) não confirmado em nenhuma fonte apurada até jul/2026 — não localizada nota de conclusão ou rejeição da transação. Valor exato da participação final (70% anunciado inicialmente; algumas fontes tratam como 'compra', outras como 'negociação em andamento') carece de fonte primária pós-fechamento.
+Data de fechamento efetivo não confirmada em fonte primária brasileira: registros da CMPort na bolsa de Hong Kong indicam conclusão e consolidação da Vast como subsidiária indireta; Lloyd's List noticiou adiamento; Prumo negou conclusão em jun/2025. Aprovação do CADE não localizada.
 
 ## 🔍 Análise
 
@@ -63,6 +67,9 @@ Diferente do capítulo Amapá (petróleo/Margem Equatorial, id_1759), aqui não 
 - [China Advances Global Port Dominance Strategy in Brazil](https://dialogo-americas.com/articles/china-advances-global-port-dominance-strategy-in-brazil/) *Diálogo Américas* · 2025-06-05
 - [Prumo vende aos chineses a Vast, que opera no Porto do Açu](https://fusoesaquisicoes.com/acontece-no-setor/prumo-vende-aos-chineses-a-vast-que-opera-no-porto-do-acu/) *Portal Fusões & Aquisições* · 2025-03-24
 - [China amplia influência no Brasil ao negociar aquisição de parte de terminal estratégico de petróleo no Porto do Açu](https://www.brasil247.com/brasil/china-amplia-influencia-no-brasil-ao-adquirir-parte-de-terminal-estrategico-de-petroleo-no-porto-do-acu) *Brasil 247* · 2025-06-12
+- [China Grows in South America by Buying Brazil's Only Private VLCC Terminal](https://maritime-executive.com/article/china-grows-in-south-america-by-buying-brazil-s-only-private-vlcc-terminal) *The Maritime Executive* · 2025-03
+- [China Merchants Port Holdings Expands with Brazilian Acquisition](https://www.tipranks.com/news/company-announcements/china-merchants-port-holdings-expands-with-brazilian-acquisition) *TipRanks (HKEX filing)* · 2025
+- [China Merchants Ports delays Vast terminal deal](https://www.lloydslist.com/LL1155721/China-Merchants-Ports-delays-Vast-terminal-deal) *Lloyd's List* · 2025
 
 ## 🔗 Artigos Relacionados
 

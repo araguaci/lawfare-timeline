@@ -1,0 +1,132 @@
+{
+  "_meta": {
+    "serie": "O Dragão e a Onça",
+    "batch": "atualizacao-dez2026",
+    "generated": "2026-12-03",
+    "schema": "prompt-sistema-lawfare-ai.md §9 (+ campos série: track, series, uf, jekyll_category)",
+    "main_range": [
+      2025,
+      2058
+    ],
+    "thematic_range": [
+      "T-277",
+      "T-279"
+    ],
+    "next_main": 2059,
+    "next_thematic": 280,
+    "license": "CC0 1.0",
+    "sync_note": "Atualizar claude.ai-corpus-ids-sync.json: tracks.main.last_id=2058, next_available=2059; tracks.thematic.last_id=279, next_available=280 (T-276 já ocupado por Sun Tzu no site); dragao_onca_series_sync=2026-12-03.",
+    "nao_verificado": [
+      "Fábrica de drones chinesa na Paraíba (item do mapa) — nenhuma fonte encontrada",
+      "Neusoft Porto Belo — conferir duplicidade com 1764–1770 antes do merge",
+      "Ferrovia do Pará — sem evento novo localizado após id_1656 (mai/2026)"
+    ],
+    "track": "thematic"
+  },
+  "entries": [
+    {
+      "id": 277,
+      "thematic_id": "T-277",
+      "track": "thematic",
+      "series": "O Dragão e a Onça",
+      "date": "2026-12-03",
+      "date_precision": "day",
+      "title": "O Dragão e a Onça — Capítulo Nordeste Atlântico: Ceará (ByteDance), Rio Grande do Norte (SPIC/BNB), Paraíba (CETC), Maranhão (CCCC) e o eixo Camaçari",
+      "summary": "Capítulo que preenche o vazio do litoral nordestino ao norte da Bahia. CE: data center da ByteDance no Pecém (>R$ 200 bi anunciados; ZPE + Redata; contestação Anacé; água de reúso descartada) e CGN (ids 2042–2045). RN: SPIC em Touros com R$ 282 mi do BNB e turbinas Goldwind de Camaçari (2035, 2046). PB: Centro de Computação Quântica com a CETC e protocolo de insulina com Tonghua Dongbao (2047–2048). MA: Porto São Luís, 51% CCCC com 70% de crédito do ICBC, sem operação documentada (2049). BA complementar: BYD Camaçari — trabalho escravo → acordo R$ 40 mi → 150 mil carros (2032–2034).",
+      "category": "analise_editorial",
+      "patterns": [
+        "P05",
+        "P09",
+        "P10"
+      ],
+      "evidence_status": "ev-inference",
+      "connections": [
+        "id_2032",
+        "id_2033",
+        "id_2034",
+        "id_2035",
+        "id_2042",
+        "id_2043",
+        "id_2044",
+        "id_2045",
+        "id_2046",
+        "id_2047",
+        "id_2048",
+        "id_2049"
+      ],
+      "status": "analise_editorial",
+      "lacuna_investigativa": "Item 'fábrica de drones na Paraíba' do mapa de investimentos chineses no litoral NÃO confirmado. Valor das renúncias fiscais (ZPE Pecém, BYD Camaçari) não publicado. Situação física do Porto São Luís em 2026 desconhecida.",
+      "analise": "ev-inference: o Nordeste não segue o padrão 'soberania na conta do governador' mineral (GO/MG/PA): aqui o ativo cedido é renúncia fiscal e território (ZPE, água, consulta indígena), e o capital chinês circula dentro de cadeias fechadas chinesas (Goldwind→SPIC→CGN). Dois casos de passivo humano resolvidos por pagamento (BYD R$ 40 mi) ou não resolvidos (Anacé). Nenhum vetor chega ao beneficiário final das isenções."
+    },
+    {
+      "id": 278,
+      "thematic_id": "T-278",
+      "track": "thematic",
+      "series": "O Dragão e a Onça",
+      "date": "2026-12-03",
+      "date_precision": "day",
+      "title": "O Dragão e a Onça — Capítulo Amazônia Legal: State Grid (Belo Monte), bioceânica MT–RO–AC, COFCO no MT e a escalada Taboca",
+      "summary": "Amplia a série para Rondônia, Acre, Mato Grosso e Tocantins via corredores. Energia: State Grid controla os dois linhões de Belo Monte (2014–2019), com BNDES como financiador (2051–2052). Logística: memorando Infra S.A.–China State Railway para ferrovia bioceânica cruzando RO e AC até Chancay (2053–2055), e COFCO verticalizando soja do MT a Santos (2056). Controle: Taboca/China Nonferrous sob Ibama + MPF + PF + ANM (2029–2030); EFC da Vale sem licença na TI Mãe Maria (2057). Bioeconomia: missão MIDR e açaí/GACC (2031, 2058).",
+      "category": "analise_editorial",
+      "patterns": [
+        "P05",
+        "P06",
+        "P10",
+        "P11"
+      ],
+      "evidence_status": "ev-inference",
+      "connections": [
+        "id_2029",
+        "id_2030",
+        "id_2031",
+        "id_2051",
+        "id_2052",
+        "id_2053",
+        "id_2054",
+        "id_2055",
+        "id_2056",
+        "id_2057",
+        "id_2058"
+      ],
+      "status": "analise_editorial",
+      "lacuna_investigativa": "Roraima, Rondônia, Acre e Tocantins não têm investimento chinês direto relevante identificado nesta rodada — entram apenas como traçado de corredor. Resultado do leilão Fiol–Fico e executor chinês do trecho peruano não confirmados.",
+      "analise": "ev-inference: na Amazônia o capital chinês não compra terra nem mina em escala (exceção: Taboca) — compra o fio, o trilho e o porto. O controle sobre a floresta é exercido pelos gargalos de escoamento (energia, ferrovia, esmagamento), e o risco ambiental desses corredores é assumido pela União nos editais (licença prévia, custos). Simetria: o linhão foi liberado por governo de um campo (2019) e a bioceânica estudada por governo do campo oposto (2025) — a relação estrutural atravessa os dois."
+    },
+    {
+      "id": 279,
+      "thematic_id": "T-279",
+      "track": "thematic",
+      "series": "O Dragão e a Onça",
+      "date": "2026-12-03",
+      "date_precision": "day",
+      "title": "O Dragão e a Onça — Fechamento de arcos (dez/2026): a lei que chegou 24 horas depois, os royalties de Maricá e a CCCC em três capítulos",
+      "summary": "Síntese de atualização. (1) PL 2.780: Senado aprova em 02/09 (2025), Serra Verde fecha em 03/09 (2026) com capitalização de US$ 750 mi do Departamento de Guerra dos EUA (2027), lei sancionada em 16/09 sem vetos (2028) — fecha ids 1712, 1715, 1745. (2) RJ: Maricá aplica royalties do petróleo em fábrica com a estatal Sinomach e o MST (2038–2039). (3) SP/BA/PA: a CCCC aparece como concessionária (ponte), parceira da Vale (ferrovia) e acionista da vencedora (túnel, 2040–2041). (4) SC: polo chinês de imagem médica (2050). (5) Patches: id_1760 (valor Vast), id_1757 (escopo açaí), id_1758 (GACC).",
+      "category": "analise_editorial",
+      "patterns": [
+        "P04",
+        "P05",
+        "P10",
+        "P11"
+      ],
+      "evidence_status": "ev-inference",
+      "connections": [
+        "id_2025",
+        "id_2026",
+        "id_2027",
+        "id_2028",
+        "id_2038",
+        "id_2039",
+        "id_2040",
+        "id_2041",
+        "id_2050",
+        "id_1712",
+        "id_1715",
+        "id_1745",
+        "id_1760"
+      ],
+      "status": "analise_editorial",
+      "ponto_de_inflexao": "02/09 aprovação → 03/09 venda → 16/09 sanção: a política de soberania mineral entra em vigor depois da transferência do único ativo que a motivou.",
+      "analise": "ev-inference: os dois vetores externos (EUA via Serra Verde; China via CCCC/State Grid/ByteDance) não competem pelo mesmo ativo — repartem o território por setor. O Estado brasileiro legisla em reação, depois da transação, e enquadra a perda como disputa interna ('traidores'), função P04 que desloca a atenção do desenho institucional (CIMCE com 15×2 cadeiras do Executivo) para a retórica."
+    }
+  ]
+}

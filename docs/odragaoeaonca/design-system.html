@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistema visual · Laca & Mata — O Dragão e a Onça</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+SC:wght@900&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink-0:#070a08;--ink-1:#0b0f0c;--ink-2:#121a15;--ink-3:#1b2620;--line:#24332b;
+  --cinnabar:#e0402a;--lacquer:#9e1f16;--gold:#d9a441;--gold-soft:#f0d79a;
+  --jade:#3fae86;--jungle:#123d2d;--onca:#c8893a;--ipe:#f2c230;
+  --paper:#efe6d0;--text:#e9e3d3;--muted:#9aa89f;--dim:#6b7a71;
+  --ev-confirmed:#3fae86;--ev-contested:#d9a441;--ev-alleged:#c8893a;--ev-inference:#8fa3c9;
+  --f-display:"Bebas Neue",Impact,sans-serif;--f-serif:"Crimson Pro",Georgia,serif;--f-ui:"Syne",system-ui,sans-serif;--f-mono:"IBM Plex Mono",ui-monospace,monospace;--f-han:"Noto Serif SC",serif;
+  --r:2px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ink-1);color:var(--text);font-family:var(--f-serif);font-size:18px;line-height:1.55;padding:60px 5vw 100px}
+.wrap{max-width:1180px;margin:0 auto}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+h1{font-family:var(--f-display);font-weight:400;font-size:clamp(60px,9vw,120px);line-height:.9;color:var(--paper);margin:10px 0 16px}
+h2{font-family:var(--f-display);font-weight:400;font-size:46px;color:var(--paper);margin:70px 0 22px;border-top:1px solid var(--line);padding-top:26px}
+p.lead{max-width:720px;color:var(--muted);font-size:20px}
+a{color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.sw{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--ink-2)}
+.sw .c{height:92px}
+.sw div:last-child{padding:10px 12px;font-family:var(--f-mono);font-size:12px}
+.sw b{display:block;font-family:var(--f-ui);font-size:13px;color:var(--paper);margin-bottom:2px}
+.sw span{color:var(--muted)}
+.group{font-family:var(--f-ui);font-weight:700;color:var(--muted);font-size:14px;margin:26px 0 10px}
+.type{display:grid;gap:18px}
+.type div{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:baseline;border-bottom:1px dashed var(--line);padding-bottom:14px}
+.type code{font-family:var(--f-mono);font-size:12px;color:var(--muted)}
+.tex{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.tex div{height:160px;border-radius:var(--r);display:flex;align-items:flex-end;padding:12px;font-family:var(--f-mono);font-size:12px;color:var(--paper)}
+.rosettes{background-color:var(--jungle);background-image:radial-gradient(circle at 50% 50%,transparent 7px,rgba(7,10,8,.85) 8px,rgba(7,10,8,.85) 11px,transparent 12px),radial-gradient(circle at 50% 50%,rgba(200,137,58,.55) 0 5px,transparent 6px),radial-gradient(circle at 50% 50%,transparent 6px,rgba(7,10,8,.8) 7px,rgba(7,10,8,.8) 9px,transparent 10px);background-size:58px 54px,58px 54px,41px 39px;background-position:0 0,0 0,23px 27px}
+.scales{background-color:var(--lacquer);background-image:radial-gradient(circle at 50% 0,transparent 13px,rgba(217,164,65,.55) 14px,rgba(217,164,65,.55) 15px,transparent 16px);background-size:30px 16px}
+.split{background:linear-gradient(110deg,var(--lacquer) 0 48%,var(--jungle) 48%)}
+.seal{display:inline-grid;place-items:center;width:64px;height:64px;font-size:38px;background:var(--cinnabar);color:var(--paper);font-family:var(--f-han);font-weight:900;border-radius:var(--r);box-shadow:inset 0 0 0 2px var(--paper),inset 0 0 0 4px var(--cinnabar);transform:rotate(-3deg)}
+.seal.jade{background:var(--jade);box-shadow:inset 0 0 0 2px var(--paper),inset 0 0 0 4px var(--jade)}
+.row{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.row figure{text-align:center;font-family:var(--f-mono);font-size:12px;color:var(--muted)}
+.row figure figcaption{margin-top:8px}
+.btn{font-family:var(--f-ui);font-weight:700;font-size:14px;text-decoration:none;padding:14px 22px;border-radius:var(--r);border:1px solid var(--gold);display:inline-block}
+.btn.primary{background:var(--cinnabar);border-color:var(--cinnabar);color:var(--paper)}
+.btn.ghost{color:var(--gold)}
+.chip{font-family:var(--f-ui);font-size:13px;font-weight:600;padding:9px 16px;border-radius:40px;border:1px solid var(--line);color:var(--muted)}
+.chip.on{background:var(--gold);color:var(--ink-0);border-color:var(--gold)}
+.pat{font-family:var(--f-mono);font-size:11px;padding:2px 7px;border:1px solid var(--line);border-radius:var(--r);color:var(--gold)}
+.ev span{font-family:var(--f-mono);font-size:12px;padding:6px 10px;border-radius:var(--r);border:1px solid}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.rules div{background:var(--ink-2);border:1px solid var(--line);border-left:3px solid var(--gold);padding:18px;font-size:17px}
+.rules b{font-family:var(--f-ui);color:var(--paper);display:block;margin-bottom:4px}
+pre{background:var(--ink-0);border:1px solid var(--line);padding:18px;font-family:var(--f-mono);font-size:12.5px;overflow:auto;color:var(--gold-soft);border-radius:var(--r)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="eyebrow">O Dragão e a Onça · sistema visual v1 · dez/2026 · CC0</p>
+<h1>Laca &amp; Mata</h1>
+<p class="lead">Sino-tropical: a laca chinesa (vermelhão, ouro-folha, tinta) encontra a mata brasileira (selva, jade, rosetas de onça, ipê). A base escura herda o corpus lawfare-timeline (#080c10), puxada para o verde-tinta. O vermelho fala pelo Dragão; o verde, pela Onça. <a href="index.html">← voltar à página inicial</a></p>
+
+<h2>Cores</h2>
+<div class="group">Tinta · fundos</div>
+<div class="grid" id="g-ink"></div>
+<div class="group">Dragão · China</div>
+<div class="grid" id="g-dragon"></div>
+<div class="group">Onça · Brasil</div>
+<div class="grid" id="g-onca"></div>
+<div class="group">Papel · texto</div>
+<div class="grid" id="g-paper"></div>
+<div class="group">Evidência · taxonomia do corpus (nunca colapsar)</div>
+<div class="grid" id="g-ev"></div>
+
+<h2>Tipografia</h2>
+<div class="type">
+  <div><code>--f-display · Bebas Neue</code><span style="font-family:var(--f-display);font-size:64px;line-height:1;color:var(--paper)">SOBERANIA NA CONTA</span></div>
+  <div><code>--f-serif · Crimson Pro</code><span style="font-family:var(--f-serif);font-size:28px;font-style:italic;color:var(--paper)">O porto, a mina e a ferrovia são entregues no palácio estadual.</span></div>
+  <div><code>--f-ui · Syne</code><span style="font-family:var(--f-ui);font-size:22px;font-weight:800;color:var(--paper)">Capítulo · Dossiê · Timeline</span></div>
+  <div><code>--f-mono · IBM Plex Mono</code><span style="font-family:var(--f-mono);font-size:15px;color:var(--gold)">T-284 · id_2117 · ev-confirmed · 2026-09-03</span></div>
+  <div><code>--f-han · Noto Serif SC</code><span style="font-family:var(--f-han);font-size:54px;font-weight:900;color:var(--gold)">龍 豹 論 圖 卷 紋 文 法</span></div>
+</div>
+
+<h2>Texturas</h2>
+<div class="tex">
+  <div class="scales">.scales — escamas de dragão (laca + ouro)</div>
+  <div class="rosettes">.rosettes — rosetas de onça (mata + pelagem)</div>
+  <div class="split">diagonal 110° — corte Dragão/Onça do hero</div>
+</div>
+
+<h2>Selos 印</h2>
+<p class="lead" style="margin-bottom:18px">Cada seção abre com um selo de carimbo. Vermelho para seções analíticas, jade para territoriais e de leitura.</p>
+<div class="row">
+  <figure><span class="seal">龍</span><figcaption>marca · dragão</figcaption></figure>
+  <figure><span class="seal jade">豹</span><figcaption>marca · onça</figcaption></figure>
+  <figure><span class="seal">論</span><figcaption>tese</figcaption></figure>
+  <figure><span class="seal jade">圖</span><figcaption>mapa</figcaption></figure>
+  <figure><span class="seal">卷</span><figcaption>capítulos</figcaption></figure>
+  <figure><span class="seal">紋</span><figcaption>padrões</figcaption></figure>
+  <figure><span class="seal jade">文</span><figcaption>artigos</figcaption></figure>
+  <figure><span class="seal">法</span><figcaption>método</figcaption></figure>
+</div>
+
+<h2>Componentes</h2>
+<div class="row">
+  <a class="btn primary" href="#">Explorar capítulos ↓</a>
+  <a class="btn ghost" href="#">Ver mapa por UF</a>
+  <span class="chip on">Todos</span><span class="chip">Estados</span>
+  <span class="pat">P05</span><span class="pat">P10</span><span class="pat">P11</span>
+</div>
+<div class="row ev" style="margin-top:18px">
+  <span style="color:var(--ev-confirmed);border-color:var(--ev-confirmed)">ev-confirmed</span>
+  <span style="color:var(--ev-contested);border-color:var(--ev-contested)">ev-contested</span>
+  <span style="color:var(--ev-alleged);border-color:var(--ev-alleged)">ev-alleged</span>
+  <span style="color:var(--ev-inference);border-color:var(--ev-inference)">ev-inference</span>
+</div>
+
+<h2>Regras de uso</h2>
+<div class="rules">
+  <div><b>Vermelho é ação, não alarme</b>Vermelhão marca CTA, capítulo publicado e o lado Dragão. Nunca usar para classificar evidência.</div>
+  <div><b>Ouro é dado</b>Ouro marca IDs, padrões, datas e rótulos. Texto corrido nunca em ouro.</div>
+  <div><b>Jade é novo / território</b>Capítulos recentes, mapa e casos que contrariam a tese.</div>
+  <div><b>Hanzi é ornamento</b>Caracteres chineses sempre com aria-hidden; o significado vem do texto em português.</div>
+  <div><b>Diagonal 110°</b>Todo encontro Dragão/Onça usa o mesmo ângulo — hero, capas, OG image.</div>
+  <div><b>Movimento com freio</b>Um reveal escalonado no carregamento; respeitar prefers-reduced-motion.</div>
+</div>
+
+<h2>Tokens</h2>
+<pre id="tokens"></pre>
+</div>
+<script>
+const T={
+ "g-ink":[["--ink-0","fundo profundo"],["--ink-1","fundo base"],["--ink-2","superfície"],["--ink-3","superfície elevada"],["--line","borda"]],
+ "g-dragon":[["--cinnabar","朱 vermelhão · primário"],["--lacquer","laca profunda"],["--gold","金 ouro-folha"],["--gold-soft","ouro claro"]],
+ "g-onca":[["--jade","玉 jade · mata"],["--jungle","mata fechada"],["--onca","pelagem"],["--ipe","ipê-amarelo"]],
+ "g-paper":[["--paper","papel de arroz"],["--text","texto"],["--muted","secundário"],["--dim","terciário"]],
+ "g-ev":[["--ev-confirmed","documento primário"],["--ev-contested","contestado"],["--ev-alleged","parte interessada"],["--ev-inference","inferência"]]
+};
+const cs=getComputedStyle(document.documentElement);let out=":root{\n";
+for(const [id,list] of Object.entries(T)){
+  document.getElementById(id).innerHTML=list.map(([v,n])=>{const hex=cs.getPropertyValue(v).trim();out+=`  ${v}: ${hex}; /* ${n} */\n`;
+   return `<div class="sw"><div class="c" style="background:var(${v})"></div><div><b>${n}</b><span>${v} · ${hex}</span></div></div>`}).join("");
+}
+document.getElementById("tokens").textContent=out+"}";
+</script>
+</body>
+</html>
