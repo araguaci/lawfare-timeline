@@ -20,6 +20,8 @@ status: documentado
 
 Cooperativa dos Produtores Extrativistas do Estado do Amapá (Amazonbai) firmou acordo com a segunda maior rede de distribuição de alimentos da China, durante a Sial China 2026 (Xangai, 18–20/mai), para fornecimento de 15 mil toneladas de açaí ao longo de cinco anos, com escoamento integral da safra até 2031. Missão apoiada pelo Ministério da Integração e do Desenvolvimento Regional (MIDR — Rotas de Integração Nacional, R$207 mil investidos em 8 cooperativas) e pelo Governo do Amapá (Selo Amapá, gestão do governador Clécio Luís). Vendedor é a própria cooperativa extrativista; não há intermediário estatal ou corporativo identificado entre produtor e comprador.
 
+**Correção (dez/2026):** O contrato cobre apenas a produção da Amazonbai (~3 mil t/ano, 15 mil t em 5 anos), não toda a safra do Amapá, como chegou a ser divulgado.
+
 ### Resultado
 
 Contrato anunciado; cooperativa passa a ter comprador garantido para toda a safra pelos próximos 5 anos. Preço por tonelada não divulgado em nenhuma fonte apurada.
@@ -39,7 +41,7 @@ Contrato anunciado; cooperativa passa a ter comprador garantido para toda a safr
 
 ## ❓ Lacunas Investigativas
 
-Preço por tonelada e cláusulas de reajuste do contrato não divulgados. Não há apuração jornalística independente dos termos financeiros — todas as fontes derivam de comunicado oficial (MIDR/Agência Gov) ou replicam esse comunicado.
+Preço por tonelada não divulgado; habilitação GACC da cooperativa ainda pendente (ver id_2122). Não há apuração jornalística independente dos termos financeiros — todas as fontes derivam de comunicado oficial (MIDR/Agência Gov) ou replicam esse comunicado.
 
 ## 🔍 Análise
 
@@ -56,6 +58,7 @@ Caso de controle metodológico para a série O Dragão e a Onça. Ao contrário 
 - [Cooperativa que produz açaí no Amapá fecha contrato de cinco anos com gigante chinesa](https://agenciagov.ebc.com.br/noticias/202605/acai-do-amapa-conquista-mercado-chines) *Agência Gov* · 2026-05-22
 - [Gigante chinesa compra toda a safra de açaí do Amapá](https://diariodopara.com.br/noticias/brasil/gigante-chinesa-compra-toda-a-safra-de-acai-do-amapa/) *Diário do Pará* · 2026-05-24
 - [Com o Selo Amapá, Governo do Estado transforma produtos regionais em marcas competitivas no mercado global](https://www.diariodoamapa.com.br/cadernos/cidades/com-o-selo-amapa-governo-do-estado-transforma-produtos-regionais-em-marcas-competitivas-no-mercado-global/) *Diário do Amapá* · 2026-05-25
+- [Açaí amazônico conquista mercado chinês com contrato de venda até 2031](https://dol.com.br/noticias/brasil/959050/acai-amazonico-conquista-mercado-chines-com-contrato-de-venda-ate-2031?d=1) *DOL* · 2026-05
 
 ## 🔗 Artigos Relacionados
 

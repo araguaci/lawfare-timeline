@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/public/icons/icon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#080c10">
+<title>O Dragão e a Onça — Amazônia Legal | lawfare-timeline</title>
+<meta name="description" content="Amplia a série para Rondônia, Acre, Mato Grosso e Tocantins via corredores. Energia: State Grid controla os dois linhões de Belo Monte, com BNDES como financiador. Logística: memorando Infra S.A.–China State Railway… Série O Dragão e a Onça — CC0.">
+<link rel="canonical" href="https://odragaoeaonca.vercel.app/dragao-onca-amazonia-legal.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://odragaoeaonca.vercel.app/dragao-onca-amazonia-legal.html">
+<meta property="og:title" content="O Dragão e a Onça — Amazônia Legal">
+<meta property="og:description" content="State Grid em Belo Monte, bioceânica, COFCO MT, Taboca — IDs 2120–2122 · 2142–2149, T-283.">
+<meta property="og:image" content="https://odragaoeaonca.vercel.app/public/dragao-onca-amazonia-legal.webp">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="O Dragão e a Onça — Amazônia Legal">
+<meta name="twitter:description" content="State Grid em Belo Monte, bioceânica, COFCO MT, Taboca.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Crimson+Pro:wght@400;500;600&family=Bebas+Neue&display=swap');
+
+:root{
+  --bg:#080c10; --bg2:#0d1319; --bg3:#131b22;
+  --border:rgba(255,255,255,0.08);
+  --text:#e8ecf0; --text2:#8a96a3;
+  --red:#c53d4f; --red2:#e0596b;
+  --gold:#d4af5a; --gold2:#e8c982;
+  --teal:#3d9b8f;
+  --font:'Syne',sans-serif; --mono:'IBM Plex Mono',monospace; --serif:'Crimson Pro',serif; --display:'Bebas Neue',sans-serif;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+body{background:var(--bg); color:var(--text); font-family:var(--serif); line-height:1.65; min-height:100vh;}
+a{color:var(--gold2)}
+
+.navbar{position:sticky; top:0; z-index:100; background:rgba(8,12,16,0.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--border); padding:14px 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;}
+.nav-brand{font-family:var(--display); font-size:20px; letter-spacing:1px; color:var(--gold);}
+.nav-links{display:flex; gap:6px; flex-wrap:wrap;}
+.nav-links a{font-family:var(--mono); font-size:11px; color:var(--text2); text-decoration:none; padding:6px 12px; border-radius:6px; border:1px solid transparent; transition:.2s;}
+.nav-links a.active, .nav-links a:hover{color:var(--gold2); border-color:var(--border); background:var(--bg2);}
+
+.wrap{max-width:920px; margin:0 auto; padding:40px 24px 100px;}
+
+.control-badge{display:inline-flex; align-items:center; gap:6px; background:rgba(197,61,79,0.12); border:1px solid rgba(197,61,79,0.35); color:var(--red2); font-family:var(--mono); font-size:11px; font-weight:600; letter-spacing:1px; text-transform:uppercase; padding:5px 12px; border-radius:5px; margin-bottom:18px;}
+
+h1{font-family:var(--display); font-size:42px; letter-spacing:0.5px; color:var(--text); margin-bottom:10px; line-height:1.1;}
+.subtitle{font-family:var(--font); font-size:15px; color:var(--gold2); font-weight:600; margin-bottom:28px;}
+
+.lede{font-size:19px; color:var(--text); margin-bottom:32px; padding:18px 20px; background:var(--bg2); border-left:3px solid var(--red); border-radius:0 8px 8px 0;}
+
+h2{font-family:var(--font); font-size:22px; color:var(--gold); margin:44px 0 16px; padding-top:10px; border-top:1px solid var(--border);}
+h3{font-family:var(--font); font-size:16px; color:var(--text); margin:24px 0 10px; font-weight:700;}
+p{margin-bottom:14px; font-size:16px;}
+.meta-row{display:flex; gap:16px; flex-wrap:wrap; font-family:var(--mono); font-size:11px; color:var(--text2); margin-bottom:30px;}
+.meta-row span{background:var(--bg2); border:1px solid var(--border); padding:4px 10px; border-radius:5px;}
+
+.tag{display:inline-block; font-family:var(--mono); font-size:11px; font-weight:600; padding:3px 9px; border-radius:4px; margin:2px 4px 2px 0;}
+.tag-confirmed{background:rgba(212,175,90,0.12); color:var(--gold2); border:1px solid rgba(212,175,90,0.3);}
+.tag-inference{background:rgba(197,61,79,0.12); color:var(--red2); border:1px solid rgba(197,61,79,0.3);}
+.tag-teal{background:rgba(61,155,143,0.12); color:var(--teal); border:1px solid rgba(61,155,143,0.3);}
+
+.stat-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:14px; margin:20px 0 30px;}
+.stat-card{background:var(--bg2); border:1px solid var(--border); border-radius:10px; padding:16px 18px;}
+.stat-card .num{font-family:var(--display); font-size:32px; color:var(--gold2); line-height:1;}
+.stat-card .label{font-family:var(--mono); font-size:11px; color:var(--text2); margin-top:6px;}
+
+.timeline-item{display:flex; gap:14px; padding:14px 0; border-bottom:1px solid var(--border);}
+.timeline-date{font-family:var(--mono); font-size:12px; color:var(--gold2); min-width:90px; padding-top:2px; flex-shrink:0;}
+.timeline-content{font-size:15px;}
+.timeline-content .src{font-family:var(--mono); font-size:11px; color:var(--text2); margin-top:4px; display:block;}
+
+.callout{background:var(--bg2); border:1px solid var(--border); border-radius:10px; padding:20px 22px; margin:20px 0;}
+.callout.warn{border-left:3px solid var(--gold);}
+.callout.verdict{border-left:3px solid var(--teal); background:rgba(61,155,143,0.06);}
+.callout.sovereign{border-left:3px solid var(--red);}
+
+.compare-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:20px 0;}
+@media(max-width:700px){.compare-grid{grid-template-columns:1fr;}}
+.compare-card{background:var(--bg2); border:1px solid var(--border); border-radius:10px; padding:18px 20px; border-top:3px solid var(--red);}
+.compare-card.gov{border-top-color:var(--gold);}
+.compare-card h4{font-family:var(--font); font-size:14px; margin-bottom:12px; letter-spacing:0.5px; color:var(--red2);}
+.compare-card.gov h4{color:var(--gold2);}
+.compare-card ul{padding-left:18px; font-size:14px; color:var(--text2);}
+.compare-card li{margin-bottom:8px;}
+
+.refs{font-size:13px; color:var(--text2); margin-top:10px;}
+.refs li{margin-bottom:8px; list-style:none; padding-left:0;}
+.refs a{word-break:break-all;}
+
+footer{margin-top:60px; padding-top:24px; border-top:1px solid var(--border); font-family:var(--mono); font-size:11px; color:var(--text2); text-align:center;}
+
+#gotop{position:fixed; bottom:24px; right:24px; background:var(--bg2); border:1px solid var(--border); color:var(--gold2); font-family:var(--mono); font-size:11px; padding:10px 14px; border-radius:8px; cursor:pointer; opacity:0; pointer-events:none; transition:.25s; z-index:99;}
+#gotop.show{opacity:1; pointer-events:auto;}
+.footdev{font-size:11px;color:var(--text2);margin-top:10px;font-family:var(--mono)}
+.footdev a{color:var(--jaguar2,var(--gold,var(--gr2,#e8b23d)));text-decoration:none}
+.footdev a:hover{color:#fff;text-decoration:underline}
+#ads-counter{font-family:var(--mono);font-size:11px;color:var(--text2);margin-top:8px;text-align:center}
+.series-nav{margin:0 auto;max-width:1200px;padding:28px 20px 0;border-top:2px solid var(--border)}
+.series-nav-title{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--text2);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.series-nav-title::before{content:'';flex:1;height:1px;background:var(--border)}
+.series-nav-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:14px}
+@media(max-width:720px){.series-nav-grid{grid-template-columns:1fr}}
+.series-card{display:block;background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:14px 16px;text-decoration:none;color:inherit;transition:border-color .2s,transform .15s;position:relative;overflow:hidden}
+.series-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--dragon,var(--red,#d4342c)),var(--jaguar,var(--gold,#e8b23d)))}
+.series-card:hover{border-color:rgba(232,178,61,.45);transform:translateY(-1px)}
+.series-card.is-current{border-color:var(--jaguar,var(--gold,#e8b23d));box-shadow:0 0 0 1px rgba(232,178,61,.35) inset;pointer-events:none;opacity:.92}
+.series-card-id{font-family:var(--mono);font-size:10px;color:var(--jaguar2,var(--gold2,var(--gold,#e8b23d)));letter-spacing:1px;margin-bottom:4px}
+.series-card-chapter{font-size:14px;font-weight:800;color:#fff;margin-bottom:4px;line-height:1.2}
+.series-card-desc{font-size:12px;color:var(--text2);line-height:1.55}
+.series-hub{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--jaguar2,var(--gold2,var(--gold,#e8b23d)));text-decoration:none;font-family:var(--mono);margin-bottom:8px}
+.series-hub:hover{color:#fff}
+
+.hero{margin:0 0 28px}.hero img{width:100%;height:auto;border-radius:10px;border:1px solid var(--border);display:block}
+.timeline-content b{color:var(--text)}
+.timeline-content .lac{display:block;font-size:13px;color:var(--text2);margin-top:6px;font-style:italic}
+.timeline-content .ficha{font-family:var(--mono);font-size:11px;margin-left:6px}
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-brand">🐉 O Dragão e a Onça</div>
+  <div class="nav-links">
+    <a href="#lede">Sumário</a>
+    <a href="#dados">Números</a>
+    <a href="#energia">Energia</a>
+    <a href="#bioceanica">Logística</a>
+    <a href="#cofco">Mato Grosso</a>
+    <a href="#controle">Controle</a>
+    <a href="#bioeconomia">Bioeconomia</a>
+    <a href="#analise">Análise</a>
+    <a href="#lacunas">Lacunas</a>
+    <a href="#fontes">Fontes</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <span class="control-badge">● Corredores de escoamento · PA · AM · MT · RO · AC · TO</span>
+  <h1>Amazônia Legal: o fio, o trilho e o porto</h1>
+  <div class="subtitle">O Dragão e a Onça — série Brasil–China, capítulo 21 · Amazônia Legal</div>
+
+  <div class="meta-row">
+    <span>IDs main-track: 2120–2122 · 2142–2149</span>
+    <span>Temático: T-283</span>
+    <span>UFs: AC · AM · AP · BR · MT · PA</span>
+    <span>Publicado: 03/12/2026</span>
+    <span class="tag tag-confirmed">ev-confirmed (fatos)</span>
+    <span class="tag tag-inference">ev-inference (síntese)</span>
+  </div>
+
+  <figure class="hero"><img src="public/dragao-onca-amazonia-legal.webp" width="1200" height="675" alt="Capa do capítulo Amazônia Legal: mapa de estados do Brasil com Pará, Amazonas, Mato Grosso, Amapá em destaque"></figure>
+
+  <p id="lede" class="lede">Amplia a série para Rondônia, Acre, Mato Grosso e Tocantins via corredores. Energia: State Grid controla os dois linhões de Belo Monte (2014–2019), com BNDES como financiador (<a href="https://lawfare-timeline.vercel.app/posts/id2142-consorcio-liderado-pela-state-grid-51-com-eletronorte-e-furnas-vence-leilao-do-1/" target="_blank">2142</a>–<a href="https://lawfare-timeline.vercel.app/posts/id2143-state-grid-conclui-o-linhao-xingurio-2539-km-maior-da-america-latina-ligando-bel/" target="_blank">2143</a>). Logística: memorando Infra S.A.–China State Railway para ferrovia bioceânica cruzando RO e AC até Chancay (<a href="https://lawfare-timeline.vercel.app/posts/id2144-infra-sa-e-instituto-da-china-state-railway-assinam-memorando-de-5-anos-para-est/" target="_blank">2144</a>–<a href="https://lawfare-timeline.vercel.app/posts/id2146-delegacao-brasileira-apresenta-carteira-ferroviaria-a-crec-e-cofco-na-china-cone/" target="_blank">2146</a>), e COFCO verticalizando soja do MT a Santos (<a href="https://lawfare-timeline.vercel.app/posts/id2147-cofco-anuncia-mais-de-r-2-bilhoes-para-transformar-unidade-de-rondonopolis-mt-no/" target="_blank">2147</a>). Controle: Taboca/China Nonferrous sob Ibama + MPF + PF + ANM (<a href="https://lawfare-timeline.vercel.app/posts/id2120-ibama-envia-oficio-ao-mpf-am-apontando-indicios-de-ilicito-ambiental-na-area-da/" target="_blank">2120</a>–<a href="https://lawfare-timeline.vercel.app/posts/id2121-mpf-am-recomenda-que-taboca-nao-amplie-atividades-e-requisita-inquerito-a-pf-e-v/" target="_blank">2121</a>); EFC da Vale sem licença na TI Mãe Maria (<a href="https://lawfare-timeline.vercel.app/posts/id2148-mpf-pede-a-justica-paralisacao-de-trecho-duplicado-da-ferrovia-carajas-na-ti-mae/" target="_blank">2148</a>). Bioeconomia: missão MIDR e açaí/GACC (<a href="https://lawfare-timeline.vercel.app/posts/id2122-gacc-insere-no-sistema-chines-o-modelo-de-certificado-sanitario-para-polpas-e-fr/" target="_blank">2122</a>, <a href="https://lawfare-timeline.vercel.app/posts/id2149-missao-do-governo-federal-a-china-busca-investimento-chines-em-bioeconomia-e-ene/" target="_blank">2149</a>).</p>
+
+  <h2 id="dados">Números do capítulo</h2>
+  <div class="stat-grid"><div class="stat-card"><div class="num">2.539 km</div><div class="label">linhão Xingu–Rio da State Grid, de Belo Monte (PA) a Paracambi (RJ) (<a href="https://lawfare-timeline.vercel.app/posts/id2143-state-grid-conclui-o-linhao-xingurio-2539-km-maior-da-america-latina-ligando-bel/" target="_blank">id_2143</a>)</div></div><div class="stat-card"><div class="num">&gt; R$ 2 bi</div><div class="label">COFCO em Rondonópolis (MT), maior complexo de esmagamento de soja do país (<a href="https://lawfare-timeline.vercel.app/posts/id2147-cofco-anuncia-mais-de-r-2-bilhoes-para-transformar-unidade-de-rondonopolis-mt-no/" target="_blank">id_2147</a>)</div></div><div class="stat-card"><div class="num">5 anos</div><div class="label">memorando Infra S.A.–China State Railway para estudar a bioceânica MT–RO–AC (<a href="https://lawfare-timeline.vercel.app/posts/id2144-infra-sa-e-instituto-da-china-state-railway-assinam-memorando-de-5-anos-para-est/" target="_blank">id_2144</a>)</div></div><div class="stat-card"><div class="num">11</div><div class="label">eventos main-track · fev/2014 a set/2026</div></div></div>
+  <p class="refs">Padrões ativados no capítulo: <span class="tag tag-teal">P05</span> <span class="tag tag-teal">P06</span> <span class="tag tag-teal">P09</span> <span class="tag tag-teal">P10</span> <span class="tag tag-teal">P11</span> · 33 fontes citadas.</p>
+
+  <h2 id="energia">Energia — State Grid nos linhões de Belo Monte</h2>
+  <div class="timeline-item">
+    <div class="timeline-date">07/fev/2014</div>
+    <div class="timeline-content"><b>Consórcio liderado pela State Grid (51%) com Eletronorte e Furnas vence leilão do 1º linhão de Belo Monte; BNDES será principal financiador</b> <span class="tag tag-confirmed">ev-confirmed</span><span class="tag tag-teal">P05</span><span class="tag tag-teal">P10</span><br>O consórcio IE Belo Monte — State Grid Corporation of China (51%), Eletronorte (24,5%) e Furnas (24,5%) — vence o leilão da Aneel para a primeira linha de transmissão de Belo Monte, de Xingu (PA) a Estreito (MG), ~2,1 mil km passando por PA, TO, GO e MG, lote orçado em R$ 5,1 bi. O BNDES é indicado como principal fonte de recursos; em seguida aprova R$ 2,56 bi para o sistema. A obra exigiu supressão de vegetação nativa equivalente a mais de 1.700 campos de futebol na Amazônia e no Cerrado.
+      <span class="src">ISA (clipping de imprensa) · BNDES · Dialogue Earth · <a class="ficha" href="https://lawfare-timeline.vercel.app/posts/id2142-consorcio-liderado-pela-state-grid-51-com-eletronorte-e-furnas-vence-leilao-do-1/" target="_blank">ficha id_2142 ↗</a></span>
+    </div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-date">23/ago/2019</div>
+    <div class="timeline-content"><b>State Grid conclui o linhão Xingu–Rio (2.539 km), maior da América Latina, ligando Belo Monte (PA) a Paracambi (RJ)</b> <span class="tag tag-confirmed">ev-confirmed</span><span class="tag tag-teal">P10</span><br>A Xingu Rio Transmissora de Energia (XRTE), subsidiária integral da State Grid, conclui testes do segundo linhão de Belo Monte em ultra-alta tensão (UHVDC), com 2.539 km atravessando 5 estados e 81 cidades até Paracambi (RJ), antecipando a operação em cerca de quatro meses. O empreendimento é enquadrado pela China na Iniciativa Cinturão e Rota. Em outubro de 2019, em visita à China, o presidente Jair Bolsonaro entregou à State Grid o termo de liberação da operação. A State Grid já soma mais de 16 mil km de linhas no Brasil.
+      <span class="src">Money Times / Reuters · NS Energy · IHU / Amazônia Real · Ibama · <a class="ficha" href="https://lawfare-timeline.vercel.app/posts/id2143-state-grid-conclui-o-linhao-xingurio-2539-km-maior-da-america-latina-ligando-bel/" target="_blank">ficha id_2143 ↗</a></span>
+    </div>
+  </div>
+  <h2 id="bioceanica">Logística — ferrovia bioceânica rumo a Chancay</h2>
+  <div class="timeline-item">
+    <div class="timeline-date">07/jul/2025</div>
+    <div class="timeline-content"><b>Infra S.A. e instituto da China State Railway assinam memorando de 5 anos para estudar ferrovia bioceânica MT–RO–AC até Chancay</b> <span class="tag tag-confirmed">ev-confirmed</span><span class="tag tag-teal">P10</span><span class="tag tag-teal">P11</span><br>O Ministério dos Transportes, via Infra S.A., e o China Railway Economic and Planning Research Institute (braço de planejamento da China State Railway Group) firmam memorando de entendimento para estudos de viabilidade de corredor ferroviário bioceânico: a partir de Lucas do Rio Verde (MT), ponta da Fico, o traçado cruzaria a fronteira MT–Bolívia, todo o estado de Rondônia e o sul do Acre até o Peru e o porto de Chancay (construído com capital chinês). Os estudos incluem traçado, viabilidade, riscos ambientais e integração com as BR-364 e BR-317. A ministra Simone Tebet havia afirmado que &#x27;apenas a China&#x27; teria condições técnicas e financeiras para impulsionar o projeto.<span class="lac">Lacuna: Cláusulas de confidencialidade e propriedade dos dados técnicos gerados; se o memorando prevê preferência de financiamento/execução chinesa.</span>
+      <span class="src">Agência Gov · Agência iNFRA · InfoMoney / Agência Brasil · NeoFeed · <a class="ficha" href="https://lawfare-timeline.vercel.app/posts/id2144-infra-sa-e-instituto-da-china-state-railway-assinam-memorando-de-5-anos-para-est/" target="_blank">ficha id_2144 ↗</a></span>
+    </div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-date">mar/2026</div>
+    <div class="timeline-content"><b>Especialistas alertam para risco amazônico da bioceânica; trecho peruano Chancay–Sierra Central é adjudicado a empresa chinesa</b> <span class="tag tag-teal">ev-contested</span><span class="tag tag-teal">P10</span><br>Reportagem da Mongabay registra alertas de especialistas de que a ferrovia bioceânica Brasil–Peru traz risco excessivo à Amazônia, e informa que em janeiro de 2026 foi anunciado o trecho Chancay–Sierra Central, reportadamente adjudicado a empresa chinesa. Em discussões de 2024, a rota apresentada por China e Brasil começava em Assis Brasil (AC), na tríplice fronteira Brasil–Peru–Bolívia. Dialogue Earth aponta corredor de cerca de 4 mil km e preocupações ambientais.<span class="lac">Lacuna: Nome da empresa chinesa adjudicatária do trecho peruano (&#x27;reportedly&#x27; — não confirmado em fonte primária). Terras indígenas e unidades de conservação no traçado RO/AC não mapeadas oficialmente.</span>
+      <span class="src">Mongabay · Dialogue Earth · <a class="ficha" href="https://lawfare-timeline.vercel.app/posts/id2145-especialistas-alertam-para-risco-amazonico-da-bioceanica-trecho-peruano-chancays/" target="_blank">ficha id_2145 ↗</a></span>
+    </div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-date">23/set/2026</div>
+    <div class="timeline-content"><b>Delegação brasileira apresenta carteira ferroviária a CREC e COFCO na China; conexão bioceânica segue em estudo</b> <span class="tag tag-confirmed">ev-confirmed</span><span class="tag tag-teal">P05</span><span class="tag tag-teal">P10</span><br>Delegação do governo federal apresenta projetos ferroviários a investidores chineses, com visita à China Railway Engineering Corporation (CREC) e encontros com a COFCO sobre o papel ferroviário na competitividade das exportações agrícolas. O Corredor Ferroviário Leste–Oeste (Fiol–Fico) é tratado como base da integração bioceânica, que permanece em fase de estudo. Em agosto de 2026, ministro já havia iniciado agenda em Pequim e Xangai buscando investimento chinês em infraestrutura de transportes. O roadshow ferroviário 2026/2027 do governo oferece compartilhamento de risco de licença prévia, custos e financiamento (BNDES + FDIRS).<span class="lac">Lacuna: Leilão Fiol–Fico previsto para o 1º semestre de 2026 — resultado não verificado nesta rodada.</span>
+      <span class="src">MundoMarítimo · Folha de Pernambuco · Ministério dos Transportes · <a class="ficha" href="https://lawfare-timeline.vercel.app/posts/id2146-delegacao-brasileira-apresenta-carteira-ferroviaria-a-crec-e-cofco-na-china-cone/" target="_blank">ficha id_2146 ↗</a></span>
+    </div>
+  </div>
+  <h2 id="cofco">Mato Grosso — COFCO verticaliza a soja</h2>
+  <div class="timeline-item">
+    <div class="timeline-date">14/abr/2026</div>
+    <div class="timeline-content"><b>COFCO anuncia mais de R$ 2 bilhões para transformar unidade de Rondonópolis (MT) no maior complexo de esmagamento de soja do Brasil</b> <span class="tag tag-confirmed">ev-confirmed</span><span class="tag tag-teal">P11</span><br>A estatal chinesa COFCO anuncia investimento superior a R$ 2 bi para ampliar sua fábrica em Rondonópolis (MT), projeto que pode torná-la o maior complexo de esmagamento de soja do país. O anúncio é feito em reunião entre o prefeito Cláudio Ferreira, o CEO da COFCO Brasil, Luiz Noto, e o diretor de operações da empresa em Santos. A COFCO já controla o terminal STS11 em Santos e frota ferroviária própria operada pela Rumo.<span class="lac">Lacuna: Incentivos fiscais de MT (Prodeic) e eventual uso de créditos de ICMS acumulados; data exata do anúncio conflita entre fontes (abr vs. ago/2026) — adotada a data da fonte mais antiga.</span>
+      <span class="src">Fórum Macau · Compre Rural · <a class="ficha" href="https://lawfare-timeline.vercel.app/posts/id2147-cofco-anuncia-mais-de-r-2-bilhoes-para-transformar-unidade-de-rondonopolis-mt-no/" target="_blank">ficha id_2147 ↗</a></span>
+    </div>
+  </div>
+  <h2 id="controle">Controle — Taboca e a Ferrovia Carajás</h2>
+  <div class="timeline-item">
+    <div class="timeline-date">19/mai/2026</div>
+    <div class="timeline-content"><b>Ibama envia ofício ao MPF-AM apontando &#x27;indícios de ilícito ambiental&#x27; na área da Mineração Taboca, vizinha à TI Waimiri Atroari</b> <span class="tag tag-teal">ev-contested</span><span class="tag tag-teal">P06</span><br>Em documento de 19/05/2026 ao MPF-AM, o Ibama afirma que evidências de sensoriamento remoto confirmam que a frente de lavra e a degradação associada avançam em direção ao limite imediato da Terra Indígena Waimiri Atroari, e que manchas de solo exposto e extração mineral extrapolam a área da empresa. Entre abril e maio, indígenas registraram botos, tartarugas e uma arraia mortos no rio Alalaú. O Ibama indicou que vistoria presencial seria necessária para confirmar a origem. A Taboca, controlada pela estatal China Nonferrous, nega relação entre sua operação e a contaminação.<span class="lac">Lacuna: Resultado da vistoria presencial do Ibama e laudo de origem dos animais mortos não localizados até dez/2026.</span>
+      <span class="src">Repórter Brasil / Pulitzer Center · Portal Amazônia · Repórter Brasil · <a class="ficha" href="https://lawfare-timeline.vercel.app/posts/id2120-ibama-envia-oficio-ao-mpf-am-apontando-indicios-de-ilicito-ambiental-na-area-da/" target="_blank">ficha id_2120 ↗</a></span>
+    </div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-date">25/jun/2026</div>
+    <div class="timeline-content"><b>MPF-AM recomenda que Taboca não amplie atividades e requisita inquérito à PF e vistoria ao Ibama, citando nexo causal</b> <span class="tag tag-confirmed">ev-confirmed</span><span class="tag tag-teal">P06</span><br>Recomendação do MPF-AM publicada em 25/06/2026 afirma que as estruturas da Taboca são as únicas na área e que &#x27;não há dúvida que há contaminação&#x27;, recomendando que a empresa não amplie atividades. Em despacho do mesmo procedimento, o MPF requisita à Polícia Federal abertura de inquérito policial (perícias em água e sedimentos) e ao Ibama vistoria presencial imediata, e recomenda que o Ibama assuma o licenciamento. Em reunião do &#x27;Junho Ambiental&#x27;, ficou acordada vistoria da ANM em julho/2026 com participação de lideranças indicadas pela ACWA. A recomendação colide com o plano da empresa de dobrar a produção até 2028 (<a href="https://lawfare-timeline.vercel.app/posts/id1671-taboca-anuncia-investimento-de-us100-milhoes-para-dobrar-producao-ate-2028/" target="_blank">id_1671</a>).<span class="lac">Lacuna: Resultados da vistoria ANM de julho/2026, laudo da PF e resposta da Taboca à recomendação de não ampliação não localizados até dez/2026. Se o Ibama assumiu formalmente o licenciamento (hoje estadual/Ipaam) também não está confirmado.</span>
+      <span class="src">MPF · Repórter Brasil / Pulitzer Center · <a class="ficha" href="https://lawfare-timeline.vercel.app/posts/id2121-mpf-am-recomenda-que-taboca-nao-amplie-atividades-e-requisita-inquerito-a-pf-e-v/" target="_blank">ficha id_2121 ↗</a></span>
+    </div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-date">03/mar/2026</div>
+    <div class="timeline-content"><b>MPF pede à Justiça paralisação de trecho duplicado da Ferrovia Carajás na TI Mãe Maria por operação sem licença</b> <span class="tag tag-confirmed">ev-confirmed</span><span class="tag tag-teal">P06</span><br>O MPF no Pará ajuíza ação pedindo a paralisação do trecho duplicado da Estrada de Ferro Carajás (Vale) que atravessa a Terra Indígena Mãe Maria, por funcionar sem Licença de Operação e sem consulta prévia aos povos indígenas. Segundo a procuradora Gabriela Puggi Aguiar, a Vale pediu ao Ibama a incorporação dos novos trechos à licença existente, mas parecer técnico do próprio Ibama (nov/2025) apontou impedimentos por pendências em condicionantes ambientais. A EFC é o corredor de escoamento do minério de Carajás, cujo principal destino é a China.<span class="lac">Lacuna: Decisão liminar e quantas mortes adicionais na TI Mãe Maria após o levantamento de 39 em 8 anos (<a href="https://lawfare-timeline.vercel.app/posts/id1659-trem-de-minerio-da-vale-ja-matou-39-pessoas-em-8-anos-na-terra-indigena-mae-mari/" target="_blank">id_1659</a>).</span>
+      <span class="src">MPF-PA · <a class="ficha" href="https://lawfare-timeline.vercel.app/posts/id2148-mpf-pede-a-justica-paralisacao-de-trecho-duplicado-da-ferrovia-carajas-na-ti-mae/" target="_blank">ficha id_2148 ↗</a></span>
+    </div>
+  </div>
+  <h2 id="bioeconomia">Bioeconomia — açaí, GACC e missão federal</h2>
+  <div class="timeline-item">
+    <div class="timeline-date">28/jul/2026</div>
+    <div class="timeline-content"><b>GACC insere no sistema chinês o modelo de certificado sanitário para polpas e frutas congeladas brasileiras, incluindo açaí</b> <span class="tag tag-confirmed">ev-confirmed</span><br>O Ministério da Agricultura informa que a Administração-Geral das Alfândegas da China (GACC) incluiu em seu sistema o modelo de certificado sanitário exigido para exportações brasileiras de polpas e frutas congeladas (açaí, manga, goiaba, abacaxi, maracujá), permitindo que empresas iniciem a habilitação. Após aprovação, cada estabelecimento recebe número de registro GACC, requisito para embarque. Cobertura posterior à <a href="https://lawfare-timeline.vercel.app/posts/id1758-venda-de-acai-do-amapa-a-china-pendente-de-certificacao-gacc-contrato-ainda-nao/" target="_blank">id_1758</a> registra que a Amazonbai seguia em processo de obtenção da certificação.<span class="lac">Lacuna: Emissão do número de registro GACC para a Amazonbai não confirmada até dez/2026. Sem ela, o contrato de 22/05 segue como acordo de intenção.</span>
+      <span class="src">Mercado&amp;Consumo · Folha de Pernambuco · O Liberal · MundoCoop · <a class="ficha" href="https://lawfare-timeline.vercel.app/posts/id2122-gacc-insere-no-sistema-chines-o-modelo-de-certificado-sanitario-para-polpas-e-fr/" target="_blank">ficha id_2122 ↗</a></span>
+    </div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-date">15/ago/2025</div>
+    <div class="timeline-content"><b>Missão do governo federal à China busca investimento chinês em bioeconomia e energia para comunidades indígenas da Amazônia</b> <span class="tag tag-confirmed">ev-confirmed</span><span class="tag tag-teal">P09</span><br>Delegação brasileira coordenada pelo Ministério da Integração e do Desenvolvimento Regional reúne-se com empresas e autoridades chinesas para atrair investimentos à Amazônia com foco em bioeconomia: energia renovável para comunidades indígenas, agregação de valor a cadeias extrativistas, agricultura familiar e novas fontes de renda. A mesma estratégia &#x27;Rotas de Integração Nacional&#x27; levou a Amazonbai à Sial China em 2026 (<a href="https://lawfare-timeline.vercel.app/posts/id1757-cooperativa-amazonbai-amapa-fecha-contrato-de-exportacao-de-acai-a-china-15-mil/" target="_blank">id_1757</a>).<span class="lac">Lacuna: Empresas chinesas envolvidas, projetos concretos resultantes e se houve consulta às comunidades indígenas destinatárias antes da missão.</span>
+      <span class="src">Agência Gov · Conexão Tocantins · <a class="ficha" href="https://lawfare-timeline.vercel.app/posts/id2149-missao-do-governo-federal-a-china-busca-investimento-chines-em-bioeconomia-e-ene/" target="_blank">ficha id_2149 ↗</a></span>
+    </div>
+  </div>
+
+  <h2 id="analise">Análise</h2>
+  <div class="callout verdict">
+    <p><span class="tag tag-inference">ev-inference</span> na Amazônia o capital chinês não compra terra nem mina em escala (exceção: Taboca) — compra o fio, o trilho e o porto. O controle sobre a floresta é exercido pelos gargalos de escoamento (energia, ferrovia, esmagamento), e o risco ambiental desses corredores é assumido pela União nos editais (licença prévia, custos). Simetria: o linhão foi liberado por governo de um campo (2019) e a bioceânica estudada por governo do campo oposto (2025) — a relação estrutural atravessa os dois.</p>
+  </div>
+
+  <h2 id="lacunas">Lacunas</h2>
+  <div class="callout warn">
+    <p>Roraima, Rondônia, Acre e Tocantins não têm investimento chinês direto relevante identificado nesta rodada — entram apenas como traçado de corredor. Resultado do leilão Fiol–Fico e executor chinês do trecho peruano não confirmados.</p>
+  </div>
+
+  <h2 id="fontes">Fontes</h2>
+  <ul class="refs">
+    <li>1. Consórcio IE Belo Monte vence leilão da linha (clipping) — <a href="https://documentacao.socioambiental.org/noticias/anexo_noticia/26709_20140211_174758.pdf" target="_blank">ISA (clipping de imprensa)</a> (2014-02) · id_2142</li>
+    <li>2. BNDES aprova R$ 2,56 bilhões para sistema de transmissão da Usina Hidrelétrica Belo Monte — <a href="https://www.bndes.gov.br/wps/portal/site/home/imprensa/noticias/conteudo/bndes-aprova-2-bi-para-belo-monte" target="_blank">BNDES</a> (2014) · id_2142</li>
+    <li>3. Transmissão de energia de Belo Monte retira vegetação nativa no Brasil — <a href="https://dialogue.earth/pt-br/energia/7249-transmissao-de-energia-de-belo-monte-retira-vegetacao-nativa-no-brasil/" target="_blank">Dialogue Earth</a> (2016-09-08) · id_2142</li>
+    <li>4. Chinesa State Grid conclui testes de linhão de transmissão da usina de Belo Monte — <a href="https://www.moneytimes.com.br/chinesa-state-grid-conclui-testes-de-linhao-de-transmissao-da-usina-de-belo-monte/" target="_blank">Money Times / Reuters</a> (2019-08-23) · id_2143</li>
+    <li>5. Belo Monte-Rio de Janeiro UHVDC transmission project — <a href="https://www.nsenergybusiness.com/?p=245226" target="_blank">NS Energy</a> (2019) · id_2143</li>
+    <li>6. A China no Brasil (Lúcio Flávio Pinto) — <a href="https://ihu.unisinos.br/78-noticias/594059-a-china-no-brasil" target="_blank">IHU / Amazônia Real</a> (2019-11-04) · id_2143</li>
+    <li>7. RIMA Sistema de Transmissão Xingu-Rio — <a href="https://licenciamento.ibama.gov.br/LinhadeTransmissao/Sistema%20de%20Transmiss%C3%A3o%20Xingu%20Rio/RIMA/RIMA_xingu-rio_web.pdf" target="_blank">Ibama</a> · id_2143</li>
+    <li>8. Brasil e China firmam parceria estratégica para integração ferroviária continental — <a href="https://agenciagov.ebc.com.br/noticias/202507/brasil-e-china-firmam-parceria-estrategica-para-integracao-ferroviaria-continental" target="_blank">Agência Gov</a> (2025-07-07) · id_2144</li>
+    <li>9. Brasil e China assinam acordo de 5 anos para estudar viabilidade de ferrovia entre Chancay e Mato Grosso — <a href="https://agenciainfra.com/blog/?p=24217" target="_blank">Agência iNFRA</a> (2025-07-08) · id_2144</li>
+    <li>10. Brasil e China fazem parceria para construir ferrovia ligando Atlântico ao Pacífico — <a href="https://www.infomoney.com.br/?p=2937803" target="_blank">InfoMoney / Agência Brasil</a> (2025-07) · id_2144</li>
+    <li>11. Governo brasileiro fecha parceria com estatal chinesa e pode viabilizar polêmica rota ferroviária bioceânica — <a href="https://neofeed.com.br/economia/governo-brasileiro-fecha-parceria-com-estatal-chinesa-e-pode-viabilizar-polemica-rota-ferroviaria-bioceanica/" target="_blank">NeoFeed</a> (2025-07) · id_2144</li>
+    <li>12. Peru-Brazil bioceanic railway brings too much risk to the Amazon, experts warn — <a href="https://news.mongabay.com/2026/03/peru-brazil-bioceanic-railway-brings-too-much-risk-to-the-amazon-experts-warn/" target="_blank">Mongabay</a> (2026-03) · id_2145</li>
+    <li>13. Ferrovia Brasil-Peru promete atalho para China, mas a que custo? — <a href="https://dialogue.earth/pt-br/negocios/ferrovia-brasil-peru-atalho-china/" target="_blank">Dialogue Earth</a> (2026) · id_2145</li>
+    <li>14. Brasil refuerza agenda ferroviaria con China mientras mantiene en estudio conexión bioceánica hacia Chancay — <a href="https://www.mundomaritimo.cl/noticias/brasil-refuerza-agenda-ferroviaria-con-china-mientras-mantiene-en-estudio-conexion-bioceanica-hacia-chancay" target="_blank">MundoMarítimo</a> (2026-09-23) · id_2146</li>
+    <li>15. Brasil busca investimento chinês para projetos de infraestrutura; ministro inicia agenda — <a href="https://www.folhape.com.br/economia/brasil-busca-investimento-chines-para-projetos-de-infraestrutura/508362/" target="_blank">Folha de Pernambuco</a> (2026-08) · id_2146</li>
+    <li>16. Roadshow Ferrovias 2026-2027 — <a href="https://www.gov.br/transportes/pt-br/assuntos/concessoes/conteudo-ferrovias/roadshow_ferrovias_2026_2027_port.pdf/@@display-file/file" target="_blank">Ministério dos Transportes</a> (2026) · id_2146</li>
+    <li>17. Chinese Giant Invests More Than 2 Billion Reais in Rondonópolis to Expand Soybean Production — <a href="https://www.forumchinaplp.org.mo/en/economic_trade/view/9681" target="_blank">Fórum Macau</a> (2026-04-22) · id_2147</li>
+    <li>18. Maior complexo de soja do Brasil será criado pela China com investimento de bilhões — <a href="https://www.comprerural.com/trends/maior-complexo-de-soja-do-brasil-sera-criada-pela-china-com-investimento-de-bilhoes/" target="_blank">Compre Rural</a> (2026) · id_2147</li>
+    <li>19. Ibama vê &#x27;indícios de ilícito ambiental&#x27; de mineradora vizinha a terra indígena no AM — <a href="https://pulitzercenter.org/pt-br/node/37085" target="_blank">Repórter Brasil / Pulitzer Center</a> (2026-05-28) · id_2120</li>
+    <li>20. Ibama constata &#x27;indícios&#x27; de irregularidades de mineradora vizinha de terra indígena no Amazonas — <a href="https://portalamazonia.com/meio-ambiente/irregularidades-mineradora-am/" target="_blank">Portal Amazônia</a> (2026-05) · id_2120</li>
+    <li>21. Brazil&#x27;s environmental agency identifies &#x27;signs of violations&#x27; by mining company near Indigenous territory — <a href="https://reporterbrasil.org.br/?p=130659" target="_blank">Repórter Brasil</a> (2026-05) · id_2120</li>
+    <li>22. MPF requisita que Polícia Federal investigue contaminação de rios na Terra Indígena Waimiri Atroari (AM) — <a href="https://www.mpf.mp.br/o-mpf/unidades/pr-am/noticias/mpf-requisita-que-policia-federal-investigue-contaminacao-de-rios-na-terra-indigena-waimiri-atroari-am" target="_blank">MPF</a> (2026) · id_2121</li>
+    <li>23. MPF recomenda que ANM, Ibama e mineradora apurem contaminação em terra indígena no Amazonas — <a href="https://www.mpf.mp.br/o-mpf/unidades/pr-am/noticias/mpf-recomenda-que-agencia-nacional-de-mineracao-ibama-e-empresa-apurem-contaminacao-em-terra-indigena-no-amazonas" target="_blank">MPF</a> (2026) · id_2121</li>
+    <li>24. PF vai investigar mineradora por contaminação em terra indígena no Amazonas — <a href="https://pulitzercenter.org/pt-br/stories/pf-vai-investigar-mineradora-por-contaminacao-em-terra-indigena-no-amazonas" target="_blank">Repórter Brasil / Pulitzer Center</a> (2026-07) · id_2121</li>
+    <li>25. Junho Ambiental: MPF reúne mineradora e povo Waimiri Atroari — <a href="https://www.mpf.mp.br/o-mpf/unidades/pr-am/noticias/junho-ambiental-mpf-reune-mineradora-e-povo-waimiri-atroari-para-apurar-contaminacao-de-rios-em-terra-indigena-no-am" target="_blank">MPF</a> (2026-06) · id_2121</li>
+    <li>26. MPF pede à Justiça paralisação de trecho duplicado da ferrovia Carajás na TI Mãe Maria (PA) por operação ilegal — <a href="https://www.mpf.mp.br/o-mpf/unidades/pr-pa/noticias/mpf-pede-a-justica-paralisacao-de-trecho-duplicado-da-ferrovia-carajas-na-ti-mae-maria-pa-por-operacao-ilegal" target="_blank">MPF-PA</a> (2026-03-03) · id_2148</li>
+    <li>27. ACP MPF x Vale e Ibama — Ferrovia Carajás TI Mãe Maria (inicial) — <a href="https://www.mpf.mp.br/o-mpf/unidades/pr-pa/noticias/docs/acp-mpf-vale-ibama-ferrovia-carajas-ti-mae-maria-fev-2026.pdf" target="_blank">MPF-PA</a> (2026-02) · id_2148</li>
+    <li>28. Brasil avança para exportar polpas e frutas congeladas para a China — <a href="https://mercadoeconsumo.com.br/28/07/2026/economia/brasil-avanca-para-exportar-polpas-e-frutas-congeladas-para-a-china/amp/" target="_blank">Mercado&amp;Consumo</a> (2026-07-28) · id_2122</li>
+    <li>29. China facilita exportação de polpas e frutas congeladas brasileiras — <a href="https://www.folhape.com.br/economia/china-facilita-exportacao-de-polpas-e-frutas-congeladas-brasileiras/503081/" target="_blank">Folha de Pernambuco</a> (2026-07) · id_2122</li>
+    <li>30. China abre processo para importação de polpas e frutas congeladas do Brasil — <a href="https://www.oliberal.com/economia/china-abre-processo-para-importacao-de-polpas-e-frutas-congeladas-do-brasil-1.1150832" target="_blank">O Liberal</a> (2026-07) · id_2122</li>
+    <li>31. Cooperativa do Amapá fecha contrato para exportar 15 mil toneladas de açaí à China até 2031 — <a href="https://mundocoop.com.br/agronegocio/cooperativa-do-amapa-fecha-contrato-para-exportar-15-mil-toneladas-de-acai-a-china-ate-2031/" target="_blank">MundoCoop</a> (2026) · id_2122</li>
+    <li>32. Acordo com empresas chinesas ampliará investimentos e renda na Amazônia — <a href="https://agenciagov.ebc.com.br/noticias/202508/acordo-com-empresas-chinesas-ampliara-investimentos-e-renda-na-amazonia" target="_blank">Agência Gov</a> (2025-08-15) · id_2149</li>
+    <li>33. Brasil busca parceria com empresas chinesas para levar energia limpa à Amazônia — <a href="https://www.conexaoto.com.br/2025/08/15/acordo-com-empresas-chinesas-ampliara-investimentos-e-renda-na-amazonia" target="_blank">Conexão Tocantins</a> (2025-08-15) · id_2149</li>
+  </ul>
+
+  <section class="series-nav" id="serie">
+  <div class="series-nav-title">Artefatos da Série: O Dragão e a Onça</div>
+  <div class="series-nav-grid">
+    <a class="series-card" href="index.html"><div class="series-card-id">0 · Hub</div><div class="series-card-chapter">Índice da série</div><div class="series-card-desc">Mapa completo + tese · 19 artefatos · 12 UFs</div></a>
+    <a class="series-card" href="/dragao-onca-brasil-federal.html"><div class="series-card-id">1 · T-229 · Crítico</div><div class="series-card-chapter">🇧🇷 BR Brasil (Federal)</div><div class="series-card-desc">Pano de fundo 1993–2026 · Doria–Sinovac</div></a>
+    <a class="series-card" href="/dragao-onca-braco-diplomatico.html"><div class="series-card-id">2 · T-236 · Crítico</div><div class="series-card-chapter">🌐 Braço Diplomático</div><div class="series-card-desc">WAICO + Serra Verde + alinhamento duplo</div></a>
+    <a class="series-card" href="/dragao-onca-sao-paulo.html"><div class="series-card-id">3 · T-238 · Alto</div><div class="series-card-chapter">🇧🇷 SP São Paulo</div><div class="series-card-desc">Variante “mercado” — CRRC/COFCO</div></a>
+    <a class="series-card" href="/dragao-onca-goias.html"><div class="series-card-id">4 · T-228 · Alto</div><div class="series-card-chapter">🇧🇷 GO Goiás</div><div class="series-card-desc">Pivô China→EUA/Japão, terras raras</div></a>
+    <a class="series-card" href="/dragao-onca-minas-gerais.html"><div class="series-card-id">5 · T-232 · Alto</div><div class="series-card-chapter">🇧🇷 MG Minas Gerais</div><div class="series-card-desc">Sigma + China paralela (CRRC/Midea/BYD)</div></a>
+    <a class="series-card" href="/dragao-onca-bahia.html"><div class="series-card-id">6 · T-237 · Alto</div><div class="series-card-chapter">🇧🇷 BA Bahia</div><div class="series-card-desc">Caso de controle — padrão falha</div></a>
+    <a class="series-card" href="/dragao-onca-para.html"><div class="series-card-id">7 · T-230 · Alto</div><div class="series-card-chapter">🇧🇷 PA Pará</div><div class="series-card-desc">Ferrovia + COP30 + 39 mortes</div></a>
+    <a class="series-card" href="/dragao-onca-amazonas.html"><div class="series-card-id">8 · T-231 · Alto</div><div class="series-card-chapter">🇧🇷 AM Amazonas</div><div class="series-card-desc">Taboca/MPF/PF — mais grave</div></a>
+    <a class="series-card" href="/dragao-onca-parana.html"><div class="series-card-id">9 · T-239 · Médio</div><div class="series-card-chapter">🇧🇷 PR Paraná</div><div class="series-card-desc">Coordenação estado–união (TCP)</div></a>
+    <a class="series-card" href="/dragao-onca-rio-grande-do-sul.html"><div class="series-card-id">10 · T-240 · Médio</div><div class="series-card-chapter">🇧🇷 RS Rio Grande do Sul</div><div class="series-card-desc">CEEE-T + cortejo GWM sem captura</div></a>
+    <a class="series-card" href="/dragao-onca-rs-es-ranking-nacional.html"><div class="series-card-id">11 · T-240–242 · Médio</div><div class="series-card-chapter">🇧🇷 RS · ES · Ranking CEBC</div><div class="series-card-desc">Par de controle + ranking nacional</div></a>
+    <a class="series-card" href="/dragao-onca-sintese.html"><div class="series-card-id">12 · T-233 · Consolidação</div><div class="series-card-chapter">📊 Síntese v1</div><div class="series-card-desc">KPIs · 12 UFs · soberania do governador</div></a>
+    <a class="series-card" href="/dragao-onca-pl2780.html"><div class="series-card-id">13 · T-235 · Legislativo</div><div class="series-card-chapter">📜 PL 2.780/2024</div><div class="series-card-desc">FGAM R$ 2 bi · minerais críticos</div></a>
+    <a class="series-card" href="/dragao-onca-braco-juridico.html"><div class="series-card-id">14 · T-234 · Transversal</div><div class="series-card-chapter">⚖️ Braço Jurídico</div><div class="series-card-desc">STF, marco temporal, ADI 7919</div></a>
+    <a class="series-card" href="/dragao-onca-sintese-final-cross-state.html"><div class="series-card-id">15 · T-243 · Fechamento</div><div class="series-card-chapter">🎯 Síntese final · 12 UFs</div><div class="series-card-desc">Onde a tese confirma, enfraquece ou falha</div></a>
+    <a class="series-card" href="/dragao-onca-amapa.html"><div class="series-card-id">16 · T-244 · Controle</div><div class="series-card-chapter">🇧🇷 AP Amapá</div><div class="series-card-desc">Amazonbai + Chevron/CNPC federal</div></a>
+    <a class="series-card" href="/dragao-onca-rj.html"><div class="series-card-id">17 · T-245 · Alto</div><div class="series-card-chapter">🇧🇷 RJ Rio de Janeiro</div><div class="series-card-desc">Açu/CMPort + Castro/Hikvision</div></a>
+    <a class="series-card" href="/dragao-onca-santa-catarina.html"><div class="series-card-id">18 · T-246 · Distintivo</div><div class="series-card-chapter">🇧🇷 SC Santa Catarina</div><div class="series-card-desc">JMEV: cortejo duplo, captura zero</div></a>
+    <a class="series-card" href="/dragao-onca-suntzu.html"><div class="series-card-id">19 · T-276 · Prospectivo</div><div class="series-card-chapter">⚔️ Sun Tzu — vencer sem lutar</div><div class="series-card-desc">Janela de 33 dias pós-Lava Jato · 4 cenários</div></a>
+    <a class="series-card" href="/dragao-onca-nordeste-atlantico.html"><div class="series-card-id">20 · T-282 · Alto</div><div class="series-card-chapter">🌊 Nordeste Atlântico</div><div class="series-card-desc">ByteDance no Pecém, SPIC/BNB, CETC, CCCC em São Luís</div></a>
+    <a class="series-card is-current" href="/dragao-onca-amazonia-legal.html"><div class="series-card-id">21 · T-283 · Alto</div><div class="series-card-chapter">🌳 Amazônia Legal</div><div class="series-card-desc">State Grid em Belo Monte, bioceânica, COFCO MT, Taboca</div></a>
+    <a class="series-card" href="/dragao-onca-fechamento-de-arcos.html"><div class="series-card-id">22 · T-284 · Crítico</div><div class="series-card-chapter">🔒 Fechamento de arcos</div><div class="series-card-desc">Lei 15.506 × Serra Verde, Maricá, CCCC em três capítulos</div></a>
+  </div>
+  <a class="series-hub" href="index.html">← Índice da série · O Dragão e a Onça</a>
+</section>
+
+<footer>
+    lawfare-timeline · CC0 1.0 Universal — domínio público total · @araguaci<br>
+    Capítulo Amazônia Legal · série O Dragão e a Onça · IDs 2120–2122 · 2142–2149 / T-283
+      <div class="footdev">Desenvolvido por <a href="https://www.artesdosul.com/" target="_blank" rel="noopener">@artesdosul</a></div>
+  <div id="ads-counter"></div>
+</footer>
+
+</div>
+
+<button id="gotop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ TOPO</button>
+
+<script>
+const links = document.querySelectorAll('.nav-links a');
+const sections = Array.from(links).map(l => document.querySelector(l.getAttribute('href')));
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      links.forEach(l=>l.classList.remove('active'));
+      const idx = sections.indexOf(e.target);
+      if(idx>=0) links[idx].classList.add('active');
+    }
+  });
+}, {rootMargin:'-40% 0px -50% 0px'});
+sections.forEach(s=>{ if(s) io.observe(s); });
+
+const gotop = document.getElementById('gotop');
+window.addEventListener('scroll', ()=>{
+  gotop.classList.toggle('show', window.scrollY > 500);
+});
+</script>
+
+<script defer src="https://stats.artesdosul.com/v.js"
+  data-site="Zjt0Xma8E766TTRDfK0L"
+  data-key="pk_a9d707d4d64804ab5736f17d85c8674b"></script>
+<script defer src="https://stats.artesdosul.com/c.js"
+  data-site="Zjt0Xma8E766TTRDfK0L"
+  data-key="pk_a9d707d4d64804ab5736f17d85c8674b"
+  data-target="#ads-counter"></script>
+</body>
+</html>

@@ -22,7 +22,7 @@ Reportagem publicada em 25/05/2026 esclarece que a venda de açaí da Amazonbai 
 
 ### Resultado
 
-Contrato anunciado publicamente antes da conclusão regulatória efetiva. Sem confirmação posterior encontrada de emissão da certificação GACC até a data de fechamento desta entrada.
+Contrato anunciado publicamente antes da conclusão regulatória efetiva. GACC abriu o modelo de certificado sanitário para polpas congeladas em 28/07/2026 (id_2122); habilitação individual da Amazonbai sem confirmação até dez/2026.
 
 ## 👥 Atores Envolvidos
 
@@ -59,6 +59,7 @@ Gargalo de certificação (GACC) é o único ponto estrutural, nas fontes dispon
 Entradas conectadas nesta série:
 
 - [Cooperativa Amazonbai (Amapá) fecha contrato de exportação de açaí à China — 15 mil toneladas até 2031, série O Dragão e a Onça, capítulo de controle](/posts/id1757-cooperativa-amazonbai-amapa-fecha-contrato-de-exportacao-de-acai-a-china-15-mil/)
+- [GACC insere no sistema chinês o modelo de certificado sanitário para polpas e frutas congeladas brasileiras, incluindo açaí](/posts/id2122-gacc-insere-no-sistema-chines-o-modelo-de-certificado-sanitario-para-polpas-e-fr/)
 
 ---
 

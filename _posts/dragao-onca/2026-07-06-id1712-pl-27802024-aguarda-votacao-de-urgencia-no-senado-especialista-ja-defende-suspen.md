@@ -7,12 +7,12 @@ image: /assets/img/dragao-onca-pl2780.webp
 tags: ["ato_legislativo", "2026", "brasil-federal", "sem-padrao", "d02", "g3"]
 categories: dragao-onca
 timeline_id: 1712
-status: em_andamento
+status: confirmado
 ---
 
 # PL 2.780/2024 aguarda votação de urgência no Senado; especialista já defende suspensão de licenciamento de terras raras em Minas Gerais
 
-**Data:** 2026-07-06 | **ID:** 1712 | **Status:** em_andamento
+**Data:** 2026-07-06 | **ID:** 1712 | **Status:** confirmado
 
 ***
 
@@ -22,7 +22,7 @@ Após aprovação na Câmara, o PL 2.780/2024 é autuado no Senado Federal. A se
 
 ### Resultado
 
-PL segue sem votação final no Senado até o fechamento desta rodada (22/jul/2026) — item de acompanhamento prioritário para a série.
+Superado: Senado aprovou em 02/09/2026 (id_2116); Lei 15.506/2026 sancionada sem vetos em 16/09/2026 (id_2119).
 
 ## 👥 Atores Envolvidos
 
@@ -61,6 +61,8 @@ Conexão direta com o capítulo Minas Gerais: a mesma semana em que o PL naciona
 Entradas conectadas nesta série:
 
 - [Entrada 1707](/posts/id1707-camara-aprova-o-pl-27802024-na-forma-do-substitutivo-fgam-de-r2bi-incentivos-de/)
+- [Senado aprova PL 2.780/2024 (Política Nacional de Minerais Críticos) em votação simbólica, sem passar por comissões](/posts/id2116-senado-aprova-pl-27802024-politica-nacional-de-minerais-criticos-em-votacao-simb/)
+- [Lula sanciona sem vetos a Lei 15.506/2026 (PNMCE), instala o CIMCE e diz que 'traidores da pátria' prometeram minerais aos EUA](/posts/id2119-lula-sanciona-sem-vetos-a-lei-155062026-pnmce-instala-o-cimce-e-diz-que-traidore/)
 
 ---
 

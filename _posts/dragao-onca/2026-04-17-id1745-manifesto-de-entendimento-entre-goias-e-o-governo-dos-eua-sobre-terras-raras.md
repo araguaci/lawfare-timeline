@@ -40,7 +40,7 @@ Precede em três dias o anúncio da venda do principal ativo mineral do estado a
 
 ## ❓ Lacunas Investigativas
 
-Texto integral do 'Manifesto de Entendimento' não localizado — apenas declarações de Caiado em entrevistas/redes sociais. Identidade exata da SPV do governo dos EUA no contrato de fornecimento de 15 anos com a Serra Verde não identificada nas fontes primárias.
+Parcialmente resolvida: SPV de offtake capitalizada com US$ 750 mi do Departamento de Guerra dos EUA (id_2118). Texto integral do 'Manifesto de Entendimento' segue não localizado.
 
 ## 🔗 Fontes Externas
 
@@ -53,6 +53,8 @@ Entradas conectadas nesta série:
 - [USA Rare Earth anuncia aquisição da Serra Verde (Goiás) por US$ 2,8 bilhões, invertendo destino da produção que ia para a China](/posts/id1715-usa-rare-earth-anuncia-aquisicao-da-serra-verde-goias-por-us-28-bilhoes-inverten/)
 - [Caiado declara que "Goiás não quer ser apenas exportador de matéria-prima"](/posts/id1742-caiado-declara-que-goias-nao-quer-ser-apenas-exportador-de-materia-prima/)
 - [Caiado deixa o governo de Goiás para concorrer à Presidência; Daniel Vilela assume](/posts/id1744-caiado-deixa-o-governo-de-goias-para-concorrer-a-presidencia-daniel-vilela-assum/)
+- [USA Rare Earth conclui aquisição da Serra Verde (Minaçu/GO) um dia após o Senado aprovar o PL 2.780](/posts/id2117-usa-rare-earth-conclui-aquisicao-da-serra-verde-minacugo-um-dia-apos-o-senado-ap/)
+- [Governo dos EUA conclui capitalização de US$ 750 milhões na SPV que comprará 100% da Fase 1 da Serra Verde](/posts/id2118-governo-dos-eua-conclui-capitalizacao-de-us-750-milhoes-na-spv-que-comprara-100/)
 
 ---
 
