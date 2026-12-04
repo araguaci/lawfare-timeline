@@ -459,7 +459,7 @@ footer .seals .seal{width:44px;height:44px;font-size:26px}
 
 <script>
 /* ═══ DADOS — editar aqui para atualizar a página ═══ */
-const SITE = { updated:"03/dez/2026", ids:"1639–1770 · 2025–2031 · 2116–2149", tRange:"T-228 → T-284" };
+const SITE = { updated:"03/dez/2026", ids:"1639–1770 · 2025–2031 · 2116–2165", tRange:"T-228 → T-285" };
 
 // k: uf | trans | sint ; status: pub | new
 const CAPS = [
@@ -484,15 +484,16 @@ const CAPS = [
  {t:276,slug:"suntzu",tl:null,x:"suntzu",title:"Sun Tzu",k:"trans",uf:["BR"],p:["P04","P11"],d:"A série lida como manual de estratégia: terreno, tempo e quem escolhe o campo."},
  {t:282,slug:"nordeste-atlantico",tl:"nordeste-atlantico",x:"nordeste-atlantico",title:"Nordeste Atlântico",k:"new",uf:["CE","RN","PB","MA","BA"],p:["P05","P09","P10"],d:"ByteDance no Pecém, SPIC com crédito do BNB, CETC quântica na Paraíba, CCCC em São Luís, BYD Camaçari."},
  {t:283,slug:"amazonia-legal",tl:"amazonia-legal",x:"amazonia-legal",title:"Amazônia Legal",k:"new",uf:["PA","AM","MT","RO","AC","TO"],p:["P05","P06","P10","P11"],d:"State Grid em Belo Monte, ferrovia bioceânica MT–RO–AC, COFCO no MT e a escalada Taboca."},
- {t:284,slug:"fechamento-de-arcos",tl:"fechamento-de-arcos",x:"fechamento-de-arcos",title:"Fechamento de arcos",k:"new",uf:["BR","GO","RJ","SP"],p:["P04","P05","P10","P11"],d:"A lei que chegou 24h depois da venda, royalties em Maricá e a CCCC em três capítulos."}
+ {t:284,slug:"fechamento-de-arcos",tl:"fechamento-de-arcos",x:"fechamento-de-arcos",title:"Fechamento de arcos",k:"new",uf:["BR","GO","RJ","SP"],p:["P04","P05","P10","P11"],d:"A lei que chegou 24h depois da venda, royalties em Maricá e a CCCC em três capítulos."},
+ {t:285,slug:null,url:"https://lawfare-timeline.vercel.app/posts/t285-dragao-onca-sete-de-fora/",k:"sint",uf:["AL","PI","PE","MS","RR","SE","DF"],p:["P04","P05","P10","P11"],title:"Os Sete de Fora",d:"Fecha as 27 UFs: mina, porto, vento e corredor — e onde o padrão não se confirma."}
 ];
 
 const UF = { // [col,row,nome,status]
- RR:[2,0,"Roraima"],AP:[3,0,"Amapá","cov"],
+ RR:[2,0,"Roraima","new"],AP:[3,0,"Amapá","cov"],
  AM:[1,1,"Amazonas","cov"],PA:[2,1,"Pará","cov"],MA:[3,1,"Maranhão","new"],CE:[4,1,"Ceará","new"],RN:[5,1,"Rio Grande do Norte","new"],
- AC:[0,2,"Acre","cor"],RO:[1,2,"Rondônia","cor"],TO:[2,2,"Tocantins","cor"],PI:[3,2,"Piauí"],PB:[4,2,"Paraíba","new"],PE:[5,2,"Pernambuco"],
- MT:[1,3,"Mato Grosso","new"],GO:[2,3,"Goiás","cov"],BA:[3,3,"Bahia","cov"],SE:[4,3,"Sergipe"],AL:[5,3,"Alagoas"],
- MS:[1,4,"Mato Grosso do Sul"],DF:[2,4,"Distrito Federal"],MG:[3,4,"Minas Gerais","cov"],ES:[4,4,"Espírito Santo","cov"],
+ AC:[0,2,"Acre","cor"],RO:[1,2,"Rondônia","cor"],TO:[2,2,"Tocantins","cor"],PI:[3,2,"Piauí","new"],PB:[4,2,"Paraíba","new"],PE:[5,2,"Pernambuco","new"],
+ MT:[1,3,"Mato Grosso","new"],GO:[2,3,"Goiás","cov"],BA:[3,3,"Bahia","cov"],SE:[4,3,"Sergipe","new"],AL:[5,3,"Alagoas","new"],
+ MS:[1,4,"Mato Grosso do Sul","new"],DF:[2,4,"Distrito Federal","cov"],MG:[3,4,"Minas Gerais","cov"],ES:[4,4,"Espírito Santo","cov"],
  SP:[2,5,"São Paulo","cov"],RJ:[3,5,"Rio de Janeiro","cov"],
  PR:[2,6,"Paraná","cov"],SC:[2,7,"Santa Catarina","cov"],RS:[2,8,"Rio Grande do Sul","cov"]
 };
@@ -517,7 +518,7 @@ const UF_NOTE = {
  PR:"China Merchants controla 90% do TCP (Paranaguá) desde 2018; acordos estadual e federal com dois dias de diferença.",
  SC:"Cortejo sem captura (JMEV, ferrovias exploratórias) e um polo chinês de imagem médica: United Imaging em Joinville (R$ 535 mi) e Neusoft em Porto Belo (R$ 250 mi, anunciada em 01/06/2026; id 2150).",
  RS:"Cortejo sem captura: CEEE-T com a State Grid, RS Day em Pequim e a GWM escolhendo outro estado.",
- RR:"Sem investimento chinês relevante identificado.",PI:"Sem capítulo.",PE:"Sem capítulo.",SE:"Sem capítulo.",AL:"Sem capítulo.",MS:"Sem capítulo.",DF:"Sede das decisões federais — ver capítulo Brasil Federal."
+ RR:"Estanho de garimpo na TI Yanomami chega à cadeia de defesa dos EUA (White Solder). O comprador aqui não é a China.",PI:"CGN: memorando de R$ 3 bi (2025) e P&D em solar concentrada. Hidrogênio verde do estado é europeu e japonês.",PE:"Leapmotor em Goiana via Stellantis; CTG em P&D de H2V; CATL em visita; Suape como retaguarda da BYD. 'Complexo de R$ 8 bi' sem signatário: não confirmado.",SE:"Maior obra do estado é da Petrobras (SEAP, US$ 7,8 bi) — mas o casco da P-87 é feito em estaleiro chinês.",AL:"Estatal Baiyin compra a mina de cobre Serrote (US$ 420 mi), maior exportadora do estado. Duas missões de governador, nenhum resultado nomeado.",MS:"Rota Bioceânica como vitrine; chinesa Broad Wire faz o arame dos fardos da celulose que vai para a China.",DF:"Sede das decisões federais — ver capítulos Brasil Federal e Braço Diplomático."
 };
 
 const PATS = [
@@ -545,13 +546,13 @@ document.querySelectorAll(".ids").forEach(e=>e.textContent=SITE.ids);
 
 const ufsCovered=Object.values(UF).filter(u=>u[3]==="cov"||u[3]==="new").length;
 $("#stats").innerHTML=[
- [CAPS.length,"capítulos"],[ufsCovered,"UFs cobertas"],[CAPS.filter(c=>c.slug).length,"dossiês HTML"],[ARTS.length,"X Articles"],["T-284","temático mais recente"]
+ [CAPS.length,"capítulos"],[ufsCovered,"UFs cobertas"],[CAPS.filter(c=>c.slug).length,"dossiês HTML"],[ARTS.length,"X Articles"],["T-285","temático mais recente"]
 ].map(([b,s])=>`<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
 
 function card(c,i){
  const pub=!!c.slug;
  const links= pub ? `<a href="dragao-onca-${c.slug}.html">Dossiê</a>${c.tl?`<a href="timeline/timeline-${c.tl}.html">Timeline</a>`:""}${c.x?`<a href="artigos/viewer.html?file=${c.x}-xarticle.md">X Article</a>`:""}`
-                  : `<span class="wip">◐ dossiê em produção · batch 2116–2149</span>`;
+                  : (c.url?`<a href="${c.url}">Capítulo ↗</a><span class="wip">◐ dossiê HTML em produção</span>`:`<span class="wip">◐ em produção</span>`);
  return `<article class="card k-${c.k}" data-k="${c.k}" data-s="${esc((c.title+" "+c.d+" "+c.uf.join(" ")+" "+c.p.join(" ")).toLowerCase())}">
   <div class="top"><span>T-${c.t} · ${c.uf.join(" · ")}</span>${c.k==="new"?'<span class="badge-new">NOVO</span>':""}</div>
   <h3>${esc(c.title)}</h3><p>${esc(c.d)}</p>
@@ -592,7 +593,7 @@ function showUF(k){
  const label={cov:"capítulo publicado",new:"novo · dez/2026",cor:"corredor"}[st]||"sem capítulo";
  $("#ufpanel").innerHTML=`<h3>${esc(name)}</h3><p class="meta">${k} · ${label}</p>
   ${UF_NOTE[k]?`<p>${esc(UF_NOTE[k])}</p>`:""}
-  <ul>${caps.map(c=>`<li><a href="${c.slug?`dragao-onca-${c.slug}.html`:"#capitulos"}">${esc(c.title)}<span>T-${c.t}${c.slug?"":" · em produção"}</span></a></li>`).join("")}</ul>`;
+  <ul>${caps.map(c=>`<li><a href="${c.slug?`dragao-onca-${c.slug}.html`:(c.url||"#capitulos")}">${esc(c.title)}<span>T-${c.t}${c.slug?"":" · capítulo no corpus"}</span></a></li>`).join("")}</ul>`;
 }
 $("#ufpanel").innerHTML=`<h3>Brasil</h3><p class="meta">${ufsCovered} UFs · ${SITE.ids}</p><p>A série acompanha o capital chinês estado por estado, do porto ao palácio. Os estados em vermelho têm dossiê publicado; em jade, capítulos novos de dezembro de 2026; tracejados, corredores logísticos que atravessam a Amazônia.</p>`;
 
