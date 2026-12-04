@@ -98,13 +98,14 @@ def main() -> int:
         y = dict(a)
         y["track"] = "main"
         dragao["assuntos"].append(y)
-        if dg.get(a["id"]):
-            text = post.read_text(encoding="utf-8")
-            m = re.search(r"^tags: \[(.*)\]\r?$", text, re.M)
-            cur = json.loads("[" + m.group(1) + "]")
-            new = cur + [t.lower() for t in dg[a["id"]] if t.lower() not in cur]
-            text = text[: m.start()] + "tags: [" + ", ".join(json.dumps(t, ensure_ascii=False) for t in new) + "]" + text[m.end(1) + 1:]
-            post.write_text(text, encoding="utf-8")
+        # Post front matter: series posts use lowercase tags (p05, d02, g3). The renderer copies
+        # `patterns` as given (P05), so every tag is lowercased here, then D/G are appended.
+        text = post.read_text(encoding="utf-8")
+        m = re.search(r"^tags: \[(.*)\]\r?$", text, re.M)
+        cur = list(dict.fromkeys(str(t).lower() for t in json.loads("[" + m.group(1) + "]")))
+        new = cur + [t.lower() for t in dg.get(a["id"], []) if t.lower() not in cur]
+        text = text[: m.start()] + "tags: [" + ", ".join(json.dumps(t, ensure_ascii=False) for t in new) + "]" + text[m.end(1) + 1:]
+        post.write_text(text, encoding="utf-8")
 
     # back-links: the entries a new id connects to also get it in their connections
     for raw in entries:

@@ -11,20 +11,20 @@
     "tracks": {
       "main": {
         "description": "Track principal — eventos institucionais, decisões judiciais, episódios políticos",
-        "id_range": "1–2150 (confirmed)",
+        "id_range": "1–2165 (confirmed)",
         "id_format": "integer",
-        "last_confirmed": 2150,
-        "last_jekyll_published": 2150,
+        "last_confirmed": 2165,
+        "last_jekyll_published": 2165,
         "last_session_produced": 1762,
-        "notes": "lawfare.json confirmado até 2150. Próximo ID livre: 2151."
+        "notes": "lawfare.json confirmado até 2165. Próximo ID livre: 2166."
       },
       "thematic": {
         "description": "Sub-corpus temático — análise estrutural de operações e padrões",
-        "id_range": "100–284",
+        "id_range": "100–285",
         "id_format": "integer",
-        "last_confirmed": 284,
-        "last_session_produced": 284,
-        "notes": "T-284 confirmado (T-276 = Sun Tzu). Próximo thematic livre: T-285."
+        "last_confirmed": 285,
+        "last_session_produced": 285,
+        "notes": "T-285 confirmado. Próximo thematic livre: T-286."
       }
     }
   },
@@ -685,15 +685,23 @@
           ],
           "status": "confirmed",
           "notes": "2026-12-03: Entrada própria para a Neusoft Medical (Porto Belo/SC), antes citada só dentro de id_2141. Fatos conferidos em 2026-12-03 nas fontes abaixo."
+        },
+        {
+          "range": [
+            2151,
+            2165
+          ],
+          "status": "confirmed",
+          "notes": "2026-12-03: lawfare-batch-dragao-onca-sete-de-fora-2151-2165.json"
         }
       ],
-      "last_id": 2150,
-      "last_jekyll_published": 2150,
-      "last_produced": 2150,
-      "next_available": 2151,
+      "last_id": 2165,
+      "last_jekyll_published": 2165,
+      "last_produced": 2165,
+      "next_available": 2166,
       "merge_queue": [],
-      "last_confirmed": 2150,
-      "last_session_produced": 2150
+      "last_confirmed": 2165,
+      "last_session_produced": 2165
     },
     "thematic": {
       "description": "Sub-corpus temático — análise estrutural e padrões sistêmicos",
@@ -2070,13 +2078,20 @@
           "topic": "T-284 Dragão e a Onça — Fechamento de arcos dez/2026 (PL 2.780 → Lei 15.506 × Serra Verde)",
           "artifact": "2026-12-03-t284-dragao-onca-fechamento-de-arcos.md",
           "notes": "_posts/dragao-onca · main 2116-2149 · ex-T-279 provisório (T-276 = Sun Tzu)"
+        },
+        {
+          "id": 285,
+          "status": "confirmed",
+          "topic": "T-285 Dragão e a Onça — Os Sete de Fora (RR, PI, PE, MS, DF, SE, AL): fecha as 27 UFs",
+          "artifact": "2026-12-03-t285-dragao-onca-sete-de-fora.md",
+          "notes": "_posts/dragao-onca · main 2151-2165"
         }
       ],
-      "last_id": 284,
-      "next_available": 285,
+      "last_id": 285,
+      "next_available": 286,
       "pending": [],
       "pending_notes": {},
-      "last_confirmed": 284,
+      "last_confirmed": 285,
       "mislabeled_on_disk": [
         {
           "id": 1512,
@@ -3473,9 +3488,31 @@
         "odragaoeaonca/index.html",
         "odragaoeaonca/design-system.html"
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "session": "Dragão e a Onça — Os Sete de Fora (claude.ai → repo)",
+      "produced": [
+        "Main track 2151-2165",
+        "Thematic T-285"
+      ],
+      "summary": {
+        "lawfare_max_id": 2165,
+        "next_main_id": 2166,
+        "thematic_last": 285,
+        "next_thematic": 286
+      },
+      "status": "completed",
+      "files": [
+        "_data/todo/lawfare-batch-dragao-onca-sete-de-fora-2151-2165.json",
+        "_data/todo/lawfare-thematic-T285-dragao-onca-sete-de-fora.json",
+        "_data/classificacao-padroes/dragao-onca-sete-de-fora-2151-2165-2026-12-03.json",
+        "_data/dragao_onca_thematic_order.yml",
+        "odragaoeaonca/index.html"
+      ]
     }
   ],
-  "last_main_id": 2150,
-  "next_available": 2151,
+  "last_main_id": 2165,
+  "next_available": 2166,
   "updated": "2026-12-03"
 }

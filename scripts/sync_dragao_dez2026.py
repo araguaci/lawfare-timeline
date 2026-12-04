@@ -67,7 +67,8 @@ UF_TAG = {
     "RN": "rio-grande-do-norte", "PB": "paraiba", "MA": "maranhao",
     "SC": "santa-catarina", "PA": "para", "AC": "acre", "MT": "mato-grosso",
     "MG": "minas-gerais", "PR": "parana", "RS": "rio-grande-do-sul",
-    "ES": "espirito-santo",
+    "ES": "espirito-santo", "AL": "alagoas", "PI": "piaui", "PE": "pernambuco",
+    "MS": "mato-grosso-do-sul", "RR": "roraima", "SE": "sergipe", "DF": "distrito-federal",
 }
 
 
