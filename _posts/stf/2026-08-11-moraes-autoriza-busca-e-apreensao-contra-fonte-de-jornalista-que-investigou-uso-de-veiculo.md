@@ -4,7 +4,7 @@ description: "O ministro Alexandre de Moraes autorizou busca e apreensão contra
 date: 2026-08-11T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03", "p04", "d01", "d08", "g2"]
+tags: ["stf", "p03", "p04", "p02", "d01", "d08", "g2"]
 categories: stf
 permalink: /posts/2026-08-11-moraes-autoriza-busca-e-apreensao-contra-fonte-de-jornalista-que-investigou-uso-de-veiculo/
 id_corpus: "1849"
@@ -75,3 +75,11 @@ Não há, até a data de verificação, decisão colegiada do STF revisando a me
 1. [Decisão de Moraes é ameaça ao sigilo da fonte, afirma ANJ](https://www.correiobraziliense.com.br/politica/2026/08/7478318-decisao-de-moraes-e-ameaca-ao-sigilo-da-fonte-afirma-anj.html)
 2. [Moraes autoriza operação de busca e apreensão contra fonte de jornalista no Maranhão](https://www.gazetadopovo.com.br/vida-e-cidadania/moraes-autoriza-operacao-de-busca-e-apreensao-contra-fonte-de-jornalista-no-maranhao/)
 3. [Representantes da imprensa criticam Moraes por quebrar sigilo de fonte de jornalista em reportagem sobre Dino](https://j3news.com/2026/08/12/representantes-da-imprensa-criticam-moraes-por-quebrar-sigilo-de-fonte-de-jornalista-em-reportagem-sobre-dino/)
+
+## Fontes incorporadas da ficha 1856
+
+- [https://www.cartacapital.com.br/justica/por-que-moraes-determinou-busca-e-apreensao-em-casa-de-fonte-de-jornalista/](https://www.cartacapital.com.br/justica/por-que-moraes-determinou-busca-e-apreensao-em-casa-de-fonte-de-jornalista/)
+- [https://www.cnnbrasil.com.br/politica/entenda-a-decisao-de-moraes-sobre-busca-contra-fonte-de-jornalista-no-ma/](https://www.cnnbrasil.com.br/politica/entenda-a-decisao-de-moraes-sobre-busca-contra-fonte-de-jornalista-no-ma/)
+- [https://www.cnnbrasil.com.br/politica/especialistas-avaliam-decisao-de-moraes-sobre-fonte-de-jornalista/](https://www.cnnbrasil.com.br/politica/especialistas-avaliam-decisao-de-moraes-sobre-fonte-de-jornalista/)
+- [https://revistaoeste.com/imprensa/violaram-o-sigilo-da-minha-fonte-diz-jornalista-depois-de-operacao-de-moraes/](https://revistaoeste.com/imprensa/violaram-o-sigilo-da-minha-fonte-diz-jornalista-depois-de-operacao-de-moraes/)
+

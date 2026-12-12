@@ -4,7 +4,7 @@ description: "O senador Flávio Bolsonaro (PL-RJ), pré-candidato à Presidênci
 date: 2026-06-11T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "p03", "d08", "g4"]
+tags: ["stf", "p03", "p04", "d08", "g4"]
 categories: stf
 permalink: /posts/2026-06-11-flavio-bolsonaro-protocola-noticia-crime-contra-lula-no-stf-por-incitacao-ao-crime-e-ameac/
 id_corpus: "1637"
@@ -66,3 +66,10 @@ Esta entrada é metodologicamente relevante por testar a simetria do mecanismo: 
 1. [Flávio aciona STF contra Lula por fala sobre enforcamento](https://www.poder360.com.br/poder-justica/flavio-aciona-stf-contra-lula-por-fala-sobre-enforcamento/)
 2. [Flávio Bolsonaro aciona STF e acusa Lula de incitação ao crime por criticar 'traidores da pátria'](https://www.brasil247.com/brasil/flavio-bolsonaro-aciona-stf-e-acusa-lula-de-incitacao-ao-crime-por-criticar-traidores-da-patria)
 3. [Flávio Bolsonaro envia notícia-crime contra Lula por fala sobre 'traidor da pátria' e 'enforcamento'](https://www.otempo.com.br/eleicoes/2026/presidentes/2026/6/11/flavio-bolsonaro-envia-noticia-crime-contra-lula-por-fala-sobre-traidor-da-patria-e-enforcamento)
+
+## Fontes incorporadas da ficha 1822
+
+- [https://exame.com/brasil/flavio-bolsonaro-protocola-noticia-crime-contra-lula-no-stf/](https://exame.com/brasil/flavio-bolsonaro-protocola-noticia-crime-contra-lula-no-stf/)
+- [https://www.dgabc.com.br/Noticia/4328485/flavio-bolsonaro-protocola-noticia-crime-no-stf-contra-lula-por-ameaca-e-incitacao-ao-crime](https://www.dgabc.com.br/Noticia/4328485/flavio-bolsonaro-protocola-noticia-crime-no-stf-contra-lula-por-ameaca-e-incitacao-ao-crime)
+- [https://www.jornale.com.br/post/fl%C3%A1vio-bolsonaro-protocola-not%C3%ADcia-crime-no-stf-contra-lula-por-amea%C3%A7a-e-incita%C3%A7%C3%A3o-ao-crime](https://www.jornale.com.br/post/fl%C3%A1vio-bolsonaro-protocola-not%C3%ADcia-crime-no-stf-contra-lula-por-amea%C3%A7a-e-incita%C3%A7%C3%A3o-ao-crime)
+

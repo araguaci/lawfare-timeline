@@ -4,6 +4,8 @@ title:  Moraes manda PF colher depoimento de Monark | Rádio BandNews FM.
 categories: stf
 article_id: id145
 tags: ["stf", "alexandre-de-moraes", "mandou", "censura", "monark", "p03", "d08", "d01", "g3"]
+duplicata_de: 829
+original: "_posts/lawfare/2023-06-15-moraes-manda-pf-colher-depoimento-de-monark-radio-bandnews-fm.md"
 ---
 
 # Moraes manda PF colher depoimento de Monark | Rádio BandNews FM.

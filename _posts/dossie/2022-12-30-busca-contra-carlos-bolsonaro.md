@@ -28,6 +28,10 @@ image:
 - **Fontes**:
   - [https://www1.folha.uol.com.br/poder/2024/01/pf-intima-esperanca-es-de-bolsonaro-sobre-abin-paralela-sob-bolsonaro.shtml](https://www1.folha.uol.com.br/poder/2024/01/pf-intima-esperanca-es-de-bolsonaro-sobre-abin-paralela-sob-bolsonaro.shtml)
 
+## Fontes incorporadas da ficha 878
+
+- [https://www.estadao.com.br/politica/o-que-e-investigacao-abin-paralela-indiciou-carlos-bolsonaro-alexandre-ramagem-nprp/?srsltid=AfmBOop1g4kL6T6jG9r1Y9tD4Q7I6z8tZ8wB3j7E7y5F6pXq8f5U5V5](https://www.estadao.com.br/politica/o-que-e-investigacao-abin-paralela-indiciou-carlos-bolsonaro-alexandre-ramagem-nprp/?srsltid=AfmBOop1g4kL6T6jG9r1Y9tD4Q7I6z8tZ8wB3j7E7y5F6pXq8f5U5V5)
+
 ## Análise por IA
 - [🤖 Investigar com IA](https://www.perplexity.ai/search?q=%22Alexandre%20de%20Moraes%22%20Busca%20contra%20Carlos%20Bolsonaro%20Busca%20contra%20Carlos%20Bolsonaro%20por%20investiga%C3%A7%C3%B5es%20relacionadas%20a%20fake%20news%20ou%20abin.%20Devido%20Processo%20Legal%20Proporcionalidade%20Presun%C3%A7%C3%A3o%20de%20Inoc%C3%AAncia%202022%20gravidade%20alta)
 

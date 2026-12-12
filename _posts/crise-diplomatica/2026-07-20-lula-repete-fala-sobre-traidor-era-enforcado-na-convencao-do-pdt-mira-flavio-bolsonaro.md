@@ -10,6 +10,8 @@ permalink: /posts/2026-07-20-lula-repete-fala-sobre-traidor-era-enforcado-na-con
 id_corpus: "1823"
 corpus_unificado: true
 source_data: "lawfare-batch-lula-traidor-pvtac-1749-1752.json"
+duplicata_de: 1638
+original: "_posts/escandalos/2026-07-20-lula-repete-referencia-a-enforcamento-de-traidores-mirando-flavio-bolsonaro-em-convencao-d.md"
 ---
 
 - &nbsp;

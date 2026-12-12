@@ -33,6 +33,11 @@ image:
   - [https://www.opensocietyfoundations.org/grants](https://www.opensocietyfoundations.org/grants)
   - [https://www.fordfoundation.org/work/our-grants/](https://www.fordfoundation.org/work/our-grants/)
 
+## Fontes incorporadas da ficha 587
+
+- [https://www.gazetadopovo.com.br/vida-e-cidadania/stf-contratou-ex-coordenador-de-ong-de-felipe-neto-para-setor-de-combate-a-desinformacao/](https://www.gazetadopovo.com.br/vida-e-cidadania/stf-contratou-ex-coordenador-de-ong-de-felipe-neto-para-setor-de-combate-a-desinformacao/)
+- [https://www.gazetadopovo.com.br/vida-e-cidadania/quem-george-soros-financia-no-brasil/](https://www.gazetadopovo.com.br/vida-e-cidadania/quem-george-soros-financia-no-brasil/)
+
 ## Análise por IA
 - [🤖 Investigar com IA](https://www.perplexity.ai/search?q=%20Recebimento%20de%20financiamento%20da%20Open%20Society%20para%20Instituto%20Vero%20Instituto%20Vero%20recebeu%20US%24250%20mil%20da%20Open%20Society%20para%20projetos%20de%20direitos%20humanos%20e%20anti-desinforma%C3%A7%C3%A3o%2C%20com%20implica%C3%A7%C3%B5es%20pr%C3%A9-elei%C3%A7%C3%B5es%202022.%20Liberdade%20de%20Express%C3%A3o%20Imparcialidade%20Seguran%C3%A7a%20Jur%C3%ADdica%202021%20gravidade%20alta)
 

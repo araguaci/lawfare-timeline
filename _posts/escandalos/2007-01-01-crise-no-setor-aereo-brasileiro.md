@@ -5,6 +5,8 @@ categories: escandalos
 description: Caos em aeroportos.
 tags: ["governo-lula", "2007", "sem-padrao", "d00", "g2"]
 date: 2007-01-01
+duplicata_de: 230
+original: "_posts/escandalos/2006-01-01-crise-no-setor-aereo.md"
 ---
 
 Caos em aeroportos.

@@ -8,6 +8,8 @@ gravidade: alta
 faicon: fas fa-skull-crossbones
 image:
   path: "/assets/solid/skull-crossbones.svg"
+duplicata_de: 815
+original: "_posts/dossie/2023-05-16-busca-contra-general-augusto-heleno-por-minuta-do-golpe.md"
 ---
 
 # Ação em 2024/01/25 com violações, envolvidos, fontes e gravidade alta

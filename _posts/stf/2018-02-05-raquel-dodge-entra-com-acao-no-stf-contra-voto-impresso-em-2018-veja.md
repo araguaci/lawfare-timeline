@@ -4,6 +4,8 @@ title:  Raquel Dodge entra com ação no STF contra voto impresso em 2018 | VEJA
 categories: stf
 article_id: id185
 tags: ["stf", "eleicoes", "raquel-dodge", "voto-impresso", "sem-padrao", "d11", "g0"]
+duplicata_de: 412
+original: "_posts/lawfare/2018-02-05-raquel-dodge-entra-com-acao-no-stf-contra-voto-impresso-em-2018-veja.md"
 ---
 
 # Raquel Dodge entra com ação no STF contra voto impresso em 2018 | VEJA

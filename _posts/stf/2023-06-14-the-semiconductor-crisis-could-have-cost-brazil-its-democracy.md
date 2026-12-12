@@ -4,6 +4,8 @@ title:  The semiconductor crisis could have cost Brazil its democracy. The Brazi
 categories: stf
 article_id: id184
 tags: ["stf", "extrapola", "inconstitucional", "diplomatas", "eleicoes", "sem-padrao", "d02", "g2"]
+duplicata_de: 824
+original: "_posts/lawfare/2023-06-14-the-semiconductor-crisis-could-have-cost-brazil-its-democracy.md"
 ---
 
 # The semiconductor crisis could have cost Brazil its democracy. The Brazilian Report tells the story of how former diplomats from Brazil and the U.S. championed an effort to unclog semiconductor supplies to electronic voting machines — without which the 2022 election would have been in jeopardy

@@ -9,6 +9,8 @@ tags: ["liberdade-de-expressao", "imparcialidade", "seguranca-juridica", "felipe
 image:
   path: "/assets/solid/handshake.svg"
 
+duplicata_de: 586
+original: "_posts/tse/2021-01-01-recebimento-de-financiamento-da-open-society-para-instituto-vero.md"
 ---
 
 # Ação em 2021/01/01 com violações, envolvidos, fontes e gravidade alta

@@ -5,6 +5,8 @@ title:  >
 categories: stf
 article_id: id177
 tags: ["stf", "alexandre-de-moraes", "extrapola", "abuso-de-autoridade", "eleicoes", "bloqueio", "p03", "d00", "g3"]
+duplicata_de: 445
+original: "_posts/lawfare/2019-04-16-ministro-do-stf-manda-bloquear-redes-sociais-de-general-e-outros-investigados-subversao-da-ordem.md"
 ---
 
 # Ministro do STF manda bloquear redes sociais de general e outros investigados: 'Subversão da ordem'. Determinação de Alexandre de Moraes leva em conta 'graves ofensas' ao Supremo.

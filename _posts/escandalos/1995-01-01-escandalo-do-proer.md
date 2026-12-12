@@ -4,7 +4,7 @@ title:  Escândalo do Proer
 categories: escandalos
 description: Programa bancário.
 tags: ["governo-lula", "1990s", "p05", "d05", "g2"]
-date: 1995-01-01
+date: 1995-11-01
 ---
 
 Programa bancário.
@@ -24,6 +24,10 @@ Programa bancário.
 - [https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/](https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/)
 - [https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/](https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/)
 
+
+## Fontes incorporadas da ficha 87
+
+- [https://www.conversaafiada.com.br/brasil/2015/05/19/nunca-se-roubou-tanto-quanto-com-fhc](https://www.conversaafiada.com.br/brasil/2015/05/19/nunca-se-roubou-tanto-quanto-com-fhc)
 
 ## Analise por IA
 - [🤖 Investigar com IA](https://www.perplexity.ai/search?q=Esc%C3%A2ndalo%20do%20Proer%20Programa%20banc%C3%A1rio.%20Governo%20Lula)

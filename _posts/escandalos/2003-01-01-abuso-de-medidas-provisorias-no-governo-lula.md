@@ -5,6 +5,8 @@ categories: escandalos
 description: Excesso de MPs.
 tags: ["governo-lula", "2003-2004", "sem-padrao", "d04", "g2"]
 date: 2003-01-01
+duplicata_de: 149
+original: "_posts/escandalos/2003-01-01-abuso-de-medidas-provisorias-no-governo-lula-entre-2003-e-2004.md"
 ---
 
 Excesso de MPs.

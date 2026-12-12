@@ -7,6 +7,8 @@ tags: ["indecoro", "ameaça", "sem-padrao", "d02", "g2"]
 faicon: fas fa-thumbs-down
 image:
   path: "/assets/solid/university.svg"
+duplicata_de: 1206
+original: "_posts/indecoro/2025-08-01-alexandre-de-moraes-aplicar-sancoes-dos-eua-a.md"
 ---
 
 > Bancos que acatarem sanções dos EUA arriscam punição. ~~Alexandre de Moraes
