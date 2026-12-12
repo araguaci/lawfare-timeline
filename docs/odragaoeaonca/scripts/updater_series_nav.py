@@ -5,7 +5,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # Ordem de importância resolvida (README 0–18)
 ARTIFACTS = [
-    ("index.html", "0 · Hub", "Índice da série", "Mapa completo + tese · 19 artefatos · 12 UFs"),
+    ("index.html", "0 · Hub", "Índice da série", "Mapa completo + tese · 19 artefatos · 27 UFs +1"),
     ("/dragao-onca-brasil-federal.html", "1 · T-229 · Crítico", "🇧🇷 BR Brasil (Federal)", "Pano de fundo 1993–2026 · Doria–Sinovac"),
     ("/dragao-onca-braco-diplomatico.html", "2 · T-236 · Crítico", "🌐 Braço Diplomático", "WAICO + Serra Verde + alinhamento duplo"),
     ("/dragao-onca-sao-paulo.html", "3 · T-238 · Alto", "🇧🇷 SP São Paulo", "Variante “mercado” — CRRC/COFCO"),
@@ -17,10 +17,10 @@ ARTIFACTS = [
     ("/dragao-onca-parana.html", "9 · T-239 · Médio", "🇧🇷 PR Paraná", "Coordenação estado–união (TCP)"),
     ("/dragao-onca-rio-grande-do-sul.html", "10 · T-240 · Médio", "🇧🇷 RS Rio Grande do Sul", "CEEE-T + cortejo GWM sem captura"),
     ("/dragao-onca-rs-es-ranking-nacional.html", "11 · T-240–242 · Médio", "🇧🇷 RS · ES · Ranking CEBC", "Par de controle + ranking nacional"),
-    ("/dragao-onca-sintese.html", "12 · T-233 · Consolidação", "📊 Síntese v1", "KPIs · 12 UFs · soberania do governador"),
+    ("/dragao-onca-sintese.html", "12 · T-233 · Consolidação", "📊 Síntese v1", "KPIs · 27 UFs +1 · soberania do governador"),
     ("/dragao-onca-pl2780.html", "13 · T-235 · Legislativo", "📜 PL 2.780/2024", "FGAM R$ 2 bi · minerais críticos"),
     ("/dragao-onca-braco-juridico.html", "14 · T-234 · Transversal", "⚖️ Braço Jurídico", "STF, marco temporal, ADI 7919"),
-    ("/dragao-onca-sintese-final-cross-state.html", "15 · T-243 · Fechamento", "🎯 Síntese final · 12 UFs", "Onde a tese confirma, enfraquece ou falha"),
+    ("/dragao-onca-sintese-final-cross-state.html", "15 · T-243 · Fechamento", "🎯 Síntese final · 27 UFs +1", "Onde a tese confirma, enfraquece ou falha"),
     ("/dragao-onca-amapa.html", "16 · T-244 · Controle", "🇧🇷 AP Amapá", "Amazonbai + Chevron/CNPC federal"),
     ("/dragao-onca-rj.html", "17 · T-245 · Alto", "🇧🇷 RJ Rio de Janeiro", "Açu/CMPort + Castro/Hikvision"),
     ("/dragao-onca-santa-catarina.html", "18 · T-246 · Distintivo", "🇧🇷 SC Santa Catarina", "JMEV: cortejo duplo, captura zero"),

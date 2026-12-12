@@ -14,7 +14,7 @@ Compositor X Articles: `https://x.com/compose/article`
 
 **Tweet principal**
 ```
-🐉🐆 Série O Dragão e a Onça — 19 artefatos (0–18), 12 UFs, corpus T-228→T-246.
+🐉🐆 Série O Dragão e a Onça — 19 artefatos (0–18), 27 UFs +1, corpus T-228→T-246.
 
 Brasil × China onde importa: governador, Legislativo ou União — conforme o capítulo. Hub interativo ↓ (link no reply)
 ```
@@ -253,7 +253,7 @@ KPIs dos primeiros capítulos territoriais antes da expansão para 9 UFs. Dossi�
 
 **Tweet**
 ```
-🎯 T-243 · Síntese final: 12 UFs + federal — onde a tese confirma, enfraquece e contraria.
+🎯 T-243 · Síntese final: 27 UFs +1 + federal — onde a tese confirma, enfraquece e contraria.
 
 Tipologia + correção Goiás + PL 2780. Controles AP/RJ/SC depois. Fechamento tipológico ↓ reply
 ```

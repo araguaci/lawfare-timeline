@@ -1,11 +1,11 @@
 # METHODOLOGY.md
 ## Lawfare Timeline — Framework Analítico
 
-**Versão:** 2.8  
-**Última atualização:** 2026-12-01  
+**Versão:** 2.9  
+**Última atualização:** 2026-12-12  
 **Repositório:** lawfare-timeline.vercel.app  
-**Próximo ID disponível (main track):** 2114  
-**Próximo ID disponível (temático T):** T-282  
+**Próximo ID disponível (main track):** 2166  
+**Próximo ID disponível (temático T):** T-286  
 **IDs protegidos:** 1449–1511 (PCC/Ndrangheta — merge somente com validação explícita)
 
 ---
@@ -81,6 +81,27 @@ O **índice de integridade** é uma medida composta (escala 0–10) aplicada a e
 - **Vetores ativos:** proporção de mecanismos de controle operacionalmente disponíveis
 
 Um índice de 1,5/10 (STF em 2026) não significa que o STF não funciona. Significa que a proporção de eventos documentados de disfunção, multiplicada pela ausência de reversão e pelo bloqueio dos mecanismos de correção, produz esse resultado quando aplicada a essa fórmula com os dados disponíveis.
+
+### 2.5 Níveis de evidência
+
+> TODO: definição do mantenedor. A seção abaixo transcreve as duas definições encontradas no repositório em 2026-12-12; elas divergem, e a METHODOLOGY ainda não fixou nenhuma. Até a decisão, nenhuma ficha muda de nível com base nesta seção.
+
+As tags `ev-confirmed`, `ev-contested`, `ev-alleged` e `ev-inference` aparecem nas fichas (tags, `evidence_status`, `evidencia`) e nas notas taxonômicas da §7b.
+
+**Definição A — quatro níveis.** Origem: `artigos/lawfare-timeline-projeto-xarticle.md`, seção "Como a evidência é marcada" (commit de 2026-10-18):
+
+- `ev-confirmed` — duas ou mais fontes independentes
+- `ev-contested` — fontes divergem sobre o fato central
+- `ev-alleged` — alegação relevante, ainda sem confirmação cruzada
+- `ev-inference` — leitura estrutural *separada* do fato bruto
+
+**Definição B — três níveis.** Origem: `gilmar-mendes-dossie-consolidado-v1.html`, nota metodológica (commit de 2026-07-22):
+
+- `ev-confirmed` — fontes primárias verificadas
+- `ev-inference` — correlação temporal documentada
+- `ev-alleged` — alegado por fontes secundárias sem refutação pública; o mesmo arquivo trata a hipótese motivacional `ev-alleged` como "excluída do corpus factual"
+
+**Pendências:** escolher ou redigir a definição canônica; decidir se `ev-reported` (uma ficha, id 2068) é um quinto nível ou se vira um dos quatro.
 
 ---
 
@@ -220,7 +241,7 @@ Uso instrumentalizado do sistema jurídico como arma de guerra política ou econ
 
 ---
 
-## 7b. Padrões Sistêmicos — P01 a P13 (referência canônica)
+## 7b. Padrões Sistêmicos — P01 a P14 (referência canônica)
 
 Padrões são documentados com casos, fontes e lacunas. Não são hipóteses — são funções recorrentes verificáveis.
 
@@ -359,12 +380,13 @@ O terceiro eixo é medido, não atribuído: `python tools/count_dimensions.py` c
 | 2.6 | 2026-11-30 | P14 (Espionagem de Estado contra Adversários) promovido de candidato sem código, com três âncoras confirmadas (Bahia 2001–02, Abin paralela, dossiê do MJ/ADPF 722) e o uso informal do TSE como quarta instância de legalidade contestada; corpus 100% classificado; candidato "indenização assimétrica por erro judiciário" listado |
 | 2.7 | 2026-11-30 | Seção 7c: dimensões (D00–D12) e gravidade (G0–G4, rubrica alcance × nível × efeito × correção) como eixos independentes dos padrões; estado da documentação e fila de resgate de fontes medidos por `tools/count_dimensions.py`; primeira rodada nas 989 entradas `sem-padrao` |
 | 2.8 | 2026-12-01 | Subpadrões P06-C (punição pelo processo), P13-B (nomeação de confiança pessoal para órgão de controle) e P13-C (canal de acesso familiar) formalizados; 26 entradas marcadas; main 2113, temático T-281 |
+| 2.9 | 2026-12-12 | Auditoria Candeia, fase 1: próximo ID corrigido para main 2166 e temático T-286 (cabeçalho e §9); título da §7b passa a P01 a P14; §2.5 criada com as duas definições de níveis de evidência encontradas no repositório, pendente de decisão do mantenedor; P03-A, `ev-reported` e P12-B (1594, 1857) levados ao mantenedor |
 
 ---
 
 ## 9. Convenções de nomenclatura
 
-**IDs:** Sequencial a partir de 1. ID atual main track: **2113**. Próximo disponível main track: **2114**. Track temático: **T-281** confirmado; próximo **T-282**. Faixa **1449–1510** com gaps permanentes aceitos (1449–1480, 1506–1510). IDs nunca são reutilizados — entradas corrigidas recebem nota no campo `meta.observacao` com referência ao ID original.
+**IDs:** Sequencial a partir de 1. ID atual main track: **2165**. Próximo disponível main track: **2166**. Track temático: **T-285** confirmado; próximo **T-286**. Faixa **1449–1510** com gaps permanentes aceitos (1449–1480, 1506–1510). IDs nunca são reutilizados — entradas corrigidas recebem nota no campo `meta.observacao` com referência ao ID original.
 
 **Tags:** Kebab-case, minúsculas, sem acentos. Máximo 15 por entrada. Devem incluir: nome(s) do(s) ator(es) principal(is), nome da operação ou caso quando aplicável, categoria do mecanismo operacional, nome da instituição afetada.
 
