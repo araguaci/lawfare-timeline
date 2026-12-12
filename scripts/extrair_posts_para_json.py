@@ -24,7 +24,16 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lawfare_post_parser import extract_fontes, is_block_marker, parse_front_matter  # noqa: E402
 
 
-TEMPLATE_LABELS = {'Data', 'Autoridade', 'Frase', 'Local', 'Gravidade', 'Marcadores', 'Fontes'}
+TEMPLATE_LABELS = {
+    'Data', 'Autoridade', 'Frase', 'Local', 'Gravidade', 'Marcadores', 'Fontes',
+    'Ano', 'Envolvidos', 'Tópicos', 'Consequências', 'Governo', 'Descrição', 'Data de Publicação',
+    'Fonte', 'URL', 'Violações', 'Descrição Completa', 'Alvo', 'Tema', 'Tipo', 'Decisão', 'Juiz',
+    'Beneficiado', 'Departamento', 'Categorias', 'Corpo', 'Estado', 'Ministro', 'Contexto Político',
+    'Resumo', 'Setor', 'Localidade', 'Dados Financeiros', 'Atores', 'Vítimas Principais',
+    'Desdobramentos', 'Status Atual', 'Efeito', 'Contexto', 'Período', 'Valor',
+    'Questão de Soberania', 'Violação de Direitos', 'Críticas Políticas', 'Pressão Política',
+    'Censura Digital', 'Crise Diplomática',
+}
 
 
 def _relpath(filepath: Path, base: Path) -> str:
