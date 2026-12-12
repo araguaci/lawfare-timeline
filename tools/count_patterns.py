@@ -45,6 +45,9 @@ def main():
     args = ap.parse_args()
 
     entries = json.load(open("_data/lawfare.json", encoding="utf-8"))["assuntos"]
+    # entries marked as duplicates (meta.duplicata_de) are kept in the file but not counted
+    n_all = len(entries)
+    entries = [e for e in entries if not (e.get("meta") or {}).get("duplicata_de")]
     total, in_year = collections.Counter(), collections.Counter()
     tagged = tagged_year = year_entries = no_pattern = 0
     by_cat = collections.defaultdict(lambda: [0, 0])
@@ -74,6 +77,7 @@ def main():
     else:
         for r in order:
             print(f"{r:4} {NAMES[r]:30} {total[r]:5} {in_year[r]:5}")
+    print(f"\nduplicates skipped: {n_all - len(entries)} of {n_all}")
     print(f"\nentries: {len(entries)}  classified: {tagged} ({tagged / len(entries):.0%})"
           f"  of which sem-padrao: {no_pattern}")
     print(f"{args.year}: {year_entries}  classified: {tagged_year} ({tagged_year / max(year_entries, 1):.0%})")

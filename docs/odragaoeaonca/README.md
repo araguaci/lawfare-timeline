@@ -195,7 +195,7 @@ Fluxo: **tweet de abertura** (sem URL externa) → **primeiro reply** (dossiê +
 
 **Tweet de abertura:**
 
-> 18 dossiês. 12 UFs. 4 eixos transversais.
+> 18 dossiês. 27 UFs +1. 4 eixos transversais.
 >
 > Pequim assina MoUs. Brasília eleva a relação. Mas quem assina o contrato, enfrenta a comunidade e leva o crédito eleitoral é o governador estadual.
 >

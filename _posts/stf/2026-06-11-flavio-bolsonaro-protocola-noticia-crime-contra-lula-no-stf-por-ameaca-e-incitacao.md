@@ -10,6 +10,8 @@ permalink: /posts/2026-06-11-flavio-bolsonaro-protocola-noticia-crime-contra-lul
 id_corpus: "1822"
 corpus_unificado: true
 source_data: "lawfare-batch-lula-traidor-pvtac-1749-1752.json"
+duplicata_de: 1637
+original: "_posts/stf/2026-06-11-flavio-bolsonaro-protocola-noticia-crime-contra-lula-no-stf-por-incitacao-ao-crime-e-ameac.md"
 ---
 
 - &nbsp;

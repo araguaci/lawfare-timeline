@@ -5,7 +5,7 @@ categories: lawfare
 image: 
   path: "/assets/solid/gavel.svg"
 article_id: id187
-description: 2022-05-05-gazetadopovo-Eleições-CIA
+description: "Reportagem da agência Reuters de 05/05/2022, reproduzida pela Gazeta do Povo, afirmou, com base em fontes anônimas, que o diretor da CIA, William Burns, disse em reunião a portas fechadas no Palácio do Planalto, em julho de 2021, que o presidente Jair Bolsonaro deveria parar de lançar dúvidas sobre o sistema de votação eletrônica brasileiro. Segundo a Reuters, participaram o ministro do Gabinete de Segurança Institucional, general Augusto Heleno, e o então diretor da Abin, Alexandre Ramagem; Burns e Heleno também teriam jantado com o então ministro da Casa Civil, general Luiz Eduardo Ramos. Ainda segundo a agência, o conselheiro de Segurança Nacional dos EUA, Jake Sullivan, reforçou a mensagem um mês depois. A CIA não comentou. O GSI respondeu que a reunião foi anunciada publicamente, que os assuntos tratados em reuniões de inteligência são confidenciais e que o órgão \"não recebe mensagens de nenhum país do mundo, nem as transmite\"."
 tags: ["lawfare", "eleicoes", "cia", "voto-impresso", "sem-padrao", "d02", "g2"]
 ---
 

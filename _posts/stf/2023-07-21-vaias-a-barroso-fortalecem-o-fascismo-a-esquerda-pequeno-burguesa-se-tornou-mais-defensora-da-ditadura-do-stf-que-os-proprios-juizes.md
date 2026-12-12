@@ -4,6 +4,8 @@ title:  Vaias a Barroso fortalecem o fascismo? A esquerda pequeno burguesa se to
 categories: stf
 article_id: id172
 tags: ["stf", "censura", "barroso", "eleicoes", "abuso-de-autoridade", "sem-padrao", "d00", "g0"]
+duplicata_de: 863
+original: "_posts/lawfare/2023-07-21-vaias-a-barroso-fortalecem-o-fascismo-a-esquerda-pequeno-burguesa-se-tornou-mais-defensora-da-ditadura-do-stf-que-os-proprios-juizes.md"
 ---
 
 # Vaias a Barroso fortalecem o fascismo? A esquerda pequeno burguesa se tornou mais defensora da ditadura do STF que os próprios juízes, é uma subserviência total que levará a um desastre para os trabalhadores.

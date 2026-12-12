@@ -74,7 +74,7 @@ Destinação declarada do dinheiro da venda da Camargo (id 2025). Composição, 
 - CEBC — [Relatório de investimentos chineses 2025 (PDF)](https://arq.migalhas.com.br/arquivos/2026/7/6C36AC8D6E0F6B_RelatorioCEBC.pdf) · id 2030
 - Fórum Macau / Agência Brasil China — [início da concessão UHV](https://forumchinaplp.org.mo/en/economic_trade/view/9915) · id 2031
 
-*Capítulo 19 da série O Dragão e a Onça. Transversal às 12 UFs. IDs 2025–2031 · T-276. CC0 1.0 — Domínio Público.*
+*Capítulo 19 da série O Dragão e a Onça. Transversal às 27 UFs +1. IDs 2025–2031 · T-276. CC0 1.0 — Domínio Público.*
 
 *Dossiê completo: [https://odragaoeaonca.vercel.app/dragao-onca-suntzu.html](https://odragaoeaonca.vercel.app/dragao-onca-suntzu.html)*
 

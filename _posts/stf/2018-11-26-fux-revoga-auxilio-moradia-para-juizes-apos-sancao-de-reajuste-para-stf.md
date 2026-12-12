@@ -4,6 +4,8 @@ title:  Fux revoga auxílio-moradia para juízes após sanção de reajuste para
 categories: stf
 article_id: id152
 tags: ["luiz-fux", "p05", "p11", "d06", "g2"]
+duplicata_de: 426
+original: "_posts/lawfare/2018-11-26-fux-revoga-auxilio-moradia-para-juizes-apos-sancao-de-reajuste-para-stf.md"
 ---
 
 # Fux revoga auxílio-moradia para juízes após sanção de reajuste para STF.

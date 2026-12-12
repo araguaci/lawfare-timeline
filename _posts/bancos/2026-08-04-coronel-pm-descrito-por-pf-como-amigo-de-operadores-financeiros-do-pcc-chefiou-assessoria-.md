@@ -7,7 +7,7 @@ image:
 tags: ["bancos", "p10", "d07", "g3"]
 categories: bancos
 permalink: /posts/2026-08-04-coronel-pm-descrito-por-pf-como-amigo-de-operadores-financeiros-do-pcc-chefiou-assessoria-/
-id_corpus: "1970"
+id_corpus: "1827"
 corpus_unificado: true
 source_data: "lawfare-batch-coronel-pcc-visto-embaixadora-1970-1971.json"
 ---

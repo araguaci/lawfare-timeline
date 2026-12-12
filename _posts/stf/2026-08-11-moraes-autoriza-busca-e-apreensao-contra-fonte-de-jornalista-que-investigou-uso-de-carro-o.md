@@ -10,6 +10,8 @@ permalink: /posts/2026-08-11-moraes-autoriza-busca-e-apreensao-contra-fonte-de-j
 id_corpus: "1856"
 corpus_unificado: true
 source_data: "lawfare-batch-lei15487-anpd-discord-1850-1855.json"
+duplicata_de: 1849
+original: "_posts/stf/2026-08-11-moraes-autoriza-busca-e-apreensao-contra-fonte-de-jornalista-que-investigou-uso-de-veiculo.md"
 ---
 
 - &nbsp;

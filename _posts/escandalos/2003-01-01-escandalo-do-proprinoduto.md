@@ -5,6 +5,8 @@ categories: escandalos
 description: Desvios em obras no RJ.
 tags: ["governo-lula", "2003", "p05", "d05", "g2"]
 date: 2003-01-01
+duplicata_de: 146
+original: "_posts/escandalos/2002-01-01-escandalo-do-proprinoduto.md"
 ---
 
 Desvios em obras no RJ.

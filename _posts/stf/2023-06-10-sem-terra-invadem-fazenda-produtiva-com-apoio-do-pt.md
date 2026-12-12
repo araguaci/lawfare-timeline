@@ -2,6 +2,7 @@
 layout: post
 title:  Sem-terra invadem fazenda produtiva com apoio do PT.
 categories: stf
+description: "Segundo o portal Compre Rural (10/06/2023), cerca de 30 pessoas ocuparam em 08/06/2023 uma fazenda de 105 hectares em Santa Cruz do Rio Pardo (SP), no km 306 da Rodovia Castelo Branco, registrada no Incra como média propriedade produtiva; o número de ocupantes aumentou no dia seguinte. O boletim de ocorrência atribui a ação ao Movimento Social da Luta dos Trabalhadores e registra que José Donizete, apresentado como representante da deputada estadual Márcia Lia (PT-SP), acompanhou a ocupação. Nem ele nem a deputada foram localizados pelo portal. O proprietário anunciou pedido de reintegração de posse."
 article_id: id140
 tags: ["stf", "mst", "pt", "sem-padrao", "d00", "g3"]
 ---

@@ -54,6 +54,9 @@ def main():
     args = ap.parse_args()
 
     entries = json.load(open("_data/lawfare.json", encoding="utf-8"))["assuntos"]
+    # entries marked as duplicates (meta.duplicata_de) are kept in the file but not counted
+    n_all = len(entries)
+    entries = [e for e in entries if not (e.get("meta") or {}).get("duplicata_de")]
     url_years = collections.defaultdict(list)
     for e in entries:
         year = str(e.get("data_evento") or e.get("data_iso") or "")[:4]
@@ -96,6 +99,7 @@ def main():
         print("\ndocumentation by grade (propria / fraca / ausente):")
         for g in GRADES:
             print(f"  {g}: {docs[(g, 'propria')]} / {docs[(g, 'fraca')]} / {docs[(g, 'ausente')]}")
+    print(f"\nduplicates skipped: {n_all - len(entries)} of {n_all}")
     print(f"\ngraded entries: {graded}  rescue queue (G1-G2 without own source): {len(queue)}")
 
     if args.fila:

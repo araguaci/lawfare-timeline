@@ -2,6 +2,7 @@
 layout: post
 title:  Polícia Procura 21 Criminosos Soltos Por Marco Aurélio
 categories: impunidade
+date: 2020-10-16
 article_id: 20201014
 description: 2020-10-14-Brasil-PCC-Trafico de Drogas
 tags: ["andre-do-rap", "prisoes-preventivas", "p01", "p03", "d07", "g2"]

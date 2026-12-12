@@ -4,6 +4,8 @@ title:  STF anula condenação da Petrobras em ação trabalhista bilionária.
 categories: stf
 article_id: id139
 tags: ["stf", "condenacao", "petrobras", "sem-padrao", "d00", "g2"]
+duplicata_de: 839
+original: "_posts/lawfare/2023-06-26-stf-anula-condenacao-da-petrobras-em-acao-trabalhista-bilionaria.md"
 ---
 
 # STF anula condenação da Petrobras em ação trabalhista bilionária.

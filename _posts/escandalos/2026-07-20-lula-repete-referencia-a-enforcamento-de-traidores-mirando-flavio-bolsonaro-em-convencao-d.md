@@ -4,7 +4,7 @@ description: "Na convenção nacional do PDT em Brasília, que oficializou apoio
 date: 2026-07-20T12:00:00.000Z
 image:
   path: "/assets/solid/skull.svg"
-tags: ["escandalos", "sem-padrao", "d12", "g3"]
+tags: ["escandalos", "p04", "d12", "g3"]
 categories: escandalos
 permalink: /posts/2026-07-20-lula-repete-referencia-a-enforcamento-de-traidores-mirando-flavio-bolsonaro-em-convencao-d/
 id_corpus: "1638"
@@ -69,3 +69,9 @@ A repetição da mesma associação retórica após uma notícia-crime formal j�
 3. [Lula recebe apoio do PDT e afirma que derrotará 'os traidores que vão aos EUA contra o Brasil'](https://horadopovo.com.br/lula-recebe-apoio-do-pdt-e-afirma-que-derrotara-os-traidores-que-vao-aos-eua-contra-o-brasil/)
 4. [Lula ataca Bolsonaro e EUA em convenção do PDT: 'vamos derrotar todos'](https://noticias-do-brasil.news/politica/presidencia/lula-ataca-bolsonaro-e-eua-em-conveno-do-pdt.html)
 5. [Lula sugere enforcamento de Flávio pela segunda vez](https://revistaoeste.com/politica/lula-sugere-enforcamento-de-flavio-pela-segunda-vez/)
+
+## Fontes incorporadas da ficha 1823
+
+- [https://www.bombeirosdf.com.br/2026/07/lula-repete-fala-sobre-traidor.html](https://www.bombeirosdf.com.br/2026/07/lula-repete-fala-sobre-traidor.html)
+- [https://www.em.com.br/politica/2026/07/7465651-antigamente-traidor-era-enforcado-diz-lula-sobre-flavio.html](https://www.em.com.br/politica/2026/07/7465651-antigamente-traidor-era-enforcado-diz-lula-sobre-flavio.html)
+

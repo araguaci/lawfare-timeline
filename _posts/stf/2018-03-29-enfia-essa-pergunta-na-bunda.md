@@ -4,6 +4,8 @@ title:  “Enfia essa pergunta na bunda”, diz Gilmar Mendes a repórter. O rep
 categories: stf
 article_id: id183
 tags: ["stf", "extrapola", "gilmar-mendes", "eleicoes", "sem-padrao", "d12", "g4"]
+duplicata_de: 418
+original: "_posts/lawfare/2018-03-29-enfia-essa-pergunta-na-bunda.md"
 ---
 
 # “Enfia essa pergunta na bunda”, diz Gilmar Mendes a repórter. O repórter questionou quem foi o responsável por custear as despesas de passagem aérea do ministro para Portugal

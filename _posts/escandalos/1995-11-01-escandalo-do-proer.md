@@ -5,6 +5,8 @@ categories: escandalos
 description: Programa bancário.
 tags: ["governo-lula", "1995", "p05", "d05", "g2"]
 date: 1995-11-01
+duplicata_de: 84
+original: "_posts/escandalos/1995-01-01-escandalo-do-proer.md"
 ---
 
 Programa bancário.

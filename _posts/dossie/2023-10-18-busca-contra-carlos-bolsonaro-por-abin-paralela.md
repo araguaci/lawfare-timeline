@@ -8,6 +8,8 @@ gravidade: alta
 faicon: fas fa-skull-crossbones
 image:
   path: "/assets/solid/skull-crossbones.svg"
+duplicata_de: 765
+original: "_posts/dossie/2022-12-30-busca-contra-carlos-bolsonaro.md"
 ---
 
 # Ação em 2023/10/18 com violações, envolvidos, fontes e gravidade alta

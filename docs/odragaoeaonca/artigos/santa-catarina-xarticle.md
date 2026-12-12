@@ -67,7 +67,7 @@ Isso **não** é captura de ativo. É acesso a mercado já estabelecido, suspens
 
 ## O que este capítulo adiciona à tipologia
 
-Com SC no mapa, a série cobre **12 UFs**. O corpus temático vai de T-228 a T-246.
+Com SC no mapa, a série cobre **27 UFs +1**. O corpus temático vai de T-228 a T-246.
 
 Santa Catarina não confirma “soberania na conta do governador” por dois motivos distintos:
 

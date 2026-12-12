@@ -1,8 +1,9 @@
 ---
 layout: post
-title:  Busca contra general Augusto Heleno por minuta do golpe
+title: "Busca contra o general Augusto Heleno na Operação Tempus Veritatis (trama golpista)"
 categories: dossie
-description: Ação em 2023/05/16 com violações, envolvidos, fontes e gravidade alta
+date: 2024-02-08
+description: "Em 08/02/2024, a Polícia Federal deflagrou a Operação Tempus Veritatis, com 33 mandados de busca e apreensão, quatro de prisão preventiva e 48 medidas cautelares expedidos pelo ministro Alexandre de Moraes, do STF, para investigar organização criminosa que teria atuado numa tentativa de golpe de Estado e de abolição do Estado Democrático de Direito. O ex-ministro do Gabinete de Segurança Institucional, general Augusto Heleno, esteve entre os alvos de busca e apreensão, com os ex-ministros Walter Braga Netto e Paulo Sérgio Nogueira, o almirante Almir Garnier, Anderson Torres e Valdemar Costa Neto."
 tags: ["domicilio-violado", "devido-processo-legal", "proporcionalidade", "alexandre-de-moraes", "augusto-heleno", "gravidade-alta", "sem-padrao", "d08", "g3"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
@@ -10,12 +11,12 @@ image:
   path: "/assets/solid/skull-crossbones.svg"
 ---
 
-# Ação em 2023/05/16 com violações, envolvidos, fontes e gravidade alta
+# Ação em 2024/02/08 com violações, envolvidos, fontes e gravidade alta
 
 ## Detalhes
-- **Data**: 2023/05/16
-- **Ano**: 2023
-- **Descrição Completa**: Busca contra general Augusto Heleno por minuta de golpe.
+- **Data**: 2024/02/08
+- **Ano**: 2024
+- **Descrição Completa**: Em 08/02/2024, a Polícia Federal deflagrou a Operação Tempus Veritatis, com 33 mandados de busca e apreensão, quatro de prisão preventiva e 48 medidas cautelares expedidos pelo ministro Alexandre de Moraes, do STF, para investigar organização criminosa que teria atuado numa tentativa de golpe de Estado e de abolição do Estado Democrático de Direito. O ex-ministro do Gabinete de Segurança Institucional, general Augusto Heleno, esteve entre os alvos de busca e apreensão, com os ex-ministros Walter Braga Netto e Paulo Sérgio Nogueira, o almirante Almir Garnier, Anderson Torres e Valdemar Costa Neto.
 - **Gravidade**: alta <i class="fas fa-skull-crossbones fa-2x"></i>
 - **Violações**:
   - Inviolabilidade do Domicílio
