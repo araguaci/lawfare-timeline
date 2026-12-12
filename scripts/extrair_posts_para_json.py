@@ -24,6 +24,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lawfare_post_parser import extract_fontes, is_block_marker, parse_front_matter  # noqa: E402
 
 
+TEMPLATE_LABELS = {'Data', 'Autoridade', 'Frase', 'Local', 'Gravidade', 'Marcadores', 'Fontes'}
+
+
 def _relpath(filepath: Path, base: Path) -> str:
     """Retorna caminho relativo ou nome do arquivo."""
     try:
@@ -96,8 +99,15 @@ def extract_from_body(body: str) -> dict:
     # Fontes: seções de fontes/referências; sem elas, links do corpo
     out['fontes'] = extract_fontes(body)
 
-    # Pessoas (padrão - Nome em negrito em listas)
-    pessoas = re.findall(r'-\s*\*\*([^*]+)\*\*[:\s]', body)
+    # Pessoas (padrão - Nome em negrito em listas).
+    # The "Detalhes" list of indecoro posts uses bold field labels
+    # (- **Data**:, - **Autoridade**: ...); those labels are not people.
+    # The speaker is the value of the Autoridade field.
+    pessoas = [p for p in re.findall(r'-\s*\*\*([^*]+)\*\*[:\s]', body)
+               if p.strip() not in TEMPLATE_LABELS]
+    autoridade = re.search(r'^-\s*\*\*Autoridade\*\*:\s*(.+?)\s*$', body, re.M)
+    if autoridade:
+        pessoas.insert(0, autoridade.group(1))
     if pessoas:
         out['pessoas_envolvidas'] = list(dict.fromkeys(p.strip() for p in pessoas[:15]))
 
