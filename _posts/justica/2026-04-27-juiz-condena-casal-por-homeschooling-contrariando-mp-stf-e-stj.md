@@ -53,3 +53,5 @@ O juiz Junior da Luz Miranda, da 2ª Vara Criminal de Jales/SP, condenou um casa
 ## 📚 Fontes verificáveis
 
 1. https://www.ainvestigacao.com/p/juiz-que-condenou-casal-adepto-do
+2. https://www.gazetadopovo.com.br/vida-e-cidadania/pais-condenados-abandono-intelectual-ensino-domiciliar-homeschooling/
+3. https://www.congressoemfoco.com.br/noticia/119151/damares-aciona-cnj-apos-condenacao-de-pais-por-ensino-domiciliar
