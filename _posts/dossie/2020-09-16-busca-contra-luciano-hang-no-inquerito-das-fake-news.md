@@ -2,7 +2,8 @@
 layout: post
 title:  Busca contra Luciano Hang no inquérito das fake news
 categories: dossie
-description: Ação em 2020/09/16 com violações, envolvidos, fontes e gravidade alta
+date: 2020-05-27
+description: "Em 27/05/2020, a Polícia Federal cumpriu mandados de busca e apreensão expedidos pelo ministro Alexandre de Moraes, do STF, no inquérito das fake news, contra o empresário Luciano Hang, na sede da Havan e em dois endereços residenciais do empresário, em Brusque e Balneário Camboriú (SC). Foram apreendidos celulares e computadores. A operação cumpriu ao todo 29 mandados no Distrito Federal, Rio de Janeiro, São Paulo, Mato Grosso, Paraná e Santa Catarina."
 tags: ["domicilio-violado", "devido-processo-legal", "proporcionalidade", "liberdade-de-expressao", "alexandre-de-moraes", "luciano-hang", "gravidade-alta", "p03", "d08", "g3"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
@@ -10,12 +11,12 @@ image:
   path: "/assets/solid/skull-crossbones.svg"
 ---
 
-# Ação em 2020/09/16 com violações, envolvidos, fontes e gravidade alta
+# Ação em 2020/05/27 com violações, envolvidos, fontes e gravidade alta
 
 ## Detalhes
-- **Data**: 2020/09/16
+- **Data**: 2020/05/27
 - **Ano**: 2020
-- **Descrição Completa**: Busca contra Luciano Hang no inquérito das fake news.
+- **Descrição Completa**: Em 27/05/2020, a Polícia Federal cumpriu mandados de busca e apreensão expedidos pelo ministro Alexandre de Moraes, do STF, no inquérito das fake news, contra o empresário Luciano Hang, na sede da Havan e em dois endereços residenciais do empresário, em Brusque e Balneário Camboriú (SC). Foram apreendidos celulares e computadores. A operação cumpriu ao todo 29 mandados no Distrito Federal, Rio de Janeiro, São Paulo, Mato Grosso, Paraná e Santa Catarina.
 - **Gravidade**: alta <i class="fas fa-skull-crossbones fa-2x"></i>
 - **Violações**:
   - Inviolabilidade do Domicílio

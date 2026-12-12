@@ -1,8 +1,9 @@
 ---
 layout: post
-title:  Nova prorrogação do inquérito das fake news por mais 180 dias
+title: "Prorrogação dos inquéritos das fake news (Inq 4781) e das milícias digitais (Inq 4874) por 180 dias"
 categories: dossie
-description: Ação em 2024/07/18 com violações, envolvidos, fontes e gravidade media
+date: 2024-06-12
+description: "Em decisão noticiada em 12/06/2024, o ministro Alexandre de Moraes, do STF, concedeu novo prazo de 180 dias a cada um dos inquéritos das fake news (Inq 4781) e das milícias digitais (Inq 4874), atendendo a pedido da Polícia Federal, segundo o SBT News."
 tags: ["duracao-razoavel-do-processo", "devido-processo-legal", "proporcionalidade", "alexandre-de-moraes", "gravidade-media", "p03", "p06", "d04", "d08", "g2"]
 gravidade: media
 faicon: fas fa-exclamation-triangle
@@ -10,12 +11,12 @@ image:
   path: "/assets/solid/exclamation-triangle.svg"
 ---
 
-# Ação em 2024/07/18 com violações, envolvidos, fontes e gravidade media
+# Ação em 2024/06/12 com violações, envolvidos, fontes e gravidade media
 
 ## Detalhes
-- **Data**: 2024/07/18
+- **Data**: 2024/06/12
 - **Ano**: 2024
-- **Descrição Completa**: Prorrogação adicional do inquérito das fake news por 180 dias, prolongando o processo.
+- **Descrição Completa**: Em decisão noticiada em 12/06/2024, o ministro Alexandre de Moraes, do STF, concedeu novo prazo de 180 dias a cada um dos inquéritos das fake news (Inq 4781) e das milícias digitais (Inq 4874), atendendo a pedido da Polícia Federal, segundo o SBT News.
 - **Gravidade**: media <i class="fas fa-exclamation-triangle fa-2x"></i>
 - **Violações**:
   - Duração Razoável do Processo

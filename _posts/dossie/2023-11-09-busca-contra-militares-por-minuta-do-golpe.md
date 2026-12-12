@@ -1,8 +1,9 @@
 ---
 layout: post
-title:  Busca contra militares por minuta do golpe
+title: "Busca contra militares na Operação Tempus Veritatis (trama golpista)"
 categories: dossie
-description: Ação em 2023/11/09 com violações, envolvidos, fontes e gravidade alta
+date: 2024-02-08
+description: "Em 08/02/2024, a Operação Tempus Veritatis, da Polícia Federal, com medidas expedidas pelo ministro Alexandre de Moraes, do STF, cumpriu 33 mandados de busca e apreensão, quatro de prisão preventiva e 48 medidas cautelares na investigação de suposta organização criminosa que teria atuado numa tentativa de golpe de Estado. Entre os alvos estavam os generais Augusto Heleno, Walter Braga Netto, Paulo Sérgio Nogueira, Mário Fernandes e Estevam Theophilo, o almirante Almir Garnier e outros oficiais da ativa e da reserva. Foram presos preventivamente o coronel Bernardo Romão Correa Neto, o coronel da reserva Marcelo Câmara, o major Rafael Martins de Oliveira e o ex-assessor Filipe Martins."
 tags: ["domicilio-violado", "devido-processo-legal", "proporcionalidade", "alexandre-de-moraes", "militares", "gravidade-alta", "sem-padrao", "d08", "g3"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
@@ -10,12 +11,12 @@ image:
   path: "/assets/solid/skull-crossbones.svg"
 ---
 
-# Ação em 2023/11/09 com violações, envolvidos, fontes e gravidade alta
+# Ação em 2024/02/08 com violações, envolvidos, fontes e gravidade alta
 
 ## Detalhes
-- **Data**: 2023/11/09
-- **Ano**: 2023
-- **Descrição Completa**: Buscas contra militares por elaboração de minuta de golpe.
+- **Data**: 2024/02/08
+- **Ano**: 2024
+- **Descrição Completa**: Em 08/02/2024, a Operação Tempus Veritatis, da Polícia Federal, com medidas expedidas pelo ministro Alexandre de Moraes, do STF, cumpriu 33 mandados de busca e apreensão, quatro de prisão preventiva e 48 medidas cautelares na investigação de suposta organização criminosa que teria atuado numa tentativa de golpe de Estado. Entre os alvos estavam os generais Augusto Heleno, Walter Braga Netto, Paulo Sérgio Nogueira, Mário Fernandes e Estevam Theophilo, o almirante Almir Garnier e outros oficiais da ativa e da reserva. Foram presos preventivamente o coronel Bernardo Romão Correa Neto, o coronel da reserva Marcelo Câmara, o major Rafael Martins de Oliveira e o ex-assessor Filipe Martins.
 - **Gravidade**: alta <i class="fas fa-skull-crossbones fa-2x"></i>
 - **Violações**:
   - Inviolabilidade do Domicílio

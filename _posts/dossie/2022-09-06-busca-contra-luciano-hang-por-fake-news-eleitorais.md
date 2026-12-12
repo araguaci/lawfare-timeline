@@ -1,8 +1,9 @@
 ---
 layout: post
-title:  Busca contra Luciano Hang por fake news eleitorais
+title: "Busca contra Luciano Hang e outros empresários por mensagens golpistas em grupo de WhatsApp"
 categories: dossie
-description: Ação em 2022/09/06 com violações, envolvidos, fontes e gravidade alta
+date: 2022-08-23
+description: "Em 23/08/2022, a Polícia Federal cumpriu mandados de busca e apreensão contra oito empresários, entre eles Luciano Hang, por determinação do ministro Alexandre de Moraes, do STF, tomada em 19/08/2022. A investigação apura mensagens em defesa de um golpe de Estado trocadas no grupo de WhatsApp \"Empresários e Política\". Segundo a PF, as medidas foram tomadas em inquérito policial já em tramitação no STF."
 tags: ["liberdade-de-expressao", "domicilio-violado", "devido-processo-legal", "proporcionalidade", "alexandre-de-moraes", "luciano-hang", "gravidade-alta", "p03", "d08", "g3"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
@@ -10,12 +11,12 @@ image:
   path: "/assets/solid/skull-crossbones.svg"
 ---
 
-# Ação em 2022/09/06 com violações, envolvidos, fontes e gravidade alta
+# Ação em 2022/08/23 com violações, envolvidos, fontes e gravidade alta
 
 ## Detalhes
-- **Data**: 2022/09/06
+- **Data**: 2022/08/23
 - **Ano**: 2022
-- **Descrição Completa**: Busca contra Luciano Hang por fake news eleitorais.
+- **Descrição Completa**: Em 23/08/2022, a Polícia Federal cumpriu mandados de busca e apreensão contra oito empresários, entre eles Luciano Hang, por determinação do ministro Alexandre de Moraes, do STF, tomada em 19/08/2022. A investigação apura mensagens em defesa de um golpe de Estado trocadas no grupo de WhatsApp "Empresários e Política". Segundo a PF, as medidas foram tomadas em inquérito policial já em tramitação no STF.
 - **Gravidade**: alta <i class="fas fa-skull-crossbones fa-2x"></i>
 - **Violações**:
   - Liberdade de Expressão

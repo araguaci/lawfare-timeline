@@ -1,8 +1,9 @@
 ---
 layout: post
-title:  Busca contra Carlos Bolsonaro
+title: "Busca contra Carlos Bolsonaro na Operação Vigilância Aproximada (Abin paralela)"
 categories: dossie
-description: Ação em 2022/12/30 com violações, envolvidos, fontes e gravidade alta
+date: 2024-01-29
+description: "Em 29/01/2024, a Polícia Federal fez buscas na residência e no gabinete do vereador Carlos Bolsonaro na Câmara Municipal do Rio de Janeiro, em nova fase da Operação Vigilância Aproximada, que apura o uso irregular da Agência Brasileira de Inteligência (Abin). As ações foram autorizadas pelo ministro Alexandre de Moraes, do STF. Segundo a Agência Brasil, a PF cumpriu oito mandados de busca e apreensão, cinco no Rio de Janeiro e os demais em Brasília, Formosa (GO) e Salvador (BA), e encontrou equipamentos que seriam de propriedade da Abin."
 tags: ["devido-processo-legal", "proporcionalidade", "presuncao-de-inocencia", "alexandre-de-moraes", "carlos-bolsonaro", "gravidade-alta", "sem-padrao", "d08", "g3"]
 gravidade: alta
 faicon: fas fa-skull-crossbones
@@ -10,12 +11,12 @@ image:
   path: "/assets/solid/skull-crossbones.svg"
 ---
 
-# Ação em 2022/12/30 com violações, envolvidos, fontes e gravidade alta
+# Ação em 2024/01/29 com violações, envolvidos, fontes e gravidade alta
 
 ## Detalhes
-- **Data**: 2022/12/30
-- **Ano**: 2022
-- **Descrição Completa**: Busca contra Carlos Bolsonaro por investigações relacionadas a fake news ou abin.
+- **Data**: 2024/01/29
+- **Ano**: 2024
+- **Descrição Completa**: Em 29/01/2024, a Polícia Federal fez buscas na residência e no gabinete do vereador Carlos Bolsonaro na Câmara Municipal do Rio de Janeiro, em nova fase da Operação Vigilância Aproximada, que apura o uso irregular da Agência Brasileira de Inteligência (Abin). As ações foram autorizadas pelo ministro Alexandre de Moraes, do STF. Segundo a Agência Brasil, a PF cumpriu oito mandados de busca e apreensão, cinco no Rio de Janeiro e os demais em Brasília, Formosa (GO) e Salvador (BA), e encontrou equipamentos que seriam de propriedade da Abin.
 - **Gravidade**: alta <i class="fas fa-skull-crossbones fa-2x"></i>
 - **Violações**:
   - Devido Processo Legal
