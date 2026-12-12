@@ -11,12 +11,12 @@
     "tracks": {
       "main": {
         "description": "Track principal — eventos institucionais, decisões judiciais, episódios políticos",
-        "id_range": "1–2165 (confirmed)",
+        "id_range": "1–2167 (confirmed)",
         "id_format": "integer",
-        "last_confirmed": 2165,
-        "last_jekyll_published": 2165,
+        "last_confirmed": 2167,
+        "last_jekyll_published": 2167,
         "last_session_produced": 1762,
-        "notes": "lawfare.json confirmado até 2165. Próximo ID livre: 2166."
+        "notes": "lawfare.json confirmado até 2167. Próximo ID livre: 2168."
       },
       "thematic": {
         "description": "Sub-corpus temático — análise estrutural de operações e padrões",
@@ -693,15 +693,23 @@
           ],
           "status": "confirmed",
           "notes": "2026-12-03: lawfare-batch-dragao-onca-sete-de-fora-2151-2165.json"
+        },
+        {
+          "range": [
+            2166,
+            2167
+          ],
+          "status": "confirmed",
+          "notes": "2026-12-12: correção de colisão. Alckmin (ex-1525/1577) e Bornhausen (ex-1526/1578), do lote lawfare-1525-1531-pt-pcc-p04b-retroativo.json, recriados como 2166 e 2167; 1577 e 1578 ficam com Cremesp e CFM (merge de 2026-07-18)."
         }
       ],
-      "last_id": 2165,
-      "last_jekyll_published": 2165,
-      "last_produced": 2165,
-      "next_available": 2166,
+      "last_id": 2167,
+      "last_jekyll_published": 2167,
+      "last_produced": 2167,
+      "next_available": 2168,
       "merge_queue": [],
-      "last_confirmed": 2165,
-      "last_session_produced": 2165
+      "last_confirmed": 2167,
+      "last_session_produced": 2167
     },
     "thematic": {
       "description": "Sub-corpus temático — análise estrutural e padrões sistêmicos",
@@ -3512,7 +3520,7 @@
       ]
     }
   ],
-  "last_main_id": 2165,
-  "next_available": 2166,
+  "last_main_id": 2167,
+  "next_available": 2168,
   "updated": "2026-12-12"
 }

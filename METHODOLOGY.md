@@ -4,7 +4,7 @@
 **Versão:** 2.9  
 **Última atualização:** 2026-12-12  
 **Repositório:** lawfare-timeline.vercel.app  
-**Próximo ID disponível (main track):** 2166  
+**Próximo ID disponível (main track):** 2168  
 **Próximo ID disponível (temático T):** T-286  
 **IDs protegidos:** 1449–1511 (PCC/Ndrangheta — merge somente com validação explícita)
 
@@ -386,7 +386,7 @@ O terceiro eixo é medido, não atribuído: `python tools/count_dimensions.py` c
 
 ## 9. Convenções de nomenclatura
 
-**IDs:** Sequencial a partir de 1. ID atual main track: **2165**. Próximo disponível main track: **2166**. Track temático: **T-285** confirmado; próximo **T-286**. Faixa **1449–1510** com gaps permanentes aceitos (1449–1480, 1506–1510). IDs nunca são reutilizados — entradas corrigidas recebem nota no campo `meta.observacao` com referência ao ID original.
+**IDs:** Sequencial a partir de 1. ID atual main track: **2167**. Próximo disponível main track: **2168**. Track temático: **T-285** confirmado; próximo **T-286**. Faixa **1449–1510** com gaps permanentes aceitos (1449–1480, 1506–1510). IDs nunca são reutilizados — entradas corrigidas recebem nota no campo `meta.observacao` com referência ao ID original.
 
 **Tags:** Kebab-case, minúsculas, sem acentos. Máximo 15 por entrada. Devem incluir: nome(s) do(s) ator(es) principal(is), nome da operação ou caso quando aplicável, categoria do mecanismo operacional, nome da instituição afetada.
 

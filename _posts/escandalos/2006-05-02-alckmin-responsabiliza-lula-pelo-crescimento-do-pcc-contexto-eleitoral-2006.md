@@ -7,7 +7,7 @@ image:
 tags: ["escandalos", "p04b", "p09"]
 categories: escandalos
 permalink: /posts/2006-05-02-alckmin-responsabiliza-lula-pelo-crescimento-do-pcc-contexto-eleitoral-2006/
-id_corpus: "1577"
+id_corpus: "2166"
 corpus_unificado: true
 source_data: "lawfare-1525-1531-pt-pcc-p04b-retroativo.json"
 ---
@@ -29,11 +29,11 @@ Candidato do PSDB à Presidência, Geraldo Alckmin, afirmou em visita ao Rio Gra
 
 | Campo | Valor |
 | --- | --- |
-| `id_corpus` | **1577** |
+| `id_corpus` | **2166** |
 | Categoria analítica | analise_editorial |
 | País / âmbito | Brasil |
 
-> **Nota de conflito ID:** Renumerado de 1525 (evitando conflitos com Biomm/Flávio Bolsonaro no lawfare.json).
+> **Nota de conflito ID:** Renumerado de 1525 (evitando conflitos com Biomm/Flávio Bolsonaro no lawfare.json). Em 2026-07-18 o ID 1577 foi reutilizado por outra ficha; em 2026-12-12 esta ficha passou ao ID 2166.
 
 ### Atores
 

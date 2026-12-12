@@ -7,7 +7,7 @@ image:
 tags: ["escandalos", "p04b", "p09"]
 categories: escandalos
 permalink: /posts/2006-07-13-bornhausen-pfl-afirma-que-pt-pode-estar-manuseando-acoes-do-pcc-em-sao-paulo/
-id_corpus: "1578"
+id_corpus: "2167"
 corpus_unificado: true
 source_data: "lawfare-1525-1531-pt-pcc-p04b-retroativo.json"
 ---
@@ -29,11 +29,11 @@ O presidente nacional do PFL, senador Jorge Bornhausen (SC), lançou a suspeita 
 
 | Campo | Valor |
 | --- | --- |
-| `id_corpus` | **1578** |
+| `id_corpus` | **2167** |
 | Categoria analítica | analise_editorial |
 | País / âmbito | Brasil |
 
-> **Nota de conflito ID:** Renumerado de 1526 (evitando conflitos com Biomm/Flávio Bolsonaro no lawfare.json).
+> **Nota de conflito ID:** Renumerado de 1526 (evitando conflitos com Biomm/Flávio Bolsonaro no lawfare.json). Em 2026-07-18 o ID 1578 foi reutilizado por outra ficha; em 2026-12-12 esta ficha passou ao ID 2167.
 
 ### Atores
 
