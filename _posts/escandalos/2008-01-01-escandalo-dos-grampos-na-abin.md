@@ -2,7 +2,7 @@
 layout: post
 title:  Escândalo dos Grampos na Abin
 categories: escandalos
-description: Espionagem.
+description: "Segundo o Congresso em Foco (15/11/2008), citando O Globo, a gravação de uma conversa entre o presidente do STF, Gilmar Mendes, e o senador Demóstenes Torres (DEM-GO) teria sido feita por um servidor da Agência Brasileira de Inteligência; a informação teria partido do general Jorge Félix, ministro-chefe do GSI. O presidente da Associação dos Servidores da Abin, Nery Kluwe, negou participação, e a Abin, em nota, negou que ele fosse o autor. A apuração começou após a Operação Satiagraha, que prendeu Daniel Dantas, Naji Nahas e Celso Pitta em julho de 2008; o delegado Protógenes Queiroz era acusado de usar servidores da Abin. Em 04/03/2009, o relatório final da CPI das Escutas Telefônicas, do relator Nelson Pellegrino (PT-BA), não pediu o indiciamento dos ex-dirigentes da Abin Paulo Lacerda, Milton Campana e Márcio Seltz nem de Nery Kluwe, por falta de elementos. As duas reportagens tratam o grampo como suposto; nenhuma registra sua comprovação."
 tags: ["governo-lula", "2008", "sem-padrao", "d09", "g3"]
 date: 2008-01-01
 ---
