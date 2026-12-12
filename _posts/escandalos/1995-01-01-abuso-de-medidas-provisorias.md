@@ -2,7 +2,7 @@
 layout: post
 title:  Abuso de Medidas Provisórias
 categories: escandalos
-description: Excesso de MPs (5.491).
+description: "Segundo documento da liderança do PT na Câmara publicado pela Fundação Perseu Abramo em 2006 (\"45 escândalos que marcaram o governo FHC\"), Fernando Henrique Cardoso editou e reeditou 5.491 medidas provisórias em seus dois mandatos. O mesmo texto compara esse número com as 298 medidas provisórias editadas e reeditadas por José Sarney e Fernando Collor."
 tags: ["governo-fhc", "1995-2002", "sem-padrao", "d04", "g2"]
 date: 1995-01-01
 ---

@@ -2,7 +2,7 @@
 layout: post
 title:  Escândalo dos Grampos Contra Políticos da Bahia
 categories: escandalos
-description: Gravações ilegais.
+description: "Grampos telefônicos ilegais feitos na Bahia em 2002 e revelados no início de 2003 atingiram, entre outros, os deputados federais Geddel Vieira Lima, Benito Gama e Nelson Pellegrino, o prefeito de Maragogipe, Raimundo Gabriel de Oliveira, e Adriana Barreto, Plácido Faria e César Faria. Segundo o Bahia Notícias (29/07/2008), as escutas teriam sido feitas para favorecer o senador Antônio Carlos Magalhães, contra quem senadores apresentaram representação no Conselho de Ética do Senado. Em julho de 2008, o Ministério Público Federal propôs ação penal na 17ª Vara Federal contra o delegado da Polícia Civil Valdir Gomes Barbosa, ex-assessor técnico da Secretaria de Segurança Pública da Bahia, e contra Alan Farias, e pediu o arquivamento em relação a seis outros indiciados pela Polícia Federal. O inquérito contra a ex-secretária de Segurança Pública Kátia Alves foi arquivado."
 tags: ["governo-lula", "2003", "p14", "d09", "d08", "g2"]
 date: 2003-01-01
 ---

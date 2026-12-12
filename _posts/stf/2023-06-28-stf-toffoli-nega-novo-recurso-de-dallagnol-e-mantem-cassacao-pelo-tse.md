@@ -3,6 +3,7 @@ layout: post
 title:  >
   STF: Toffoli nega novo recurso de Dallagnol e mantém cassação pelo TSE.
 categories: stf
+description: "Em 28/06/2023, o ministro Dias Toffoli, do STF, negou um novo recurso do ex-deputado federal Deltan Dallagnol (Podemos-PR) contra a decisão do TSE que, em 16/05/2023, cassou por unanimidade seu registro de candidatura. O TSE entendeu que Dallagnol pediu exoneração do Ministério Público Federal para evitar julgamento no Conselho Nacional do Ministério Público, em fraude à Lei da Ficha Limpa. A nova decisão repetiu os argumentos da primeira liminar, também de Toffoli, segundo a qual não se verificava \"flagrante ilegalidade, abuso de poder ou teratologia\". Toffoli determinou que a vaga ficasse com Luiz Carlos Hauly (Podemos-PR). Dallagnol havia recebido 344.917 votos em 2022."
 article_id: id142
 tags: ["stf", "toffoli", "dallagnol", "p02", "d08", "d11", "g2"]
 ---

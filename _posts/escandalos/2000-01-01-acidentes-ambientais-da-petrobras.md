@@ -2,7 +2,7 @@
 layout: post
 title:  Acidentes Ambientais da Petrobras
 categories: escandalos
-description: Vazamentos de óleo.
+description: "Segundo documento da liderança do PT na Câmara publicado pela Fundação Perseu Abramo em 2006, a Petrobras provocou no governo Fernando Henrique Cardoso, entre outros acidentes, um grande vazamento de óleo na Baía de Guanabara, no Rio de Janeiro, e outro no Rio Iguaçu, no Paraná. O mesmo texto cita o naufrágio da plataforma P-36 na Bacia de Campos, com 11 mortes."
 tags: ["governo-fhc", "2000-2001", "sem-padrao", "d00", "g2"]
 date: 2000-01-01
 ---
