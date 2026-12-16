@@ -67,7 +67,7 @@ Estados a mapear: **São Paulo, Paraná, Rio Grande do Sul, Santa Catarina**.
 ## Fontes por capítulo
 
 - [Federal](https://lawfare-timeline.vercel.app/dragao-onca-brasil-federal.html) (20 fontes)
-- [Goiás](https://lawfare-timeline.vercel.app/o-dragao-e-a-onca-goias.html) (36 fontes)
+- [Goiás](https://lawfare-timeline.vercel.app/dragao-onca-goias.html) (36 fontes)
 - [Pará](https://lawfare-timeline.vercel.app/dragao-onca-para.html) (15 fontes)
 - [Amazonas](https://lawfare-timeline.vercel.app/dragao-onca-amazonas.html) (16 fontes)
 - [Minas Gerais](https://lawfare-timeline.vercel.app/dragao-onca-minas-gerais.html) (13 fontes)

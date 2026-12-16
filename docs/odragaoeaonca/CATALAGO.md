@@ -5,7 +5,7 @@ Ordem = **importância / publicação** (README): eixos transversais → UFs →
 
 **Hub:** https://odragaoeaonca.vercel.app/  
 **Pasta:** `artigos/` · **Licença:** CC0 1.0  
-**Atualizado:** 27/jul/2026
+**Atualizado:** 15/dez/2026
 
 ---
 
@@ -49,8 +49,13 @@ Cadência: **≤2 posts/dia**; URLs externas no **1º reply**.
 | 16 | Controle | **Amapá** | T-244 | `amapa-xarticle.md` | `public/dragao-onca-amapa.webp` | `dragao-onca-amapa.html` |
 | 17 | Alto | **Rio de Janeiro** | T-245 | `rj-xarticle.md` | `public/dragao-onca-rj.webp` | `dragao-onca-rj.html` |
 | 18 | Distintivo | **Santa Catarina** | T-246 | `santa-catarina-xarticle.md` | `public/dragao-onca-santa-catarina.webp` | `dragao-onca-santa-catarina.html` |
+| 19 | Estratégia | Sun Tzu | T-276 | `suntzu-xarticle.md` | `public/dragao-onca-suntzu.webp` | `dragao-onca-suntzu.html` |
+| 20 | Alto | Nordeste Atlântico | T-282 | `nordeste-atlantico-xarticle.md` | `public/dragao-onca-nordeste-atlantico.webp` | `dragao-onca-nordeste-atlantico.html` |
+| 21 | Alto | Amazônia Legal | T-283 | `amazonia-legal-xarticle.md` | `public/dragao-onca-amazonia-legal.webp` | `dragao-onca-amazonia-legal.html` |
+| 22 | Crítico | Fechamento de arcos | T-284 | `fechamento-de-arcos-xarticle.md` | `public/dragao-onca-fechamento-de-arcos.webp` | `dragao-onca-fechamento-de-arcos.html` |
+| 23 | Fecha. | Brasil · 27 UFs | T-282 → T-285 | `brasil-27-ufs-xarticle.md` | — | [capítulo T-285](https://lawfare-timeline.vercel.app/posts/t285-dragao-onca-sete-de-fora/) |
 
-**UFs na série:** SP · GO · MG · BA · PA · AM · PR · RS · ES (via ranking) · AP · RJ · **SC** — **12 estados** (+ federal / eixos).
+**UFs na série:** as **27** — 12 com capítulo próprio, 11 em capítulos regionais, 3 como corredor logístico (AC, RO, TO) e o DF nos capítulos federais. Lista completa no README.
 
 ---
 

@@ -40,7 +40,6 @@ O estudo 'Mapeamento de tecnologias desenvolvidas a partir de bioinsumos da Amaz
 - Ministério da Economia
 - Agência Brasileira de Desenvolvimento Industrial (ABDI)
 - Universidade de Guangxi
-- Instituto Nacional da Mata Atlântica (INMA)
 
 ## Resultado documentado
 
