@@ -7,6 +7,26 @@ Formato: data (ISO) → resumo → arquivos de fonte.
 
 ---
 
+## 2026-12-15 — Hub timeline/, README e catálogo com as 27 UFs
+
+| Ação | Arquivo | Descrição |
+|------|---------|-----------|
+| **Atualizado** | `timeline/index.html` | 23 capítulos, índice por UF (27), cards de Sun Tzu e Os Sete de Fora, X Articles 20–23. |
+| **Atualizado** | `README.md`, `CATALAGO.md` | Contagens, capítulos 19–23 e cobertura das 27 UFs por tipo. |
+
+---
+
+## 2026-12-15 — 27 UFs mapeadas + X Article de fechamento do mapa
+
+| Ação | Arquivo | Descrição |
+|------|---------|-----------|
+| **Criado** | `artigos/brasil-27-ufs-xarticle.md` | X Article: a série nas 27 UFs (T-282 → T-285), tese, P10 e casos contrários. |
+| **Corrigido** | `index.html` | Contador passa a "UFs mapeadas" (27 = 24 com capítulo + 3 corredores); painel do mapa mostra os dois números. |
+| **Corrigido** | `index.html` | `ARTS` inclui Nordeste Atlântico, Amazônia Legal, Fechamento de arcos e Brasil · 27 UFs (md já existiam). |
+| **Atualizado** | `index.html` | `SITE.updated` → 15/dez/2026; meta description → 23 capítulos nas 27 UFs. |
+
+---
+
 ## 2026-08-05 — Fix 404 `dragao-onca.webp` na raiz Vercel
 
 | Ação | Arquivo | Descrição |

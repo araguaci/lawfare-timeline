@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>O Dragão e a Onça — Série Brasil × China | Lawfare Timeline</title>
-<meta name="description" content="Série investigativa sobre capital chinês e soberania no Brasil: 22 capítulos, dossiês, timelines e X Articles. Tese: soberania na conta do governador. CC0.">
+<meta name="description" content="Série investigativa sobre capital chinês e soberania no Brasil: 23 capítulos nas 27 UFs, dossiês, timelines e X Articles. Tese: soberania na conta do governador. CC0.">
 <link rel="canonical" href="https://odragaoeaonca.vercel.app/">
 <meta property="og:title" content="O Dragão e a Onça — Brasil × China">
 <meta property="og:description" content="Quem vende a soberania brasileira: União, governadores ou o comprador? Dossiês por UF, fontes primárias, domínio público.">
@@ -498,7 +498,7 @@ footer .seals .seal{width:44px;height:44px;font-size:26px}
 
 <script>
 /* ═══ DADOS — editar aqui para atualizar a página ═══ */
-const SITE = { updated:"03/dez/2026", ids:"1639–1770 · 2025–2031 · 2116–2165", tRange:"T-228 → T-285" };
+const SITE = { updated:"15/dez/2026", ids:"1639–1770 · 2025–2031 · 2116–2165", tRange:"T-228 → T-285" };
 
 // k: uf | trans | sint ; status: pub | new
 const CAPS = [
@@ -576,7 +576,7 @@ const PATS = [
  ["P12","Paywall existencial","Acesso a direitos condicionado a pagamento."]
 ];
 
-const ARTS = [["Índice","odragaoeaonca"],["Federal","brasil-federal"],["Diplomático","braco-diplomatico"],["São Paulo","sao-paulo"],["Goiás","goias"],["Minas Gerais","minas-gerais"],["Bahia","bahia"],["Pará","para"],["Amazonas","amazonas"],["Paraná","parana"],["Rio Grande do Sul","rio-grande-do-sul"],["RS · ES","rs-es-ranking"],["Síntese","sintese"],["PL 2.780","pl2780"],["Jurídico","braco-juridico"],["Síntese final","sintese-final"],["Amapá","amapa"],["Rio de Janeiro","rj"],["Santa Catarina","santa-catarina"],["Sun Tzu","suntzu"]];
+const ARTS = [["Índice","odragaoeaonca"],["Federal","brasil-federal"],["Diplomático","braco-diplomatico"],["São Paulo","sao-paulo"],["Goiás","goias"],["Minas Gerais","minas-gerais"],["Bahia","bahia"],["Pará","para"],["Amazonas","amazonas"],["Paraná","parana"],["Rio Grande do Sul","rio-grande-do-sul"],["RS · ES","rs-es-ranking"],["Síntese","sintese"],["PL 2.780","pl2780"],["Jurídico","braco-juridico"],["Síntese final","sintese-final"],["Amapá","amapa"],["Rio de Janeiro","rj"],["Santa Catarina","santa-catarina"],["Sun Tzu","suntzu"],["Nordeste Atlântico","nordeste-atlantico"],["Amazônia Legal","amazonia-legal"],["Fechamento de arcos","fechamento-de-arcos"],["Brasil · 27 UFs","brasil-27-ufs"]];
 
 /* ═══ RENDER ═══ */
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -584,8 +584,9 @@ $("#upd").textContent=SITE.updated;
 document.querySelectorAll(".ids").forEach(e=>e.textContent=SITE.ids);
 
 const ufsCovered=Object.values(UF).filter(u=>u[3]==="cov"||u[3]==="new").length;
+const ufsMapped=Object.values(UF).filter(u=>u[3]==="cov"||u[3]==="new"||u[3]==="cor").length;
 $("#stats").innerHTML=[
- [CAPS.length,"capítulos"],[ufsCovered,"UFs cobertas"],[CAPS.filter(c=>c.slug).length,"dossiês HTML"],[ARTS.length,"X Articles"],["T-285","temático mais recente"]
+ [CAPS.length,"capítulos"],[ufsMapped,"UFs mapeadas"],[CAPS.filter(c=>c.slug).length,"dossiês HTML"],[ARTS.length,"X Articles"],["T-285","temático mais recente"]
 ].map(([b,s])=>`<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
 
 function card(c,i){
@@ -664,7 +665,7 @@ function showUF(k){
   ${UF_NOTE[k]?`<p>${esc(UF_NOTE[k])}</p>`:""}
   <ul>${caps.map(c=>`<li><a href="${c.slug?`dragao-onca-${c.slug}.html`:(c.url||"#capitulos")}">${esc(c.title)}<span>T-${c.t}${c.slug?"":" · capítulo no corpus"}</span></a></li>`).join("")}</ul>`;
 }
-$("#ufpanel").innerHTML=`<h3>Brasil</h3><p class="meta">${ufsCovered} UFs · ${SITE.ids}</p><p>A série acompanha o capital chinês estado por estado, do porto ao palácio. Os estados em vermelho têm dossiê publicado; em jade, capítulos novos de dezembro de 2026; tracejados, corredores logísticos que atravessam a Amazônia.</p>`;
+$("#ufpanel").innerHTML=`<h3>Brasil</h3><p class="meta">${ufsMapped} UFs mapeadas · ${ufsCovered} com capítulo · ${SITE.ids}</p><p>A série acompanha o capital chinês estado por estado, do porto ao palácio. Os estados em vermelho têm dossiê publicado; em jade, capítulos novos de dezembro de 2026; tracejados, corredores logísticos que atravessam a Amazônia.</p>`;
 
 /* padrões e artigos */
 $("#patsgrid").innerHTML=PATS.map(([c,n,d])=>`<div class="pg"><b>${c}</b><span>${esc(n)}</span><small>${esc(d)}</small></div>`).join("");

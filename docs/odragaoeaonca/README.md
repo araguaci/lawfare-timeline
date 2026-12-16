@@ -3,7 +3,7 @@
 Investigação documental sobre captura econômico-eleitoral no federalismo brasileiro: como governadores negociam ativos estratégicos com capital estrangeiro (chinês, americano, europeu, japonês, sul-coreano) e convertem esses ativos em capital político pessoal — frequentemente sem que o benefício chegue à população das regiões afetadas.
 
 **Licença:** CC0 1.0 — Domínio Público · série *lawfare-timeline*  
-**Hub:** https://odragaoeaonca.vercel.app/ · **Corpus:** T-228 → T-246 · status sincronizado 06/ago/2026
+**Hub:** https://odragaoeaonca.vercel.app/ · **Corpus:** T-228 → T-285 · 27 UFs · status sincronizado 15/dez/2026
 
 ---
 
@@ -17,16 +17,16 @@ A União negocia marcos amplos (tratados, MoUs, cúpulas). Quem assina o contrat
 
 ## Status do projeto
 
-Inventário alinhado aos arquivos no disco (06/ago/2026).
+Inventário alinhado aos arquivos no disco (15/dez/2026).
 
 | Camada | Estado | Artefatos |
 |--------|--------|-----------|
-| Dossiês HTML | Pronto | 18× `dragao-onca-*.html` + `index.html` + `odragaoeaonca.html` |
-| X Articles (locais) | Pronto | 19× `artigos/*-xarticle.md` (0–18); arquivados: `amapa-xarticle-old.md`, `rj-xarticle-old.md` |
+| Dossiês HTML | Pronto | 22× `dragao-onca-*.html` + `index.html` + `odragaoeaonca.html` |
+| X Articles (locais) | Pronto | 24× `artigos/*-xarticle.md` (0–23); arquivados: `amapa-xarticle-old.md`, `rj-xarticle-old.md` |
 | Publicação no X | Aguardando API | Gap vs [@araguaci/articles](https://x.com/araguaci/articles): [`artigos/publication-status.md`](artigos/publication-status.md) — rodar `python scripts/fetch_x_articles.py` com token (ver [scripts/README-x-articles.md](scripts/README-x-articles.md)) |
 | Capas webp | Pronto | 19 capas de capítulo em `public/dragao-onca*.webp` (+ extras: `espirito-santo`, `pr`, `ranking-cebc`, `soberania`, `rs-es`) |
 | Hero PNG 1024×600 | Parcial | Só `artigos/santa-catarina-xarticle-hero.png`; demais capítulos usam capa `.webp` ou regenerar via [`CATALAGO.md`](CATALAGO.md) |
-| Timelines | Pronto | `timeline/index.html` + 18× `timeline/timeline-*.html` |
+| Timelines | Pronto | `timeline/index.html` + 21× `timeline/timeline-*.html` |
 | Favicon / PWA | Pronto | Fonte `public/Gemini_Generated_Transparent.png` → `favicon.ico` · `apple-touch-icon.png` · `public/icons/*` · `manifest.webmanifest` — links em 39 HTML |
 | Pipeline | Pronto | `scripts/run_series_pipeline.py` (+ generate / series-nav / patch) |
 | Promoção X | Pronto | planos neste README + `promo/x-posts-promocao.md` |
@@ -41,17 +41,17 @@ Inventário alinhado aos arquivos no disco (06/ago/2026).
 
 ```
 odragaoeaonca/
-├── artigos/                    # 19 X Articles canônicos (+ 2 *-old.md) · 1 hero PNG
+├── artigos/                    # 24 X Articles canônicos (+ 2 *-old.md) · 1 hero PNG
 ├── artigos/publication-status.md  # Gap locais vs X publicados (fetch_x_articles.py)
 ├── public/                     # Capas webp (19+ extras) + relatórios MD estaduais
 ├── public/icons/               # Pack PWA (any + maskable) gerado do emblema Gemini
 ├── docs/                       # Dossiês-fonte, qualidade-artefato, notas
-├── timeline/                   # Hub + 18 timelines condensadas
+├── timeline/                   # Hub + 21 timelines condensadas
 ├── scripts/                    # Pipeline series-nav + timeline + fetch_x_articles.py
 ├── promo/                      # x-posts-promocao.md
 ├── CATALAGO.md                 # Índice + prompts hero por capítulo
 ├── changelog.md                # Histórico de fontes
-├── dragao-onca-*.html          # 18 dossiês interativos
+├── dragao-onca-*.html          # 22 dossiês interativos
 ├── favicon.ico                 # Tab 16/32/48 (raiz) — emblema Gemini
 ├── apple-touch-icon.png        # iOS 180×180 (raiz)
 ├── manifest.webmanifest        # PWA (theme #080c10)
@@ -60,7 +60,7 @@ odragaoeaonca/
 └── vercel.json                 # Deploy estático (@vercel/static)
 ```
 
-**Índice inteligente (âncoras):** [`timeline/`](timeline/) — ordem 0–18; deep-links `timeline/#amapa`, `timeline/#rj`, `timeline/#santa-catarina`.  
+**Índice inteligente (âncoras):** [`timeline/`](timeline/) — ordem 0–23 e índice por UF; deep-links `timeline/#amapa`, `timeline/#rj`, `timeline/#santa-catarina`.  
 **Timelines condensadas:** `timeline/timeline-{slug}.html` (geradas de `dragao-onca-*.html`).  
 **Pipeline:** `python scripts/run_series_pipeline.py` → series-nav nos dossiês + regenera `timeline/` + patch do hub.  
 **Ícones PWA:** `python scripts/generate_pwa_icons.py` ← `public/Gemini_Generated_Transparent.png` ([Ícones PWA](#ícones-pwa)).
@@ -92,6 +92,11 @@ Publicar nesta sequência (≤2 posts/dia). **Eixos transversais primeiro** → 
 | 16 | Controle | Amapá | Amazonbai + Chevron/CNPC federal | T-244 |
 | 17 | Alto | Rio de Janeiro | Açu/CMPort + Castro/Hikvision | T-245 |
 | 18 | Distintivo | Santa Catarina | JMEV cortejo duplo + ferrovias exploratórias | T-246 |
+| 19 | Estratégia | Sun Tzu | Vencer sem lutar; quatro cenários | T-276 |
+| 20 | Alto | Nordeste Atlântico | CE, RN, PB, MA e o eixo Camaçari | T-282 |
+| 21 | Alto | Amazônia Legal | Belo Monte, bioceânica, COFCO, Taboca | T-283 |
+| 22 | Crítico | Fechamento de arcos | Lei 15.506 × Serra Verde, Maricá, CCCC | T-284 |
+| 23 | Fechamento do mapa | Os Sete de Fora | AL, PI, PE, MS, RR, SE e DF | T-285 |
 
 **URL base dos dossiês:** `https://odragaoeaonca.vercel.app`  
 **Catálogo + prompts hero:** [`CATALAGO.md`](CATALAGO.md)
@@ -121,8 +126,20 @@ Publicar nesta sequência (≤2 posts/dia). **Eixos transversais primeiro** → 
 | 16 | Amapá | `artigos/amapa-xarticle.md` | `public/dragao-onca-amapa.webp` | `dragao-onca-amapa.html` |
 | 17 | Rio de Janeiro | `artigos/rj-xarticle.md` | `public/dragao-onca-rj.webp` | `dragao-onca-rj.html` |
 | 18 | Santa Catarina | `artigos/santa-catarina-xarticle.md` | `public/dragao-onca-santa-catarina.webp` | `dragao-onca-santa-catarina.html` |
+| 19 | Sun Tzu | `artigos/suntzu-xarticle.md` | `public/dragao-onca-suntzu.webp` | `dragao-onca-suntzu.html` |
+| 20 | Nordeste Atlântico | `artigos/nordeste-atlantico-xarticle.md` | `public/dragao-onca-nordeste-atlantico.webp` | `dragao-onca-nordeste-atlantico.html` |
+| 21 | Amazônia Legal | `artigos/amazonia-legal-xarticle.md` | `public/dragao-onca-amazonia-legal.webp` | `dragao-onca-amazonia-legal.html` |
+| 22 | Fechamento de arcos | `artigos/fechamento-de-arcos-xarticle.md` | `public/dragao-onca-fechamento-de-arcos.webp` | `dragao-onca-fechamento-de-arcos.html` |
+| 23 | Brasil · 27 UFs (T-282 → T-285) | `artigos/brasil-27-ufs-xarticle.md` | — | [capítulo T-285](https://lawfare-timeline.vercel.app/posts/t285-dragao-onca-sete-de-fora/) |
 
-**Total:** 19 X Articles · 18 dossiês HTML (+ hub) · **UFs:** SP · GO · MG · BA · PA · AM · PR · RS · ES · AP · RJ · **SC** (12)
+**Total:** 24 X Articles · 22 dossiês HTML (+ hub) · 23 capítulos
+
+**Cobertura: 27 UFs**
+
+- **Capítulo próprio (12):** AM · AP · BA · ES (com RS) · GO · MG · PA · PR · RJ · RS · SC · SP
+- **Capítulo regional (11):** CE · MA · PB · RN (T-282) · MT (T-283) · AL · MS · PE · PI · RR · SE (T-285)
+- **Corredor logístico (3):** AC · RO · TO (T-283)
+- **Capítulos federais (1):** DF (T-229, T-236)
 
 **Capas:** arquivo em `public/` conforme coluna Hero (cap. 11 = `dragao-onca-rs-es.webp`; extra CEBC = `dragao-onca-ranking-cebc.webp`).  
 **Hero PNG X:** só SC em `artigos/*-xarticle-hero.png`; demais — usar webp ou regenerar ([`CATALAGO.md`](CATALAGO.md)).
@@ -195,7 +212,7 @@ Fluxo: **tweet de abertura** (sem URL externa) → **primeiro reply** (dossiê +
 
 **Tweet de abertura:**
 
-> 18 dossiês. 27 UFs +1. 4 eixos transversais.
+> 22 dossiês. 27 UFs. 23 capítulos.
 >
 > Pequim assina MoUs. Brasília eleva a relação. Mas quem assina o contrato, enfrenta a comunidade e leva o crédito eleitoral é o governador estadual.
 >
@@ -946,11 +963,11 @@ Gerar o master → exportar / redimensionar com nitidez (não upscale a partir d
 
 ## Corpus e metodologia
 
-- **Dossiês HTML:** 18 (+ `index.html` hub + `odragaoeaonca.html`) · **X Articles:** 19 canônicos (índice 0–18)
-- **Timelines:** 18 + `timeline/index.html`
+- **Dossiês HTML:** 22 (+ `index.html` hub + `odragaoeaonca.html`) · **X Articles:** 24 canônicos (índice 0–23)
+- **Timelines:** 21 + `timeline/index.html`
 - **Capas webp:** 19 capítulos cobertos em `public/` (cap. 11 → `dragao-onca-rs-es.webp`)
 - **Hero PNG X:** 1/19 (`santa-catarina-xarticle-hero.png`)
-- **Entradas:** ~150 posts · IDs 1639–1770 · temáticas **T-228 → T-246**
+- **Entradas:** IDs 1639–1770 · 2025–2031 · 2116–2165 · temáticas **T-228 → T-285**
 - **CEBC abr/2026:** US$ 85,5 bi · 355 projetos · ranking por UF
 - **Níveis de evidência:** `ev-confirmed` · `ev-alleged` · `ev-inference` · `lacuna_investigativa`
 - **Padrões:** P05 · P09 · P10 · P04b · P11 (ranking/mercado)
@@ -958,7 +975,7 @@ Gerar o master → exportar / redimensionar com nitidez (não upscale a partir d
 - **Catálogo + prompts hero:** [`CATALAGO.md`](CATALAGO.md)
 - **Ícones PWA:** emblema Gemini → [`public/icons/`](public/icons/) + [`manifest.webmanifest`](manifest.webmanifest) ([acima](#ícones-pwa))
 - **X Articles publicados:** gap analysis via [`scripts/fetch_x_articles.py`](scripts/fetch_x_articles.py) → [`artigos/publication-status.md`](artigos/publication-status.md) ([setup](scripts/README-x-articles.md))
-- **Status sync:** 07/ago/2026
+- **Status sync:** 15/dez/2026
 
 ---
 
