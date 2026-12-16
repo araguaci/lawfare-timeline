@@ -15,10 +15,11 @@ image:
 {: .prompt-danger }
 
 ## Detalhes
-- **Data**: 2016-01-01
+- **Data**: 2016-03-01
 - **Autoridade**: lula
 - **Frase**: Cadê as mulheres do grelo duro do nosso partido?
 - **Local**: Áudio interceptado (Lava Jato)
+- **Contexto**: Os áudios vieram a público em março de 2016 e a reportagem é de 18/03/2016; o dia da ligação não consta das fontes.
 - **Gravidade**: **alta** <i class="fas fa-female"></i>
 
 - **Marcadores**: 
@@ -29,8 +30,8 @@ image:
 
    - [linguagem-vulgar](/tags/linguagem-vulgar/)
 - **Fontes**:
-  - [Exemplo fornecido pelo usuário](Exemplo fornecido pelo usuário)
-  - [https://oglobo.globo.com/politica/relembre-as-50-frases-mais-polemicas-de-lula-durante-os-oito-anos-de-mandato-2903171](https://oglobo.globo.com/politica/relembre-as-50-frases-mais-polemicas-de-lula-durante-os-oito-anos-de-mandato-2903171)
+  - [https://www.gazetadopovo.com.br/vida-publica/boca-suja-de-lula-revela-preconceitos-que-se-manifestam-entre-4-paredes-0pmtiirb0amd0ccnh6oiuteev](https://www.gazetadopovo.com.br/vida-publica/boca-suja-de-lula-revela-preconceitos-que-se-manifestam-entre-4-paredes-0pmtiirb0amd0ccnh6oiuteev)
+  - [https://www.gazetadopovo.com.br/ideias/nove-vezes-em-que-o-lula-foi-desrespeitoso-com-as-mulheres/](https://www.gazetadopovo.com.br/ideias/nove-vezes-em-que-o-lula-foi-desrespeitoso-com-as-mulheres/)
 
 ## Analise por IA
 - [🤖 Investigar com IA](https://www.perplexity.ai/search?q=%22lula%22%2BCad%C3%AA%20as%20mulheres%20do%20grelo%20duro%20do%20nosso%20partido%3F%2B%C3%81udio%20interceptado%20%28Lava%20Jato%29)

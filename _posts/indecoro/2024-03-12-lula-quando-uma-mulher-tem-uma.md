@@ -15,7 +15,7 @@ image:
 {: .prompt-warning }
 
 ## Detalhes
-- **Data**: 2024-03-01
+- **Data**: 2024-03-12
 - **Autoridade**: lula
 - **Frase**: Quando uma mulher tem uma profissão… não vai ficar 'preciso de R$ 5 para comprar um batom, R$ 10 para comprar uma calcinha'.
 - **Local**: Palácio do Planalto
@@ -29,7 +29,7 @@ image:
 
    - [independência-feminina](/tags/independência-feminina/)
 - **Fontes**:
-  - [Exemplo fornecido pelo usuário](Exemplo fornecido pelo usuário)
+  - [https://www.folhape.com.br/politica/mais-apaixonado-por-amante-parar-de-ter-filho-as-gafes-de-lula/383294/](https://www.folhape.com.br/politica/mais-apaixonado-por-amante-parar-de-ter-filho-as-gafes-de-lula/383294/)
   - [https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml](https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml)
 
 ## Analise por IA

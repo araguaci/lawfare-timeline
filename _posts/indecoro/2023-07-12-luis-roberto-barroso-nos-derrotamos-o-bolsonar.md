@@ -13,7 +13,7 @@ image:
 {: .prompt-danger }
 
 ## Detalhes
-- **Data**: 2023-07-01
+- **Data**: 2023-07-12
 - **Ministro**: Luís Roberto Barroso
 - **Frase**: Nós derrotamos o bolsonarismo para permitir a democracia
 - **Local**: em congresso da UNE
@@ -25,7 +25,8 @@ image:
 
    - [anti-bolsonarismo](/tags/anti-bolsonarismo/)
 - **Fontes**:
-  - [https.www.gazetadopovo.com.br/vida-e-cidadania/derrotamos-bolsonarismo-historico-frases-politicas-barroso/](https.www.gazetadopovo.com.br/vida-e-cidadania/derrotamos-bolsonarismo-historico-frases-politicas-barroso/)
+  - [https://www.cnnbrasil.com.br/politica/nos-derrotamos-o-bolsonarismo-diz-barroso-em-evento-da-une/](https://www.cnnbrasil.com.br/politica/nos-derrotamos-o-bolsonarismo-diz-barroso-em-evento-da-une/)
+  - [https://www.gazetadopovo.com.br/vida-e-cidadania/derrotamos-bolsonarismo-historico-frases-politicas-barroso/](https://www.gazetadopovo.com.br/vida-e-cidadania/derrotamos-bolsonarismo-historico-frases-politicas-barroso/)
   - [https://www.cnnbrasil.com.br/politica/saiba-quem-e-luis-roberto-barroso-novo-presidente-do-stf/](https://www.cnnbrasil.com.br/politica/saiba-quem-e-luis-roberto-barroso-novo-presidente-do-stf/)
 
 ## Analise por IA

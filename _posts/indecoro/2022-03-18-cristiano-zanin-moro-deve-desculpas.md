@@ -13,7 +13,7 @@ image:
 {: .prompt-warning }
 
 ## Detalhes
-- **Data**: 2022-03-01
+- **Data**: 2022-03-18
 - **Ministro**: Cristiano Zanin
 - **Frase**: Moro deve desculpas
 - **Local**: entrevista à Veja, criticando Sergio Moro por supostos abusos na Lava Jato
@@ -25,8 +25,7 @@ image:
 
    - [crítica-à-Lava-Jato](/tags/crítica-à-Lava-Jato/)
 - **Fontes**:
-  - [https.www.youtube.com/watch?v=yDdNnB3x74c](https.www.youtube.com/watch?v=yDdNnB3x74c)
-  - [Veja](Veja)
+  - [https://www.brasil247.com/brasil/lava-jato-emparedou-magistrados-e-tribunais-contra-lula-diz-zanin](https://www.brasil247.com/brasil/lava-jato-emparedou-magistrados-e-tribunais-contra-lula-diz-zanin)
 
 ## Analise por IA
 - [🤖 Investigar com IA](https://www.perplexity.ai/search?q=%22Cristiano%20Zanin%22%2BMoro%20deve%20desculpas%2Bentrevista%20%C3%A0%20Veja%2C%20criticando%20Sergio%20Moro%20por%20supostos%20abusos%20na%20Lava%20Jato)

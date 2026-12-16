@@ -15,7 +15,7 @@ image:
 {: .prompt-warning }
 
 ## Detalhes
-- **Data**: 2024-05-01
+- **Data**: 2024-05-10
 - **Autoridade**: lula
 - **Frase**: Companheira, quando é que vai fechar a porteira, companheira? Não pode mais ter filho.
 - **Local**: Minha Casa, Minha Vida (Maceió)
@@ -29,7 +29,7 @@ image:
 
    - [direitos-reprodutivos](/tags/direitos-reprodutivos/)
 - **Fontes**:
-  - [Exemplo fornecido pelo usuário](Exemplo fornecido pelo usuário)
+  - [https://abcdoabc.com.br/quando-vai-fechar-a-porteira-diz-lula-a-mae-de-cinco-filhos-em-alagoas/](https://abcdoabc.com.br/quando-vai-fechar-a-porteira-diz-lula-a-mae-de-cinco-filhos-em-alagoas/)
   - [https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml](https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml)
   - [https://www.gazetadopovo.com.br/republica/10-falas-questionaveis-de-lula-que-geraram-problemas-para-a-imagem-do-governo/](https://www.gazetadopovo.com.br/republica/10-falas-questionaveis-de-lula-que-geraram-problemas-para-a-imagem-do-governo/)
 

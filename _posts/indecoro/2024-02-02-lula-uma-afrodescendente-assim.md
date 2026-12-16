@@ -15,7 +15,7 @@ image:
 {: .prompt-danger }
 
 ## Detalhes
-- **Data**: 2024-02-01
+- **Data**: 2024-02-02
 - **Autoridade**: lula
 - **Frase**: Uma afrodescendente assim gosta de um batuque, de um tambor.
 - **Local**: Volkswagen, São Bernardo do Campo (SP)
@@ -29,7 +29,7 @@ image:
 
    - [estereótipo-étnico](/tags/estereótipo-étnico/)
 - **Fontes**:
-  - [Exemplo fornecido pelo usuário](Exemplo fornecido pelo usuário)
+  - [https://www.metropoles.com/sao-paulo/lula-jovem-negra](https://www.metropoles.com/sao-paulo/lula-jovem-negra)
   - [https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml](https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml)
 
 ## Analise por IA

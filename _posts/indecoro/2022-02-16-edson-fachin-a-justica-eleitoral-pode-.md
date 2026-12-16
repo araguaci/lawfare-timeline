@@ -13,7 +13,7 @@ image:
 {: .prompt-danger }
 
 ## Detalhes
-- **Data**: 2022-02-01
+- **Data**: 2022-02-16
 - **Ministro**: Edson Fachin
 - **Frase**: A Justiça Eleitoral pode estar sob ataque de hackers, com origem principal na Rússia
 - **Local**: criticando interferências externas nas eleições
@@ -25,9 +25,7 @@ image:
 
    - [ameaça-cibernética](/tags/ameaça-cibernética/)
 - **Fontes**:
-  - [O Globo](O Globo)
-  - [Estadão](Estadão)
-  - [CBN](CBN)
+  - [https://www.congressoemfoco.com.br/artigo/12534/fachin-alerta-justica-eleitoral-ja-pode-estar-sob-ataque-de-hackers](https://www.congressoemfoco.com.br/artigo/12534/fachin-alerta-justica-eleitoral-ja-pode-estar-sob-ataque-de-hackers)
 
 ## Analise por IA
 - [🤖 Investigar com IA](https://www.perplexity.ai/search?q=%22Edson%20Fachin%22%2BA%20Justi%C3%A7a%20Eleitoral%20pode%20estar%20sob%20ataque%20de%20hackers%2C%20com%20origem%20principal%20na%20R%C3%BAssia%2Bcriticando%20interfer%C3%AAncias%20externas%20nas%20elei%C3%A7%C3%B5es)

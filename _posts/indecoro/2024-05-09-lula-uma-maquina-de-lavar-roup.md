@@ -15,7 +15,7 @@ image:
 {: .prompt-warning }
 
 ## Detalhes
-- **Data**: 2024-05-01
+- **Data**: 2024-05-09
 - **Autoridade**: lula
 - **Frase**: Uma máquina de lavar roupa é uma coisa muito importante para as mulheres.
 - **Local**: Anúncio de medidas para o RS
@@ -29,7 +29,7 @@ image:
 
    - [estereótipos-de-gênero](/tags/estereótipos-de-gênero/)
 - **Fontes**:
-  - [Exemplo fornecido pelo usuário](Exemplo fornecido pelo usuário)
+  - [https://movimentoeconomico.com.br/geral/2024/05/09/governo-anuncia-r-509-bilhoes-para-o-rs-veja-para-onde-vai-o-dinheiro/](https://movimentoeconomico.com.br/geral/2024/05/09/governo-anuncia-r-509-bilhoes-para-o-rs-veja-para-onde-vai-o-dinheiro/)
   - [https://www.gazetadopovo.com.br/republica/10-falas-questionaveis-de-lula-que-geraram-problemas-para-a-imagem-do-governo/](https://www.gazetadopovo.com.br/republica/10-falas-questionaveis-de-lula-que-geraram-problemas-para-a-imagem-do-governo/)
 
 ## Analise por IA

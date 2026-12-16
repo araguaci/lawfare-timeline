@@ -13,7 +13,7 @@ image:
 {: .prompt-warning }
 
 ## Detalhes
-- **Data**: 2022-03-01
+- **Data**: 2022-03-31
 - **Ministro**: Cármen Lúcia
 - **Frase**: O cupim do autoritarismo, o cupim do populismo...
 - **Local**: criticando políticas ambientais de Bolsonaro, em julgamento no STF
@@ -25,8 +25,7 @@ image:
 
    - [crítica-ao-populismo](/tags/crítica-ao-populismo/)
 - **Fontes**:
-  - [Gazeta do Povo](Gazeta do Povo)
-  - [Poder360](Poder360)
+  - [https://www.brasildefato.com.br/2022/03/31/carmen-lucia-volta-a-comparar-gestao-bolsonaro-a-cupins-e-ve-omissao-inconstitucional/](https://www.brasildefato.com.br/2022/03/31/carmen-lucia-volta-a-comparar-gestao-bolsonaro-a-cupins-e-ve-omissao-inconstitucional/)
 
 ## Analise por IA
 - [🤖 Investigar com IA](https://www.perplexity.ai/search?q=%22C%C3%A1rmen%20L%C3%BAcia%22%2BO%20cupim%20do%20autoritarismo%2C%20o%20cupim%20do%20populismo...%2Bcriticando%20pol%C3%ADticas%20ambientais%20de%20Bolsonaro%2C%20em%20julgamento%20no%20STF)
