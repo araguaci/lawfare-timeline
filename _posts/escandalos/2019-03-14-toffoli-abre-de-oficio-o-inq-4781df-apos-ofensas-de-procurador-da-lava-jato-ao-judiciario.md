@@ -62,7 +62,7 @@ O INQ 4.781 nasce de uma fricção de poder entre o STF e o MPF/Lava Jato, não 
 
 ## Conexoes
 
-- [1000 · Busca contra influenciadores por desinformação eleitoral](/posts/busca-contra-influenciadores-por-desinformacao-eleitoral/)_range_inq4781_origem
+- [INQ 4.781 — Inquérito das Fake News: mapa mental completo](/inq4781.html)
 
 ## Lacunas investigativas
 

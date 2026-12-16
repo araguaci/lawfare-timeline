@@ -43,7 +43,7 @@ Segunda proposta de delação de Vorcaro, rejeitada pela PF em 11/06/2026, citav
 
 ## Lacunas investigativas
 
-- Este registro NÃO deve ser tratado com o mesmo peso evidencial das entradas 1511 e 1513 — trata-se de alegação de um delator com proposta rejeitada, ainda sem corroboração documental independente.
+- Este registro NÃO deve ser tratado com o mesmo peso evidencial das entradas 1601 e 1603 — trata-se de alegação de um delator com proposta rejeitada, ainda sem corroboração documental independente.
 
 ## Questões em aberto
 

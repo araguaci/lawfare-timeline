@@ -274,6 +274,8 @@ def render_chirpy_post(u: dict) -> str:
     if u.get("_legal"):
         parts.extend(["## Base legal", ""] + [f"- {lb}" for lb in u["_legal"]] + [""])
     lacunas = u.get("_lacunas") or []
+    if isinstance(lacunas, str):
+        lacunas = [lacunas]
     if lacunas:
         parts.extend(["## Lacunas investigativas", ""] + [f"- {x}" for x in lacunas] + [""])
 
