@@ -34,7 +34,6 @@ O fio condutor que emerge não é uma sucessão de escândalos avulsos: é uma s
 | Categorias em que aparece | **9** (stf, lawfare, escandalos, indecoro, dossie, estudos, decano, justica, operacoes) |
 | Valor da operação neutralizada (Rejeito) | **R$ 1,5 bilhão** |
 | Prisões preventivas da Rejeito revertidas a zero | **22, em 118 dias** |
-| Autocríticas públicas documentadas | **3** (Lava Jato, leniência Odebrecht, provas contra Palocci) |
 
 Estes números descrevem o que está indexado neste site — não pretendem ser um censo completo da carreira do ministro.
 
@@ -54,17 +53,13 @@ Um mês depois de instaurar o Inquérito das Fake News, uma reportagem da Cruso�
 
 **[Ver a entrada na linha do tempo →](/posts/censura-a-reportagem-da-crusoe-ligando-toffoli-a-odebrecht-por-citar-amigo-do-amigo-do-meu-pai/)**
 
-### As três autocríticas públicas
+### Set/2023 — A prisão de Lula como "erro jurídico"
 
-Em três momentos documentados, o próprio Toffoli reconheceu publicamente falhas graves em decisões que ele mesmo tomou:
+Na decisão que invalidou as provas do acordo de leniência da Odebrecht, Toffoli escreveu: "A prisão do reclamante configurou um dos maiores erros jurídicos da história do país."
 
-- **Sobre a prisão de Lula na Lava Jato**: "A prisão do reclamante configurou um dos maiores erros jurídicos da história do país."
-- **Sobre a leniência da Odebrecht**, que ele homologou: "O maior erro da minha carreira foi ter homologado o acordo de leniência da Odebrecht."
-- **Sobre as provas contra Palocci**, que ele anulou: "Houve vício ab initio nos acordos, com tortura psicológica."
+**[Ver a entrada na linha do tempo →](/posts/dias-toffoli-a-prisao-do-reclamante-lu/)**
 
-**[Lava Jato →](/posts/dias-toffoli-a-prisao-do-reclamante-lu/) · [Odebrecht →](/posts/dias-toffoli-o-maior-erro-da-minha-car/) · [Palocci →](/posts/dias-toffoli-houve-vicio-ab-initio-nos/)**
-
-> Três autocríticas de um mesmo ministro, sobre três decisões próprias de alto impacto, não são um detalhe biográfico — são o material bruto para avaliar o padrão de uso do poder monocrático ao longo da carreira.
+> **Correção de 16/12/2026.** Este trecho trazia outras duas frases atribuídas ao ministro, sobre a leniência da Odebrecht e sobre as provas contra Palocci. Elas não foram localizadas em nenhuma fonte e saíram do dossiê e do corpus.
 
 ### Set/2024 — Operação Rejeito: R$ 1,5 bilhão em licenciamentos fraudulentos
 
@@ -126,7 +121,7 @@ A CPI do Crime Organizado aprova relatório do senador Alessandro Vieira pedindo
 
 Usando a metodologia canônica do projeto ([METHODOLOGY.md](/methodology.html)):
 
-- **P01 — Anulação via Defeito Processual**: anulação das provas contra Palocci por "vício ab initio"; devolução da Rejeito à 1ª instância sem condenação.
+- **P01 — Anulação via Defeito Processual**: invalidação das provas do acordo de leniência da Odebrecht; devolução da Rejeito à 1ª instância sem condenação.
 - **P03 — Captura Judicial Emergencial**: sigilo absoluto imposto um dia após ser sorteado relator do caso Vorcaro; revogação de prisões da Rejeito contra parecer expresso da PGR.
 - **P06 — Estratégia do Silêncio e Prescrição**: ampliação do sigilo a ponto de a própria PF perder acesso aos autos; o intervalo entre a soltura dos líderes e a soltura em massa dos demais 118 dias depois segue a mesma lógica de esvaziamento gradual.
 
@@ -136,7 +131,7 @@ A origem do Inquérito das Fake News (2019) não se encaixa perfeitamente em nen
 
 ## 🎯 Síntese
 
-O corpus não permite atribuir a Toffoli o mesmo volume de eventos que a Gilmar Mendes ou a Alexandre de Moraes — 32 entradas contra centenas. Mas a densidade de gravidade por entrada é alta: a sequência Rejeito (set/2024–abr/2026) é, sozinha, um estudo de caso completo de como uma operação de R$ 1,5 bilhão é processada até zero condenações, com o relator impondo sigilo contra a própria PF, revogando prisões contra a PGR, e sendo fotografado em trânsito com advogados de investigados. As três autocríticas públicas — sobre Lula, sobre a Odebrecht, sobre Palocci — não são atenuantes: são a confirmação, na própria voz do ministro, de que os mecanismos que este corpus documenta produziram resultados que ele próprio reconhece como erros.
+O corpus não permite atribuir a Toffoli o mesmo volume de eventos que a Gilmar Mendes ou a Alexandre de Moraes — 32 entradas contra centenas. Mas a densidade de gravidade por entrada é alta: a sequência Rejeito (set/2024–abr/2026) é, sozinha, um estudo de caso completo de como uma operação de R$ 1,5 bilhão é processada até zero condenações, com o relator impondo sigilo contra a própria PF, revogando prisões contra a PGR, e sendo fotografado em trânsito com advogados de investigados.
 
 ***
 
