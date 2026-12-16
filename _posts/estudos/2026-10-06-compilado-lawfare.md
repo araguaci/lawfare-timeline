@@ -2618,7 +2618,7 @@ Desfecho da manifestação da defesa (autorização ou não) ainda não ocorrido
 
 ## Conexoes
 
-- [1000 · Busca contra influenciadores por desinformação eleitoral](https://lawfare-timeline.vercel.app/posts/busca-contra-influenciadores-por-desinformacao-eleitoral/)_range_inq4781_origem
+- [INQ 4.781 — Inquérito das Fake News: mapa mental completo](https://lawfare-timeline.vercel.app/inq4781.html)
 - [1777 · Toffoli abre de ofício o INQ 4.781/DF após ofensas de procurador da Lav…](https://lawfare-timeline.vercel.app/posts/2019-03-14-toffoli-abre-de-oficio-o-inq-4781df-apos-ofensas-de-procurador-da-lava-jato-ao-judiciario/)
 
 ## Fontes

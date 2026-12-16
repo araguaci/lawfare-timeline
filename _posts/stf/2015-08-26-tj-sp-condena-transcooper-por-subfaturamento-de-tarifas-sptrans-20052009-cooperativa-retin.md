@@ -53,7 +53,7 @@ Condenação transitada em julgado após dois acórdãos (2017). A Transcooper p
 
 ## Análise
 
-[ev-inference] Este evento documenta o padrão P02 em sua dimensão cível: enquanto Moraes presidia a SPTrans (2007–2009) e fiscalizava os contratos com a Transcooper, a cooperativa subfaturava sistematicamente as tarifas devidas aos cooperados. A subsequente atuação de Moraes como advogado da mesma cooperativa — em 123 processos — constitui porta giratória institucional. A ausência de investigação pelo poder público (a ação foi movida por um perueiro individual) e o posterior arquivamento das investigações do GAECO sobre ligações com o PCC (ID 1514) completam o padrão P07 de proteção por inação institucional.
+[ev-inference] Este evento documenta o padrão P02 em sua dimensão cível: enquanto Moraes presidia a SPTrans (2007–2009) e fiscalizava os contratos com a Transcooper, a cooperativa subfaturava sistematicamente as tarifas devidas aos cooperados. A subsequente atuação de Moraes como advogado da mesma cooperativa — em 123 processos — constitui porta giratória institucional. A ausência de investigação pelo poder público (a ação foi movida por um perueiro individual) e o posterior arquivamento das investigações do GAECO sobre ligações com o PCC (ID 1597) completam o padrão P07 de proteção por inação institucional.
 
 ## Base legal / referências normativas
 
@@ -61,8 +61,8 @@ Condenação transitada em julgado após dois acórdãos (2017). A Transcooper p
 
 ## Conexões no corpus
 
-- [1514 · Ramagem liberado pelo ICE após 48h; pedido de asilo barra deportação ao…](/posts/ramagem-liberado-pelo-ice-apos-48h-pedido-de-asilo-barra-deportacao-ao-brasil/) — Reunião PCC na Transcooper: contexto investigativo da cooperativa
-- [1513 · Defesa de Biazucci Recorre à CIDH por Violação de Direitos Fundamentais…](/timeline/1513/) — Planilha JHSF: arquivamento paralelo de investigação envolvendo Moraes
+- [1597 · Reunião PCC na sede da Transcooper (zona leste-SP): deputado Luiz Mour…](/posts/2014-03-01-reuniao-pcc-na-sede-da-transcooper-zona-leste-sp-deputado-luiz-moura-flagrado-com-13-suspe/) — Reunião PCC na Transcooper: contexto investigativo da cooperativa
+- [1596 · PF encontra planilha JHSF com nome de Alexandre de Moraes: R$ 4 milhõe…](/posts/2016-08-16-pf-encontra-planilha-jhsf-com-nome-de-alexandre-de-moraes-r-4-milhoes-ao-escritorio-201020/) — Planilha JHSF: arquivamento paralelo de investigação envolvendo Moraes
 
 ## Lacunas investigativas
 

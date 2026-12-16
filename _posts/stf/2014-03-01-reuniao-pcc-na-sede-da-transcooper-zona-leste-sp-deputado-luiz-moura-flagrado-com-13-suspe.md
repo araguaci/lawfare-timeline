@@ -53,13 +53,13 @@ Luiz Moura foi expulso do PT posteriormente. A investigação sobre a Transcoope
 
 ## Análise
 
-[ev-inference] O padrão P02 (porta giratória fiscalizador→advogado) é documentável aqui: Moraes presidia a SPTrans (fiscalizador das cooperativas) entre 2007 e 2010; ao deixar o cargo, passa a advogar para a Transcooper em 123 processos. A reunião de 2014 documenta a presença do PCC na estrutura da cooperativa de que ele era advogado — conflito estrutural de interesses não tratado institucionalmente. A subsequente indicação ao STF (2017) e o arquivamento das investigações correlatas compõem o padrão P07 documentado em ID 1513.
+[ev-inference] O padrão P02 (porta giratória fiscalizador→advogado) é documentável aqui: Moraes presidia a SPTrans (fiscalizador das cooperativas) entre 2007 e 2010; ao deixar o cargo, passa a advogar para a Transcooper em 123 processos. A reunião de 2014 documenta a presença do PCC na estrutura da cooperativa de que ele era advogado — conflito estrutural de interesses não tratado institucionalmente. A subsequente indicação ao STF (2017) e o arquivamento das investigações correlatas compõem o padrão P07 documentado em ID 1596.
 
 ## Conexões no corpus
 
-- [1512 · STJ Nega Indenização a Inocente Preso 210 Dias e Estado Cobra R$478,9 M…](/timeline/1512/) — Operação Acrônimo: contexto investigativo paralelo envolvendo Moraes
-- [1513 · Defesa de Biazucci Recorre à CIDH por Violação de Direitos Fundamentais…](/timeline/1513/) — Planilha JHSF: segundo vetor de investigação arquivada
-- [1515 · Brasil revoga visto de assessor de Trump Darren Beattie por falsidade d…](/posts/brasil-revoga-visto-de-assessor-de-trump-darren-beattie-por-falsidade-de-informacoes/) — TJ condena Transcooper por subfaturamento tarifário SPTrans
+- [1595 · Operação Acrônimo — Deflagração: PF/MPF investigam financiamento ilega…](/posts/2015-05-29-operacao-acronimo-deflagracao-pfmpf-investigam-financiamento-ilegal-da-campanha-pimentel-p/) — Operação Acrônimo: contexto investigativo paralelo envolvendo Moraes
+- [1596 · PF encontra planilha JHSF com nome de Alexandre de Moraes: R$ 4 milhõe…](/posts/2016-08-16-pf-encontra-planilha-jhsf-com-nome-de-alexandre-de-moraes-r-4-milhoes-ao-escritorio-201020/) — Planilha JHSF: segundo vetor de investigação arquivada
+- [1598 · TJ-SP condena Transcooper por subfaturamento de tarifas SPTrans (2005–…](/posts/2015-08-26-tj-sp-condena-transcooper-por-subfaturamento-de-tarifas-sptrans-20052009-cooperativa-retin/) — TJ condena Transcooper por subfaturamento tarifário SPTrans
 
 ## Lacunas investigativas
 

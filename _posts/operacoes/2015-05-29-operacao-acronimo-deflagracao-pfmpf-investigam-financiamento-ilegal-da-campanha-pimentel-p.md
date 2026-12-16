@@ -51,7 +51,7 @@ A Polícia Federal e o Ministério Público Federal deflagram a Operação Acrô
 
 ## Resultado documentado
 
-Fernando Pimentel foi condenado por tráfico de influência e lavagem de dinheiro a 10 anos e 6 meses. A 6ª fase da operação (ago/2016) gerou colateralmente a descoberta da planilha JHSF com o nome de Alexandre de Moraes — evento registrado separadamente em ID 1513.
+Fernando Pimentel foi condenado por tráfico de influência e lavagem de dinheiro a 10 anos e 6 meses. A 6ª fase da operação (ago/2016) gerou colateralmente a descoberta da planilha JHSF com o nome de Alexandre de Moraes — evento registrado separadamente em ID 1596.
 
 ## Análise
 
@@ -64,7 +64,7 @@ Fernando Pimentel foi condenado por tráfico de influência e lavagem de dinheir
 
 ## Conexões no corpus
 
-- [1513 · Defesa de Biazucci Recorre à CIDH por Violação de Direitos Fundamentais…](/timeline/1513/) — planilha JHSF/Moraes descoberta na 6ª fase da Acrônimo
+- [1596 · PF encontra planilha JHSF com nome de Alexandre de Moraes: R$ 4 milhõe…](/posts/2016-08-16-pf-encontra-planilha-jhsf-com-nome-de-alexandre-de-moraes-r-4-milhoes-ao-escritorio-201020/) — planilha JHSF/Moraes descoberta na 6ª fase da Acrônimo
 
 ## Lacunas investigativas
 
