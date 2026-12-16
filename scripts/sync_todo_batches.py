@@ -154,6 +154,8 @@ def render_post(u: dict) -> str:
     if u.get("_conexoes"):
         parts.extend(["## Conexões no corpus", ""] + [f"- {c}" for c in u["_conexoes"]] + [""])
     lacunas = u.get("_lacunas") or []
+    if isinstance(lacunas, str):
+        lacunas = [lacunas]
     if lacunas:
         parts.extend(["## Lacunas investigativas", ""] + [f"- {x}" for x in lacunas] + [""])
 
