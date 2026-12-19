@@ -29,7 +29,7 @@ image:
 
    - [política-internacional](/tags/política-internacional/)
 - **Fontes**:
-  - [Exemplo fornecido pelo usuário](Exemplo fornecido pelo usuário)
+  - [https://www.correiobraziliense.com.br/politica/2024/02/6804763-israel-reage-a-fala-de-lula-que-compara-mortes-em-gaza-ao-holocausto.html](https://www.correiobraziliense.com.br/politica/2024/02/6804763-israel-reage-a-fala-de-lula-que-compara-mortes-em-gaza-ao-holocausto.html)
   - [https://www.poder360.com.br/governo/lula-soma-96-frases-controversas-desde-que-assumiu-presidencia/](https://www.poder360.com.br/governo/lula-soma-96-frases-controversas-desde-que-assumiu-presidencia/)
   - [https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml](https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml)
 

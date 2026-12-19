@@ -19,31 +19,30 @@
     {% assign left_ellipsis = false %}
     {% assign right_ellipsis = false %}
 
-    {% for i in (1..paginator.total_pages) %}
-      {% assign pre = paginator.page | minus: 1 %}
-      {% assign next = paginator.page | plus: 1 %}
-      {% assign pre_less = pre | minus: 1 %}
-      {% assign next_more = next | plus: 1 %}
-      {% assign show = false %}
+    {%- for i in (1..paginator.total_pages) -%}
+      {%- assign pre = paginator.page | minus: 1 -%}
+      {%- assign next = paginator.page | plus: 1 -%}
+      {%- assign pre_less = pre | minus: 1 -%}
+      {%- assign next_more = next | plus: 1 -%}
+      {%- assign show = false -%}
 
-      {% if paginator.page == 1 %}
-        {% if i <= 3 or i == paginator.total_pages %}
-          {% assign show = true %}
-        {% endif %}
-      {% elsif paginator.page == paginator.total_pages %}
-        {% if i == 1 or i >= pre_less %}
-          {% assign show = true %}
-        {% endif %}
-      {% else %}
-        {% if i == 1 or i == paginator.total_pages %}
-          {% assign show = true %}
-        {% elsif i >= pre and i <= next %}
-          {% assign show = true %}
-        {% endif %}
-      {% endif %}
+      {%- if paginator.page == 1 -%}
+        {%- if i <= 3 or i == paginator.total_pages -%}
+          {%- assign show = true -%}
+        {%- endif -%}
+      {%- elsif paginator.page == paginator.total_pages -%}
+        {%- if i == 1 or i >= pre_less -%}
+          {%- assign show = true -%}
+        {%- endif -%}
+      {%- else -%}
+        {%- if i == 1 or i == paginator.total_pages -%}
+          {%- assign show = true -%}
+        {%- elsif i >= pre and i <= next -%}
+          {%- assign show = true -%}
+        {%- endif -%}
+      {%- endif -%}
 
-      {% if show %}
-        <!-- show number -->
+      {%- if show -%}
         <li class="page-item {% if i == paginator.page %} active{% endif %}">
           <a
             class="page-link"
@@ -52,21 +51,20 @@
             {{- i -}}
           </a>
         </li>
-      {% else %}
-        <!-- hide number -->
-        {% if i < pre and left_ellipsis == false %}
+      {%- else -%}
+        {%- if i < pre and left_ellipsis == false -%}
           <li class="page-item disabled">
             <span class="page-link">...</span>
           </li>
-          {% assign left_ellipsis = true %}
-        {% elsif i > next and right_ellipsis == false %}
+          {%- assign left_ellipsis = true -%}
+        {%- elsif i > next and right_ellipsis == false -%}
           <li class="page-item disabled">
             <span class="page-link">...</span>
           </li>
-          {% assign right_ellipsis = true %}
-        {% endif %}
-      {% endif %}
-    {% endfor %}
+          {%- assign right_ellipsis = true -%}
+        {%- endif -%}
+      {%- endif -%}
+    {%- endfor -%}
 
     <!-- mobile pagination -->
     <li class="page-index align-middle">

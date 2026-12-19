@@ -25,8 +25,8 @@ image:
 
    - [defesa-institucional](/tags/defesa-institucional/)
 - **Fontes**:
+  - [https://monitormercantil.com.br/barroso-diz-que-atuacao-de-moraes-evitou-grave-erosao-democratica/](https://monitormercantil.com.br/barroso-diz-que-atuacao-de-moraes-evitou-grave-erosao-democratica/)
   - [https://noticias.uol.com.br/politica/ultimas-noticias/2025/08/01/frases-ministros-stf-primeira-sessao.htm](https://noticias.uol.com.br/politica/ultimas-noticias/2025/08/01/frases-ministros-stf-primeira-sessao.htm)
-  - [Gazeta do Povo](Gazeta do Povo)
 
 ## Analise por IA
 - [🤖 Investigar com IA](https://www.perplexity.ai/search?q=%22Lu%C3%ADs%20Roberto%20Barroso%22%2BNem%20todos%20compreendem%20os%20riscos%20que%20o%20pa%C3%ADs%20correu%2Bdefendendo%20a%C3%A7%C3%B5es%20do%20STF)

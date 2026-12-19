@@ -402,10 +402,10 @@ Registro em `_data/classificacao-padroes/stf-2026-11-30.json`. A tabela mostra o
 
 Tráfico, contrabando, crime ambiental, guerra de facções e as investigações do 8/1 e da trama golpista ficaram `sem-padrao`, como na rodada dossiê. As três operações sobre a Abin paralela entram no candidato espionagem de Estado. A análise de risco da Mare Liberum usava a numeração antiga de sete padrões e foi lida pela taxonomia atual. Registro em `_data/classificacao-padroes/operacoes-2026-11-30.json`.
 
-**Categoria indecoro, classificada em 30/11/2026.** São 91 frases de Lula e de ministros do STF, de 1979 a 2026. Só 6 acionam padrão, porque a frase só conta quando é ela mesma o mecanismo:
+**Categoria indecoro, classificada em 30/11/2026.** São 91 frases de Lula e de ministros do STF, de 1979 a 2026. Só 6 acionavam padrão, e 4 permanecem no corpus depois da revisão de fontes de 16/12/2026, porque a frase só conta quando é ela mesma o mecanismo:
 
-- **P01:** Toffoli chama a prisão de Lula de "um dos maiores erros jurídicos" na decisão que invalidou as provas da Odebrecht (também P02, por mandar apurar os agentes da Lava Jato) e anula os atos contra Palocci por "vício ab initio".
-- **P04:** Toffoli desqualifica a leniência da Odebrecht que ele mesmo homologou; Gilmar desqualifica os críticos do STF no caso Master ("adultos na sala", "200 milhões de juristas").
+- **P01:** Toffoli chama a prisão de Lula de "um dos maiores erros jurídicos" na decisão que invalidou as provas da Odebrecht (também P02, por mandar apurar os agentes da Lava Jato).
+- **P04:** Gilmar desqualifica os críticos do STF no caso Master ("adultos na sala", "200 milhões de juristas").
 - **P02:** Moraes, no contexto do contrato da esposa com o Master: "Cabeças vão rolar".
 
 As outras 85 são frases ofensivas, preconceituosas, partidárias ou de opinião institucional e ficaram `sem-padrao`: indecoro não é padrão sistêmico. Duas são duplicatas de outras entradas. Registro em `_data/classificacao-padroes/indecoro-2026-11-30.json`.
@@ -478,6 +478,8 @@ Quebras de bancos privados, fraude contábil das Americanas, pirâmide e golpe c
 Registros em `_data/classificacao-padroes/`: `vazatoga-2026-11-30.json`, `governo-2026-11-30.json`, `normalizacao-2026-11-30.json`, `crise-diplomatica-revisao-2026-11-30.json` e `estudos-revisao-2026-11-30.json`.
 
 **Duplicatas de indecoro, fundidas em 30/11/2026.** As ids 1225 e 1293 repetiam as frases das ids 1067 ("mulherzinha", sobre a diretora-geral do FMI) e 1068 ("um cara sem dente e ainda negro") e saíram do corpus. As datas provisórias das duas foram corrigidas: 08/04/2025, no Encontro Internacional da Indústria da Construção, em São Paulo, e 21/08/2025, em Sorocaba. A 1068 ganhou o contexto da fala: segundo a cobertura, Lula relembrava ter repreendido um ministro por aprovar aquela foto em material oficial, e um vídeo editado sem esse trecho circulou a partir de 23/08/2025; a entrada segue em indecoro com essa ressalva. Registro em `_data/classificacao-padroes/indecoro-fusao-2026-11-30.json`.
+
+**Fontes de indecoro, revistas em 16/12/2026.** Trinta e nove entradas citavam veículos sem endereço ("Estadão", "O Globo"). Em 35 a fala foi localizada e a ficha ganhou a fonte com link, com data, local ou redação corrigidos quando a fonte divergia. A 704 foi reescrita, porque a frase atribuída a Edson Fachin não foi localizada. A 928, a 1090 e a 1160 saíram do corpus pelo mesmo motivo; as duas primeiras, de Dias Toffoli, tinham padrão (P04 e P01). Registro em `_data/classificacao-padroes/indecoro-fontes-2026-12-16.json`.
 
 **Novas entradas de crise diplomática, 30/11/2026.** A varredura sobre a ação militar e política dos EUA na América Latina acrescentou 8 entradas (ids 2062–2069): a captura de Nicolás Maduro em Caracas (03/01/2026); o lançamento do Escudo das Américas em Doral, sem Brasil e México (07/03/2026); a adesão da Colômbia (12/08/2026); as medidas conjuntas contra 24 organizações "narcoterroristas", entre elas PCC e Comando Vermelho (22/09/2026); a promessa de Flávio Bolsonaro de aderir ao Escudo (07/10/2026); a intensificação dos ataques a cartéis e o envio de 600 militares ao Panamá (14/10/2026); a viagem de Pete Hegseth à Venezuela, à Colômbia e ao Equador (18/11/2026); e a convocação do TIAR pela OEA por 14 a 2, com votos contrários de Brasil e Uruguai (20/11/2026). Pela regra da rodada crise diplomática, todas ficam `sem-padrao`.
 

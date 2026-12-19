@@ -17,7 +17,7 @@
   />
   <meta
     name="viewport"
-    content="width=device-width, user-scalable=no initial-scale=1, shrink-to-fit=no, viewport-fit=cover"
+    content="width=device-width, initial-scale=1, viewport-fit=cover"
   />
 
   {%- capture seo_tags -%} {% seo title=false %} {%- endcapture -%}
@@ -102,7 +102,6 @@
     href="{{ site.data.origin[type].glightbox.css | relative_url }}"
   />
   {% endif %}
-  <link rel="stylesheet" href="/assets/css/jekyll-theme-chirpy.css">
   <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
   <!-- JavaScript -->
 
@@ -122,6 +121,8 @@
 
     gtag("config", "G-BYCDPT1T4D");
   </script>
+  {%- comment -%} Posts with `mermaid: true` use the theme loader (js-selector.html) {%- endcomment -%}
+  {% unless page.mermaid %}{% if page.content contains 'language-mermaid' %}
   <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
   <script>
   document.addEventListener('DOMContentLoaded', function() {
@@ -130,4 +131,5 @@
     mermaid.run({ querySelector: '.language-mermaid' });
   });
   </script>
+  {% endif %}{% endunless %}
 </head>

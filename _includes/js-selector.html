@@ -45,7 +45,7 @@
   {% assign urls = urls | append: ',' | append: site.data.origin[type].toc.js %}
 {% endif %}
 
-{% if page.mermaid %}
+{% if page.mermaid and page.content contains 'language-mermaid' %}
   {% assign urls = urls | append: ',' | append: site.data.origin[type].mermaid.js %}
 {% endif %}
 
@@ -85,7 +85,7 @@
   {% endif %}
 {% endif %}
 
-{% if page.mermaid %}
+{% if page.mermaid and page.content contains 'language-mermaid' %}
   {% include mermaid.html %}
 {% endif %}
 

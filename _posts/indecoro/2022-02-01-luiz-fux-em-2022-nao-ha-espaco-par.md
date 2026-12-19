@@ -25,8 +25,8 @@ image:
 
    - [defesa-democracia](/tags/defesa-democracia/)
 - **Fontes**:
+  - [https://www.cnnbrasil.com.br/politica/fux-discursa-na-retomada-de-trabalhos-do-stf/](https://www.cnnbrasil.com.br/politica/fux-discursa-na-retomada-de-trabalhos-do-stf/)
   - [https://agenciabrasil.ebc.com.br/justica/noticia/2022-08/noticias-falsas-causam-danos-irreparaveis-diz-presidente-do-stf](https://agenciabrasil.ebc.com.br/justica/noticia/2022-08/noticias-falsas-causam-danos-irreparaveis-diz-presidente-do-stf)
-  - [Estadão](Estadão)
 
 ## Analise por IA
 - [🤖 Investigar com IA](https://www.perplexity.ai/search?q=%22Luiz%20Fux%22%2BEm%202022%20n%C3%A3o%20h%C3%A1%20espa%C3%A7o%20para%20a%C3%A7%C3%B5es%20contra%20o%20regime%20democr%C3%A1tico%2Bdiscurso%20de%20abertura%20do%20STF%2C%20pedindo%20modera%C3%A7%C3%A3o)
