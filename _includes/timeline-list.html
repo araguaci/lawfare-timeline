@@ -1,0 +1,44 @@
+{%- comment -%}
+  List of posts grouped by year, newest first.
+  include.posts: the posts; include.limit: optional maximum.
+  Posts dated 1900-01-01 have no real date and go under "Sem data".
+{%- endcomment -%}
+{%- include lang.html -%}
+{%- assign df_strftime_m = site.data.locales[lang].df.archives.strftime | default: '/ %m' -%}
+{%- assign df_dayjs_m = site.data.locales[lang].df.archives.dayjs | default: '/ MM' -%}
+{%- assign max = include.limit | default: include.posts.size -%}
+{%- assign last_group = '' -%}
+{%- capture undated -%}{%- endcapture -%}
+
+<div id="archives" class="pl-xl-3">
+  {%- for post in include.posts limit: max -%}
+    {%- assign ymd = post.date | date: '%Y-%m-%d' -%}
+    {%- if ymd == '1900-01-01' -%}
+      {%- capture item %}
+<li><span class="date day">s/d</span> <span class="date month small text-muted ms-1"></span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        {%- if post.description %}<div class="text-muted small ms-4 mt-1">{{ post.description | truncate: 150 }}</div>{% endif -%}
+      </li>
+      {%- endcapture -%}
+      {%- assign undated = undated | append: item -%}
+      {%- continue -%}
+    {%- endif -%}
+
+    {%- assign group = post.date | date: '%Y' -%}
+    {%- if group != last_group -%}
+      {%- if last_group != '' -%}</ul>{%- endif %}
+<time class="year lead d-block">{{ group }}</time>
+{{ '<ul class="list-unstyled">' }}
+      {%- assign last_group = group -%}
+    {%- endif -%}
+
+    {%- assign ts = post.date | date: '%s' %}
+<li><span class="date day" data-ts="{{ ts }}" data-df="DD">{{ post.date | date: '%d' }}</span> <span class="date month small text-muted ms-1" data-ts="{{ ts }}" data-df="{{ df_dayjs_m }}">{{ post.date | date: df_strftime_m }}</span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    {%- if post.description %}<div class="text-muted small ms-4 mt-1">{{ post.description | truncate: 150 }}</div>{% endif -%}
+    </li>
+  {%- endfor -%}
+  {%- if last_group != '' -%}</ul>{%- endif -%}
+  {%- if undated != '' %}
+<div class="year lead d-block">Sem data</div>
+<ul class="list-unstyled">{{ undated }}</ul>
+  {%- endif -%}
+</div>
