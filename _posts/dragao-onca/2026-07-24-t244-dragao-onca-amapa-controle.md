@@ -69,7 +69,7 @@ Entradas conectadas nesta série:
 - [Cooperativa Amazonbai (Amapá) fecha contrato de exportação de açaí à China — 15 mil ton...](/posts/2026-05-22-id1757-cooperativa-amazonbai-amapa-fecha-contrato-de-exportacao-de-acai-a-china-15-mil/)
 - [Venda de açaí do Amapá à China pendente de certificação GACC — contrato ainda não concl...](/posts/2026-05-25-id1758-venda-de-acai-do-amapa-a-china-pendente-de-certificacao-gacc-contrato-ainda-nao/)
 - [Consórcio Chevron/CNPC arremata 9 blocos na Bacia da Foz do Amazonas (Margem Equatorial...](/posts/2025-06-17-id1759-consorcio-chevroncnpc-arremata-9-blocos-na-bacia-da-foz-do-amazonas-margem-equat/)
-- [Entrada 1100](/timeline/entries/1100)
+- [Lula critica o 'lenga-lenga' do Ibama na liberação da pesquisa de petróleo na Margem Equatorial (bloco FZA-M-59, Amapá)](/posts/lula-criticou-o-lenga-lenga-do/)
 - [T-228 — Goiás](/posts/2026-07-24-t228-o-dragao-e-a-onca-goias/)
 - [T-230 — Pará](/posts/2026-07-24-t230-dragao-onca-para/)
 - [T-231 — Amazonas](/posts/2026-07-24-t231-dragao-onca-amazonas/)

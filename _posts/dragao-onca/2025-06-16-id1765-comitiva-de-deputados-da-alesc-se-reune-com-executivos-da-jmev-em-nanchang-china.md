@@ -53,8 +53,8 @@ Mecanismo distintivo: iniciativa parte do Legislativo estadual (Alesc), não do 
 Entradas conectadas nesta série:
 
 - [JMEV (China) e E-Motors (MG) anunciam parceria para fábrica SKD de carro elétrico em Jaguaré (ES) — precedente antes da disputa catarinense](/posts/id1764-jmev-china-e-e-motors-mg-anunciam-parceria-para-fabrica-skd-de-carro-eletrico-em/)
-- [Entrada 1766](/timeline/entries/1766)
-- [Entrada 1770](/timeline/entries/1770)
+- [Deputados da Alesc assinam termo de intenção com a JMEV em Pequim, com governador Jorginho Mello presente](/posts/id1766-deputados-da-alesc-assinam-termo-de-intencao-com-a-jmev-em-pequim-com-governador/)
+- [Um ano depois: nem SC nem o Espírito Santo consolidaram a fábrica prometida da JMEV — produção segue por importação direta](/posts/id1770-um-ano-depois-nem-sc-nem-o-espirito-santo-consolidaram-a-fabrica-prometida-da-jm/)
 
 ---
 

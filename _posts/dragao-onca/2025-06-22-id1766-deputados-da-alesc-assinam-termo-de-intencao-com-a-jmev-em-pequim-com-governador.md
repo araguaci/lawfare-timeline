@@ -54,7 +54,7 @@ Entradas conectadas nesta série:
 
 - [JMEV (China) e E-Motors (MG) anunciam parceria para fábrica SKD de carro elétrico em Jaguaré (ES) — precedente antes da disputa catarinense](/posts/id1764-jmev-china-e-e-motors-mg-anunciam-parceria-para-fabrica-skd-de-carro-eletrico-em/)
 - [Comitiva de deputados da Alesc se reúne com executivos da JMEV em Nanchang (China) para atrair fábrica a Santa Catarina](/posts/id1765-comitiva-de-deputados-da-alesc-se-reune-com-executivos-da-jmev-em-nanchang-china/)
-- [Entrada 1770](/timeline/entries/1770)
+- [Um ano depois: nem SC nem o Espírito Santo consolidaram a fábrica prometida da JMEV — produção segue por importação direta](/posts/id1770-um-ano-depois-nem-sc-nem-o-espirito-santo-consolidaram-a-fabrica-prometida-da-jm/)
 
 ---
 

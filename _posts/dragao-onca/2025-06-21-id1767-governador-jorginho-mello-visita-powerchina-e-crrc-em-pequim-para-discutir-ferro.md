@@ -53,7 +53,7 @@ Fase de tratativa exploratória — não há contrato, cronograma vinculante ou 
 
 Entradas conectadas nesta série:
 
-- [Entrada 1769](/timeline/entries/1769)
+- [CRCC e CRRC Changchun anunciam visita a Santa Catarina para avaliar projetos ferroviários e possível data center com Inspur Group](/posts/id1769-crcc-e-crrc-changchun-anunciam-visita-a-santa-catarina-para-avaliar-projetos-fer/)
 
 ---
 

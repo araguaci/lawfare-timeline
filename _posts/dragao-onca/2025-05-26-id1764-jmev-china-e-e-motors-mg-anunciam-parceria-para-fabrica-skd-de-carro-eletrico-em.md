@@ -51,9 +51,9 @@ Não localizado valor de investimento do acordo E-Motors/JMEV; não está claro 
 
 Entradas conectadas nesta série:
 
-- [Entrada 1765](/timeline/entries/1765)
-- [Entrada 1766](/timeline/entries/1766)
-- [Entrada 1770](/timeline/entries/1770)
+- [Comitiva de deputados da Alesc se reúne com executivos da JMEV em Nanchang (China) para atrair fábrica a Santa Catarina](/posts/id1765-comitiva-de-deputados-da-alesc-se-reune-com-executivos-da-jmev-em-nanchang-china/)
+- [Deputados da Alesc assinam termo de intenção com a JMEV em Pequim, com governador Jorginho Mello presente](/posts/id1766-deputados-da-alesc-assinam-termo-de-intencao-com-a-jmev-em-pequim-com-governador/)
+- [Um ano depois: nem SC nem o Espírito Santo consolidaram a fábrica prometida da JMEV — produção segue por importação direta](/posts/id1770-um-ano-depois-nem-sc-nem-o-espirito-santo-consolidaram-a-fabrica-prometida-da-jm/)
 
 ---
 
