@@ -1,6 +1,6 @@
 # Próximos passos · lawfare-timeline
 
-**Atualizado:** 2026-12-01 (main 2113 · T-281)
+**Atualizado:** 2026-12-19 (main 2179 · T-285)
 
 > Espelho: `docs/TODO.md` · Notas: `_data/processados/todo.md` · Legado: `docs/TODO-LEGACY.md`
 
@@ -10,10 +10,36 @@
 
 | Track | Last | Próximo | Validação |
 |-------|------|---------|-----------|
-| Main | **2113** | **2114** | lawfare.json **1.977** entradas · sem IDs duplicados · validate-ids 0 erros |
-| Thematic | **T-281** | **T-282** | sync 100–281 contínuo · T-270 Compilado intacto · T-276 Sun Tzu intacto |
-| Dragão e a Onça | **2031** / **T-276** | — | `dragao-onca.json` capítulo 19 Sun Tzu |
-| Fila `_data/todo/` | `_staging/` HTML/MD | — | varredura 2041–2049 arquivada 29/11 |
+| Main | **2179** | **2180** | lawfare.json **2.040** entradas (36 marcadas como duplicata) · validate-ids 0 erros |
+| Thematic | **T-285** | **T-286** | T-282–T-285: Dragão e a Onça |
+| Dragão e a Onça | **2177** / **T-285** | — | 27 UFs cobertas; `dragao-onca.json` com 213 registros |
+| Fila `_data/todo/` | `_staging/` HTML/MD | — | nenhum lote pendente |
+
+---
+
+## Rodada 19/12/2026 ✅ — Paginação, peso das páginas e fichas 2178–2179
+
+- **Paginação (PR #79):** `/page2` a `/page228` davam 404 em produção porque estavam no `.gitignore` e no `.vercelignore`. Voltaram ao ar, com 10 posts por página.
+- **Peso:** a home caiu de 310 KB para 56 KB de HTML. O excesso era espaço em branco dos laços do painel lateral.
+- **Scripts:** CSS e botão Buy Me a Coffee carregados uma vez só; Mermaid apenas nas 11 páginas com diagrama.
+- **Indecoro:** fontes com endereço, datas corrigidas e 3 fichas removidas.
+
+| ID | Data | Fato | Evidência |
+|---|---|---|---|
+| **2178** | 15/12 | STF valida a Lei da Dosimetria (Lei 15.402/2026); recálculo das penas é caso a caso, com Moraes | ev-confirmed |
+| **2179** | 17/12 | PGR segue sem decidir sobre Moraes, Toffoli e Nunes Marques; Fachin abre novo prazo de 15 dias | ev-confirmed |
+
+## Rodadas de 01 a 16/12/2026 ✅ — Resumo
+
+| IDs | Conteúdo |
+|---|---|
+| **2114–2115** | USAID Files: Meta e YouTube |
+| **2116–2165**, **T-282–T-285** | O Dragão e a Onça: atualização de dezembro, Neusoft e Os Sete de Fora |
+| **2166–2167** | Alckmin e Bornhausen, renumerados após colisão em 1577/1578 |
+| **2168–2176** | Faroeste (Sandra Inês Azevedo) e penduricalhos |
+| **2177** | Estudo do INPI sobre bioinsumos da Amazônia |
+
+Auditoria Candeia (PR #72): relatório e decisões em aberto em `_data/_auditoria/2026-12-relatorio.md`.
 
 ---
 
@@ -49,11 +75,11 @@ Pendências:
 - Contestação do acórdão do TCU de 15/07.
 - ~~Entradas de penduricalhos de 2023–2025 sem padrão~~: resolvido. As 64 entradas foram marcadas com P05+P11 (a 1028, PL dos Supersalários, com P06+P11).
 - Cobertura geral de padrões: 1.934 de 1.934 entradas classificadas (100%), 989 delas `sem-padrao`. Em 30/11 saíram do corpus 63 páginas de tópico sem conteúdo (ids 1340–1402), 19 entradas de dossiê sem lastro, as duplicatas 1971, 1225 e 1293 e os 12 textos de reflexão (ids 1–12) (listas em `_data/classificacao-padroes/`). Candidatos sem código em aberto: "governo por liminar" (30), "venda de decisão judicial" (52), "indenização assimétrica por erro judiciário" (1512, 1513, 1836, 1838) e, como possibilidade, bloqueio em massa de sites sob sigilo (1590–1594). Recontar com `python tools/count_patterns.py --markdown`.
-- **Dimensões e gravidade (METHODOLOGY v2.7, §7c):** as 989 entradas `sem-padrao` receberam dimensão (D00–D12) e gravidade (G0–G4) em 30/11 (`_data/classificacao-padroes/sem-padrao-dimensoes-2026-11-30.json`; artigo `_posts/2026-11-30-sem-padrao-nao-e-sem-gravidade.md`). Pendências: (1) **fila de resgate**, 147 entradas G1/G2 sem fonte própria, a começar por 898 e 1077, que não têm nenhuma URL (`python tools/count_dimensions.py --fila 147`); (2) aplicar os dois eixos às 945 entradas com padrão; (3) fundir a id 1152, sem título nem descrição, com a 1156; (4) testar as URLs do corpus e registrar quantas já retornam 404.
-- **USAID Files × Brasil (01/12/2026):** entradas 2071–2073 publicadas a partir dos quatro PDFs originais (snapshots do Wayback de 25/11/2026, SHA-256 no `_meta` do lote em `_data/processados/lawfare-batch-usaid-files-2071-2073.json`). Pendente: varrer os outros 244 arquivos (Fase 2.4 do `_data/todo/todo-usaid-files-brasil.md`), documentar repasse ao Brasil ligado ao relatório (sobe M de 2071) e o relato da reunião com a Meta.
+- **Dimensões e gravidade (METHODOLOGY v2.7, §7c):** as 989 entradas `sem-padrao` receberam dimensão (D00–D12) e gravidade (G0–G4) em 30/11 (`_data/classificacao-padroes/sem-padrao-dimensoes-2026-11-30.json`; artigo `_posts/2026-11-30-sem-padrao-nao-e-sem-gravidade.md`). Pendências: (1) **fila de resgate**, 147 entradas G1/G2 sem fonte própria, a começar por 898 e 1077, que não têm nenhuma URL (`python tools/count_dimensions.py --fila 147`) [19/12: 898 e 1077 já têm fontes; a fila, agora com todo o corpus, está em 245]; (2) ~~aplicar os dois eixos às 945 entradas com padrão~~ (feito em 01/12); (3) fundir a id 1152, sem título nem descrição, com a 1156; (4) testar as URLs do corpus e registrar quantas já retornam 404.
+- **USAID Files × Brasil (01/12/2026):** entradas 2071–2073 publicadas a partir dos quatro PDFs originais (snapshots do Wayback de 25/11/2026, SHA-256 no `_meta` do lote em `_data/processados/lawfare-batch-usaid-files-2071-2073.json`). Varredura dos demais arquivos feita em 01/12 (222 dos 248 PDFs estavam no Wayback) e relato da Meta publicado na 2114. Pendente: documentar repasse ao Brasil ligado ao relatório (sobe M de 2071).
 - **Lote de 01/12/2026 (2074–2113, T-281, patch 1632):** cinco lotes e o estudo T-281 publicados (registro em `_data/classificacao-padroes/lote-2074-2113-2026-12-01.json`). Resolvido no mesmo dia: Fux deu o voto de desempate no Tema 118 (21/10/2026, 6 a 5), sem suspeição, e a 2107 subiu para G1; E$quema S foi extinta na Justiça estadual do RJ em 04/04/2022, com anulação da delação de Diniz (2100); o PAD de Olair Sampaio teve o afastamento negado e o juiz segue em atividade (2112); capa do T-281 em `assets/img/estudos/tribunal-de-familia-frontmatter-hero.webp`. Pendências: (1) ~~três candidatos a padrão~~: formalizados em 01/12/2026 como P06-C (punição pelo processo), P13-B (nomeação de confiança pessoal) e P13-C (canal de acesso familiar), METHODOLOGY v2.8, 26 entradas marcadas; falta medir a assimetria de cobertura (P06-C) e a taxa de suspeição dos nomeados (P13-B); (2) segunda fonte ainda não localizada em 01/12/2026 para a inadmissão dos recursos do MPF no caso Léo Lins (2081, só O Fator), para a carteira de Rodrigo Fux no Tema 118 (2107, só Broadcast) e para o caso Domingos Costa × desembargador José Jorge Figueiredo dos Anjos (busca sem resultado; continua fora); (3) sem novidade pública em 01/12/2026: PP do CNJ sobre o desembargador Cogan (2109, sigiloso), recurso de Linhares ao TJMA (2111), vaga de Barroso no STF sem novo indicado (2092), AImp 45 Janot × Gilmar (2098), código de conduta do STF ainda com a relatora (2108), modulação do Tema 118 em embargos (2107); (4) `_data/automacao/guardiao-wayback.json` e `monitor-tribunal-de-familia.json` são especificações de automação, não lotes: saíram da fila e ainda não têm script.
 - **Revisar 1843 e 1846:** tipificadas como P02+P07 e P02+P06 antes das regras atuais. Os mesmos fatos aparecem como 1330/1339 (P10) e 1326 (P03+P10), coerentes com o T-271.
-- **Dossiê, revisão de evidência:** 22 entradas pendentes. São 10 sem fonte (992, 997, 1000, 1001, 1064, 1111, 1115, 1117, 1124, 1130), 8 com fonte que não sustenta o fato (570, 798, 868, 885, 965, 985, 1166, 1196) e 4 que contradizem o corpus (546, 648, 614, 676). Verificar, corrigir ou remover. O campo `pessoas_envolvidas` da categoria está corrompido (contém os rótulos 'Data', 'Ano', 'Fontes').
+- **Dossiê, revisão de evidência:** das 22 entradas pendentes, 19 saíram do corpus. Restam 868 e 985 (a fonte não sustenta o fato) e 614 (contradiz o corpus). Verificar, corrigir ou remover.
 
 ## Rodada 29/11/2026 ✅ — Varredura nacional 26/10–29/11
 
@@ -292,20 +318,26 @@ A fila reapresentou 4 batches com numeração antiga. **VT4 era duplicata** de 1
 
 | Item | Prioridade |
 |------|------------|
-| **PGR — prazo dos 4 relatórios (2045)**: 24/11 → ~**09/12/2026**. Registrar pedido de investigação/arquivamento | Alta |
-| **Lei da Dosimetria (2049)**: plenário virtual **04–15/12/2026**. Registrar placar e eventual vista | Alta |
+| **PGR × ministros (2179)**: manifestação após o novo prazo de 15 dias aberto em 17/12; a imprensa espera resposta só depois de fev/2027 | Alta |
+| **Lei da Dosimetria (2178)**: acórdão, lista oficial de votos e primeiros pedidos de recálculo | Alta |
 | **Flávio (2042)**: acompanhar preventiva por descumprimento / extradição / apuração da PF sobre o voo | Alta |
+| **Fila de resgate**: 245 fichas G1/G2 sem fonte própria (`python tools/count_dimensions.py --fila 245`) | Alta |
+| **Dossiê**: 868, 985 e 614 (ver rodada 29/11 b) | Média |
+| **Possíveis duplicatas**: 898 × 1077 (Sisamnes) e 1152 × 1156 (Marco Civil; a 1152 segue sem descrição) | Média |
+| **Tipificação**: 1843 e 1846 (anteriores às regras atuais) e 2179 (P02 herdado da 2045) | Média |
+| **Auditoria Candeia**: níveis de evidência, subpadrões P03-A/P03-B/P12-B, 13 divergências de tags, 37 conflitos de slug | Média |
+| **PR #63** (regra de compilação): aberto; disputa a versão 2.9 da METHODOLOGY com a auditoria Candeia | Média |
 | **INQ 4.781 (2039)**: levantamento do sigilo sem prazo; checar a cada rodada | Média |
-| **Vorcaro (2044)**: decisão sobre domiciliar/soltura; Fachin retém o caso até fim de jan/2027 | Média |
-| Diplomação de Lula (TSE, dez/2026): data não localizada | Baixa |
-| Publicar HTML em `docs/` dos posts 1943–1973 e estudos T-271/T-272 | Alta |
+| **Vorcaro (2044)**: decisão sobre domiciliar/soltura; reportagem de 15/12 diz que Fachin devolveu o caso a Mendonça | Média |
+| Stubs **725** e **728** vs registro definitivo 1869–1873: decidir patch ou arquivar (729 reescrita na auditoria) | Média |
 | **1907** / **1908** `ev-alleged`: rechecados em 29/11, só corroboração parcial | Média |
-| Formalizar **P13 Porta Giratória** em METHODOLOGY.md (T-254) | Média |
-| Formalizar P04b em METHODOLOGY | Média |
-| Stubs **725 / 728 / 729** vs registro definitivo 1869–1873 — decidir patch ou arquivar | Média |
-| Staging `todo/p13-porta-giratoria.html` + HTML Radiolão/INQ/MCD + `prompt-tratamento-pdfs-mensalao.md` | Baixa |
-| `/tags/p10/` em produção lista 1 post — colisão `p10`/`P10` (plugin local; falta deploy) | Média |
-| `bundle exec jekyll build` | Rodar após esta rodada |
+| **Busca**: baixar o `search.json` (1,57 MB) só quando alguém buscar | Média |
+| **Linha do tempo**: dividir `/timeline/` (1,67 MB) por ano; plano em `_data/todo/plano-paginacao-performance.md` | Média |
+| `todo-usaid-files-brasil.md`: marcar as caixas do que já virou 2071–2073, 2114 e 2115 | Baixa |
+| Diplomação de Lula (TSE, dez/2026): data não localizada em 29/11 | Baixa |
+| Staging: HTML e MD em `_data/todo/_staging/`, decidir destino | Baixa |
+
+**Concluídas desde 29/11:** prazo da PGR (2045 → 2179) e julgamento da Dosimetria (2049 → 2178) · HTML dos posts 1943–1973, T-271 e T-272 · P13 e P04b na METHODOLOGY · `/tags/p10/` no ar.
 
 ---
 
@@ -323,6 +355,6 @@ bundle exec jekyll build
 
 ## Referências
 
-- Corpus: `_data/lawfare.json` (**1946** entradas · main até **1985**)
+- Corpus: `_data/lawfare.json` (**2.040** entradas · main até **2179**)
 - Unified: `_data/lawfare-unified-corpus.json`
-- Sidecar dragão: `_data/dragao-onca.json` (151 · **1763/1764** = CEEE-T / JMEV intactos)
+- Sidecar dragão: `_data/dragao-onca.json` (213 · **1763/1764** = CEEE-T / JMEV intactos)
