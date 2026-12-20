@@ -22,6 +22,7 @@
 - **Paginação (PR #79):** `/page2` a `/page228` davam 404 em produção porque estavam no `.gitignore` e no `.vercelignore`. Voltaram ao ar, com 10 posts por página.
 - **Peso:** a home caiu de 310 KB para 56 KB de HTML. O excesso era espaço em branco dos laços do painel lateral.
 - **Scripts:** CSS e botão Buy Me a Coffee carregados uma vez só; Mermaid apenas nas 11 páginas com diagrama.
+- **Busca:** o `search.json` (1,57 MB) só é baixado quando alguém usa o campo de busca; as páginas de tags ainda o carregam ao abrir.
 - **Indecoro:** fontes com endereço, datas corrigidas e 3 fichas removidas.
 
 | ID | Data | Fato | Evidência |
@@ -331,7 +332,6 @@ A fila reapresentou 4 batches com numeração antiga. **VT4 era duplicata** de 1
 | **Vorcaro (2044)**: decisão sobre domiciliar/soltura; reportagem de 15/12 diz que Fachin devolveu o caso a Mendonça | Média |
 | Stubs **725** e **728** vs registro definitivo 1869–1873: decidir patch ou arquivar (729 reescrita na auditoria) | Média |
 | **1907** / **1908** `ev-alleged`: rechecados em 29/11, só corroboração parcial | Média |
-| **Busca**: baixar o `search.json` (1,57 MB) só quando alguém buscar | Média |
 | **Linha do tempo**: dividir `/timeline/` (1,67 MB) por ano; plano em `_data/todo/plano-paginacao-performance.md` | Média |
 | `todo-usaid-files-brasil.md`: marcar as caixas do que já virou 2071–2073, 2114 e 2115 | Baixa |
 | Diplomação de Lula (TSE, dez/2026): data não localizada em 29/11 | Baixa |
