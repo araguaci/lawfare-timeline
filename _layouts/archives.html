@@ -1,38 +1,40 @@
 ---
 layout: page
-# The Archives of posts.
+# Timeline: the year index at /timeline/ and one page per year.
+# The data comes from _plugins/timeline_years.rb.
 ---
-
-{% include lang.html %}
-
-{% assign df_strftime_m = site.data.locales[lang].df.archives.strftime | default: '/ %m' %}
-{% assign df_dayjs_m = site.data.locales[lang].df.archives.dayjs | default: '/ MM' %}
-
-<div id="archives" class="pl-xl-3">
-  {% for post in site.posts %}
-    {% assign cur_year = post.date | date: '%Y' %}
-
-    {% if cur_year != last_year %}
-      {% unless forloop.first %}</ul>{% endunless %}
-
-      <time class="year lead d-block">{{ cur_year }}</time>
-      {{ '<ul class="list-unstyled">' }}
-
-      {% assign last_year = cur_year %}
-    {% endif %}
-
-    <li>
-      {% assign ts = post.date | date: '%s' %}
-      <span class="date day" data-ts="{{ ts }}" data-df="DD">{{ post.date | date: '%d' }}</span>
-      <span class="date month small text-muted ms-1" data-ts="{{ ts }}" data-df="{{ df_dayjs_m }}">
-        {{ post.date | date: df_strftime_m }}
-      </span>
-      <a href="{{ post.url | relative_url }}" title="{{ post.description }}">{{ post.title }}</a>
-      {% if post.description %}
-        <div class="text-muted small ms-4 mt-1">{{ post.description | truncate: 150 }}</div>
-      {% endif %}
-    </li>
-
-    {% if forloop.last %}</ul>{% endif %}
-  {% endfor %}
-</div>
+{%- if page.timeline_posts -%}
+  {%- capture year_nav -%}
+    <nav class="d-flex flex-wrap justify-content-between gap-3 my-3" aria-label="Anos da linha do tempo">
+      <span>{%- if page.timeline_newer -%}<a href="{{ page.timeline_newer.url | relative_url }}" rel="prev">← {{ page.timeline_newer.label }}</a>{%- endif -%}</span>
+      <a href="{{ '/timeline/' | relative_url }}">Todos os anos</a>
+      <span>{%- if page.timeline_older -%}<a href="{{ page.timeline_older.url | relative_url }}" rel="next">{{ page.timeline_older.label }} →</a>{%- endif -%}</span>
+    </nav>
+  {%- endcapture -%}
+  <h1 class="dynamic-title">{{ page.title }}</h1>
+  <div class="content">
+    <p class="text-muted">{{ page.timeline_posts.size }} registros</p>
+    {{ year_nav }}
+    {% include timeline-list.html posts=page.timeline_posts %}
+    {{ year_nav }}
+  </div>
+{%- else -%}
+  <p class="text-muted">{{ page.timeline_total }} registros, por ano</p>
+  <style>
+    .timeline-years { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: 0.75rem; margin: 0 0 3rem; padding: 0; list-style: none; }
+    .timeline-years li { margin: 0; }
+    .timeline-years a { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; border: 1px solid var(--timeline-color); border-radius: 0.375rem; }
+    .timeline-years a:hover { border-color: var(--link-color); }
+  </style>
+  <nav aria-label="Anos da linha do tempo">
+    <ul class="timeline-years">
+      {%- for item in page.timeline_years %}
+      <li><a href="{{ item.url | relative_url }}" aria-label="{{ item.label }}: {{ item.count }} registros"><strong>{{ item.label }}</strong> <span class="text-muted small">{{ item.count }}</span></a></li>
+      {%- endfor %}
+    </ul>
+  </nav>
+  <h2>Últimos registros</h2>
+  {% include timeline-list.html posts=site.posts limit=20 %}
+  {%- assign latest = page.timeline_years | first %}
+  <p class="mt-4"><a href="{{ latest.url | relative_url }}">Ver {{ latest.label }} completo →</a></p>
+{%- endif -%}

@@ -1,6 +1,6 @@
 # Próximos passos · lawfare-timeline
 
-**Atualizado:** 2026-12-19 (main 2179 · T-285)
+**Atualizado:** 2026-12-20 (main 2179 · T-285)
 
 > Espelho: `docs/TODO.md` · Notas: `_data/processados/todo.md` · Legado: `docs/TODO-LEGACY.md`
 
@@ -14,6 +14,14 @@
 | Thematic | **T-285** | **T-286** | T-282–T-285: Dragão e a Onça |
 | Dragão e a Onça | **2177** / **T-285** | — | 27 UFs cobertas; `dragao-onca.json` com 213 registros |
 | Fila `_data/todo/` | `_staging/` HTML/MD | — | nenhum lote pendente |
+
+---
+
+## Rodada 20/12/2026 ✅ — Linha do tempo por ano
+
+- **`/timeline/`** virou índice de anos com a contagem e os 20 últimos registros (de 1.632 KB para cerca de 51 KB de HTML). Cada ano tem página própria (`/timeline/2026/`); os anteriores a 2003 ficam em `/timeline/ate-2002/`. As páginas são geradas por `_plugins/timeline_years.rb`.
+- **Sem data:** os 11 textos datados de 01/01/1900 aparecem como "Sem data"; os posts não mudaram.
+- **Links:** 8 links para `/timeline/entries/ID` (404), em 5 posts do Dragão e a Onça, agora apontam para os posts.
 
 ---
 
@@ -332,7 +340,7 @@ A fila reapresentou 4 batches com numeração antiga. **VT4 era duplicata** de 1
 | **Vorcaro (2044)**: decisão sobre domiciliar/soltura; reportagem de 15/12 diz que Fachin devolveu o caso a Mendonça | Média |
 | Stubs **725** e **728** vs registro definitivo 1869–1873: decidir patch ou arquivar (729 reescrita na auditoria) | Média |
 | **1907** / **1908** `ev-alleged`: rechecados em 29/11, só corroboração parcial | Média |
-| **Linha do tempo**: dividir `/timeline/` (1,67 MB) por ano; plano em `_data/todo/plano-paginacao-performance.md` | Média |
+| **Performance**: fontes, imagens e cache; plano em `_data/todo/plano-paginacao-performance.md` | Baixa |
 | `todo-usaid-files-brasil.md`: marcar as caixas do que já virou 2071–2073, 2114 e 2115 | Baixa |
 | Diplomação de Lula (TSE, dez/2026): data não localizada em 29/11 | Baixa |
 | Staging: HTML e MD em `_data/todo/_staging/`, decidir destino | Baixa |
