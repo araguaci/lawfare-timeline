@@ -13447,30 +13447,75 @@
 
 
 
-<script>SimpleJekyllSearch({
-    searchInput: document.getElementById('search-input'),
-    resultsContainer: document.getElementById('search-results'),
-    json: '/assets/js/data/search.json',
-    searchResultTemplate: '  <article class="px-1 px-sm-2 px-lg-4 px-xl-0">    <header>      <h2><a href="{url}">{title}</a></h2>      <div class="post-meta d-flex flex-column flex-sm-row text-muted mt-1 mb-1">        {categories}        {tags}      </div>    </header>    <p>{snippet}</p>  </article>',
-    noResultsText: '<p class="mt-5">Oops! Nenhum resultado encontrado.</p>',
-    templateMiddleware: function(prop, value, template) {
-      if (prop === 'categories') {
-        if (value === '') {
-          return `${value}`;
-        } else {
-          return `<div class="me-sm-4"><i class="far fa-folder fa-fw"></i>${value}</div>`;
-        }
-      }
+<script>(function () {
+    const input = document.getElementById('search-input');
+    const results = document.getElementById('search-results');
+    let started = false;
 
-      if (prop === 'tags') {
-        if (value === '') {
-          return `${value}`;
-        } else {
-          return `<div><i class="fa fa-tag fa-fw"></i>${value}</div>`;
-        }
-      }
+    function showMessage(text) {
+      const p = document.createElement('p');
+      p.className = 'mt-5';
+      p.textContent = text;
+      results.replaceChildren(p);
     }
-  });
+
+    function start(entries) {
+      const engine = SimpleJekyllSearch({
+        searchInput: input,
+        resultsContainer: results,
+        json: entries,
+        searchResultTemplate: '  <article class="px-1 px-sm-2 px-lg-4 px-xl-0">    <header>      <h2><a href="{url}">{title}</a></h2>      <div class="post-meta d-flex flex-column flex-sm-row text-muted mt-1 mb-1">        {categories}        {tags}      </div>    </header>    <p>{snippet}</p>  </article>',
+        noResultsText: '<p class="mt-5">Oops! Nenhum resultado encontrado.</p>',
+        templateMiddleware: function(prop, value, template) {
+          if (prop === 'categories') {
+            if (value === '') {
+              return `${value}`;
+            } else {
+              return `<div class="me-sm-4"><i class="far fa-folder fa-fw"></i>${value}</div>`;
+            }
+          }
+
+          if (prop === 'tags') {
+            if (value === '') {
+              return `${value}`;
+            } else {
+              return `<div><i class="fa fa-tag fa-fw"></i>${value}</div>`;
+            }
+          }
+        }
+      });
+
+      results.replaceChildren();
+      /* Run whatever was typed while the index was loading */
+      engine.search(input.value);
+    }
+
+    function load() {
+      if (started) return;
+      started = true;
+      showMessage('Carregando a busca…');
+
+      fetch('/assets/js/data/search.json')
+        .then((res) => {
+          if (!res.ok) throw new Error('search.json ' + res.status);
+          return res.json();
+        })
+        .then((entries) => {
+          input.removeEventListener('focus', load);
+          input.removeEventListener('input', load);
+          start(entries);
+        })
+        .catch((err) => {
+          started = false; /* the next keystroke or focus tries again */
+          showMessage('Não foi possível carregar a busca. Digite de novo para tentar.');
+          console.error(err);
+        });
+    }
+
+    input.addEventListener('focus', load);
+    input.addEventListener('input', load);
+    if (document.activeElement === input) load();
+  })();
 </script>
 
   </body>

@@ -20,28 +20,74 @@
 
 <script>
   {%- comment -%} Note: dependent library will be loaded in `js-selector.html` {%- endcomment -%}
-  SimpleJekyllSearch({
-    searchInput: document.getElementById('search-input'),
-    resultsContainer: document.getElementById('search-results'),
-    json: '{{ '/assets/js/data/search.json' | relative_url }}',
-    searchResultTemplate: '{{ result_elem | strip_newlines }}',
-    noResultsText: '{{ not_found }}',
-    templateMiddleware: function(prop, value, template) {
-      if (prop === 'categories') {
-        if (value === '') {
-          return `${value}`;
-        } else {
-          return `<div class="me-sm-4"><i class="far fa-folder fa-fw"></i>${value}</div>`;
-        }
-      }
+  {%- comment -%} The index is over 1.5 MB, so it is fetched only when the search field is first used. {%- endcomment -%}
+  (function () {
+    const input = document.getElementById('search-input');
+    const results = document.getElementById('search-results');
+    let started = false;
 
-      if (prop === 'tags') {
-        if (value === '') {
-          return `${value}`;
-        } else {
-          return `<div><i class="fa fa-tag fa-fw"></i>${value}</div>`;
-        }
-      }
+    function showMessage(text) {
+      const p = document.createElement('p');
+      p.className = 'mt-5';
+      p.textContent = text;
+      results.replaceChildren(p);
     }
-  });
+
+    function start(entries) {
+      const engine = SimpleJekyllSearch({
+        searchInput: input,
+        resultsContainer: results,
+        json: entries,
+        searchResultTemplate: '{{ result_elem | strip_newlines }}',
+        noResultsText: '{{ not_found }}',
+        templateMiddleware: function(prop, value, template) {
+          if (prop === 'categories') {
+            if (value === '') {
+              return `${value}`;
+            } else {
+              return `<div class="me-sm-4"><i class="far fa-folder fa-fw"></i>${value}</div>`;
+            }
+          }
+
+          if (prop === 'tags') {
+            if (value === '') {
+              return `${value}`;
+            } else {
+              return `<div><i class="fa fa-tag fa-fw"></i>${value}</div>`;
+            }
+          }
+        }
+      });
+
+      results.replaceChildren();
+      /* Run whatever was typed while the index was loading */
+      engine.search(input.value);
+    }
+
+    function load() {
+      if (started) return;
+      started = true;
+      showMessage('Carregando a busca…');
+
+      fetch('{{ '/assets/js/data/search.json' | relative_url }}')
+        .then((res) => {
+          if (!res.ok) throw new Error('search.json ' + res.status);
+          return res.json();
+        })
+        .then((entries) => {
+          input.removeEventListener('focus', load);
+          input.removeEventListener('input', load);
+          start(entries);
+        })
+        .catch((err) => {
+          started = false; /* the next keystroke or focus tries again */
+          showMessage('Não foi possível carregar a busca. Digite de novo para tentar.');
+          console.error(err);
+        });
+    }
+
+    input.addEventListener('focus', load);
+    input.addEventListener('input', load);
+    if (document.activeElement === input) load();
+  })();
 </script>
