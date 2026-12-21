@@ -25,12 +25,12 @@ function chave(caminho) {
   return p.replace(/\/+$/, '') || '/';
 }
 
-// Category listings missing from the sitemap still have a home here.
+// Category listings missing from the sitemap: same target as /categories/<slug>.
 const SECOES = { estudos: '/estudos/', 'dragao-onca': '/dragao-onca/' };
 
 function categoria(k) {
   const m = k.match(/^\/(?:featured_categories|categories)\/([^/]+)$/);
-  return m ? SECOES[m[1]] ?? '/' : undefined;
+  return m ? MAPA[`/categories/${m[1]}`] ?? SECOES[m[1]] ?? '/' : undefined;
 }
 
 export default function middleware(request) {
