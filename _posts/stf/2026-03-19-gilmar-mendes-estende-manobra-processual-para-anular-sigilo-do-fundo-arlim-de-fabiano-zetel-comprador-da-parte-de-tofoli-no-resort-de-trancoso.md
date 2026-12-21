@@ -1,18 +1,17 @@
 ---
-title: "Gilmar Mendes estende manobra processual para anular sigilo do fundo Arlim de Fabiano Zetel, comprador da parte de Tofoli no resort de Trancoso"
-description: "Utilizando a mesma lógica da decisão de 27 de fevereiro, o ministro Gilmar Mendes estende o habeas corpus para anular também a quebra de sigilo do fundo Arlim, de titularidade de Fabiano Zetel — o mes..."
+title: "Gilmar Mendes anula quebra de sigilo do fundo Arleen, usado por Fabiano Zettel para comprar a parte da família Toffoli no resort Tayayá"
+description: "Em 19/03/2026, Gilmar Mendes anulou também a quebra de sigilo do fundo Arleen, usado por Fabiano Zettel, cunhado de Daniel Vorcaro, para comprar a participação da família Toffoli no resort Tayayá (PR), por entender que a CPI tentava contornar a decisão sobre a Maridt."
 date: 2026-03-19T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ['stf', 'gilmar-mendes', 'tofoli', 'fabiano-zetel', 'banco-master', 'resort-trancoso', 'blindagem', 'gravidade-alta', 'sigilo']
+tags: ['stf', 'gilmar-mendes', 'tofoli', 'fabiano-zettel', 'banco-master', 'resort-tayaya', 'blindagem', 'gravidade-alta', 'sigilo']
 categories: stf
 ---
 
 - &nbsp;
 {:toc .large-only}
 
-# ⚖️📁 Gilmar Mendes estende manobra processual para anular sigilo do fundo Arlim de Fabiano Zetel, comprador da parte de Tofoli no resort de Trancoso
-
+# ⚖️📁 Gilmar Mendes anula quebra de sigilo do fundo Arleen, usado por Fabiano Zettel para comprar a parte da família Toffoli no resort Tayayá
 ***
 
 ## 🧭 Resumo
@@ -37,3 +36,10 @@ Análise em andamento.
 ## Referências
 
 - https://www.youtube.com/watch?v=FVecYNRXAmM
+
+## 🔎 Fontes verificadas
+
+- https://www.dgabc.com.br/Noticia/4290900/gilmar-mendes-anula-quebra-de-sigilo-de-fundo-usado-por-zettel
+- https://www.oliberal.com/politica/gilmar-mendes-anula-quebra-de-sigilo-de-fundo-usado-por-zettel-para-comprar-resort-de-toffoli-1.1099014
+
+**Nota de verificação (2026-12-21):** Nomes corrigidos conforme as fontes: fundo Arleen, Fabiano Zettel, resort Tayayá (PR), não Trancoso.

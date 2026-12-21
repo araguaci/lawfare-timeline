@@ -1,20 +1,20 @@
 ---
-title: "Vantagens Mensais R$300–500 mil e Benefícios Pessoais: Indiciamento de Ciro Nogueira"
+title: "PF aponta mesada de R$ 300 mil a R$ 500 mil de Vorcaro a Ciro Nogueira e outros benefícios pessoais"
 description: "Segundo as diligências autorizadas pelo min. André Mendonça (STF), Ciro Nogueira teria recebido mesadas mensais entre R$300 mil e R$500 mil de Daniel Vorcaro, além de utilização de imóvel de alto padrão, viagens internacionais de luxo, voos privados e pagamento de faturas de cartão de crédito pessoal."
 date: 2026-05-07T00:00:00.000Z
 image:
   path: "/assets/solid/money-bill-transfer.svg"
 tags: ["ciro-nogueira", "vantagens-indevidas", "corrupção-passiva", "mesadas", "banco-master", "vorcaro", "p01", "p02", "p06"]
 categories: operacoes
-timeline_id: 168
+timeline_id: 2255
 source_data: compliance-zero-ciro-nogueira-166-170.json
+valor_envolvido: "R$ 300 mil a R$ 500 mil por mês"
 ---
 
 - &nbsp;
 {:toc .large-only}
 
-# 💰 Vantagens Mensais R$300–500 mil e Benefícios Pessoais: Indiciamento de Ciro Nogueira
-
+# 💰 PF aponta mesada de R$ 300 mil a R$ 500 mil de Vorcaro a Ciro Nogueira e outros benefícios pessoais
 ***
 
 ## 🧭 Resumo
@@ -55,3 +55,11 @@ Diligências autorizadas pelo min. André Mendonça — STF, mai/2026
 - O Estado de S. Paulo, editorial mai/2026
 - Autorização de diligências — min. André Mendonça, STF
 - Thread @Jeffssss_ no X, 08 mai 2026
+
+## 🔎 Fontes verificadas
+
+- https://www.folhape.com.br/politica/pf-ciro-nogueira-recebia-de-vorcaro-mesada-de-r-300-mil-que-pode/485742/
+- https://sbtnews.sbt.com.br/noticia/politica/mesadas-de-vorcaro-a-ciro-chegaram-a-r-6-milhoes-diz-pf-1
+- https://www.gazetadopovo.com.br/republica/mesada-viagens-e-imovel-de-luxo-os-beneficios-de-vorcaro-a-ciro-nogueira-segundo-a-pf/
+
+**Nota de verificação (2026-12-21):** Até a data desta verificação não houve indiciamento: os valores constam da representação da PF que embasou as buscas. Ciro Nogueira nega.

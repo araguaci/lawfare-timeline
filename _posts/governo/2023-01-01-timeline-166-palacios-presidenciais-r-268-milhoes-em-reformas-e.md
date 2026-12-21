@@ -6,7 +6,7 @@ image:
   path: "/assets/solid/couch.svg"
 tags: ["palácios", "mobília", "reforma", "Alvorada", "Planalto", "Janja", "extravagância", "2023", "p06"]
 categories: governo
-timeline_id: 166
+timeline_id: 2236
 source_data: extravagancia-2023-2026.json
 ---
 
@@ -46,3 +46,9 @@ Valor supera qualquer ano anterior para a mesma rubrica. Câmara dos Deputados c
 - O Estado de S. Paulo, 25/12/2023
 - Portal da Transparência / Siga Brasil
 - Gazeta do Povo, 25/12/2023
+
+## 🔎 Fontes verificadas
+
+- https://www.seudinheiro.com/2023/politica/governo-gasta-r-268-milhoes-em-reformas-incluindo-tapete-de-r-114-mil-e-sofa-de-r-65-mil-para-lula-e-janja-lvit
+
+**Nota de verificação (2026-12-21):** Levantamento publicado em 25/12/2023; a data do evento passa a ser a da publicação.

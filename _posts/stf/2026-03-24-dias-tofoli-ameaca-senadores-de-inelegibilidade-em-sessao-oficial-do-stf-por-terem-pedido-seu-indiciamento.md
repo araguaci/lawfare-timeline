@@ -1,6 +1,6 @@
 ---
-title: "Dias Tofoli ameaça senadores de inelegibilidade em sessão oficial do STF por terem pedido seu indiciamento"
-description: "Na mesma sessão da 2ª Turma, o ministro Dias Tofoli — que se declarou suspeito de julgar a prisão de Daniel Vorcaro — usa a tribuna do STF para ameaçar os parlamentares que pediram seu indiciamento: d..."
+title: "Dias Toffoli diz em sessão do STF que relatório que pediu seu indiciamento pode levar senadores à inelegibilidade"
+description: "Na abertura da sessão da 2ª Turma do STF de 14/04/2026, Dias Toffoli chamou de infundado o relatório da CPI do Crime Organizado que pedia seu indiciamento e disse que a iniciativa pode configurar abuso de poder e levar, inclusive, à inelegibilidade."
 date: 2026-03-24T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
@@ -11,8 +11,7 @@ categories: stf
 - &nbsp;
 {:toc .large-only}
 
-# ⚖️📁 Dias Tofoli ameaça senadores de inelegibilidade em sessão oficial do STF por terem pedido seu indiciamento
-
+# ⚖️📁 Dias Toffoli diz em sessão do STF que relatório que pediu seu indiciamento pode levar senadores à inelegibilidade
 ***
 
 ## 🧭 Resumo
@@ -37,3 +36,10 @@ Análise em andamento.
 ## Referências
 
 - https://www.youtube.com/watch?v=FVecYNRXAmM
+
+## 🔎 Fontes verificadas
+
+- https://jornaldebrasilia.com.br/noticias/politica-e-poder/toffoli-diz-que-relatorio-de-cpi-contra-ministros-do-stf-e-abuso-de-poder-e-pode-levar-a-inelegibilidade/
+- https://www.cnnbrasil.com.br/politica/toffoli-critica-relatorio-de-cpi-e-fala-em-cassar-quem-ataca-instituicoes/
+
+**Nota de verificação (2026-12-21):** Declaração na abertura da sessão da 2ª Turma em 14/04/2026, data que passa a ser a do evento; o post estava datado de 24/03.

@@ -58,3 +58,8 @@ image:
 - [🌐🔍 Busca no Google](https://www.google.com/search?q=NYT%20publica%20que%20Brasil%20%27desafiou%20Trump%20e%20venceu%27%20ap%C3%B3s%20sequ%C3%AAncia%20de%20concess%C3%B5es%20americanas%20The%20New%20York%20Times%20publica%20an%C3%A1lise%20afirmando%20que%20o%20Brasil%20resistiu%20%C3%A0%20press%C3%A3o%20de%20Trump%20e%20saiu%20fortalecido%20da%20crise%20diplom%C3%A1tica%2C%20com%20Lula%20mais%20forte%20do%20que%20entrou%20no%20conflito.%20diplomatico%202025)
 - [📖🔍 Busca na Wikipedia](https://pt.wikipedia.org/w/index.php?search=NYT%20publica%20que%20Brasil%20%27desafiou%20Trump%20e%20venceu%27%20ap%C3%B3s%20sequ%C3%AAncia%20de%20concess%C3%B5es%20americanas%20The%20New%20York%20Times%20publica%20an%C3%A1lise%20afirmando%20que%20o%20Brasil%20resistiu%20%C3%A0%20press%C3%A3o%20de%20Trump%20e%20saiu%20fortalecido%20da%20crise%20diplom%C3%A1tica%2C%20com%20Lula%20mais%20forte%20do%20que%20entrou%20no%20conflito.%20diplomatico%202025)
 
+## 🔎 Fontes verificadas
+
+- https://www.conjur.com.br/2025-nov-24/o-brasil-desafiou-trump-e-venceu/
+
+**Nota de verificação (2026-12-21):** Artigo do New York Times de 24/11/2025, reproduzido em português pela ConJur.

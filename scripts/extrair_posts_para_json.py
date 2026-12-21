@@ -101,7 +101,7 @@ def extract_from_body(body: str) -> dict:
         out['valor_envolvido'] = val.group(1).strip()
     # Alternativa: R$ X no título ou corpo
     if out['valor_envolvido'] == 'N/A':
-        vr = re.search(r'R\$\s*[\d,\.]+\s*(?:milhões|bilhões|bi|mi)?', body, re.IGNORECASE)
+        vr = re.search(r'R\$\s*[\d,\.]+(?:\s*(?:milhões|milhão|bilhões|bilhão|mil|bi|mi)\b)?', body, re.IGNORECASE)
         if vr:
             out['valor_envolvido'] = vr.group(0)
 

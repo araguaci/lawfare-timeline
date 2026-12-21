@@ -31,3 +31,10 @@ Concedido habeas corpus revogando prisão preventiva de Roger Abdelmassih.
 ## 📚 Fontes verificáveis
 
 1. https://www.instagram.com/p/C8UyoNFRUKl/
+
+## 🔎 Fontes verificadas
+
+- https://noticias.stf.jus.br/?p=23369
+- https://www.congressoemfoco.com.br/noticias/supremo-manda-soltar-roger-abdelmassih/
+
+**Nota de verificação (2026-12-21):** Liminar no HC 102098, concedida por Gilmar Mendes como presidente do STF em 23/12/2009; o post estava datado de 2023.

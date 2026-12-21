@@ -1,20 +1,19 @@
 ---
-title: "Operação Compliance Zero — 4ª Fase: Busca e Apreensão em Endereços de Ciro Nogueira"
+title: "Operação Compliance Zero — 5ª fase: busca e apreensão em endereços de Ciro Nogueira"
 description: "Polícia Federal deflagra nova fase da Operação Compliance Zero cumprindo mandados de busca e apreensão em endereços do senador Ciro Nogueira (PP-PI), ex-ministro da Casa Civil."
 date: 2026-05-07T00:00:00.000Z
 image:
   path: "/assets/solid/building-shield.svg"
 tags: ["compliance-zero", "ciro-nogueira", "banco-master", "busca-e-apreensao", "lobby-parlamentar", "p01", "p02", "p04", "p06", "p08"]
 categories: operacoes
-timeline_id: 166
+timeline_id: 2253
 source_data: compliance-zero-ciro-nogueira-166-170.json
 ---
 
 - &nbsp;
 {:toc .large-only}
 
-# 🚔 Operação Compliance Zero — 4ª Fase: Busca e Apreensão em Endereços de Ciro Nogueira
-
+# 🚔 Operação Compliance Zero — 5ª fase: busca e apreensão em endereços de Ciro Nogueira
 ***
 
 ## 🧭 Resumo
@@ -58,3 +57,10 @@ Inquérito sigiloso — 10ª Vara Federal de Brasília / STF (rel. min. André M
 - Artigo editorial O Estado de S. Paulo, seção 'Notas e Informações', mai/2026
 - Thread @Jeffssss_ no X, 08 mai 2026
 - Cobertura PF — Compliance Zero, fases 1–4
+
+## 🔎 Fontes verificadas
+
+- https://www.infomoney.com.br/politica/pf-deflagra-nova-fase-da-operacao-que-investiga-master-e-ciro-nogueira-entre-os-alvos/
+- https://www.migalhas.com.br/quentes/455392/pf-faz-buscas-contra-ciro-nogueira-em-operacao-do-caso-master
+
+**Nota de verificação (2026-12-21):** Foi a 5ª fase da operação, não a 4ª; mandados autorizados pelo ministro André Mendonça.
