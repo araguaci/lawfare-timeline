@@ -4,7 +4,7 @@ description: "Em 19/03/2026, Gilmar Mendes anulou também a quebra de sigilo do 
 date: 2026-03-19T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ['stf', 'gilmar-mendes', 'tofoli', 'fabiano-zetel', 'banco-master', 'resort-trancoso', 'blindagem', 'gravidade-alta', 'sigilo']
+tags: ['stf', 'gilmar-mendes', 'tofoli', 'fabiano-zettel', 'banco-master', 'resort-tayaya', 'blindagem', 'gravidade-alta', 'sigilo']
 categories: stf
 ---
 

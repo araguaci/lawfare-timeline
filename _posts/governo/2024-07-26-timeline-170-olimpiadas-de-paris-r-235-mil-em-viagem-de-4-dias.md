@@ -4,7 +4,7 @@ description: "O governo federal gastou ao menos R$ 235 mil com a viagem da prime
 date: 2024-07-26T12:00:00.000Z
 image:
   path: "/assets/solid/medal.svg"
-tags: ["Janja", "Paris", "Olimpíadas", "comitiva", "FAB", "2024", "extravagância", "viagem internacional", "p06"]
+tags: ["Janja", "Paris", "Olimpíadas", "comitiva", "2024", "extravagância", "viagem internacional", "p06"]
 categories: governo
 timeline_id: 2240
 source_data: extravagancia-2023-2026.json
