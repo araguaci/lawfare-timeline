@@ -6,7 +6,7 @@ image:
   path: "/assets/solid/scale-unbalanced.svg"
 tags: ["duplo-padrao", "van-hattem", "pollon", "ze-trovao", "ocupacao-camara", "2016", "2025", "impeachment-dilma", "assimetria-institucional", "seletividade-punitiva"]
 categories: lawfare
-timeline_id: 2230
+timeline_id: 2229
 source_data: lawfare-1481-1483.json
 ---
 

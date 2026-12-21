@@ -61,7 +61,27 @@ DUPLICATAS = {
         "o 107º lugar é o IPC 2024, divulgado em 11/02/2025 (entrada 1098); o post de 03/01/2026 o atribui a 2025, "
         "antes da divulgação do IPC 2025",
     ),
+    "_posts/crise-diplomatica/2026-05-01-flavio-bolsonaro-visita-trump-na-casa-branca-e-pede-designacao-de-pcc-e-cv.md": (
+        1573,
+        "mesma reunião na Casa Branca (27/05/2026) já registrada em 1572 (visita) e 1573 (pedido de designação); "
+        "o post a datava em 01/05",
+    ),
 }
+
+# Front matter date contradicted by the post's own text, checked by hand on 2026-12-21.
+DATAS_CORRIGIDAS = {
+    "_posts/crise-diplomatica/2026-06-05-fto-entra-em-vigor-publicacao-no-federal-register-criminaliza-suporte-material-a-pcc-e-cv.md": (
+        "2026-06-05",
+        "vigência da FTO com a publicação no Federal Register; o front matter repetia a data da designação (28/05)",
+    ),
+}
+
+# Front matter fields that override the defaults process_post derives from the body.
+CAMPOS_DO_POST = ("relevancia", "impacto_diplomatico", "tipo_escandalo", "valor_envolvido", "pais", "prioridade")
+
+# Field labels of the post templates that the body parser takes for people.
+ROTULOS = {"id", "categoria", "relevancia", "impacto diplomatico", "tipo de escandalo", "pais", "ref id",
+           "id timeline", "tipo de registro", "status", "verificado", "valor envolvido", "prioridade"}
 
 
 def norm(texto) -> str:
@@ -91,6 +111,27 @@ FONTE_FRACA = re.compile(
 CODIGO_ANTIGO = re.compile(r"^[pdg]\d{1,2}([a-z]|-[a-z])?$", re.I)
 
 
+def limpar_entrada(entrada: dict, front: dict, corpo: str, caminho: str) -> None:
+    """Fix what process_post gets wrong on these templates: front matter fields,
+    template labels taken for people, acronyms matched inside words, dates."""
+    for campo in CAMPOS_DO_POST:
+        if front.get(campo) not in (None, ""):
+            entrada[campo] = front[campo]
+    entrada["pessoas_envolvidas"] = [
+        p for p in entrada.get("pessoas_envolvidas") or []
+        if norm(p) not in ROTULOS and not str(p).rstrip().endswith(":") and not re.match(r"\d", str(p))
+        and not CODIGO_ANTIGO.match(str(p)) and p not in (entrada.get("instituicoes_envolvidas") or [])
+    ]
+    entrada["instituicoes_envolvidas"] = [
+        i for i in entrada.get("instituicoes_envolvidas") or []
+        if re.search(rf"(?<!\w){re.escape(str(i))}(?!\w)", corpo)
+    ]
+    if caminho in DATAS_CORRIGIDAS:
+        dia, _ = DATAS_CORRIGIDAS[caminho]
+        entrada["data_evento"] = dia
+        entrada["data_iso"] = f"{dia}T00:00:00.000Z"
+
+
 def classificar(entradas: list[dict]) -> list[dict]:
     usados = {e["fonte_arquivo"].replace("\\", "/") for e in entradas if e.get("fonte_arquivo")}
     ids = {e["id"] for e in entradas}
@@ -106,7 +147,7 @@ def classificar(entradas: list[dict]) -> list[dict]:
         if pasta in PASTAS_DE_PAGINA:
             continue  # pages by construction; the reconciliation maps them
 
-        front, _ = parse_front_matter(f.read_text(encoding="utf-8"))
+        front, corpo = parse_front_matter(f.read_text(encoding="utf-8"))
         titulo = str(front.get("title") or "").strip()
         id_corpus = str(front.get("id_corpus") or "").strip()
         base = {"post": caminho, "titulo": titulo}
@@ -129,6 +170,7 @@ def classificar(entradas: list[dict]) -> list[dict]:
         else:
             entrada = process_post(f, ROOT, POSTS)
             entrada["fonte_arquivo"] = caminho
+            limpar_entrada(entrada, front, front.get("title", "") + "\n" + corpo, caminho)
             links = fontes_com_link(entrada.get("fontes"))
             entrada["tags"] = [t for t in entrada.get("tags", []) if not CODIGO_ANTIGO.match(str(t))]
             if links and all(FONTE_FRACA.match(u) for u in links):
@@ -160,7 +202,7 @@ def atualizar_timeline_id(caminho: str, novo_id: int) -> bool:
 
 
 def main() -> int:
-    faltando = [c for c in DUPLICATAS if not (ROOT / c).is_file()]
+    faltando = [c for c in (*DUPLICATAS, *DATAS_CORRIGIDAS) if not (ROOT / c).is_file()]
     if faltando:
         sys.exit(f"DUPLICATAS aponta para posts inexistentes: {faltando}")
     ap = argparse.ArgumentParser()
@@ -179,10 +221,11 @@ def main() -> int:
     for d in importadas:
         e = d["entrada"]
         e["id"] = proximo
-        e["meta"] = {
-            "observacao": f"{HOJE} importada do post publicado, que não tinha entrada no corpus "
-            "(reconciliação lawfare.site, Fase 2). Padrão, dimensão e gravidade ainda não classificados."
-        }
+        obs = (f"{HOJE} importada do post publicado, que não tinha entrada no corpus "
+               "(reconciliação lawfare.site, Fase 2). Padrão, dimensão e gravidade ainda não classificados.")
+        if d["post"] in DATAS_CORRIGIDAS:
+            obs += f" Data corrigida para {DATAS_CORRIGIDAS[d['post']][0]}: {DATAS_CORRIGIDAS[d['post']][1]}."
+        e["meta"] = {"observacao": obs}
         d["id"] = proximo
         proximo += 1
 

@@ -6,7 +6,7 @@ image:
   path: "/assets/solid/gavel.svg"
 tags: ["van-hattem", "pollon", "ze-trovao", "conselho-de-etica", "suspensao-mandato", "duplo-padrão", "oposição", "decoro-parlamentar", "moses-rodrigues", "repressão-seletiva"]
 categories: lawfare
-timeline_id: 2229
+timeline_id: 2228
 source_data: lawfare-1481-1483.json
 ---
 
