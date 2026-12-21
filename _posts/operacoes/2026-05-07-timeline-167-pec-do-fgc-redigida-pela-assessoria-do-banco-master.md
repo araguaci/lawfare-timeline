@@ -1,6 +1,6 @@
 ---
 title: "Emenda do FGC apresentada por Ciro Nogueira à PEC 65/2023 foi redigida pela assessoria do Banco Master, aponta PF"
-description: "Documentos apreendidos pela PF indicam que a Proposta de Emenda à Constituição apresentada por Ciro Nogueira para elevar o limite do FGC de R$250 mil para R$1 milhão foi redigida diretamente pela assessoria do Banco Master."
+description: "Segundo a PF, a emenda apresentada por Ciro Nogueira em agosto de 2024 à PEC 65/2023 para elevar a cobertura do FGC de R$ 250 mil para R$ 1 milhão foi redigida pela assessoria jurídica do Banco Master e entregue ao senador; Ciro nega e a emenda não foi aprovada."
 date: 2026-05-07T00:00:00.000Z
 image:
   path: "/assets/solid/file-signature.svg"
@@ -8,6 +8,7 @@ tags: ["pec-fgc", "banco-master", "ciro-nogueira", "lobby-legislativo", "captura
 categories: operacoes
 timeline_id: 2254
 source_data: compliance-zero-ciro-nogueira-166-170.json
+valor_envolvido: "N/A"
 ---
 
 - &nbsp;

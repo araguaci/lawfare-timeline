@@ -1,6 +1,6 @@
 ---
 title: "Alcolumbre nega prorrogação da CPI do Crime Organizado, que termina sem examinar todas as quebras de sigilo"
-description: "O presidente do Senado, Davi Alcolumbre, recusa-se a prorrogar o prazo de funcionamento da CPI do Crime Organizado, encerrando a comissão em momento em que as investigações alcançavam ministros do STF..."
+description: "Em 07/04/2026, o presidente do Senado, Davi Alcolumbre, comunicou ao relator Alessandro Vieira que não prorrogaria a CPI do Crime Organizado, alegando o ano eleitoral; a comissão terminou em 14/04 sem examinar a fundo os dados das quebras de sigilo, inclusive do caso Master."
 date: 2026-03-24T12:00:00.000Z
 image:
   path: "/assets/solid/scale.svg"

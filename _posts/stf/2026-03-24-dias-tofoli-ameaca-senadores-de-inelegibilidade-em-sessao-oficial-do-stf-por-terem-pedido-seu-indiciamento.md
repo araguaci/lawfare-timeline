@@ -1,6 +1,6 @@
 ---
 title: "Dias Toffoli diz em sessão do STF que relatório que pediu seu indiciamento pode levar senadores à inelegibilidade"
-description: "Na mesma sessão da 2ª Turma, o ministro Dias Tofoli — que se declarou suspeito de julgar a prisão de Daniel Vorcaro — usa a tribuna do STF para ameaçar os parlamentares que pediram seu indiciamento: d..."
+description: "Na abertura da sessão da 2ª Turma do STF de 14/04/2026, Dias Toffoli chamou de infundado o relatório da CPI do Crime Organizado que pedia seu indiciamento e disse que a iniciativa pode configurar abuso de poder e levar, inclusive, à inelegibilidade."
 date: 2026-03-24T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"

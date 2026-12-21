@@ -1,6 +1,6 @@
 ---
 title: "Governo Lula troca membros da CPI do Crime Organizado no dia da votação e relatório é rejeitado por 6 a 4"
-description: "Na data da votação do relatório da CPI do Crime Organizado, o governo Lula articula a troca de membros da comissão para substituir senadores favoráveis ao relatório por aliados que votariam contra. É ..."
+description: "No dia da votação do relatório final da CPI do Crime Organizado (14/04/2026), a base do governo trocou membros da comissão, tirando dois oposicionistas, e o relatório de Alessandro Vieira foi rejeitado por 6 a 4; senadores da oposição recorreram para anular a votação."
 date: 2026-03-24T12:00:00.000Z
 image:
   path: "/assets/solid/scale.svg"

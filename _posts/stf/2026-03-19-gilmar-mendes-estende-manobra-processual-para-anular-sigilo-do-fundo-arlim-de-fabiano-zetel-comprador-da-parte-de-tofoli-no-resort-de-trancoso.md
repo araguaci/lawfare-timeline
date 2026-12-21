@@ -1,6 +1,6 @@
 ---
 title: "Gilmar Mendes anula quebra de sigilo do fundo Arleen, usado por Fabiano Zettel para comprar a parte da família Toffoli no resort Tayayá"
-description: "Utilizando a mesma lógica da decisão de 27 de fevereiro, o ministro Gilmar Mendes estende o habeas corpus para anular também a quebra de sigilo do fundo Arlim, de titularidade de Fabiano Zetel — o mes..."
+description: "Em 19/03/2026, Gilmar Mendes anulou também a quebra de sigilo do fundo Arleen, usado por Fabiano Zettel, cunhado de Daniel Vorcaro, para comprar a participação da família Toffoli no resort Tayayá (PR), por entender que a CPI tentava contornar a decisão sobre a Maridt."
 date: 2026-03-19T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"

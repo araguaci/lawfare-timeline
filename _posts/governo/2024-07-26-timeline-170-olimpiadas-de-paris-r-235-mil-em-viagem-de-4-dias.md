@@ -1,6 +1,6 @@
 ---
 title: "Olimpíadas de Paris: governo gastou ao menos R$ 235 mil com a viagem de Janja e comitiva"
-description: "Viagem da comitiva presidencial às Olimpíadas de Paris (julho 2024) gerou despesa superior a R$ 4,5 milhões para comitiva de 220 pessoas, com uso de aeronave da FAB. "
+description: "O governo federal gastou ao menos R$ 235 mil com a viagem da primeira-dama Janja e comitiva às Olimpíadas de Paris (julho de 2024), sobretudo em passagens (R$ 147 mil) e intérpretes (R$ 46,6 mil); o TCU arquivou pedido de investigação."
 date: 2024-07-26T12:00:00.000Z
 image:
   path: "/assets/solid/medal.svg"
@@ -8,6 +8,7 @@ tags: ["Janja", "Paris", "Olimpíadas", "comitiva", "FAB", "2024", "extravagânc
 categories: governo
 timeline_id: 2240
 source_data: extravagancia-2023-2026.json
+valor_envolvido: "R$ 235 mil"
 ---
 
 - &nbsp;

@@ -8,6 +8,7 @@ tags: ["Câmara", "diárias", "viagens", "reajuste", "Lira", "Motta", "2024", "2
 categories: governo
 timeline_id: 2238
 source_data: extravagancia-2023-2026.json
+valor_envolvido: "R$ 3,8 milhões"
 ---
 
 - &nbsp;

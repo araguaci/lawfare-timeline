@@ -1,6 +1,6 @@
 ---
 title: "Gilmar Mendes diz em sessão da 2ª Turma do STF que relator da CPI 'se esqueceu de seus colegas milicianos'"
-description: "Em sessão oficial da 2ª Turma do STF realizada no mesmo dia da aprovação do relatório da CPI, o ministro Gilmar Mendes profere discurso em que: (1) compara as investigações da CPI ao 'lavajatismo' e à..."
+description: "Na sessão da 2ª Turma do STF de 14/04/2026, dia da apresentação do relatório da CPI do Crime Organizado, Gilmar Mendes disse que o pedido de indiciamento não tem base legal e que o relator Alessandro Vieira 'se esqueceu de seus colegas milicianos'; depois representou à PGR contra o senador por abuso de autoridade."
 date: 2026-03-24T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"

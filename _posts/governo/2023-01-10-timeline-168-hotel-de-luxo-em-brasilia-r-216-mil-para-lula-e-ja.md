@@ -8,6 +8,7 @@ tags: ["hotel", "hospedagem", "Janja", "Alvorada", "2023", "extravagância", "p0
 categories: governo
 timeline_id: 2235
 source_data: extravagancia-2023-2026.json
+valor_envolvido: "R$ 216.824"
 ---
 
 - &nbsp;

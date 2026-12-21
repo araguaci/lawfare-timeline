@@ -8,6 +8,7 @@ tags: ["Janja", "Paris", "Apex", "desfile", "Brigitte Macron", "2025", "extravag
 categories: governo
 timeline_id: 2242
 source_data: extravagancia-2023-2026.json
+valor_envolvido: "R$ 344.462,40"
 ---
 
 - &nbsp;

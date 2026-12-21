@@ -8,6 +8,7 @@ tags: ["ciro-nogueira", "vantagens-indevidas", "corrupção-passiva", "mesadas",
 categories: operacoes
 timeline_id: 2255
 source_data: compliance-zero-ciro-nogueira-166-170.json
+valor_envolvido: "R$ 300 mil a R$ 500 mil por mês"
 ---
 
 - &nbsp;

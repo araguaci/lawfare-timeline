@@ -1,6 +1,6 @@
 ---
 title: "Gilmar Mendes anula quebra de sigilo da Maridt, empresa da família de Toffoli, aprovada pela CPI do Crime Organizado"
-description: "O ministro Gilmar Mendes concede habeas corpus de ofício para anular a quebra de sigilos bancário, fiscal, telefônico e telemático da Marite Participações S.A., empresa da qual o ministro Dias Tofoli ..."
+description: "Em 27/02/2026, o ministro Gilmar Mendes anulou a quebra dos sigilos bancário, fiscal e telemático da Maridt Participações, empresa ligada a Dias Toffoli e seus irmãos, aprovada dois dias antes pela CPI do Crime Organizado, por entender que a comissão não demonstrou ligação com o objeto da investigação."
 date: 2026-02-27T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"

@@ -8,6 +8,7 @@ tags: ["TST", "Lexus", "veículos", "sala VIP", "aeroporto", "Barroso", "escrit�
 categories: governo
 timeline_id: 2244
 source_data: extravagancia-2023-2026.json
+valor_envolvido: "R$ 10,39 milhões"
 ---
 
 - &nbsp;

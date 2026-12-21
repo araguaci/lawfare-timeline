@@ -8,6 +8,7 @@ tags: ["Janja", "ONU", "Nova York", "viagem", "equipe informal", "2024", "extrav
 categories: governo
 timeline_id: 2237
 source_data: extravagancia-2023-2026.json
+valor_envolvido: "R$ 43.449,53"
 ---
 
 - &nbsp;
