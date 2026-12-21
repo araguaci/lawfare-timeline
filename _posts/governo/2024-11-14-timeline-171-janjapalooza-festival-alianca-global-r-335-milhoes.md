@@ -19,22 +19,18 @@ source_data: extravagancia-2023-2026.json
 
 ## 🧭 Resumo
 
-O Festival Aliança Global Contra a Fome e a Pobreza, organizado pelo Ministério da Cultura com envolvimento central da primeira-dama Janja da Silva e realizado no Pier Mauá (RJ) como evento paralelo à Cúpula do G20 (14-16/nov/2024), recebeu R$ 33,5 milhões de patrocínio de estatais — principalmente Petrobras e Itaipu Binacional, com participação adicional de Banco do Brasil, BNDES, Caixa Econômica Federal e BID. Artistas participantes (Zeca Pagodinho, Seu Jorge, Daniela Mercury, Diogo Nogueira) receberam cachê de R$ 30 mil por atuação. TCU abriu dois processos de investigação após representações dos deputados Sanderson (PL-RS) e Gustavo Gayer (PL-GO), distribuídos aos ministros Jorge Oliveira e Walton Alencar Rodrigues. Evento foi apelidado de 'Janjapalooza' — apelido que gerou irritação pública da primeira-dama.
+O Festival Aliança Global Contra a Fome e a Pobreza, no Rio de Janeiro, organizado pelo governo federal com participação da primeira-dama Janja e apelidado de "Janjapalooza", foi evento paralelo à Cúpula do G20 (novembro de 2024). Itaipu (R$ 15 milhões) e Petrobras (R$ 18 milhões) aportaram R$ 33,5 milhões para o festival e eventos do G20 Social; Banco do Brasil, BNDES e Caixa também patrocinaram. Os artistas da Praça Mauá receberam cachê de R$ 30 mil. Em 18/11/2024, o TCU acolheu pedido dos deputados Ubiratan Sanderson (PL-RS) e Gustavo Gayer (PL-GO) para apurar a legalidade dos gastos.
 
-**Categoria:** Extravagância / Evento / Estatais  
-**Valor Estimado:** R$ 33.500.000  
+**Valor:** R$ 33,5 milhões (Itaipu + Petrobras, festival e G20 Social)  
 **Órgão:** Ministério da Cultura / Petrobras / Itaipu Binacional  
-**Atores:** Rosângela da Silva (Janja), Ministério da Cultura, Petrobras, Itaipu Binacional  
-**Status:** Sob investigação TCU  
-**Verificado:** sim
+**Atores:** Rosângela da Silva (Janja)  
+**Status:** apuração no TCU
 
 ***
 
 ## 📊 Análise
 
-### Notas Analíticas
-
-Estrutura operacional relevante: o evento não foi contratado pela Presidência diretamente, mas via Ministério da Cultura e patrocínio compulsório de estatais — mecanismo que distribui o custo em orçamentos de terceiros e dificulta rastreamento centralizado. Padrão P05 (operacionalização via interposta entidade).
+O custo não aparece na rubrica da Presidência, mas no patrocínio de estatais: o mecanismo distribui a despesa por orçamentos de terceiros e dificulta o rastreamento centralizado.
 
 ### Padrões sistêmicos ativados
 
@@ -42,16 +38,17 @@ Estrutura operacional relevante: o evento não foi contratado pela Presidência 
 - **P05**
 - [Padrões sistêmicos](/padroes-sistemicos.html)
 
-### Fontes
+## ❓ Pendente de confirmação
 
-- Gazeta do Povo, 19/11/2024
-- Revista Oeste, 19/11/2024
-- Rádio Bandeirantes / Cláudio Humberto, 19/11/2024
-- Folha de S. Paulo (TCU processos)
+Afirmações do texto original para as quais não se achou fonte até 2026-12-21:
+
+- Dois processos no TCU, distribuídos aos ministros Jorge Oliveira e Walton Alencar Rodrigues.
+- Patrocínio do BID e a lista de artistas citada no texto original.
 
 ## 🔎 Fontes verificadas
 
 - https://www.brasilagro.com.br/conteudo/itaipu-e-petrobras-deram-r-335-milhoes-para-janjapalooza-e-g-20.html
 - https://gazetadopovo.com.br/republica/tcu-investigara-uso-de-recursos-publicos-no-janjapalooza/
+- https://acionista.com.br/festival-no-g20-organizado-por-janja-tera-apoio-de-estatais-e-cache-de-r-30-mil/
 
-**Nota de verificação (2026-12-21):** Os R$ 33,5 milhões de Itaipu (R$ 15 mi) e Petrobras (R$ 18 mi) cobrem o festival e eventos do G20 Social, não só o festival.
+**Nota de verificação (2026-12-21):** Texto reescrito em 2026-12-21 com base nas fontes acima. O que o texto original afirmava sem fonte localizada está em "Pendente de confirmação", não no resumo.

@@ -14,30 +14,22 @@ source_data: compliance-zero-ciro-nogueira-166-170.json
 {:toc .large-only}
 
 # 🚔 Operação Compliance Zero — 5ª fase: busca e apreensão em endereços de Ciro Nogueira
+
 ***
 
 ## 🧭 Resumo
 
-Polícia Federal deflagra nova fase da Operação Compliance Zero cumprindo mandados de busca e apreensão em endereços do senador Ciro Nogueira (PP-PI), ex-ministro da Casa Civil. Investigação apura suspeita de que Nogueira teria atuado como 'sicário terno e gravata' de Daniel Vorcaro em Brasília, recebendo vantagens indevidas para influenciar o processo legislativo e regulatório em benefício do Banco Master.
+Em 07/05/2026, a PF deflagrou a 5ª fase da Operação Compliance Zero, que investiga fraudes do Banco Master, com dez mandados de busca e apreensão e uma prisão temporária no Piauí, em São Paulo, Minas Gerais e no Distrito Federal, autorizados pelo ministro André Mendonça. Endereços do senador Ciro Nogueira (PP-PI), ex-ministro da Casa Civil, foram alvo. A PF suspeita que ele atuou em favor de Daniel Vorcaro em troca de vantagens indevidas. Felipe Vorcaro, primo do banqueiro, foi preso.
 
-**Categoria:** operacao_policial  
-**Atores:** Ciro Nogueira, Daniel Vorcaro, André Mendonça  
-**Instituições:** Polícia Federal, STF, Senado Federal, PP - Progressistas  
+**Operação:** Compliance Zero, 5ª fase  
+**Autorização:** ministro André Mendonça (STF)  
+**Atores:** Ciro Nogueira, Daniel Vorcaro, Felipe Vorcaro
 
 ***
 
 ## 📊 Análise
 
-### Notas Analíticas
-
-O alcance da operação no núcleo parlamentar sinaliza que o padrão P01 (captura legislativa) no caso Master é mais profundo que o episódio da PEC do FGC. O fato de a PF atuar com mandado judicial autorizado pelo min. André Mendonça (STF) — e não pelo TSE, que teria competência por foro parlamentar — indica que a investigação avança por via criminal e não eleitoral, o que amplia o escopo penal potencial.
-
-### Lacunas Investigativas
-
-- Extensão real da rede parlamentar de Vorcaro além de Nogueira não mapeada
-- Outros senadores ou deputados com vínculos financeiros com o Master não identificados publicamente
-- Valor total das vantagens recebidas por Nogueira não confirmado documentalmente
-- Eventuais outros ministros do STF citados na investigação permanecem não identificados
+A operação leva o caso Master ao núcleo parlamentar: a suspeita deixa de ser só de influência regulatória e passa a envolver um senador e ex-ministro. Ciro nega ter recebido pagamentos.
 
 ### Padrões sistêmicos ativados
 
@@ -48,19 +40,15 @@ O alcance da operação no núcleo parlamentar sinaliza que o padrão P01 (captu
 - **P08**
 - [Padrões sistêmicos](/padroes-sistemicos.html)
 
-### Processo Referência
+## ❓ Pendente de confirmação
 
-Inquérito sigiloso — 10ª Vara Federal de Brasília / STF (rel. min. André Mendonça)
+Afirmações do texto original para as quais não se achou fonte até 2026-12-21:
 
-### Fontes
-
-- Artigo editorial O Estado de S. Paulo, seção 'Notas e Informações', mai/2026
-- Thread @Jeffssss_ no X, 08 mai 2026
-- Cobertura PF — Compliance Zero, fases 1–4
+- Expressão "sicário de terno e gravata" atribuída à investigação.
 
 ## 🔎 Fontes verificadas
 
 - https://www.infomoney.com.br/politica/pf-deflagra-nova-fase-da-operacao-que-investiga-master-e-ciro-nogueira-entre-os-alvos/
 - https://www.migalhas.com.br/quentes/455392/pf-faz-buscas-contra-ciro-nogueira-em-operacao-do-caso-master
 
-**Nota de verificação (2026-12-21):** Foi a 5ª fase da operação, não a 4ª; mandados autorizados pelo ministro André Mendonça.
+**Nota de verificação (2026-12-21):** Texto reescrito em 2026-12-21 com base nas fontes acima. O que o texto original afirmava sem fonte localizada está em "Pendente de confirmação", não no resumo.

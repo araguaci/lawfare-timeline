@@ -20,22 +20,17 @@ valor_envolvido: "R$ 344.462,40"
 
 ## 🧭 Resumo
 
-A Agência Brasileira de Promoção de Exportações e Investimentos (Apex-Brasil), vinculada ao Ministério de Desenvolvimento chefiado por Geraldo Alckmin, gastou R$ 344.462,40 no evento 'Brasil, Criativo por Natureza', organizado pela primeira-dama Janja da Silva em junho de 2025, em Paris. O evento reuniu estilistas brasileiras e a primeira-dama francesa, Brigitte Macron, com desfile realizado no Café de l'Homme — restaurante com vista para a Torre Eiffel. O valor faz parte de despesa maior de R$ 2,1 milhões referente a toda a missão brasileira na França. Dado obtido via requerimento do deputado Gustavo Gayer (PL-GO). Até setembro de 2025, Janja acumulou R$ 237 mil em passagens aéreas identificadas oficialmente — mais de 140 viagens, maioria comprada com menos de 15 dias da partida.
+A ApexBrasil gastou R$ 344.462,40 na ação "Brasil, Criativo por Natureza", desfile de estilistas brasileiras com a presença de Janja e de Brigitte Macron em 04/06/2025, no Café de l'Homme, com vista para a Torre Eiffel, em Paris. O valor, informado pelo Ministério do Desenvolvimento, faz parte dos R$ 2,15 milhões da missão brasileira à França.
 
-**Categoria:** Extravagância / Evento / Viagem internacional  
-**Valor Estimado:** R$ 344.462 (Apex evento) / R$ 2.100.000 (missão total França)  
-**Órgão:** Apex-Brasil / Ministério de Desenvolvimento, Indústria, Comércio e Serviços  
-**Atores:** Rosângela da Silva (Janja), Geraldo Alckmin, Apex-Brasil, Abest  
-**Status:** Documentado  
-**Verificado:** sim
+**Valor:** R$ 344.462,40 (evento) / R$ 2,15 milhões (missão à França)  
+**Órgão:** ApexBrasil / MDIC  
+**Atores:** Rosângela da Silva (Janja), Geraldo Alckmin
 
 ***
 
 ## 📊 Análise
 
-### Notas Analíticas
-
-O uso da Apex como canal de financiamento é estruturalmente idêntico ao padrão do Janjapalooza: o custo não é contabilizado na rubrica direta da Presidência, mas em agência vinculada a outro ministério. A ação ocorreu via convênio com a Abest (associação privada), adicionando camada de opacidade. Ação judicial em curso na 9ª Vara Cível Federal do DF pede anulação dos atos que autorizaram despesas com viagens da primeira-dama.
+Como no festival do G20, o custo não aparece na rubrica da Presidência, mas em agência vinculada a outro ministério.
 
 ### Padrões sistêmicos ativados
 
@@ -43,15 +38,17 @@ O uso da Apex como canal de financiamento é estruturalmente idêntico ao padrã
 - **P05**
 - [Padrões sistêmicos](/padroes-sistemicos.html)
 
-### Fontes
+## ❓ Pendente de confirmação
 
-- Gazeta do Povo, 17/11/2025
-- Requerimento dep. Gustavo Gayer (PL-GO)
-- Portal da Transparência — viagens (até set/2025)
+Afirmações do texto original para as quais não se achou fonte até 2026-12-21:
+
+- Dado obtido por requerimento do deputado Gustavo Gayer.
+- R$ 237 mil em passagens de Janja até setembro de 2025, em mais de 140 viagens.
+- Convênio com a Abest e ação na 9ª Vara Cível Federal do DF contra os atos que autorizaram as despesas.
 
 ## 🔎 Fontes verificadas
 
 - https://www.gazetadopovo.com.br/republica/desfile-de-janja-em-paris-344-mil-ao-governo-gastou/
 - https://www.revistaoeste.com/politica/evento-de-moda-com-janja-em-paris-custou-r-344-mil-aos-cofres-publicos/
 
-**Nota de verificação (2026-12-21):** Gasto de R$ 344.462,40 da ApexBrasil informado pelo MDIC; o desfile foi em 04/06/2025, data que passa a ser a do evento.
+**Nota de verificação (2026-12-21):** Texto reescrito em 2026-12-21 com base nas fontes acima. O que o texto original afirmava sem fonte localizada está em "Pendente de confirmação", não no resumo.

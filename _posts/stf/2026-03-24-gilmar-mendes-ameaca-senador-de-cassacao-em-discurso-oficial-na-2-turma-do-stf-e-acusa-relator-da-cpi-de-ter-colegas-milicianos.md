@@ -12,26 +12,28 @@ categories: stf
 {:toc .large-only}
 
 # ⚖️📁 Gilmar Mendes diz em sessão da 2ª Turma do STF que relator da CPI 'se esqueceu de seus colegas milicianos'
+
 ***
 
 ## 🧭 Resumo
 
-Em sessão oficial da 2ª Turma do STF realizada no mesmo dia da aprovação do relatório da CPI, o ministro Gilmar Mendes profere discurso em que: (1) compara as investigações da CPI ao 'lavajatismo' e às 'práticas totalitárias' da Lava Jato; (2) acusa o senador Alessandro Vieira de ter 'colegas milicianos', sem apresentar qualquer prova; (3) anuncia que 'o tribunal tem um encontro marcado' para debater 'usos e abusos' das CPIs — sinalizando que o STF irá restringir o poder investigativo do Congresso; (4) declara em tom intimidatório: 'Não me convide para dançar, porque eu posso aceitar. Adoro ser desafiado. Me divirto com isto. Mas outros se acoelham, têm medo. A assombração aparece para quem acredita nisso — são fantasmas, são fantoches.' O Estadão registra que não cabe a ministro do STF sugerir a cassação de senador pelo exercício de sua função parlamentar.
+Na mesma sessão da 2ª Turma de 14/04/2026, dia da apresentação do relatório da CPI do Crime Organizado, Gilmar Mendes chamou o pedido de indiciamento de "erro histórico" sem base legal, viu "um quê de lavajatismo" nas iniciativas de "emparedar o Poder Judiciário", criticou vazamentos seletivos e defendeu limites às CPIs. Disse ainda que o relator Alessandro Vieira "se esqueceu de seus colegas milicianos". Depois representou à PGR contra o senador por abuso de autoridade; Vieira respondeu que não se curva a ameaças.
 
-**Impacto:** N/A  
-**Status:** N/A
+**Sessão:** 2ª Turma do STF, 14/04/2026  
+**Atores:** Gilmar Mendes, Alessandro Vieira
 
 ***
 
-## 🏁 Introdução
-
-Em sessão oficial da 2ª Turma do STF realizada no mesmo dia da aprovação do relatório da CPI, o ministro Gilmar Mendes profere discurso em que: (1) compara as investigações da CPI ao 'lavajatismo' e às 'práticas totalitárias' da Lava Jato; (2) acusa o senador Alessandro Vieira de ter 'colegas milicianos', sem apresentar qualquer prova; (3) anuncia que 'o tribunal tem um encontro marcado' para debater 'usos e abusos' das CPIs — sinalizando que o STF irá restringir o poder investigativo do Congresso; (4) declara em tom intimidatório: 'Não me convide para dançar, porque eu posso aceitar. Adoro ser desafiado. Me divirto com isto. Mas outros se acoelham, têm medo. A assombração aparece para quem acredita nisso — são fantasmas, são fantoches.' O Estadão registra que não cabe a ministro do STF sugerir a cassação de senador pelo exercício de sua função parlamentar.
-
 ## 📊 Análise
 
-## 🎯 Conclusão
+A acusação de "colegas milicianos" foi feita sem apresentação de prova, contra o parlamentar que pedira o indiciamento do próprio ministro.
 
-Análise em andamento.
+## ❓ Pendente de confirmação
+
+Afirmações do texto original para as quais não se achou fonte até 2026-12-21:
+
+- As frases "o tribunal tem um encontro marcado" (sobre "usos e abusos" das CPIs) e "Não me convide para dançar, porque eu posso aceitar". Um líder da oposição citou ao Antagonista uma variante ("Não me chame para a dança, eu sei dançar").
+- Registro do Estadão de que não cabe a ministro sugerir cassação de senador; as fontes não atribuem a Gilmar pedido de cassação.
 
 ## Referências
 
@@ -41,5 +43,8 @@ Análise em andamento.
 
 - https://www.cartacapital.com.br/cartaexpressa/gilmar-diz-que-alessandro-vieira-se-esqueceu-de-seus-colegas-milicianos-em-relatorio-da-cpi/
 - https://www.metropoles.com/colunas/manoela-alcantara/gilmar-relatorio-cpi
+- https://www.congressoemfoco.com.br/noticia/118106/gilmar-diz-ver-que-de-lavajatismo-em-cpi-e-chama-janot-de-alcoolatra
+- https://sbtnews.sbt.com.br/noticia/justica/gilmar-quer-limite-as-cp-is-e-toffoli-fala-em-inelegibilidade-de-congressistas-por-abuso-de-poder
+- https://noticias.stf.jus.br/?p=161933
 
-**Nota de verificação (2026-12-21):** Sessão de 14/04/2026, data que passa a ser a do evento, no dia da apresentação (não da aprovação) do relatório. As fontes não registram pedido de cassação por Gilmar; quem falou em cassar foi Toffoli. Gilmar depois representou à PGR contra o relator.
+**Nota de verificação (2026-12-21):** Texto reescrito em 2026-12-21 com base nas fontes acima. O que o texto original afirmava sem fonte localizada está em "Pendente de confirmação", não no resumo.

@@ -20,38 +20,35 @@ valor_envolvido: "R$ 3,8 milhões"
 
 ## 🧭 Resumo
 
-Os gastos da Câmara com diárias em viagens oficiais saltaram de R$ 2,1 milhões em 2024 para R$ 3,8 milhões em 2025 — alta de 78% sem justificativa inflacionária (IPCA do período: ~5%). O número de deputados que recorreram ao benefício passou de 153 para 202. O vetor principal foi o reajuste de 60% no valor das diárias, aprovado em abril de 2024 pelo então presidente Arthur Lira (PP-AL): de até R$ 1.375 para até R$ 2.200 no exterior; R$ 842 nas viagens nacionais. O presidente da Câmara Hugo Motta recebe valores ainda maiores. Lisboa liderou destinos internacionais em 2025 (42 deputados), seguida de Buenos Aires, Nova York e Londres. Recordistas em 2025: Hugo Motta (R$ 74,4 mil em 2024 em 6 missões), Claudio Cajado PP-BA (R$ 68 mil), João Carlos Bacelar PL-BA (R$ 58 mil), Murilo Galdino Republicanos-PB (R$ 55,9 mil). Total da Câmara em 2025: R$ 6,5 bilhões em gastos totais.
+Os gastos da Câmara com diárias saltaram de R$ 2,1 milhões em 2024 para R$ 3,8 milhões em 2025 (+78%), no primeiro ano de Hugo Motta na presidência. O número de deputados que pediram diárias passou de 153 para 202, e o de diárias pagas, de 876 para 1.482. Em abril de 2024, Arthur Lira reajustou em 60% as diárias de viagens nacionais (de R$ 524 para R$ 842; para o presidente da Câmara, de R$ 611 para R$ 981). Lisboa recebeu 42 deputados com diárias em 2025, ante 33 em 2024.
 
-**Categoria:** Extravagância / Diárias / Viagens  
-**Valor Estimado:** R$ 3.800.000 (diárias 2025) / R$ 6.500.000.000 (gastos totais Câmara 2025)  
+**Valor:** R$ 3,8 milhões (diárias em 2025)  
 **Órgão:** Câmara dos Deputados  
-**Atores:** Arthur Lira (aprovação reajuste), Hugo Motta, parlamentares Centrão  
-**Status:** Documentado  
-**Verificado:** sim
+**Atores:** Arthur Lira, Hugo Motta
 
 ***
 
 ## 📊 Análise
 
-### Notas Analíticas
-
-O reajuste de 60% nas diárias foi aprovado enquanto o governo anunciava contenção de gastos e revisão fiscal. A sincronização entre discurso de austeridade e expansão de benefícios parlamentares é um padrão recorrente do corpus. Os maiores beneficiários de diárias em 2025 são os mesmos que frequentam o Gilmarpalooza (Centrão).
+O reajuste e a alta das diárias ocorreram enquanto o discurso oficial era de contenção de gastos. A presença de Lisboa entre os destinos acompanha o Fórum Jurídico de Lisboa ("Gilmarpalooza").
 
 ### Padrões sistêmicos ativados
 
 - **P06**
 - [Padrões sistêmicos](/padroes-sistemicos.html)
 
-### Fontes
+## ❓ Pendente de confirmação
 
-- Folha de S. Paulo, 09/02/2026
-- Gazeta do Povo, 09/02/2026
-- BNews, 31/12/2025
-- Portal de Gastos Parlamentares da Câmara
+Afirmações do texto original para as quais não se achou fonte até 2026-12-21:
+
+- Valores de diárias no exterior: o texto original falava em até R$ 2.200; as fontes divergem (US$ 391 a US$ 428, ou US$ 196 a US$ 550).
+- Ranking de recordistas (Claudio Cajado, João Carlos Bacelar, Murilo Galdino) e os R$ 74,4 mil de Hugo Motta.
+- Total de R$ 6,5 bilhões em gastos da Câmara em 2025.
 
 ## 🔎 Fontes verificadas
 
 - https://www.gazetadopovo.com.br/republica/gastos-da-camara-com-viagens-disparam-78-liderados-por-motta/
 - https://diariodocomercio.com.br/politica/gasto-camara-com-viagens-aumenta-primeiro-ano-motta/
+- https://www.infomoney.com.br/politica/lira-aumenta-em-60-valores-das-diarias-de-deputados-em-viagens-pelo-brasil/
 
-**Nota de verificação (2026-12-21):** As fontes confirmam a alta de 78% nas diárias em 2025 (R$ 2,1 mi para R$ 3,8 mi) e o reajuste aprovado em 2024.
+**Nota de verificação (2026-12-21):** Texto reescrito em 2026-12-21 com base nas fontes acima. O que o texto original afirmava sem fonte localizada está em "Pendente de confirmação", não no resumo. O reajuste de 60% de Lira foi nas diárias nacionais (R$ 524 para R$ 842), não de R$ 1.375 para R$ 2.200 no exterior, como dizia o texto original.

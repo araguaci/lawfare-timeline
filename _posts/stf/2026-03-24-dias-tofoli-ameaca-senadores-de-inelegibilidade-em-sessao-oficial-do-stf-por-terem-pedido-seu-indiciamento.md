@@ -12,26 +12,28 @@ categories: stf
 {:toc .large-only}
 
 # ⚖️📁 Dias Toffoli diz em sessão do STF que relatório que pediu seu indiciamento pode levar senadores à inelegibilidade
+
 ***
 
 ## 🧭 Resumo
 
-Na mesma sessão da 2ª Turma, o ministro Dias Tofoli — que se declarou suspeito de julgar a prisão de Daniel Vorcaro — usa a tribuna do STF para ameaçar os parlamentares que pediram seu indiciamento: declara que a conduta dos senadores 'pode levar inclusive à inelegibilidade', que 'a justiça eleitoral não faltará em punir aqueles que abusam do seu poder para obter voto num proselitismo eleitoral', e que os votos obtidos por quem 'ataca instituições' são 'votos conspurcados, antidemocráticos, anticonstitucionais, votos corruptos' e que 'essas pessoas não merecem a dignidade de ter a possibilidade de ser elegíveis'. É o mesmo ministro que anulou a multa do contrato de leniência de bilhões da JF e assistiu essa mesma JF aportar dinheiro no fundo que acabou comprando sua participação no resort de Trancoso.
+Na abertura da sessão da 2ª Turma do STF de 14/04/2026, Dias Toffoli chamou de "completamente infundado" e "aventureiro" o relatório da CPI que pedia seu indiciamento, disse que a iniciativa busca "um voto conspurcado" e pode configurar abuso de poder, levando "inclusive à inelegibilidade", e defendeu que a Justiça Eleitoral casse quem "abusa do poder para obter votos".
 
-**Impacto:** N/A  
-**Status:** N/A
+**Sessão:** 2ª Turma do STF, 14/04/2026  
+**Atores:** Dias Toffoli, senadores da CPI do Crime Organizado
 
 ***
 
-## 🏁 Introdução
-
-Na mesma sessão da 2ª Turma, o ministro Dias Tofoli — que se declarou suspeito de julgar a prisão de Daniel Vorcaro — usa a tribuna do STF para ameaçar os parlamentares que pediram seu indiciamento: declara que a conduta dos senadores 'pode levar inclusive à inelegibilidade', que 'a justiça eleitoral não faltará em punir aqueles que abusam do seu poder para obter voto num proselitismo eleitoral', e que os votos obtidos por quem 'ataca instituições' são 'votos conspurcados, antidemocráticos, anticonstitucionais, votos corruptos' e que 'essas pessoas não merecem a dignidade de ter a possibilidade de ser elegíveis'. É o mesmo ministro que anulou a multa do contrato de leniência de bilhões da JF e assistiu essa mesma JF aportar dinheiro no fundo que acabou comprando sua participação no resort de Trancoso.
-
 ## 📊 Análise
 
-## 🎯 Conclusão
+Um ministro citado no relatório usou a sessão de julgamento para falar em inelegibilidade dos parlamentares que pediram seu indiciamento: veículos diferentes trataram a fala como crítica ou como ameaça.
 
-Análise em andamento.
+## ❓ Pendente de confirmação
+
+Afirmações do texto original para as quais não se achou fonte até 2026-12-21:
+
+- Suspeição de Toffoli no julgamento da prisão de Daniel Vorcaro.
+- Relação entre a anulação da multa da leniência da J&F e aportes da J&F no fundo que comprou a participação no resort.
 
 ## Referências
 
@@ -41,5 +43,7 @@ Análise em andamento.
 
 - https://jornaldebrasilia.com.br/noticias/politica-e-poder/toffoli-diz-que-relatorio-de-cpi-contra-ministros-do-stf-e-abuso-de-poder-e-pode-levar-a-inelegibilidade/
 - https://www.cnnbrasil.com.br/politica/toffoli-critica-relatorio-de-cpi-e-fala-em-cassar-quem-ataca-instituicoes/
+- https://agenciabrasil.ebc.com.br/justica/noticia/2026-04/toffoli-diz-que-relatorio-da-cpi-e-aventureiro-e-para-obter-votos
+- https://noticias.stf.jus.br/?p=161933
 
-**Nota de verificação (2026-12-21):** Declaração na abertura da sessão da 2ª Turma em 14/04/2026, data que passa a ser a do evento; o post estava datado de 24/03.
+**Nota de verificação (2026-12-21):** Texto reescrito em 2026-12-21 com base nas fontes acima. O que o texto original afirmava sem fonte localizada está em "Pendente de confirmação", não no resumo.

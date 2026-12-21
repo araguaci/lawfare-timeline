@@ -12,26 +12,28 @@ categories: lawfare
 {:toc .large-only}
 
 # ⚖️📁 Governo Lula troca membros da CPI do Crime Organizado no dia da votação e relatório é rejeitado por 6 a 4
+
 ***
 
 ## 🧭 Resumo
 
-Na data da votação do relatório da CPI do Crime Organizado, o governo Lula articula a troca de membros da comissão para substituir senadores favoráveis ao relatório por aliados que votariam contra. É a segunda vez que o governo utiliza a mesma manobra: a primeira foi na CPMI do INSS, onde o mesmo mecanismo garantiu a rejeição do relatório que investigava o assalto aos aposentados. O relatório é rejeitado. A coordenação entre Palácio do Planalto e STF evidencia o padrão identificado pela jornalista Malu Gaspar: toda vez que uma investigação — Lava Jato, CPMI do INSS, CPI do Crime Organizado — chega nos ministros do STF, ela é encerrada.
+Em 14/04/2026, dia da votação do relatório final da CPI do Crime Organizado, a base do governo trocou membros da comissão, tirando dois oposicionistas e garantindo maioria. O relatório de Alessandro Vieira foi rejeitado por 6 a 4, e a CPI terminou sem texto final. Vieira chamou a troca de interferência direta para garantir o quórum de rejeição. Os senadores Magno Malta, Eduardo Girão e Marcos do Val recorreram para anular a votação.
 
-**Impacto:** N/A  
-**Status:** N/A
+**Votação:** 6 a 4 pela rejeição  
+**Atores:** governo Lula (base no Senado), Alessandro Vieira
 
 ***
 
-## 🏁 Introdução
-
-Na data da votação do relatório da CPI do Crime Organizado, o governo Lula articula a troca de membros da comissão para substituir senadores favoráveis ao relatório por aliados que votariam contra. É a segunda vez que o governo utiliza a mesma manobra: a primeira foi na CPMI do INSS, onde o mesmo mecanismo garantiu a rejeição do relatório que investigava o assalto aos aposentados. O relatório é rejeitado. A coordenação entre Palácio do Planalto e STF evidencia o padrão identificado pela jornalista Malu Gaspar: toda vez que uma investigação — Lava Jato, CPMI do INSS, CPI do Crime Organizado — chega nos ministros do STF, ela é encerrada.
-
 ## 📊 Análise
 
-## 🎯 Conclusão
+Trocar membros de comissão no dia da votação é prerrogativa regimental das lideranças, mas usada assim decide o resultado antes do voto e esvazia a investigação.
 
-Análise em andamento.
+## ❓ Pendente de confirmação
+
+Afirmações do texto original para as quais não se achou fonte até 2026-12-21:
+
+- Uso anterior da mesma manobra na CPMI do INSS.
+- Coordenação entre o Planalto e o STF e a análise atribuída à jornalista Malu Gaspar.
 
 ## Referências
 
@@ -43,4 +45,4 @@ Análise em andamento.
 - https://www.cnnbrasil.com.br/politica/senadores-entram-com-recurso-contra-relatorio-da-cpi-do-crime-organizado/
 - https://www12.senado.leg.br/noticias/materias/2026/04/14/cpi-do-crime-organizado-termina-sem-relatorio-final
 
-**Nota de verificação (2026-12-21):** A votação foi em 14/04/2026, data que passa a ser a do evento; o post estava datado de 24/03.
+**Nota de verificação (2026-12-21):** Texto reescrito em 2026-12-21 com base nas fontes acima. O que o texto original afirmava sem fonte localizada está em "Pendente de confirmação", não no resumo.

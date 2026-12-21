@@ -15,26 +15,22 @@ valor_envolvido: "R$ 1,34 milhão"
 {:toc .large-only}
 
 # 💸 'Gilmarpalooza' 2024: viagens de autoridades ao Fórum de Lisboa custaram R$ 1,34 milhão aos cofres públicos
+
 ***
 
 ## 🧭 Resumo
 
-O Fórum Jurídico de Lisboa, organizado pelo IDP (instituto fundado pelo ministro do STF Gilmar Mendes), realizado em Lisboa em julho de 2024 e julho de 2025 e em Buenos Aires em 2025, mobilizou recursos públicos do Legislativo superior a R$ 1 milhão. Na edição de 2025 (Lisboa, 2-4 jul): 30 deputados e 6 senadores receberam recursos públicos — R$ 727 mil pela Câmara e R$ 110 mil em diárias pelo Senado, com R$ 77,5 mil em passagens de dois senadores. Vários parlamentares viajaram em classe executiva com bilhetes acima de R$ 30 mil. Senador Irajá (PSD-TO): R$ 51.146 individuais. Dep. Luciano Vieira (Republicanos-RJ): R$ 44.125. 28 dos 36 parlamentares eram do Centrão. Nenhum relatório institucional justifica as despesas. O evento contou com presença dos ministros Barroso, Moraes, Dino e André Mendonça.
+Viagens de autoridades ao Fórum Jurídico de Lisboa de 2024, organizado pelo IDP (instituto fundado pelo ministro Gilmar Mendes), custaram R$ 1,34 milhão aos cofres públicos. Na edição de 2025, os gastos do Congresso com a caravana passaram de R$ 760 mil: 44 deputados viajaram, 30 com despesas pagas pela Câmara (cerca de R$ 330 mil, sobretudo em diárias), e 6 senadores tiveram despesas pagas pelo Senado.
 
-**Categoria:** Extravagância / Viagens / Evento STF  
-**Valor Estimado:** R$ 1.000.000+  
-**Órgão:** Câmara dos Deputados / Senado Federal / IDP (Gilmar Mendes)  
-**Atores:** Gilmar Mendes, Luís Roberto Barroso, Alexandre de Moraes, Flávio Dino, André Mendonça, 36 parlamentares do Centrão  
-**Status:** Documentado — sem investigação formal  
-**Verificado:** sim
+**Valor:** R$ 1,34 milhão (2024) / mais de R$ 760 mil do Congresso (2025)  
+**Órgão:** Câmara dos Deputados / Senado Federal / IDP  
+**Atores:** Gilmar Mendes, parlamentares
 
 ***
 
 ## 📊 Análise
 
-### Notas Analíticas
-
-Padrão de captura por convívio: o STF financia indiretamente a lealdade do Legislativo ao organizar evento que parlamentares do Centrão frequentam com recursos públicos sem prestação de contas. Conexão P08 (cooptação institucional): o Legislativo que deveria fiscalizar o Judiciário torna-se comensal pago em eventos do mesmo Judiciário. Lisboa figura no ranking de destinos mais frequentes de viagens da Câmara em 2025 — puxada exclusivamente pelo Gilmarpalooza.
+O Legislativo, que deveria fiscalizar o Judiciário, custeia com dinheiro público a presença de parlamentares em evento organizado por instituto ligado a um ministro do STF, sem relatório que justifique as despesas.
 
 ### Padrões sistêmicos ativados
 
@@ -43,13 +39,18 @@ Padrão de captura por convívio: o STF financia indiretamente a lealdade do Leg
 - **P08**
 - [Padrões sistêmicos](/padroes-sistemicos.html)
 
-### Fontes
+## ❓ Pendente de confirmação
 
-- Gazeta do Povo, 10/07/2025
-- Dados de diárias: Portal da Câmara / Portal do Senado
+Afirmações do texto original para as quais não se achou fonte até 2026-12-21:
+
+- Etapa de Buenos Aires em 2025.
+- Valores individuais (Irajá, R$ 51.146; Luciano Vieira, R$ 44.125) e a conta de 28 dos 36 parlamentares do Centrão.
+- Presença dos ministros Barroso, Moraes, Dino e André Mendonça.
 
 ## 🔎 Fontes verificadas
 
 - https://www.jornalopcao.com.br/ultimas-noticias/gilmarpalooza-em-lisboa-ja-custou-r-134-milhao-aos-cofres-publicos-616776/
+- https://iclnoticias.com.br/?p=81039
+- https://www.gazetadopovo.com.br/vozes/lucio-vaz/viagens-de-deputados-ao-gilmarpalooza-custaram-r-330-mil-veja-quem-gastou-mais/
 
-**Nota de verificação (2026-12-21):** A fonte confirma o custo de R$ 1,34 milhão da edição de 2024 em Lisboa; a etapa de Buenos Aires e o número de 36 parlamentares do título antigo não foram confirmados.
+**Nota de verificação (2026-12-21):** Texto reescrito em 2026-12-21 com base nas fontes acima. O que o texto original afirmava sem fonte localizada está em "Pendente de confirmação", não no resumo.
