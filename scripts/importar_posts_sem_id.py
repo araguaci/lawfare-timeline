@@ -124,7 +124,7 @@ def limpar_entrada(entrada: dict, front: dict, corpo: str, caminho: str) -> None
     ]
     entrada["instituicoes_envolvidas"] = [
         i for i in entrada.get("instituicoes_envolvidas") or []
-        if re.search(rf"(?<!\w){re.escape(str(i))}(?!\w)", corpo)
+        if re.search(rf"(?<!\w){re.escape(str(i))}(?!\w)", corpo, re.I)
     ]
     if caminho in DATAS_CORRIGIDAS:
         dia, _ = DATAS_CORRIGIDAS[caminho]
