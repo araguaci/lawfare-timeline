@@ -6,7 +6,7 @@ image:
   path: "/assets/solid/person-dress.svg"
 tags: ["Janja", "Paris", "Apex", "desfile", "Brigitte Macron", "2025", "extravagância", "viagem internacional", "p05", "p06"]
 categories: governo
-timeline_id: 172
+timeline_id: 2242
 source_data: extravagancia-2023-2026.json
 ---
 
@@ -47,3 +47,10 @@ O uso da Apex como canal de financiamento é estruturalmente idêntico ao padrã
 - Gazeta do Povo, 17/11/2025
 - Requerimento dep. Gustavo Gayer (PL-GO)
 - Portal da Transparência — viagens (até set/2025)
+
+## 🔎 Fontes verificadas
+
+- https://www.gazetadopovo.com.br/republica/desfile-de-janja-em-paris-344-mil-ao-governo-gastou/
+- https://www.revistaoeste.com/politica/evento-de-moda-com-janja-em-paris-custou-r-344-mil-aos-cofres-publicos/
+
+**Nota de verificação (2026-12-21):** Gasto de R$ 344.462,40 da ApexBrasil informado pelo MDIC; o desfile foi em 04/06/2025, data que passa a ser a do evento.

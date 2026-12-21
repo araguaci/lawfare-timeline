@@ -1,5 +1,5 @@
 ---
-title: "Governo Lula troca membros da CPI do Crime Organizado no dia da votação do relatório para garantir sua rejeição"
+title: "Governo Lula troca membros da CPI do Crime Organizado no dia da votação e relatório é rejeitado por 6 a 4"
 description: "Na data da votação do relatório da CPI do Crime Organizado, o governo Lula articula a troca de membros da comissão para substituir senadores favoráveis ao relatório por aliados que votariam contra. É ..."
 date: 2026-03-24T12:00:00.000Z
 image:
@@ -11,8 +11,7 @@ categories: lawfare
 - &nbsp;
 {:toc .large-only}
 
-# ⚖️📁 Governo Lula troca membros da CPI do Crime Organizado no dia da votação do relatório para garantir sua rejeição
-
+# ⚖️📁 Governo Lula troca membros da CPI do Crime Organizado no dia da votação e relatório é rejeitado por 6 a 4
 ***
 
 ## 🧭 Resumo
@@ -37,3 +36,11 @@ Análise em andamento.
 ## Referências
 
 - https://www.youtube.com/watch?v=FVecYNRXAmM
+
+## 🔎 Fontes verificadas
+
+- https://www.infomoney.com.br/politica/cpi-do-crime-organizado-rejeita-relatorio-que-mirava-ministros-do-stf-e-pgr/
+- https://www.cnnbrasil.com.br/politica/senadores-entram-com-recurso-contra-relatorio-da-cpi-do-crime-organizado/
+- https://www12.senado.leg.br/noticias/materias/2026/04/14/cpi-do-crime-organizado-termina-sem-relatorio-final
+
+**Nota de verificação (2026-12-21):** A votação foi em 14/04/2026, data que passa a ser a do evento; o post estava datado de 24/03.

@@ -1,20 +1,19 @@
 ---
-title: "TST: 30 Lexus ES 300H a R$ 346,5 mil cada (R$ 10,39 mi) + sala VIP aeroporto R$ 1,5 mi — escritório Barroso defende fornecedor no TCU"
+title: "TST compra 30 Lexus ES 300h a R$ 346,5 mil cada (R$ 10,39 mi) e contrata sala VIP no aeroporto por R$ 1,5 mi"
 description: "O Tribunal Superior do Trabalho adquiriu 30 veículos Lexus ES 300H (sedã executivo de luxo, 211 cv, híbrido) para transporte dos 27 ministros em Brasília, a R$ 346,5 mil/unidade, totalizando R$ 10,39 milhões. O estudo técnico do próprio TST havia listado alternativas mais baratas: Honda Accord (R$ 332,4 mil), Toyota Camry (R$ 344,1 mil) e BYD Seal elétrico (R$ 310,7 mil) — o tribunal optou pelo mais caro. "
 date: 2025-08-08T12:00:00.000Z
 image:
   path: "/assets/solid/car.svg"
 tags: ["TST", "Lexus", "veículos", "sala VIP", "aeroporto", "Barroso", "escritório advocacia", "p03", "p05", "p06"]
 categories: governo
-timeline_id: 174
+timeline_id: 2244
 source_data: extravagancia-2023-2026.json
 ---
 
 - &nbsp;
 {:toc .large-only}
 
-# 💸 TST: 30 Lexus ES 300H a R$ 346,5 mil cada (R$ 10,39 mi) + sala VIP aeroporto R$ 1,5 mi — escritório Barroso defende fornecedor no TCU
-
+# 💸 TST compra 30 Lexus ES 300h a R$ 346,5 mil cada (R$ 10,39 mi) e contrata sala VIP no aeroporto por R$ 1,5 mi
 ***
 
 ## 🧭 Resumo
@@ -50,3 +49,11 @@ Este é o registro de maior relevância sistêmica do período 2023-2025 para o 
 - Revista Oeste, 11/08/2025
 - O Antagonista, 11/08/2025 e 12/08/2025
 - TCU, Processo 016.864/2025-5
+
+## 🔎 Fontes verificadas
+
+- https://www.metropoles.com/colunas/andreza-matais/tst-compra-carro-de-r-3465-mil-para-cada-um-dos-39-ministros
+- https://www.infomoney.com.br/politica/tst-compra-27-sedas-de-luxo-lexus-para-ministros-cada-um-a-r-3465-mil/
+- https://www.gazetadopovo.com.br/republica/tst-compra-carros-hibridos-de-luxo-ministros/
+
+**Nota de verificação (2026-12-21):** As fontes confirmam a compra e a sala VIP; a defesa do fornecedor no TCU por escritório ligado a Barroso, do título antigo, não foi confirmada.

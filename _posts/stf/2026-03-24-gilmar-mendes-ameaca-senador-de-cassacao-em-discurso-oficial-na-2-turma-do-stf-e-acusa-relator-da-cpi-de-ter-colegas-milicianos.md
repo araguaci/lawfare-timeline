@@ -1,5 +1,5 @@
 ---
-title: "Gilmar Mendes ameaça senador de cassação em discurso oficial na 2ª Turma do STF e acusa relator da CPI de ter 'colegas milicianos'"
+title: "Gilmar Mendes diz em sessão da 2ª Turma do STF que relator da CPI 'se esqueceu de seus colegas milicianos'"
 description: "Em sessão oficial da 2ª Turma do STF realizada no mesmo dia da aprovação do relatório da CPI, o ministro Gilmar Mendes profere discurso em que: (1) compara as investigações da CPI ao 'lavajatismo' e à..."
 date: 2026-03-24T12:00:00.000Z
 image:
@@ -11,8 +11,7 @@ categories: stf
 - &nbsp;
 {:toc .large-only}
 
-# ⚖️📁 Gilmar Mendes ameaça senador de cassação em discurso oficial na 2ª Turma do STF e acusa relator da CPI de ter 'colegas milicianos'
-
+# ⚖️📁 Gilmar Mendes diz em sessão da 2ª Turma do STF que relator da CPI 'se esqueceu de seus colegas milicianos'
 ***
 
 ## 🧭 Resumo
@@ -37,3 +36,10 @@ Análise em andamento.
 ## Referências
 
 - https://www.youtube.com/watch?v=FVecYNRXAmM
+
+## 🔎 Fontes verificadas
+
+- https://www.cartacapital.com.br/cartaexpressa/gilmar-diz-que-alessandro-vieira-se-esqueceu-de-seus-colegas-milicianos-em-relatorio-da-cpi/
+- https://www.metropoles.com/colunas/manoela-alcantara/gilmar-relatorio-cpi
+
+**Nota de verificação (2026-12-21):** Sessão de 14/04/2026, data que passa a ser a do evento, no dia da apresentação (não da aprovação) do relatório. As fontes não registram pedido de cassação por Gilmar; quem falou em cassar foi Toffoli. Gilmar depois representou à PGR contra o relator.

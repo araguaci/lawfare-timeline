@@ -1,20 +1,19 @@
 ---
-title: "Olimpíadas de Paris: R$ 235 mil em viagem de 4 dias — comitiva de 220 pessoas, FAB, hotel Taj Palace"
+title: "Olimpíadas de Paris: governo gastou ao menos R$ 235 mil com a viagem de Janja e comitiva"
 description: "Viagem da comitiva presidencial às Olimpíadas de Paris (julho 2024) gerou despesa superior a R$ 4,5 milhões para comitiva de 220 pessoas, com uso de aeronave da FAB. "
 date: 2024-07-26T12:00:00.000Z
 image:
   path: "/assets/solid/medal.svg"
 tags: ["Janja", "Paris", "Olimpíadas", "comitiva", "FAB", "2024", "extravagância", "viagem internacional", "p06"]
 categories: governo
-timeline_id: 170
+timeline_id: 2240
 source_data: extravagancia-2023-2026.json
 ---
 
 - &nbsp;
 {:toc .large-only}
 
-# 💸 Olimpíadas de Paris: R$ 235 mil em viagem de 4 dias — comitiva de 220 pessoas, FAB, hotel Taj Palace
-
+# 💸 Olimpíadas de Paris: governo gastou ao menos R$ 235 mil com a viagem de Janja e comitiva
 ***
 
 ## 🧭 Resumo
@@ -47,3 +46,10 @@ O arquivamento pelo TCU da representação sobre Paris (setembro 2024) antes de 
 - Revista Oeste, 21/05/2025
 - Aos Fatos, 12/12/2024
 - Portal da Transparência — viagens
+
+## 🔎 Fontes verificadas
+
+- https://www.gazetadopovo.com.br/republica/janja-em-paris-governo-gastou-ao-menos-r-235-mil-com-viagem/
+- https://www.band.com.br/bandnews-fm/noticias/bergamo-janja-olimpiadas-r-236-mil-governo-federal-202409230958
+
+**Nota de verificação (2026-12-21):** As fontes dão R$ 235 mil a R$ 236 mil (passagens de R$ 147 mil e intérpretes de R$ 46,6 mil); comitiva de 220 pessoas, FAB e hotel Taj Palace, do título antigo, não foram confirmados. O TCU arquivou pedido de investigação.

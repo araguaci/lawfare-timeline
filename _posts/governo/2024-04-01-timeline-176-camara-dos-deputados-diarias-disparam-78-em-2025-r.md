@@ -6,7 +6,7 @@ image:
   path: "/assets/solid/landmark.svg"
 tags: ["Câmara", "diárias", "viagens", "reajuste", "Lira", "Motta", "2024", "2025", "extravagância", "p06"]
 categories: governo
-timeline_id: 176
+timeline_id: 2238
 source_data: extravagancia-2023-2026.json
 ---
 
@@ -47,3 +47,10 @@ O reajuste de 60% nas diárias foi aprovado enquanto o governo anunciava conten�
 - Gazeta do Povo, 09/02/2026
 - BNews, 31/12/2025
 - Portal de Gastos Parlamentares da Câmara
+
+## 🔎 Fontes verificadas
+
+- https://www.gazetadopovo.com.br/republica/gastos-da-camara-com-viagens-disparam-78-liderados-por-motta/
+- https://diariodocomercio.com.br/politica/gasto-camara-com-viagens-aumenta-primeiro-ano-motta/
+
+**Nota de verificação (2026-12-21):** As fontes confirmam a alta de 78% nas diárias em 2025 (R$ 2,1 mi para R$ 3,8 mi) e o reajuste aprovado em 2024.

@@ -18,6 +18,10 @@ _data/classificacao-padroes/importacao-posts-sem-id-<data>.json:
   pendente-fonte   no linked source in the post, or only Wikipedia, video or
                    social posts: stays out until a report, official act or court
                    record is found (same bar as the indecoro audit of 2026-12-16)
+  descartada       pending post for which no such source was found (DESCARTES)
+
+A rerun on the same day merges into that day's registry, so decisions about
+posts imported by an earlier run are kept.
 
 Imported posts that carry a timeline_id from an old batch numbering (it
 collides with unrelated corpus ids) get the new id, since post-card.html shows
@@ -74,6 +78,64 @@ DATAS_CORRIGIDAS = {
         "2026-06-05",
         "vigência da FTO com a publicação no Federal Register; o front matter repetia a data da designação (28/05)",
     ),
+    "_posts/decano/2019-01-01-habeas-corpus-para-garotinho-e-rosinha.md": (
+        "2019-10-31", "decisão de Gilmar Mendes que soltou os ex-governadores (ConJur, 31/10/2019)",
+    ),
+    "_posts/decano/2019-01-01-habeas-corpus-para-miguel-iskin-e-gustavo-estellita.md": (
+        "2019-09-12", "HC 160178 noticiado em 12/09/2019 (O Imparcial); o post usava 01/01 como data do ano",
+    ),
+    "_posts/decano/2023-01-01-habeas-corpus-para-roger-abdelmassih.md": (
+        "2009-12-23", "liminar no HC 102098, concedida por Gilmar Mendes como presidente do STF (notícia do STF)",
+    ),
+    "_posts/governo/2023-01-01-timeline-166-palacios-presidenciais-r-268-milhoes-em-reformas-e.md": (
+        "2023-12-25", "publicação do levantamento (Seu Dinheiro, 25/12/2023)",
+    ),
+    "_posts/governo/2023-01-01-timeline-167-cartao-corporativo-da-presidencia-99-dos-r-555-mil.md": (
+        "2025-07-16", "sessão do TCU que analisou os gastos (Gazeta do Povo, 17/07/2025)",
+    ),
+    "_posts/governo/2023-01-10-timeline-168-hotel-de-luxo-em-brasilia-r-216-mil-para-lula-e-ja.md": (
+        "2023-01-18", "extrato do pagamento no Diário Oficial de 18/01/2023",
+    ),
+    "_posts/governo/2025-06-01-timeline-172-desfile-janja-em-paris-r-344-mil-pela-apex-para-ev.md": (
+        "2025-06-04", "dia do desfile no Café de l'Homme (Gazeta do Povo)",
+    ),
+    "_posts/lawfare/2026-03-24-alcolumbre-se-recusa-a-prorrogar-cpi-do-crime-organizado-e-encerra-investigacao-antes-da-votacao-do-relatorio-final.md": (
+        "2026-04-07", "Alcolumbre comunicou ao relator que não prorrogaria a CPI (Agência Brasil, 08/04/2026)",
+    ),
+    "_posts/lawfare/2026-03-24-governo-lula-troca-membros-da-cpi-do-crime-organizado-no-dia-da-votacao-do-relatorio-para-garantir-sua-rejeicao.md": (
+        "2026-04-14", "votação do relatório na CPI (Agência Senado, 14/04/2026)",
+    ),
+    "_posts/stf/2026-03-24-cpi-do-crime-organizado-pede-indiciamento-de-tofoli-alexandre-de-moraes-gilmar-mendes-e-paulo-gonet-por-crimes-de-responsabilidade.md": (
+        "2026-04-14", "apresentação do relatório (Agência Senado, 14/04/2026)",
+    ),
+    "_posts/stf/2026-03-24-dias-tofoli-ameaca-senadores-de-inelegibilidade-em-sessao-oficial-do-stf-por-terem-pedido-seu-indiciamento.md": (
+        "2026-04-14", "sessão da 2ª Turma no dia da apresentação do relatório (Jornal de Brasília)",
+    ),
+    "_posts/stf/2026-03-24-gilmar-mendes-ameaca-senador-de-cassacao-em-discurso-oficial-na-2-turma-do-stf-e-acusa-relator-da-cpi-de-ter-colegas-milicianos.md": (
+        "2026-04-14", "sessão da 2ª Turma no dia da apresentação do relatório (CartaCapital)",
+    ),
+}
+
+# Pending-source posts with no verifiable source found, checked by hand on 2026-12-21.
+DESCARTES = {
+    "_posts/decano/2024-06-17-habeas-corpus-substitutivo-para-reconhecer-redutor-em-caso-de-droga.md":
+        "nenhuma decisão de 17/06/2024 identificável: o post não cita processo nem partes e a única fonte é um post de Instagram",
+    "_posts/governo/2023-01-01-timeline-173-viagens-internacionais-do-governo-lula-2023-r-29-m.md":
+        "R$ 29 milhões em hospedagem só aparece de segunda mão (Revista Oeste citando O Globo, sem endereço); "
+        "outras apurações dão valores incompatíveis (R$ 7,3 mi, R$ 47 mi no mandato)",
+    "_posts/governo/2024-01-01-timeline-177-viagens-federais-sob-sigilo-r-405-milhoes-em-2024.md":
+        "R$ 405 milhões em 2024 não encontrado; a cifra publicada é de R$ 418 milhões em 2025 (Revista Oeste), outro ano",
+    "_posts/governo/2025-01-01-timeline-178-custeio-administrativo-federal-r-324-bilhoes-no-1o.md":
+        "R$ 32,4 bilhões no 1º semestre de 2025 não consta dos boletins de custeio administrativo do Ministério do "
+        "Planejamento nem da imprensa consultada",
+}
+
+# Analytical syntheses filed as events, checked by hand on 2026-12-21.
+ESTUDOS = {
+    "_posts/operacoes/2026-05-07-timeline-169-dimensao-sistemica-banco-master-como-vetor-de-captura.md":
+        "síntese analítica do caso Master, não é evento",
+    "_posts/operacoes/2026-05-07-timeline-170-padrao-0x0-ativado-beneficiarios-finais-do-esquema-master.md":
+        "síntese analítica do caso Master, não é evento",
 }
 
 # Front matter fields that override the defaults process_post derives from the body.
@@ -114,6 +176,8 @@ CODIGO_ANTIGO = re.compile(r"^[pdg]\d{1,2}([a-z]|-[a-z])?$", re.I)
 def limpar_entrada(entrada: dict, front: dict, corpo: str, caminho: str) -> None:
     """Fix what process_post gets wrong on these templates: front matter fields,
     template labels taken for people, acronyms matched inside words, dates."""
+    if str(front.get("title") or "").strip():
+        entrada["titulo"] = str(front["title"]).strip()  # the body parser strips leading quotes
     for campo in CAMPOS_DO_POST:
         if front.get(campo) not in (None, ""):
             entrada[campo] = front[campo]
@@ -164,6 +228,10 @@ def classificar(entradas: list[dict]) -> list[dict]:
             decisoes.append({**base, "decisao": "ja-no-corpus", "id": int(front["duplicata_de"]), "motivo": "duplicata_de do post"})
         elif norm(titulo) in titulos:
             decisoes.append({**base, "decisao": "ja-no-corpus", "id": titulos[norm(titulo)], "motivo": "mesmo título"})
+        elif caminho in ESTUDOS:
+            decisoes.append({**base, "decisao": "estudo", "motivo": ESTUDOS[caminho]})
+        elif caminho in DESCARTES:
+            decisoes.append({**base, "decisao": "descartada", "motivo": DESCARTES[caminho]})
         elif caminho in DUPLICATAS:
             alvo, motivo = DUPLICATAS[caminho]
             decisoes.append({**base, "decisao": "duplicata", "id": alvo, "motivo": motivo})
@@ -202,9 +270,9 @@ def atualizar_timeline_id(caminho: str, novo_id: int) -> bool:
 
 
 def main() -> int:
-    faltando = [c for c in (*DUPLICATAS, *DATAS_CORRIGIDAS) if not (ROOT / c).is_file()]
+    faltando = [c for c in (*DUPLICATAS, *DATAS_CORRIGIDAS, *DESCARTES, *ESTUDOS) if not (ROOT / c).is_file()]
     if faltando:
-        sys.exit(f"DUPLICATAS aponta para posts inexistentes: {faltando}")
+        sys.exit(f"DUPLICATAS, DATAS_CORRIGIDAS, DESCARTES ou ESTUDOS apontam para posts inexistentes: {faltando}")
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
@@ -256,13 +324,24 @@ def main() -> int:
 
     trocados = [d["post"] for d in importadas if atualizar_timeline_id(d["post"], d["id"])]
 
+    destino = REGISTRO_DIR / f"importacao-posts-sem-id-{HOJE}.json"
+    if destino.is_file():
+        anterior = json.loads(destino.read_text(encoding="utf-8"))
+        novas = {d["post"] for d in decisoes}
+        decisoes = [d for d in anterior["decisoes"] if d["post"] not in novas] + decisoes
+        trocados = anterior["_meta"].get("timeline_id_atualizado", []) + trocados
+        contagem = {}
+        for d in decisoes:
+            contagem[d["decisao"]] = contagem.get(d["decisao"], 0) + 1
+
     registro = {
         "_meta": {
             "data": HOJE,
             "escopo": "Posts publicados em _posts/ sem entrada em _data/lawfare.json, achados pela reconciliação "
             "do lawfare.site (data/reconciliacao/ daquele repositório).",
             "criterio": "Importa como entrada nova só o evento com fonte com endereço; estudos viram páginas; "
-            "duplicatas e posts já representados no corpus não entram; posts sem fonte com link ficam pendentes.",
+            "duplicatas e posts já representados no corpus não entram; posts sem fonte com link ficam pendentes "
+            "até a fonte ser achada (seção Fontes verificadas no post) ou o post ser descartado.",
             "contagem": contagem,
             "timeline_id_atualizado": trocados,
         },
@@ -270,7 +349,6 @@ def main() -> int:
             {k: v for k, v in d.items() if k != "entrada"} for d in decisoes
         ],
     }
-    destino = REGISTRO_DIR / f"importacao-posts-sem-id-{HOJE}.json"
     destino.write_text(json.dumps(registro, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"gravado: {rel(LAWFARE)} e {rel(destino)}; timeline_id atualizado em {len(trocados)} posts")
     return 0

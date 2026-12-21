@@ -6,7 +6,7 @@ image:
   path: "/assets/solid/music.svg"
 tags: ["Janjapalooza", "G20", "Petrobras", "Itaipu", "estatais", "festival", "TCU", "2024", "p05", "p06"]
 categories: governo
-timeline_id: 171
+timeline_id: 2241
 source_data: extravagancia-2023-2026.json
 ---
 
@@ -48,3 +48,10 @@ Estrutura operacional relevante: o evento não foi contratado pela Presidência 
 - Revista Oeste, 19/11/2024
 - Rádio Bandeirantes / Cláudio Humberto, 19/11/2024
 - Folha de S. Paulo (TCU processos)
+
+## 🔎 Fontes verificadas
+
+- https://www.brasilagro.com.br/conteudo/itaipu-e-petrobras-deram-r-335-milhoes-para-janjapalooza-e-g-20.html
+- https://gazetadopovo.com.br/republica/tcu-investigara-uso-de-recursos-publicos-no-janjapalooza/
+
+**Nota de verificação (2026-12-21):** Os R$ 33,5 milhões de Itaipu (R$ 15 mi) e Petrobras (R$ 18 mi) cobrem o festival e eventos do G20 Social, não só o festival.

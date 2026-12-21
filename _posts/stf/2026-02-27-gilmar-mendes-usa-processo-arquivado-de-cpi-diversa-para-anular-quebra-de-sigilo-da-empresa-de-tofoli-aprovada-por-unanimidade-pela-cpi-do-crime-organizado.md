@@ -1,5 +1,5 @@
 ---
-title: "Gilmar Mendes usa processo arquivado de CPI diversa para anular quebra de sigilo da empresa de Tofoli aprovada por unanimidade pela CPI do Crime Organizado"
+title: "Gilmar Mendes anula quebra de sigilo da Maridt, empresa da família de Toffoli, aprovada pela CPI do Crime Organizado"
 description: "O ministro Gilmar Mendes concede habeas corpus de ofício para anular a quebra de sigilos bancário, fiscal, telefônico e telemático da Marite Participações S.A., empresa da qual o ministro Dias Tofoli ..."
 date: 2026-02-27T12:00:00.000Z
 image:
@@ -11,8 +11,7 @@ categories: stf
 - &nbsp;
 {:toc .large-only}
 
-# ⚖️📁 Gilmar Mendes usa processo arquivado de CPI diversa para anular quebra de sigilo da empresa de Tofoli aprovada por unanimidade pela CPI do Crime Organizado
-
+# ⚖️📁 Gilmar Mendes anula quebra de sigilo da Maridt, empresa da família de Toffoli, aprovada pela CPI do Crime Organizado
 ***
 
 ## 🧭 Resumo
@@ -37,3 +36,10 @@ Análise em andamento.
 ## Referências
 
 - https://www.youtube.com/watch?v=FVecYNRXAmM
+
+## 🔎 Fontes verificadas
+
+- https://agenciabrasil.ebc.com.br/justica/noticia/2026-02/gilmar-anula-decisao-que-quebrou-sigilo-de-empresa-ligada-toffoli
+- https://www.infomoney.com.br/politica/gilmar-mendes-anula-quebra-de-sigilo-de-empresa-de-toffoli/
+
+**Nota de verificação (2026-12-21):** Decisão de 27/02/2026; a CPI aprovara a quebra em 25/02. O uso de processo arquivado de outra CPI, do título antigo, não foi confirmado pelas fontes.

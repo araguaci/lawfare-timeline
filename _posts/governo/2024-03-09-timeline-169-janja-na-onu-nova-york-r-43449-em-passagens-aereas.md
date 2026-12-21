@@ -1,20 +1,19 @@
 ---
-title: "Janja na ONU (Nova York): R$ 43.449 em passagens aéreas — equipe informal de 12 pessoas custa R$ 160 mil/mês"
+title: "Janja na ONU (Nova York): R$ 43,4 mil em passagens aéreas, e governo se recusa a detalhar os gastos"
 description: "Rosângela da Silva participou da 68ª Sessão da Comissão sobre a Situação da Mulher (CSW) na ONU, Nova York, a convite do Ministério das Mulheres. Passagens aéreas oficialmente registradas: R$ 43.449,53. "
 date: 2024-03-09T12:00:00.000Z
 image:
   path: "/assets/solid/plane.svg"
 tags: ["Janja", "ONU", "Nova York", "viagem", "equipe informal", "2024", "extravagância", "p06"]
 categories: governo
-timeline_id: 169
+timeline_id: 2237
 source_data: extravagancia-2023-2026.json
 ---
 
 - &nbsp;
 {:toc .large-only}
 
-# 💸 Janja na ONU (Nova York): R$ 43.449 em passagens aéreas — equipe informal de 12 pessoas custa R$ 160 mil/mês
-
+# 💸 Janja na ONU (Nova York): R$ 43,4 mil em passagens aéreas, e governo se recusa a detalhar os gastos
 ***
 
 ## 🧭 Resumo
@@ -46,3 +45,9 @@ A estrutura informal é o mecanismo: sem cargo, sem diárias atribuídas diretam
 - Estadão Verifica, 29/09/2025
 - Estadão (apuração equipe informal)
 - Portal da Transparência — viagens oficiais
+
+## 🔎 Fontes verificadas
+
+- https://diariodonordeste.verdesmares.com.br/pontopoder/governo-lula-se-recusa-a-informar-sobre-gastos-de-janja-em-nova-york-1.3561069
+
+**Nota de verificação (2026-12-21):** A fonte confirma as passagens e a recusa em detalhar gastos; a "equipe informal de 12 pessoas a R$ 160 mil/mês" do título antigo não foi confirmada e saiu do título.

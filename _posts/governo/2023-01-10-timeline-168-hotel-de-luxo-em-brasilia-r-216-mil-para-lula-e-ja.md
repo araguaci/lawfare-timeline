@@ -6,7 +6,7 @@ image:
   path: "/assets/solid/hotel.svg"
 tags: ["hotel", "hospedagem", "Janja", "Alvorada", "2023", "extravagância", "p06"]
 categories: governo
-timeline_id: 168
+timeline_id: 2235
 source_data: extravagancia-2023-2026.json
 ---
 
@@ -45,3 +45,9 @@ Episódio inicial que estabelece o padrão de gastos suntuários justificados po
 
 - Aos Fatos, checagem 12/12/2024
 - Estadão Verifica, 29/09/2025
+
+## 🔎 Fontes verificadas
+
+- https://www.tnh1.com.br/noticia/nid/planalto-paga-mais-de-r-216-mil-para-hotel-em-que-lula-esta-hospedado/
+
+**Nota de verificação (2026-12-21):** Pagamento de R$ 216.824 publicado em extrato do Diário Oficial de 18/01/2023; a data do evento passa a ser a do extrato.

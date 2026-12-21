@@ -1,5 +1,5 @@
 ---
-title: "CPI do Crime Organizado pede indiciamento de Tofoli, Alexandre de Moraes, Gilmar Mendes e Paulo Gonet por crimes de responsabilidade"
+title: "Relator da CPI do Crime Organizado pede indiciamento de Toffoli, Alexandre de Moraes, Gilmar Mendes e Paulo Gonet por crimes de responsabilidade"
 description: "A CPI do Crime Organizado aprova relatório do senador Alessandro Vieira pedindo indiciamento por crimes de responsabilidade (Lei 1.079/1950) de quatro autoridades: (1) Dias Tofoli — por ter vendido pa..."
 date: 2026-03-24T12:00:00.000Z
 image:
@@ -11,8 +11,7 @@ categories: stf
 - &nbsp;
 {:toc .large-only}
 
-# ⚖️📁 CPI do Crime Organizado pede indiciamento de Tofoli, Alexandre de Moraes, Gilmar Mendes e Paulo Gonet por crimes de responsabilidade
-
+# ⚖️📁 Relator da CPI do Crime Organizado pede indiciamento de Toffoli, Alexandre de Moraes, Gilmar Mendes e Paulo Gonet por crimes de responsabilidade
 ***
 
 ## 🧭 Resumo
@@ -37,3 +36,10 @@ Análise em andamento.
 ## Referências
 
 - https://www.youtube.com/watch?v=FVecYNRXAmM
+
+## 🔎 Fontes verificadas
+
+- https://www12.senado.leg.br/noticias/materias/2026/04/14/cpi-alessandro-vieira-pede-indiciamento-de-ministros-do-stf-e-do-pgr
+- https://www.congressoemfoco.com.br/noticia/118073/cpi-do-crime-organizado-relator-pede-indiciamento-de-ministros-do-stf
+
+**Nota de verificação (2026-12-21):** O relatório de Alessandro Vieira foi apresentado em 14/04/2026, data que passa a ser a do evento, e rejeitado pela CPI por 6 a 4 no mesmo dia.
