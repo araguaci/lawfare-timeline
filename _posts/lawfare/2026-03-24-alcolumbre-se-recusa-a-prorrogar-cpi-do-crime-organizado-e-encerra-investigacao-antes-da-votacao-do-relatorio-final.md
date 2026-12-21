@@ -12,26 +12,28 @@ categories: lawfare
 {:toc .large-only}
 
 # ⚖️📁 Alcolumbre nega prorrogação da CPI do Crime Organizado, que termina sem examinar todas as quebras de sigilo
+
 ***
 
 ## 🧭 Resumo
 
-O presidente do Senado, Davi Alcolumbre, recusa-se a prorrogar o prazo de funcionamento da CPI do Crime Organizado, encerrando a comissão em momento em que as investigações alcançavam ministros do STF. Alcolumbre havia anteriormente se negado a instalar a CPI do Master — investigação diretamente relacionada — apesar das pressões da oposição. O encerramento da CPI representa o padrão histórico de blindagem institucional: a mesma lógica que encerrou a Lava Jato quando chegou ao judiciário, que rejeitou o relatório da CPMI do INSS quando chegou nos ministros, repete-se agora com a CPI do Crime Organizado.
+Em 07/04/2026, o presidente do Senado, Davi Alcolumbre, comunicou ao relator Alessandro Vieira que não prorrogaria a CPI do Crime Organizado, alegando que não convém uma CPI em ano eleitoral. Vieira havia pedido 60 dias a mais, com 28 assinaturas, e chamou a decisão de "desserviço para o Brasil". A CPI terminou em 14/04 sem examinar a fundo os dados das quebras de sigilo, inclusive sobre a infiltração criminosa no Rio de Janeiro e o caso Master.
 
-**Impacto:** N/A  
-**Status:** N/A
+**Atores:** Davi Alcolumbre, Alessandro Vieira  
+**Prazo final da CPI:** 14/04/2026
 
 ***
 
-## 🏁 Introdução
-
-O presidente do Senado, Davi Alcolumbre, recusa-se a prorrogar o prazo de funcionamento da CPI do Crime Organizado, encerrando a comissão em momento em que as investigações alcançavam ministros do STF. Alcolumbre havia anteriormente se negado a instalar a CPI do Master — investigação diretamente relacionada — apesar das pressões da oposição. O encerramento da CPI representa o padrão histórico de blindagem institucional: a mesma lógica que encerrou a Lava Jato quando chegou ao judiciário, que rejeitou o relatório da CPMI do INSS quando chegou nos ministros, repete-se agora com a CPI do Crime Organizado.
-
 ## 📊 Análise
 
-## 🎯 Conclusão
+O encerramento ocorreu quando as investigações alcançavam ministros do STF, padrão recorrente no corpus: investigações que chegam à cúpula do Judiciário tendem a ser encerradas antes de concluir.
 
-Análise em andamento.
+## ❓ Pendente de confirmação
+
+Afirmações do texto original para as quais não se achou fonte até 2026-12-21:
+
+- Recusa anterior de Alcolumbre em instalar uma CPI do Master.
+- Paralelo com a rejeição do relatório da CPMI do INSS.
 
 ## Referências
 
@@ -42,4 +44,4 @@ Análise em andamento.
 - https://agenciabrasil.ebc.com.br/politica/noticia/2026-04/cpi-do-crime-organizado-nao-sera-prorrogada-confirma-relator
 - https://tribunadonorte.com.br/politica/davi-alcolumbre-diz-a-relator-que-cpi-do-crime-nao-sera-prorrogada/
 
-**Nota de verificação (2026-12-21):** Alcolumbre comunicou a recusa em 07/04/2026, data que passa a ser a do evento; o post estava datado de 24/03. A CPI terminou em 14/04/2026.
+**Nota de verificação (2026-12-21):** Texto reescrito em 2026-12-21 com base nas fontes acima. O que o texto original afirmava sem fonte localizada está em "Pendente de confirmação", não no resumo.

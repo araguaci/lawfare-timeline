@@ -20,21 +20,17 @@ source_data: "gilmar-mendes-hc.json"
 
 ## 🧭 Resumo
 
-Concedido habeas corpus revogando prisão preventiva de Roger Abdelmassih.
+Em 23/12/2009, durante o recesso, o então presidente do STF, Gilmar Mendes, deferiu liminar no HC 102098 e mandou soltar o médico Roger Abdelmassih, preso preventivamente e acusado de 56 crimes sexuais contra pacientes.
+
+**Processo:** HC 102098 (STF)  
+**Decisão:** liminar do presidente do STF, Gilmar Mendes  
+**Envolvidos:** Roger Abdelmassih
 
 ***
-
-### Envolvidos
-
-- Roger Abdelmassih
-
-## 📚 Fontes verificáveis
-
-1. https://www.instagram.com/p/C8UyoNFRUKl/
 
 ## 🔎 Fontes verificadas
 
 - https://noticias.stf.jus.br/?p=23369
 - https://www.congressoemfoco.com.br/noticias/supremo-manda-soltar-roger-abdelmassih/
 
-**Nota de verificação (2026-12-21):** Liminar no HC 102098, concedida por Gilmar Mendes como presidente do STF em 23/12/2009; o post estava datado de 2023.
+**Nota de verificação (2026-12-21):** Texto reescrito em 2026-12-21 com base nas fontes acima. O que o texto original afirmava sem fonte localizada está em "Pendente de confirmação", não no resumo. O post estava datado de 2023 e citava só um post de Instagram.

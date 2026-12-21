@@ -15,29 +15,22 @@ valor_envolvido: "R$ 300 mil a R$ 500 mil por mês"
 {:toc .large-only}
 
 # 💰 PF aponta mesada de R$ 300 mil a R$ 500 mil de Vorcaro a Ciro Nogueira e outros benefícios pessoais
+
 ***
 
 ## 🧭 Resumo
 
-Segundo as diligências autorizadas pelo min. André Mendonça (STF), Ciro Nogueira teria recebido mesadas mensais entre R$300 mil e R$500 mil de Daniel Vorcaro, além de utilização de imóvel de alto padrão, viagens internacionais de luxo, voos privados e pagamento de faturas de cartão de crédito pessoal. Contrapartidas incluiriam, além da PEC do FGC, atuação como articulador para dar ao Congresso poder de destituir membros da diretoria do Banco Central — instituição que viria a barrar a fusão Master/BRB.
+Segundo a PF, Ciro Nogueira recebia de Daniel Vorcaro uma mesada de R$ 300 mil, que teria passado a R$ 500 mil, num total de ao menos R$ 6 milhões, além de viagens de luxo e da compra, por empresa ligada à família do senador, de 30% da Green Investimentos por R$ 1 milhão, quando a fatia valeria cerca de R$ 13 milhões. Não há indiciamento até a data desta verificação. Ciro nega e sua defesa repudia "ilação de ilicitude".
 
-**Categoria:** corrupcao_ativa_passiva  
-**Atores:** Ciro Nogueira, Daniel Vorcaro, André Mendonça  
-**Instituições:** STF, Banco Central, Senado Federal, PP - Progressistas  
+**Valor:** R$ 300 mil a R$ 500 mil por mês (ao menos R$ 6 milhões, segundo a PF)  
+**Atores:** Ciro Nogueira, Daniel Vorcaro  
+**Fase:** investigação (representação da PF)
 
 ***
 
 ## 📊 Análise
 
-### Notas Analíticas
-
-A articulação para dar ao Congresso poder de destituir diretores do BC é o elemento mais grave: ocorreu *imediatamente depois* do BC barrar a fusão Master/BRB (set/2025). O encadeamento causal — BC barra operação → parlamentar articula mecanismo de remoção de diretores do BC → paralelo ao pagamento de mesadas — é o padrão P06 (uso do poder como instrumento de autoproteção) em sua versão mais sofisticada.
-
-### Lacunas Investigativas
-
-- Documentação bancária rastreando as transferências de R$300–500k ainda em análise forense
-- Outros parlamentares eventualmente beneficiados pelo mesmo modelo de mesadas não identificados
-- Extensão da segunda PEC (poder do Congresso destituir diretores do BC) como instrumento de pressão institucional
+As vantagens apontadas acompanham a emenda do FGC que o Master teria redigido: a PF descreve uma contrapartida legislativa paga em mesadas.
 
 ### Padrões sistêmicos ativados
 
@@ -46,15 +39,12 @@ A articulação para dar ao Congresso poder de destituir diretores do BC é o el
 - **P06**
 - [Padrões sistêmicos](/padroes-sistemicos.html)
 
-### Processo Referência
+## ❓ Pendente de confirmação
 
-Diligências autorizadas pelo min. André Mendonça — STF, mai/2026
+Afirmações do texto original para as quais não se achou fonte até 2026-12-21:
 
-### Fontes
-
-- O Estado de S. Paulo, editorial mai/2026
-- Autorização de diligências — min. André Mendonça, STF
-- Thread @Jeffssss_ no X, 08 mai 2026
+- Uso de imóvel de alto padrão, voos privados e pagamento de faturas de cartão pessoal.
+- Articulação de PEC para dar ao Congresso poder de destituir diretores do Banco Central, depois de o BC barrar a fusão Master/BRB.
 
 ## 🔎 Fontes verificadas
 
@@ -62,4 +52,4 @@ Diligências autorizadas pelo min. André Mendonça — STF, mai/2026
 - https://sbtnews.sbt.com.br/noticia/politica/mesadas-de-vorcaro-a-ciro-chegaram-a-r-6-milhoes-diz-pf-1
 - https://www.gazetadopovo.com.br/republica/mesada-viagens-e-imovel-de-luxo-os-beneficios-de-vorcaro-a-ciro-nogueira-segundo-a-pf/
 
-**Nota de verificação (2026-12-21):** Até a data desta verificação não houve indiciamento: os valores constam da representação da PF que embasou as buscas. Ciro Nogueira nega.
+**Nota de verificação (2026-12-21):** Texto reescrito em 2026-12-21 com base nas fontes acima. O que o texto original afirmava sem fonte localizada está em "Pendente de confirmação", não no resumo.
