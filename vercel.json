@@ -1,4 +1,16 @@
 {
+  "redirects": [
+    {
+      "source": "/tags/:nome",
+      "destination": "https://www.lawfare.site/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/:nome/",
+      "destination": "https://www.lawfare.site/tags/",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/tags/:name",
@@ -8,5 +20,6 @@
       "source": "/tags/:name/",
       "destination": "/tags/"
     }
-  ]
+  ],
+  "bulkRedirectsPath": "redirects-lawfare-site.json"
 }
