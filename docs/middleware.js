@@ -5,7 +5,7 @@
 
 export const config = {
   matcher: [
-    '/((?!assets/|public/|pagefind/|.*\\.(?:png|jpe?g|gif|webp|avif|svg|ico|css|js|mjs|map|json|xml|txt|pdf|epub|zip|woff2?|ttf|otf|mp3|mp4|webm|md|webmanifest)$).*)',
+    '/((?!.*\\.(?:png|jpe?g|gif|webp|avif|svg|ico|css|js|mjs|map|json|xml|txt|pdf|epub|zip|woff2?|ttf|otf|mp3|mp4|webm|md|webmanifest)$).*)',
   ],
 };
 
@@ -20,14 +20,23 @@ function chave(caminho) {
   } catch {
     // keep the raw path
   }
+  p = p.toLowerCase().replace(/\/+$/, '') || '/';
   if (p.endsWith('/index.html')) p = p.slice(0, -'index.html'.length);
-  if (p !== '/' && p.endsWith('/')) p = p.slice(0, -1);
-  return p.toLowerCase();
+  return p.replace(/\/+$/, '') || '/';
+}
+
+// Category listings missing from the sitemap still have a home here.
+const SECOES = { estudos: '/estudos/', 'dragao-onca': '/dragao-onca/' };
+
+function categoria(k) {
+  const m = k.match(/^\/(?:featured_categories|categories)\/([^/]+)$/);
+  return m ? SECOES[m[1]] ?? '/' : undefined;
 }
 
 export default function middleware(request) {
   const url = new URL(request.url);
-  const alvo = MAPA[chave(url.pathname)];
+  const k = chave(url.pathname);
+  const alvo = MAPA[k] ?? categoria(k);
   if (!alvo) return;
   return new Response(null, {
     status: 308,
